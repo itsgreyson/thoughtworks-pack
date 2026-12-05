@@ -18,7 +18,7 @@ hash = "acc2528bfb834e136640bbdad2937a7503bf7353c9580c0511eced450c4386e2"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/00_orientation.snbt"
-hash = "e86f453cd0a3c58b77c2a9e11193e05b133f9673632122cc3b49c5fd207ff0d5"
+hash = "1d92046d9b1ba663eefba6ebd8808e99b0941f997692731f9aa49d045cf9914e"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/01_cogs_and_candles.snbt"
@@ -42,7 +42,7 @@ hash = "dda324a18f404d3acd947084001c3ff99c11fcd150099c1cb406276c8e07c9e5"
 
 [[files]]
 file = "config/ftbquests/quests/lang/en_us.snbt"
-hash = "d0332138c793fd16bd1d79fdcfcf4feca8b49bcfc5092614c7f6a04d001779f4"
+hash = "2730ed038f63ff9e4ecca32c202fa288fbe12aa786892ea09895b581394e3641"
 
 [[files]]
 file = "config/iceandfire/iaf-common.json"

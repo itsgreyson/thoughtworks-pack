@@ -28,22 +28,10 @@
 	"quest.6D00000000000008.title": "Open the Minimap"
 	"quest.6D00000000000009.quest_desc": ["Walk about 25 blocks away from the lab (it is protected) and put the Forge core down on clear ground near your base.", "It will show as broken. That is expected."]
 	"quest.6D00000000000009.title": "Place the Broken Core"
-	"quest.6D0000000000000A.quest_desc": ["The world is on Hard. Starvation can kill you here, so eat before you explore.", "Nutritional diet is on: balanced food gives hearts, bad food takes them."]
+	"quest.6D0000000000000A.quest_desc": ["The world is on Hard. Hunger can kill you, so eat before you explore.", "Nutritional diet is on. It tracks five food groups: grain, protein, fruit, vegetables and dairy. Eating from all of them gives extra hearts; skipping groups takes hearts away."]
 	"quest.6D0000000000000A.title": "Hard Mode Rules"
-	"quest.6D0000000000000B.quest_desc": ["Cook or bake enough to survive a full day.", "&2Hazel's tip:&r a bread stack beats raw meat. Keep a few in your pocket, I always did."]
-	"quest.6D0000000000000B.title": "First Real Food"
-	"quest.6D0000000000000C.quest_desc": ["Farmer's Delight starts with a cutting board and a knife.", "Tip: the knife also cuts crops and harvests straw faster."]
-	"quest.6D0000000000000C.title": "A Knife and a Board"
-	"quest.6D0000000000000D.quest_desc": ["A stove and a cooking pot make real meals out of many ingredients.", "Tip: a campfire under the pot also works as heat."]
-	"quest.6D0000000000000D.title": "A Proper Stove"
-	"quest.6D0000000000000E.quest_desc": ["Make a meal from several food groups. Soup, stew and ratatouille count for more than one.", "&2Hazel's tip:&r one mixed dish feeds protein and vegetables together."]
-	"quest.6D0000000000000E.title": "Cook a Mixed Meal"
-	"quest.6D0000000000000F.quest_desc": ["Plant wheat, carrots and potatoes, and keep a second row for tomatoes and onions.", "Tip: bone meal and a water block every 4 tiles go a long way."]
-	"quest.6D0000000000000F.title": "A Crop Patch"
-	"quest.6D00000000000010.quest_desc": ["Pen cows, chickens and pigs. Milk and eggs are safe food.", "&2Hazel's tip:&r wheat leads cows, seeds lead chickens."]
-	"quest.6D00000000000010.title": "Animal Pen"
-	"quest.6D00000000000011.quest_desc": ["Eat something from grains, protein, fruit, vegetables and dairy.", "The full Balanced Plate goal lives in the Kitchen side chapter."]
-	"quest.6D00000000000011.title": "Eat From Every Group"
+	"quest.6D0000000000000B.quest_desc": ["Everything about food is in the Kitchen side chapter: cutting board, stove and pot, crops, balanced meals and a full kitchen. Open it from the chapter list.", "It is optional and never needed for the Forge, but good food keeps you alive on Hard.", "&2Hazel's tip:&r a stack of bread in your pocket gets you through the first days."]
+	"quest.6D0000000000000B.title": "Food Lives in the Kitchen"
 	"quest.6D00000000000012.quest_desc": ["Build a closed shelter with light inside, craft a bed and sleep to set your spawn.", "Dying on Hard is costly; your bed is your way back."]
 	"quest.6D00000000000012.title": "A Roof and a Bed"
 	"quest.6D00000000000013.quest_desc": ["Chests for loot, a barrel for food. A chest now takes 4 logs and 4 planks.", "Tip: the first Sophisticated Backpack is a better chest you carry."]
