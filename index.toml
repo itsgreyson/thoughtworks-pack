@@ -302,7 +302,7 @@ hash = "fda5f8123c075a5801ecfc33b0999baf3c1d7308fc4dd5fa8e4f0298ba3b11f0"
 
 [[files]]
 file = "kubejs/server_scripts/greymatter/00_orientation.js"
-hash = "fdb55392f46e1e897cc0066d4676c35b1f28ae59f394f9d96636ba9550cf324d"
+hash = "79babc6532098d77c833c7423da3323abb3d57b84bd0f7c64f242c75e9239626"
 
 [[files]]
 file = "kubejs/server_scripts/greymatter/01_cogs_and_candles.js"

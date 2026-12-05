@@ -38,3 +38,8 @@ ServerEvents.recipes(event => {
     event.remove({ id: 'oritech:crafting/alloy/steel' })
   }
 })
+
+// No Wandering Trader (Greyson): its trades bypass chapter gates (e.g. higher Iron's inks).
+ServerEvents.loaded(function (event) {
+  event.server.runCommandSilent('gamerule doTraderSpawning false')
+})
