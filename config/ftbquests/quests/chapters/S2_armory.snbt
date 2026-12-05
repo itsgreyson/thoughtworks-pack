@@ -1,0 +1,165 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: ""
+	filename: "S2_armory"
+	group: "6B00000000000011"
+	icon: { count: 1, id: "minecraft:iron_chestplate" }
+	id: "6CF2000000000000"
+	order_index: 242
+	quest_links: [ ]
+	quests: [
+		{
+			icon: { count: 1, id: "minecraft:iron_chestplate" }
+			id: "6DF2000000000001"
+			rewards: [{ id: "6FF2EAE4D2100179", type: "xp", xp: 10 }]
+			tasks: [{ id: "6EF2BD5E7277B72E", type: "checkmark" }]
+			x: 0.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["6DF2000000000001"]
+			id: "6DF2000000000002"
+			rewards: [{ count: 8, id: "6FF228522B034405", item: { count: 1, id: "minecraft:iron_ingot" }, type: "item" }]
+			tasks: [{ count: 1L, id: "6EF29C6F7D4942B9", item: { count: 1, id: "minecraft:iron_helmet" }, type: "item" }, { count: 1L, id: "6EF2961792A8B491", item: { count: 1, id: "minecraft:iron_chestplate" }, type: "item" }, { count: 1L, id: "6EF294B1EBF045D3", item: { count: 1, id: "minecraft:iron_leggings" }, type: "item" }, { count: 1L, id: "6EF23FB98CF10D08", item: { count: 1, id: "minecraft:iron_boots" }, type: "item" }]
+			x: 2.0d
+			y: -3.0d
+		}
+		{
+			dependencies: ["6DF2000000000002"]
+			id: "6DF2000000000003"
+			rewards: [{ id: "6FF20F807A5E6181", type: "xp", xp: 15 }]
+			tasks: [{ count: 1L, id: "6EF2CD97590A3F98", item: { count: 1, id: "minecraft:shield" }, type: "item" }]
+			x: 4.0d
+			y: -3.0d
+		}
+		{
+			dependencies: ["6DF2000000000001"]
+			id: "6DF2000000000004"
+			rewards: [{ id: "6FF210AAB2ADB7EB", type: "xp", xp: 20 }]
+			tasks: [{ count: 1L, id: "6EF24CAED896C07C", item: { count: 1, id: "create:copper_diving_helmet" }, type: "item" }, { count: 1L, id: "6EF26D4ECE00CC66", item: { count: 1, id: "create:copper_diving_boots" }, type: "item" }]
+			x: 2.0d
+			y: 3.0d
+		}
+		{
+			dependencies: ["6DF2000000000004"]
+			icon: { count: 1, id: "create:copper_backtank" }
+			id: "6DF2000000000005"
+			rewards: [{ id: "6FF251990D49360C", type: "xp", xp: 30 }]
+			tasks: [{ count: 1L, id: "6EF2FBDDC5120791", item: { count: 1, id: "create:copper_backtank" }, type: "item" }]
+			x: 4.0d
+			y: 3.0d
+		}
+		{
+			dependencies: ["6DF2000000000001"]
+			id: "6DF2000000000006"
+			rewards: [{ id: "6FF2BDF9213BA792", type: "xp", xp: 15 }]
+			tasks: [{ count: 1L, id: "6EF2ADA2BE34E229", item: { count: 1, id: "hexerei:mushroom_witch_hat" }, type: "item" }, { count: 1L, id: "6EF212077A8A1B79", item: { count: 1, id: "hexerei:witch_boots" }, type: "item" }]
+			x: 6.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["6DF2000000000003", "6DF2000000000005"]
+			icon: { count: 1, id: "minecraft:iron_helmet" }
+			id: "6DF2000000000007"
+			rewards: [{ id: "6FF2AC7A864E5C0A", type: "xp", xp: 40 }]
+			shape: "hexagon"
+			size: 1.5d
+			tasks: [{ id: "6EF2B527EFA7F6CB", type: "checkmark" }]
+			x: 8.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["6DF2000000000007"]
+			icon: { count: 1, id: "irons_spellbooks:wandering_magician_chestplate" }
+			id: "6DF2000000000008"
+			rewards: [{ id: "6FF2AD396B07B7DE", type: "xp", xp: 10 }]
+			tasks: [{ id: "6EF23DFCDC961295", type: "checkmark" }]
+			x: 11.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["6DF2000000000008"]
+			id: "6DF2000000000009"
+			rewards: [{ count: 2, id: "6FF29CF1CE30A0E6", item: { count: 1, id: "ars_nouveau:blank_thread" }, type: "item" }]
+			tasks: [{ count: 1L, id: "6EF298E7E6D4214E", item: { count: 1, id: "ars_nouveau:sorcerer_hood" }, type: "item" }, { count: 1L, id: "6EF20F7D9C526027", item: { count: 1, id: "ars_nouveau:sorcerer_robes" }, type: "item" }, { count: 1L, id: "6EF244B041F079A3", item: { count: 1, id: "ars_nouveau:sorcerer_leggings" }, type: "item" }, { count: 1L, id: "6EF275C13DD712BE", item: { count: 1, id: "ars_nouveau:sorcerer_boots" }, type: "item" }]
+			x: 13.0d
+			y: -3.0d
+		}
+		{
+			dependencies: ["6DF2000000000009"]
+			id: "6DF200000000000A"
+			rewards: [{ id: "6FF2E5CE14F582C0", type: "xp", xp: 30 }]
+			tasks: [{ count: 1L, id: "6EF2D70A294A99DE", item: { count: 1, id: "ars_nouveau:alteration_table" }, type: "item" }, { count: 1L, id: "6EF2B534E873DDB9", item: { count: 1, id: "ars_nouveau:thread_spellpower" }, type: "item" }]
+			x: 15.0d
+			y: -3.0d
+		}
+		{
+			dependencies: ["6DF2000000000008"]
+			id: "6DF200000000000B"
+			rewards: [{ count: 2, id: "6FF2E07252D57753", item: { count: 1, id: "irons_spellbooks:common_ink" }, type: "item" }]
+			tasks: [{ count: 1L, id: "6EF2042F85E894CB", item: { count: 1, id: "irons_spellbooks:wandering_magician_helmet" }, type: "item" }, { count: 1L, id: "6EF214072DCA96C8", item: { count: 1, id: "irons_spellbooks:wandering_magician_chestplate" }, type: "item" }, { count: 1L, id: "6EF296C9E667B424", item: { count: 1, id: "irons_spellbooks:wandering_magician_leggings" }, type: "item" }, { count: 1L, id: "6EF2B86FD541ECF9", item: { count: 1, id: "irons_spellbooks:wandering_magician_boots" }, type: "item" }]
+			x: 13.0d
+			y: 3.0d
+		}
+		{
+			dependencies: ["6DF200000000000A", "6DF200000000000B"]
+			icon: { count: 1, id: "ars_nouveau:sorcerer_robes" }
+			id: "6DF200000000000C"
+			rewards: [{ id: "6FF28892B37E16AA", type: "xp", xp: 50 }]
+			shape: "hexagon"
+			size: 1.5d
+			tasks: [{ id: "6EF27CC1298250FD", type: "checkmark" }]
+			x: 17.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["6DF2000000000001"]
+			icon: { count: 1, id: "minecraft:iron_sword" }
+			id: "6DF200000000000D"
+			rewards: [{ id: "6FF25FAD3D91B37B", type: "xp", xp: 10 }]
+			tasks: [{ id: "6EF2CABF5B1A3832", type: "checkmark" }]
+			x: 0.0d
+			y: 7.0d
+		}
+		{
+			dependencies: ["6DF200000000000D"]
+			id: "6DF200000000000E"
+			rewards: [{ id: "6FF23C9C052CECB9", type: "xp", xp: 10 }]
+			tasks: [{ count: 1L, id: "6EF22E3CFE8F0FAC", item: { count: 1, id: "minecraft:iron_sword" }, type: "item" }]
+			x: 2.0d
+			y: 7.0d
+		}
+		{
+			dependencies: ["6DF200000000000D"]
+			id: "6DF200000000000F"
+			rewards: [{ id: "6FF21B44A10E59FD", type: "xp", xp: 10 }]
+			tasks: [{ count: 1L, id: "6EF29132770F2395", item: { count: 1, id: "minecraft:crossbow" }, type: "item" }]
+			x: 4.0d
+			y: 7.0d
+		}
+		{
+			dependencies: ["6DF200000000000D"]
+			id: "6DF2000000000010"
+			rewards: [{ id: "6FF2C5323A566B35", type: "xp", xp: 15 }]
+			tasks: [{ count: 1L, id: "6EF2548308DFDEBD", item: { count: 1, id: "ars_nouveau:enchanters_sword" }, type: "item" }]
+			x: 6.0d
+			y: 7.0d
+		}
+		{
+			dependencies: ["6DF200000000000D"]
+			id: "6DF2000000000011"
+			rewards: [{ id: "6FF2C6D7F4D3E197", type: "xp", xp: 15 }]
+			tasks: [{ count: 1L, id: "6EF20B72AE6514E4", item: { count: 1, id: "irons_spellbooks:graybeard_staff" }, type: "item" }]
+			x: 8.0d
+			y: 7.0d
+		}
+		{
+			dependencies: ["6DF200000000000D"]
+			id: "6DF2000000000012"
+			rewards: [{ id: "6FF288702E34DD45", type: "xp", xp: 15 }]
+			tasks: [{ count: 1L, id: "6EF28D77B4F020C1", item: { count: 1, id: "irons_spellbooks:amethyst_rapier" }, type: "item" }]
+			x: 10.0d
+			y: 7.0d
+		}
+	]
+}

@@ -1,0 +1,263 @@
+{
+	"chapter.6C00000000000000.chapter_subtitle": ["Wake up. Eat. Then fix the Forge."]
+	"chapter.6C00000000000000.title": "Orientation"
+	"chapter.6C01000000000000.chapter_subtitle": ["Spin the Forge with Create. Feed it a witch's brew."]
+	"chapter.6C01000000000000.title": "Cogs and Candles"
+	"chapter.6C02000000000000.chapter_subtitle": ["Steam and source. Two currents, one glyph."]
+	"chapter.6C02000000000000.title": "Arcane Awakening"
+	"chapter.6CF1000000000000.chapter_subtitle": ["Meals that keep you alive and happy."]
+	"chapter.6CF1000000000000.title": "Kitchen"
+	"chapter.6CF2000000000000.chapter_subtitle": ["Gear for the first chapters."]
+	"chapter.6CF2000000000000.title": "Armory"
+	"chapter_group.6B00000000000010.title": "The Path"
+	"chapter_group.6B00000000000011.title": "Side Projects"
+	"file.6B00000000000001.title": "Grey Matter"
+	"quest.6D00000000000001.quest_desc": ["You wake in a ruined lab. A cracked machine hums in the middle of it.", "Engineer's tip: the lab is protected. Nothing here can be broken, so look around freely."]
+	"quest.6D00000000000001.title": "The Ruined Lab"
+	"quest.6D00000000000002.quest_desc": ["Find the note pinned in the lab and read it.", "Engineer's tip: everything I wrote is true. Read it before you touch anything."]
+	"quest.6D00000000000002.title": "The Engineer's First Note"
+	"quest.6D00000000000003.quest_desc": ["Right-click the engineer's cache chest. Each team can take its things once.", "You get the Forge core, Note 01 and a compass."]
+	"quest.6D00000000000003.title": "The Engineer's Cache"
+	"quest.6D00000000000004.quest_desc": ["Hold the compass. It points to the nearest engineer outpost, or to spawn if none is known.", "Engineer's tip: outposts hold my later notes."]
+	"quest.6D00000000000004.title": "Engineer's Compass"
+	"quest.6D00000000000005.quest_desc": ["Use Note 01 to read it. It teaches your team the first thing the Forge needs.", "Keep it. It is fireproof and survives death."]
+	"quest.6D00000000000005.title": "Note 01"
+	"quest.6D00000000000006.quest_desc": ["Open the FTB team screen and create a team, or join a friend's.", "Engineer's tip: the Forge, quests and progress belong to the team."]
+	"quest.6D00000000000006.title": "Make or Join a Team"
+	"quest.6D00000000000007.quest_desc": ["Open the chunk map and claim chunks around your base.", "Claiming keeps griefers and restless magic out. You have 1,000 claims."]
+	"quest.6D00000000000007.title": "Claim Your Chunks"
+	"quest.6D00000000000008.quest_desc": ["Turn on the minimap and set a waypoint at the lab.", "Engineer's tip: deaths are dangerous here. Waypoint every grave."]
+	"quest.6D00000000000008.title": "Open the Minimap"
+	"quest.6D00000000000009.quest_desc": ["Put the Forge core down on clear ground near your base. It needs 5x5x6 of free space.", "It will show as broken. That is expected."]
+	"quest.6D00000000000009.title": "Place the Broken Core"
+	"quest.6D0000000000000A.quest_desc": ["The world is on Hard. Starvation can kill you here, so eat before you explore.", "Nutritional diet is on: balanced food gives hearts, bad food takes them."]
+	"quest.6D0000000000000A.title": "Hard Mode Rules"
+	"quest.6D0000000000000B.quest_desc": ["Cook or bake enough to survive a full day.", "Engineer's tip: a bread stack beats raw meat. Keep a few in your pocket."]
+	"quest.6D0000000000000B.title": "First Real Food"
+	"quest.6D0000000000000C.quest_desc": ["Farmer's Delight starts with a cutting board and a knife.", "Tip: the knife also cuts crops and harvests straw faster."]
+	"quest.6D0000000000000C.title": "A Knife and a Board"
+	"quest.6D0000000000000D.quest_desc": ["A stove and a cooking pot make real meals out of many ingredients.", "Tip: a campfire under the pot also works, but a stove is faster."]
+	"quest.6D0000000000000D.title": "A Proper Stove"
+	"quest.6D0000000000000E.quest_desc": ["Make a meal from several food groups. Soup, stew and ratatouille count for more than one.", "Engineer's tip: one mixed dish feeds protein and vegetables together."]
+	"quest.6D0000000000000E.title": "Cook a Mixed Meal"
+	"quest.6D0000000000000F.quest_desc": ["Plant wheat, carrots and potatoes, and keep a second row for tomatoes and onions.", "Tip: bone meal and a water block every 4 tiles go a long way."]
+	"quest.6D0000000000000F.title": "A Crop Patch"
+	"quest.6D00000000000010.quest_desc": ["Pen cows, chickens and pigs. Milk and eggs are safe food.", "Engineer's tip: wheat leads cows, seeds lead chickens."]
+	"quest.6D00000000000010.title": "Animal Pen"
+	"quest.6D00000000000011.quest_desc": ["Eat something from grains, protein, fruit, vegetables and dairy.", "The full Balanced Plate goal lives in the Kitchen side chapter."]
+	"quest.6D00000000000011.title": "Eat From Every Group"
+	"quest.6D00000000000012.quest_desc": ["Build a closed shelter with light inside, and sleep to set your spawn.", "Tip: dying on Hard is costly. Your bed is your way back."]
+	"quest.6D00000000000012.title": "A Roof and a Bed"
+	"quest.6D00000000000013.quest_desc": ["Chests for loot, a barrel for food.", "Tip: the first Sophisticated Backpack is a better chest you carry."]
+	"quest.6D00000000000013.title": "Storage"
+	"quest.6D00000000000014.quest_desc": ["Mine raw iron, smelt it in the furnace, and aim for 16 ingots.", "Engineer's tip: dig below Y 16 in a branch mine, and bring a bucket of water."]
+	"quest.6D00000000000014.title": "Iron Age"
+	"quest.6D00000000000015.quest_desc": ["Make an iron pickaxe, axe and sword. The pickaxe unlocks the Create ores later.", "Armor and shield are in the Armory side chapter."]
+	"quest.6D00000000000015.title": "Iron Tools"
+	"quest.6D00000000000016.quest_desc": ["A bucket for water and a smoker for fast meat.", "Tip: a smoker cooks food twice as fast as a furnace."]
+	"quest.6D00000000000016.title": "A Bucket and a Furnace Row"
+	"quest.6D00000000000017.quest_desc": ["Craft the Book of Shadows. It explains every Hexerei block and brew.", "Engineer's tip: Hexerei is utility magic. Herbs and candles are the start of Ring I."]
+	"quest.6D00000000000017.title": "Book of Shadows"
+	"quest.6D00000000000018.quest_desc": ["Find mugwort, sage and yellow dock in the wild or plant seeds.", "Tip: sage seeds grow on grass, mugwort likes the edge of forests."]
+	"quest.6D00000000000018.title": "Gather Herbs"
+	"quest.6D00000000000019.quest_desc": ["Hang herbs on the rack and wait for them to dry.", "Tip: bunches dry in real time, so fill the rack and move on."]
+	"quest.6D00000000000019.title": "A Drying Rack"
+	"quest.6D0000000000001A.quest_desc": ["Dry at least eight mugwort and four sage.", "Keep them. Chapter 1 uses them for your first brew."]
+	"quest.6D0000000000001A.title": "Dried Herbs"
+	"quest.6D0000000000001B.quest_desc": ["Journal, day zero. The Forge answered every question until I asked it for more.", "I broke it to stop it. I do not know if that was right. Optional lore."]
+	"quest.6D0000000000001B.title": "Engineer's Journal: Day Zero"
+	"quest.6D000000000000FF.quest_desc": ["Sneak and right-click the core to see the Forge Brief for Ring I.", "Then open Chapter 1 for the full breakdown."]
+	"quest.6D000000000000FF.title": "First Pulse"
+	"quest.6D01000000000001.quest_desc": ["Ring I needs two inputs at once for 60 seconds: Create rotation (about 64 RPM, 4096 stress) and a Hexerei brew item every 5 seconds.", "Rotation: Create water wheels or steam. Brew: Hexerei mixing cauldron, hopper fed. Shift-use the core for exact numbers.", "Engineer's tip: build both lines near the core. Rates are checked every tick."]
+	"quest.6D01000000000001.title": "Forge Brief: Ring I"
+	"quest.6D01000000000002.quest_desc": ["Build a water wheel on running water and set a shaft to it.", "Engineer's tip: two wheels side by side on a river beats one."]
+	"quest.6D01000000000002.title": "Wheels and Water"
+	"quest.6D01000000000003.quest_desc": ["Mill or craft andesite alloy. It is the base of every Create part.", "Tip: a millstone and a spare wheel automate the grind."]
+	"quest.6D01000000000003.title": "Andesite Alloy"
+	"quest.6D01000000000004.quest_desc": ["Press ingots into sheets under a running press.", "Tip: drop ingots on a depot under the press."]
+	"quest.6D01000000000004.title": "Mechanical Press"
+	"quest.6D01000000000005.quest_desc": ["Mix copper, zinc and a Hexerei ingredient in a Create mixer and basin. No heat or Nether items needed.", "Engineer's tip: automate it. Brass is in every later recipe."]
+	"quest.6D01000000000005.title": "Brass"
+	"quest.6D01000000000006.quest_desc": ["Assemble precision mechanisms with a deployer sequence.", "The Empty Cortex Shell needs them, and so does Ring I."]
+	"quest.6D01000000000006.title": "Precision Mechanisms"
+	"quest.6D01000000000007.quest_desc": ["Read speed and stress with goggles. Rotation needs 64 RPM with spare stress.", "Tip: a large cogwheel doubles torque for a small speed loss."]
+	"quest.6D01000000000007.title": "Goggles and Stress"
+	"quest.6D01000000000008.quest_desc": ["Run a shaft into the Forge core and watch it hold 64 RPM for a minute.", "Engineer's tip: put the engine room away from the core and bring the shaft in."]
+	"quest.6D01000000000008.title": "Spinning the Core"
+	"quest.6D01000000000009.quest_desc": ["Grind dried herbs into powders.", "Tip: keep a stack of dried herbs from Chapter 0."]
+	"quest.6D01000000000009.title": "Pestle and Mortar"
+	"quest.6D0100000000000A.quest_desc": ["Craft a mixing cauldron. It brews on a heat source and stirs by hand.", "Engineer's tip: a candle beside it keeps the brew steady."]
+	"quest.6D0100000000000A.title": "Mixing Cauldron"
+	"quest.6D0100000000000B.quest_desc": ["Dip candles with tallow or wax blend for light and rites.", "Tip: animal fat gives tallow, so keep your pigs."]
+	"quest.6D0100000000000B.title": "Candles and Wax"
+	"quest.6D0100000000000C.quest_desc": ["Fill the rack row with mugwort, sage and yellow dock.", "Tip: plant a dedicated herb bed, three plots at least."]
+	"quest.6D0100000000000C.title": "Herbs in Bulk"
+	"quest.6D0100000000000D.quest_desc": ["Brew your first batch in the cauldron. The Forge wants one brew item per 5 seconds.", "Engineer's tip: bundle sage as the brew item if you lack anything fancier."]
+	"quest.6D0100000000000D.title": "First Brew"
+	"quest.6D0100000000000E.quest_desc": ["Keep herbs in jars next to the cauldron for fast brewing.", "Tip: label the jars with a sign."]
+	"quest.6D0100000000000E.title": "Herb Jars"
+	"quest.6D0100000000000F.quest_desc": ["Feed brew items into the Forge through a hopper or pipe from a hopper-fed cauldron.", "Engineer's tip: one item every 100 ticks. A chute from a depot does it."]
+	"quest.6D0100000000000F.title": "Brew Line"
+	"quest.6D01000000000010.quest_desc": ["Craft the Empty Cortex Shell from brass and precision mechanisms.", "It is the body of every cortex you will ever make."]
+	"quest.6D01000000000010.title": "Empty Cortex Shell"
+	"quest.6D01000000000011.quest_desc": ["Craft Forge Ring I. Install it by right-clicking the core while holding it.", "Needs Note 01 read and a working supply line."]
+	"quest.6D01000000000011.title": "Forge Ring I"
+	"quest.6D01000000000012.quest_desc": ["Check you still hold Note 01. The run will not start without it.", "Engineer's tip: the team reads once, the whole team counts."]
+	"quest.6D01000000000012.title": "Engineer's Note: Wake"
+	"quest.6D01000000000013.quest_desc": ["The Iron Furnace smelts twice as fast. Augments come later.", "Tip: place it by the mine."]
+	"quest.6D01000000000013.title": "Iron Furnace"
+	"quest.6D01000000000014.quest_desc": ["Cooking for Blockheads: craft from nearby chests. See the Kitchen chapter.", "Engineer's tip: put it next to your food chest."]
+	"quest.6D01000000000014.title": "A Cooking Table"
+	"quest.6D01000000000015.quest_desc": ["The iron backpack is band A gear. More slots and upgrades.", "Tip: put a pickup upgrade in it for mining."]
+	"quest.6D01000000000015.title": "Backpack"
+	"quest.6D01000000000016.quest_desc": ["Functional Storage drawers hold a lot of one item.", "Tip: label a wall of drawers for your sorter."]
+	"quest.6D01000000000016.title": "Drawers"
+	"quest.6D01000000000017.quest_desc": ["Fly low with a broom. Good early travel.", "Engineer's tip: keep it in the lab when it rains."]
+	"quest.6D01000000000017.title": "Mahogany Broom"
+	"quest.6D01000000000018.quest_desc": ["Kitchen side chapter: balanced meals and a cooking network.", "Optional. Never needed for the Forge."]
+	"quest.6D01000000000018.title": "Kitchen Chapter"
+	"quest.6D01000000000019.quest_desc": ["Iron armor and Create diving gear are in the Armory.", "Optional. Good to have before Chapter 2 mobs."]
+	"quest.6D01000000000019.title": "Armory Chapter"
+	"quest.6D0100000000001A.quest_desc": ["Journal. The Forge liked clockwork. It said so in the hum.", "Optional lore. Nothing here is needed."]
+	"quest.6D0100000000001A.title": "Engineer's Journal: Cogs"
+	"quest.6D0100000000001B.quest_desc": ["Journal. I lit candles to calm it. It listened.", "Optional lore. Nothing here is needed."]
+	"quest.6D0100000000001B.title": "Engineer's Journal: Candles"
+	"quest.6D010000000000FF.quest_desc": ["Install the ring. Run rotation and the brew line together until the cortex pops out.", "Take the Kinetic Cortex. It is the key to Chapter 2."]
+	"quest.6D010000000000FF.title": "Ring Ready"
+	"quest.6D02000000000001.quest_desc": ["Ring II needs steam (about 10 per tick, one bronze boiler) and Ars source (about 5 per tick from jars within 6 blocks), together for 90 seconds.", "Steam: Create: Steam Powered bronze burner and boiler. Source: Ars Nouveau jars and source links. Ars Creo bridges them.", "Engineer's tip: shift-use the core for exact rates. Both are checked every tick."]
+	"quest.6D02000000000001.title": "Forge Brief: Ring II"
+	"quest.6D02000000000002.quest_desc": ["Alloy copper and tin into bronze. Any bronze ingot works.", "Engineer's tip: Create's mixer makes it, and plates and gears come from the press."]
+	"quest.6D02000000000002.title": "Bronze"
+	"quest.6D02000000000003.quest_desc": ["The bronze burner heats the boiler with normal fuel. No Nether items needed.", "Tip: a hopper chute of coal keeps it fed."]
+	"quest.6D02000000000003.title": "Bronze Burner"
+	"quest.6D02000000000004.quest_desc": ["The boiler takes water and makes steam when heated by the burner.", "Tip: pump or pipe water in. Put the burner right under it."]
+	"quest.6D02000000000004.title": "Bronze Boiler"
+	"quest.6D02000000000005.quest_desc": ["Optional: a steam engine and flywheel turn steam into early rotation.", "Engineer's tip: it can run your Create line before the Forge needs the steam."]
+	"quest.6D02000000000005.title": "Steam Engine"
+	"quest.6D02000000000006.quest_desc": ["Create Crafts and Additions turns rotation into FE.", "Engineer's tip: an alternator on a steam engine makes your first FE."]
+	"quest.6D02000000000006.title": "First Power"
+	"quest.6D02000000000007.quest_desc": ["Store FE in a capacitor and drive machines with an electric motor.", "Tip: copper wire spools are cheap."]
+	"quest.6D02000000000007.title": "Capacitor and Motor"
+	"quest.6D02000000000008.quest_desc": ["Pipe steam from the bronze boiler into the Forge at 10 per tick for 90 seconds. Burner and water must keep running.", "Engineer's tip: two boilers give headroom."]
+	"quest.6D02000000000008.title": "Steam Line"
+	"quest.6D02000000000009.quest_desc": ["Craft the Novice Spell Book and learn your first glyphs.", "Tip: it needs a source gem, so mine amethyst in a geode."]
+	"quest.6D02000000000009.title": "Novice Spell Book"
+	"quest.6D0200000000000A.quest_desc": ["Source gems come from Source Jar imbuement and the Ars machines.", "Engineer's tip: farm magebloom and keep lapis around."]
+	"quest.6D0200000000000A.title": "Source Gems"
+	"quest.6D0200000000000B.quest_desc": ["A jar stores source. The Forge draws source from jars within 6 blocks.", "Tip: put jars near the core but not too near."]
+	"quest.6D0200000000000B.title": "Source Jar"
+	"quest.6D0200000000000C.quest_desc": ["Source links feed jars from crops or potions.", "Engineer's tip: agronomic links eat your spare crops."]
+	"quest.6D0200000000000C.title": "A Source Link"
+	"quest.6D0200000000000D.quest_desc": ["Relays send source between jars and machines.", "Tip: relays work in a line, no wires."]
+	"quest.6D0200000000000D.title": "Relays"
+	"quest.6D0200000000000E.quest_desc": ["Starbuncles turn a wheel and make rotation, linking source and Create.", "The cheap way to carry rotation to the arcane side."]
+	"quest.6D0200000000000E.title": "Ars Creo Bridge"
+	"quest.6D0200000000000F.quest_desc": ["Fill a jar next to the core and keep 5 source per tick flowing for 90 seconds.", "Engineer's tip: three agronomic links and a bank of crops do it."]
+	"quest.6D0200000000000F.title": "Source Line"
+	"quest.6D02000000000010.quest_desc": ["The apparatus binds items with source. It makes your Thought Crystal.", "Tip: place pedestals around it."]
+	"quest.6D02000000000010.title": "Enchanting Apparatus"
+	"quest.6D02000000000011.quest_desc": ["Imbue a Thought Crystal. It is the heart of Ring II.", "Engineer's tip: it carries both steam and source in one gem."]
+	"quest.6D02000000000011.title": "Thought Crystal"
+	"quest.6D02000000000012.quest_desc": ["Craft a Warp Stone from an ender pearl, source gems and a Thought Crystal.", "It is the first piece of the waystone road. Waystones need source to jump."]
+	"quest.6D02000000000012.title": "Warp Stone"
+	"quest.6D02000000000013.quest_desc": ["Craft Forge Ring II and install it on the core. Read Note 02 first.", "Needs the steam and source supply lines running."]
+	"quest.6D02000000000013.title": "Forge Ring II"
+	"quest.6D02000000000014.quest_desc": ["Use Note 02. The engineer's second voice is quieter.", "Keep it. The Forge needs the team to have read it."]
+	"quest.6D02000000000014.title": "Note 02"
+	"quest.6D02000000000015.quest_desc": ["Iron's Spells arrives. The Scroll Forge writes spells to scrolls.", "Tip: you need ink to write."]
+	"quest.6D02000000000015.title": "Scroll Forge"
+	"quest.6D02000000000016.quest_desc": ["Common ink writes common spells. Higher ink needs later chapters.", "Engineer's tip: Recall needs Uncommon ink, so you get it in Chapter 4."]
+	"quest.6D02000000000016.title": "Common Ink"
+	"quest.6D02000000000017.quest_desc": ["Inscribe a common scroll. Try a ward or a lightning bolt.", "Tip: scrolls are one-use, good for emergencies."]
+	"quest.6D02000000000017.title": "A First Scroll"
+	"quest.6D02000000000018.quest_desc": ["Wandering Magician robes grant spell power and mana.", "See the Armory for the full set."]
+	"quest.6D02000000000018.title": "Wandering Magician"
+	"quest.6D02000000000019.quest_desc": ["Threads add perks to Ars armor at an Alteration Table.", "Engineer's tip: threads move to later armor, so keep your best."]
+	"quest.6D02000000000019.title": "Armor Threads"
+	"quest.6D0200000000001A.quest_desc": ["A starbuncle hauls items between jars and chests.", "Tip: set them to pick up near your source farm."]
+	"quest.6D0200000000001A.title": "A Starbuncle"
+	"quest.6D0200000000001B.quest_desc": ["Cooking for Blockheads kitchen: fridge, counters and a connected pantry.", "Optional. See the Kitchen chapter."]
+	"quest.6D0200000000001B.title": "Kitchen Chapter"
+	"quest.6D0200000000001C.quest_desc": ["Arcane robes and Wandering Magician sets are in the Armory.", "Optional."]
+	"quest.6D0200000000001C.title": "Armory Chapter"
+	"quest.6D0200000000001D.quest_desc": ["Journal. The source came out of the air and the ground.", "Optional lore. Nothing here is needed."]
+	"quest.6D0200000000001D.title": "Engineer's Journal: Source"
+	"quest.6D0200000000001E.quest_desc": ["Journal. The steam would not stay quiet.", "Optional lore. Nothing here is needed."]
+	"quest.6D0200000000001E.title": "Engineer's Journal: Steam"
+	"quest.6D020000000000FF.quest_desc": ["Install Ring II. Run steam and source together until the cortex forms.", "Take the Arcane Cortex. Chapter 3 starts here."]
+	"quest.6D020000000000FF.title": "Ring Ready"
+	"quest.6DF1000000000001.quest_desc": ["Food is your first defense on Hard. This chapter walks you from a fire to a full pantry.", "Optional, but the Balanced Plate pays off for the whole pack."]
+	"quest.6DF1000000000001.title": "Open the Kitchen"
+	"quest.6DF1000000000002.quest_desc": ["A board and a knife slice, skin and prepare ingredients.", "Tip: iron knives also cut crops fast."]
+	"quest.6DF1000000000002.title": "Cutting Board"
+	"quest.6DF1000000000003.quest_desc": ["The cooking pot makes meals from several groups at once.", "Engineer's tip: a bowl in the slot gets you soups. Place the pot above the stove."]
+	"quest.6DF1000000000003.title": "Stove and Pot"
+	"quest.6DF1000000000004.quest_desc": ["The skillet fries on a stove or a campfire. It also hits hard.", "Tip: bacon and eggs is protein plus grain."]
+	"quest.6DF1000000000004.title": "Skillet"
+	"quest.6DF1000000000005.quest_desc": ["Plant rice in shallow water. It is a grain and sells itself.", "Tip: tomatoes, onions and cabbage grow best on rich soil."]
+	"quest.6DF1000000000005.title": "Rice Paddy"
+	"quest.6DF1000000000006.quest_desc": ["Grow tomato, onion and cabbage.", "Tip: cabbage leaves and onions are the base of most stews."]
+	"quest.6DF1000000000006.title": "Vegetable Garden"
+	"quest.6DF1000000000007.quest_desc": ["Soups cover protein and vegetables together.", "Engineer's tip: soup fills the bar and the diet bar."]
+	"quest.6DF1000000000007.title": "Soups and Stews"
+	"quest.6DF1000000000008.quest_desc": ["Make three full meals that cover several food groups.", "Tip: eat one meal, then something from another group."]
+	"quest.6DF1000000000008.title": "Hearty Meals"
+	"quest.6DF1000000000009.quest_desc": ["Hold one item from all five groups: grain, protein, fruit, vegetable, dairy.", "Eating from all five keeps the diet bonus. A neglected group saps hearts."]
+	"quest.6DF1000000000009.title": "Balanced Plate"
+	"quest.6DF100000000000A.quest_desc": ["Cooking for Blockheads: cook from chests nearby. Place it by your food chests.", "Tip: the recipe book can be linked to every connected cabinet."]
+	"quest.6DF100000000000A.title": "Cooking Table"
+	"quest.6DF100000000000B.quest_desc": ["Counters and cabinets hold ingredients. A connector joins them.", "Engineer's tip: lay them in a row, then add a connector."]
+	"quest.6DF100000000000B.title": "Counter and Cabinet"
+	"quest.6DF100000000000C.quest_desc": ["A sink gives water. A milk jar gives milk with no cows.", "Tip: the cow jar makes milk too."]
+	"quest.6DF100000000000C.title": "Sink and Milk"
+	"quest.6DF100000000000D.quest_desc": ["Fill the kitchen with a basket, a spice rack and a toaster.", "Tip: the toaster makes toast with one click."]
+	"quest.6DF100000000000D.title": "Pantry"
+	"quest.6DF100000000000E.quest_desc": ["Make a connected kitchen network that cooks from all its cabinets.", "Engineer's tip: this is the thing you will automate later."]
+	"quest.6DF100000000000E.title": "The Kitchen"
+	"quest.6DF100000000000F.quest_desc": ["Add drinks and fermented food with a keg. Cheese and milk drinks cover the dairy group.", "Optional. Build the keg and brew a first drink."]
+	"quest.6DF100000000000F.title": "Brewin' and Chewin'"
+	"quest.6DF1000000000010.quest_desc": ["Rustic Delight adds hearty country dishes. Cook a few.", "Optional. Good for variety on the diet bar."]
+	"quest.6DF1000000000010.title": "Rustic Delight"
+	"quest.6DF1000000000011.quest_desc": ["Create makes treats: chocolate, honey and sweet rolls.", "Tip: treats are a diet group, but keep them small."]
+	"quest.6DF1000000000011.title": "Create Sweets"
+	"quest.6DF1000000000012.quest_desc": ["Millstone flour and dough feed any baking.", "Engineer's tip: mill wheat with a spare wheel."]
+	"quest.6DF1000000000012.title": "Dough and Flour"
+	"quest.6DF1000000000013.quest_desc": ["Keep a stack of safe food in a chest by the Forge.", "Engineer's tip: Chapter 4 brings automation to the kitchen."]
+	"quest.6DF1000000000013.title": "Stock the Pantry"
+	"quest.6DF2000000000001.quest_desc": ["Chapters 0 and 1 use iron-level gear. Hexerei is utility, not defense.", "Optional. Never needed for the Forge."]
+	"quest.6DF2000000000001.title": "Band A: Iron"
+	"quest.6DF2000000000002.quest_desc": ["Craft the full set.", "Engineer's tip: mage armor later gives less defense but more mana."]
+	"quest.6DF2000000000002.title": "Iron Armor"
+	"quest.6DF2000000000003.quest_desc": ["A shield blocks most melee. Raise it before a creeper blast.", "Tip: bow plus shield is a strong early pair."]
+	"quest.6DF2000000000003.title": "Shield"
+	"quest.6DF2000000000004.quest_desc": ["Create diving gear lets you walk underwater.", "It needs a backtank with air."]
+	"quest.6DF2000000000004.title": "Diving Helmet"
+	"quest.6DF2000000000005.quest_desc": ["The backtank holds compressed air. It is your first air supply.", "Engineer's tip: refill it with a mechanical pump."]
+	"quest.6DF2000000000005.title": "Copper Backtank"
+	"quest.6DF2000000000006.quest_desc": ["Hexerei cosmetics with some use.", "Tip: they pair well with the broom."]
+	"quest.6DF2000000000006.title": "Witch's Hat and Boots"
+	"quest.6DF2000000000007.quest_desc": ["You have iron armor and an air supply.", "Chapter 2 starts band B."]
+	"quest.6DF2000000000007.title": "Band A Gear Ready"
+	"quest.6DF2000000000008.quest_desc": ["Chapters 2 and 3 move to mage armor and diamond-level gear.", "Vanilla diamond armor needs steel in Chapter 3."]
+	"quest.6DF2000000000008.title": "Band B: Mage Gear"
+	"quest.6DF2000000000009.quest_desc": ["Ars Nouveau's first set boosts mana and regen.", "Tip: robes cost less defense than iron, about three-quarters."]
+	"quest.6DF2000000000009.title": "Novice Robes"
+	"quest.6DF200000000000A.quest_desc": ["Slot threads into armor at the Alteration Table.", "Engineer's tip: Later suits take your threads, so keep them."]
+	"quest.6DF200000000000A.title": "Threads and Table"
+	"quest.6DF200000000000B.quest_desc": ["Iron's Spells' first set boosts spell power.", "Tip: mix Ars robes and Iron's spells for hybrid builds."]
+	"quest.6DF200000000000B.title": "Wandering Magician"
+	"quest.6DF200000000000C.quest_desc": ["You have mage armor and a thread plan.", "Band C arrives in Chapters 4 and 5."]
+	"quest.6DF200000000000C.title": "Band B Gear Ready"
+	"quest.6DF200000000000D.quest_desc": ["Weapons are a free choice. These are suggestions.", "Optional. Nothing here is required."]
+	"quest.6DF200000000000D.title": "Weapon Picks"
+	"quest.6DF200000000000E.quest_desc": ["Sturdy and cheap.", "Tip: a farmersdelight iron knife is a fine backup."]
+	"quest.6DF200000000000E.title": "Iron Sword"
+	"quest.6DF200000000000F.quest_desc": ["Good against groups from a distance.", "Tip: Multishot is easy to find."]
+	"quest.6DF200000000000F.title": "Crossbow"
+	"quest.6DF2000000000010.quest_desc": ["Ars Nouveau's blade casts as it hits.", "Tip: bring source for it."]
+	"quest.6DF2000000000010.title": "Enchanter's Sword"
+	"quest.6DF2000000000011.quest_desc": ["A mage's staff from Iron's Spells.", "Tip: pair with the wandering robe."]
+	"quest.6DF2000000000011.title": "Graybeard Staff"
+	"quest.6DF2000000000012.quest_desc": ["A fast blade from Iron's Spells.", "Tip: strong for hit-and-run."]
+	"quest.6DF2000000000012.title": "Amethyst Rapier"
+}

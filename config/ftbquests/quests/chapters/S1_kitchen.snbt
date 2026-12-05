@@ -1,0 +1,174 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: ""
+	filename: "S1_kitchen"
+	group: "6B00000000000011"
+	icon: { count: 1, id: "farmersdelight:cooking_pot" }
+	id: "6CF1000000000000"
+	order_index: 241
+	quest_links: [ ]
+	quests: [
+		{
+			icon: { count: 1, id: "farmersdelight:cooking_pot" }
+			id: "6DF1000000000001"
+			rewards: [{ id: "6FF153776D826972", type: "xp", xp: 10 }]
+			tasks: [{ id: "6EF12E0E41D8179E", type: "checkmark" }]
+			x: 0.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["6DF1000000000001"]
+			id: "6DF1000000000002"
+			rewards: [{ count: 4, id: "6FF1172DD8D02F72", item: { count: 1, id: "farmersdelight:cabbage_seeds" }, type: "item" }]
+			tasks: [{ count: 1L, id: "6EF115A71569433C", item: { count: 1, id: "farmersdelight:cutting_board" }, type: "item" }, { count: 1L, id: "6EF1AF6E3BCE9B1D", item: { count: 1, id: "farmersdelight:iron_knife" }, type: "item" }]
+			x: 2.0d
+			y: -2.0d
+		}
+		{
+			dependencies: ["6DF1000000000001"]
+			id: "6DF1000000000003"
+			rewards: [{ count: 8, id: "6FF19C88CF76959F", item: { count: 1, id: "minecraft:coal" }, type: "item" }]
+			tasks: [{ count: 1L, id: "6EF1EA79973CF372", item: { count: 1, id: "farmersdelight:stove" }, type: "item" }, { count: 1L, id: "6EF14430F6C478D3", item: { count: 1, id: "farmersdelight:cooking_pot" }, type: "item" }]
+			x: 2.0d
+			y: 2.0d
+		}
+		{
+			dependencies: ["6DF1000000000003"]
+			id: "6DF1000000000004"
+			rewards: [{ count: 8, id: "6FF149DF69017149", item: { count: 1, id: "minecraft:egg" }, type: "item" }]
+			tasks: [{ count: 1L, id: "6EF11258D24DCD4F", item: { count: 1, id: "farmersdelight:skillet" }, type: "item" }]
+			x: 4.0d
+			y: 2.0d
+		}
+		{
+			dependencies: ["6DF1000000000002"]
+			id: "6DF1000000000005"
+			rewards: [{ count: 4, id: "6FF1C2A35D4CFF0C", item: { count: 1, id: "farmersdelight:rich_soil" }, type: "item" }]
+			tasks: [{ count: 16L, id: "6EF15D09E06502DF", item: { count: 1, id: "farmersdelight:rice" }, type: "item" }]
+			x: 4.0d
+			y: -2.0d
+		}
+		{
+			dependencies: ["6DF1000000000005"]
+			id: "6DF1000000000006"
+			rewards: [{ count: 8, id: "6FF15933C718DFC2", item: { count: 1, id: "farmersdelight:organic_compost" }, type: "item" }]
+			tasks: [{ count: 8L, id: "6EF127E6BDE31F1A", item: { count: 1, id: "farmersdelight:tomato" }, type: "item" }, { count: 8L, id: "6EF109B746312DA7", item: { count: 1, id: "farmersdelight:onion" }, type: "item" }, { count: 8L, id: "6EF10C2750F906B1", item: { count: 1, id: "farmersdelight:cabbage" }, type: "item" }]
+			x: 6.0d
+			y: -2.0d
+		}
+		{
+			dependencies: ["6DF1000000000004"]
+			id: "6DF1000000000007"
+			rewards: [{ id: "6FF14DE8791436C0", type: "xp", xp: 30 }]
+			tasks: [{ count: 1L, id: "6EF117FE294E32D3", item: { count: 1, id: "farmersdelight:vegetable_soup" }, type: "item" }, { count: 1L, id: "6EF1E918642F7A83", item: { count: 1, id: "farmersdelight:beef_stew" }, type: "item" }, { count: 1L, id: "6EF174D51BD8A433", item: { count: 1, id: "farmersdelight:chicken_soup" }, type: "item" }]
+			x: 6.0d
+			y: 2.0d
+		}
+		{
+			dependencies: ["6DF1000000000006", "6DF1000000000007"]
+			id: "6DF1000000000008"
+			rewards: [{ count: 1, id: "6FF10F2F18676AE7", item: { count: 1, id: "farmersdelight:roast_chicken" }, type: "item" }, { id: "6FF1A60F4977C677", type: "xp", xp: 40 }]
+			tasks: [{ count: 1L, id: "6EF1D7BC9C9285BC", item: { count: 1, id: "farmersdelight:ratatouille" }, type: "item" }, { count: 1L, id: "6EF1888B3F72011E", item: { count: 1, id: "farmersdelight:steak_and_potatoes" }, type: "item" }, { count: 1L, id: "6EF11D499F874E13", item: { count: 1, id: "farmersdelight:stuffed_potato" }, type: "item" }]
+			x: 8.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["6DF1000000000008"]
+			icon: { count: 1, id: "farmersdelight:mixed_salad" }
+			id: "6DF1000000000009"
+			rewards: [{ count: 16, id: "6FF1C7F835DB4BBB", item: { count: 1, id: "minecraft:golden_carrot" }, type: "item" }, { id: "6FF13C69560BC6C2", type: "xp", xp: 60 }]
+			shape: "hexagon"
+			size: 1.5d
+			tasks: [{ count: 1L, id: "6EF110B24EE316F4", item: { count: 1, id: "minecraft:bread" }, type: "item" }, { count: 1L, id: "6EF17615AF193950", item: { count: 1, id: "minecraft:cooked_beef" }, type: "item" }, { count: 1L, id: "6EF1652FC585806E", item: { count: 1, id: "minecraft:apple" }, type: "item" }, { count: 1L, id: "6EF1C820B7626AD6", item: { count: 1, id: "minecraft:carrot" }, type: "item" }, { count: 1L, id: "6EF1E100E62FE964", item: { count: 1, id: "minecraft:milk_bucket" }, type: "item" }]
+			x: 10.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["6DF1000000000009"]
+			icon: { count: 1, id: "cookingforblockheads:cooking_table" }
+			id: "6DF100000000000A"
+			rewards: [{ count: 1, id: "6FF10BA93E54B4F1", item: { count: 1, id: "cookingforblockheads:crafting_book" }, type: "item" }]
+			tasks: [{ count: 1L, id: "6EF16311B694483E", item: { count: 1, id: "cookingforblockheads:cooking_table" }, type: "item" }]
+			x: 13.0d
+			y: -2.0d
+		}
+		{
+			dependencies: ["6DF100000000000A"]
+			id: "6DF100000000000B"
+			rewards: [{ count: 2, id: "6FF1E7EA2199864B", item: { count: 1, id: "cookingforblockheads:connector" }, type: "item" }]
+			tasks: [{ count: 1L, id: "6EF1ED5664E70BC2", item: { count: 1, id: "cookingforblockheads:counter" }, type: "item" }, { count: 1L, id: "6EF1A1EE3B747E17", item: { count: 1, id: "cookingforblockheads:cabinet" }, type: "item" }]
+			x: 15.0d
+			y: -2.0d
+		}
+		{
+			dependencies: ["6DF100000000000B"]
+			id: "6DF100000000000C"
+			rewards: [{ count: 1, id: "6FF17CB26F52EEF7", item: { count: 1, id: "cookingforblockheads:cow_jar" }, type: "item" }]
+			tasks: [{ count: 1L, id: "6EF1575B7336D9F3", item: { count: 1, id: "cookingforblockheads:sink" }, type: "item" }, { count: 1L, id: "6EF101E3792E0121", item: { count: 1, id: "cookingforblockheads:milk_jar" }, type: "item" }]
+			x: 17.0d
+			y: -2.0d
+		}
+		{
+			dependencies: ["6DF100000000000B"]
+			id: "6DF100000000000D"
+			rewards: [{ id: "6FF1EC8F669DE365", type: "xp", xp: 25 }]
+			tasks: [{ count: 1L, id: "6EF1D3BC1FA3E476", item: { count: 1, id: "cookingforblockheads:fruit_basket" }, type: "item" }, { count: 1L, id: "6EF1BC8B630B4ED4", item: { count: 1, id: "cookingforblockheads:spice_rack" }, type: "item" }, { count: 1L, id: "6EF1223767398798", item: { count: 1, id: "cookingforblockheads:toaster" }, type: "item" }]
+			x: 15.0d
+			y: 2.0d
+		}
+		{
+			dependencies: ["6DF100000000000C", "6DF100000000000D"]
+			icon: { count: 1, id: "cookingforblockheads:cooking_table" }
+			id: "6DF100000000000E"
+			rewards: [{ id: "6FF1F6021D742AAB", type: "xp", xp: 50 }, { count: 1, id: "6FF1A8E5BF3E049C", item: { count: 1, id: "minecraft:cake" }, type: "item" }]
+			shape: "hexagon"
+			size: 1.5d
+			tasks: [{ id: "6EF18048591585EB", type: "checkmark" }]
+			x: 19.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["6DF1000000000009"]
+			icon: { count: 1, id: "minecraft:milk_bucket" }
+			id: "6DF100000000000F"
+			rewards: [{ id: "6FF100242B845F1E", type: "xp", xp: 30 }]
+			tasks: [{ id: "6EF1F3E80525F33C", type: "checkmark" }]
+			x: 13.0d
+			y: 2.5d
+		}
+		{
+			dependencies: ["6DF1000000000009"]
+			icon: { count: 1, id: "farmersdelight:beef_stew" }
+			id: "6DF1000000000010"
+			rewards: [{ id: "6FF17B13DCDC362A", type: "xp", xp: 30 }]
+			tasks: [{ id: "6EF1F79E4F0461B7", type: "checkmark" }]
+			x: 15.0d
+			y: 5.0d
+		}
+		{
+			dependencies: ["6DF100000000000E"]
+			id: "6DF1000000000011"
+			rewards: [{ id: "6FF13AA4F877FCA6", type: "xp", xp: 30 }]
+			tasks: [{ count: 1L, id: "6EF136FA4BBB2A12", item: { count: 1, id: "create:sweet_roll" }, type: "item" }, { count: 1L, id: "6EF1654745269D26", item: { count: 1, id: "create:bar_of_chocolate" }, type: "item" }, { count: 1L, id: "6EF167FD952D7881", item: { count: 1, id: "create:honeyed_apple" }, type: "item" }]
+			x: 21.0d
+			y: -2.0d
+		}
+		{
+			dependencies: ["6DF100000000000E"]
+			id: "6DF1000000000012"
+			rewards: [{ count: 4, id: "6FF1574764F43E7E", item: { count: 1, id: "farmersdelight:pie_crust" }, type: "item" }]
+			tasks: [{ count: 16L, id: "6EF1D0BCB3F27FE8", item: { count: 1, id: "create:wheat_flour" }, type: "item" }, { count: 8L, id: "6EF1FE7F7E78E1D3", item: { count: 1, id: "create:dough" }, type: "item" }]
+			x: 21.0d
+			y: 2.0d
+		}
+		{
+			dependencies: ["6DF1000000000011", "6DF1000000000012"]
+			icon: { count: 1, id: "minecraft:barrel" }
+			id: "6DF1000000000013"
+			rewards: [{ id: "6FF180BF7D939F19", type: "xp", xp: 40 }, { count: 2, id: "6FF142EE32C77E05", item: { count: 1, id: "farmersdelight:roast_chicken" }, type: "item" }]
+			tasks: [{ id: "6EF149681B2616F9", type: "checkmark" }]
+			x: 23.0d
+			y: 0.0d
+		}
+	]
+}

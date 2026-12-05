@@ -1,0 +1,14 @@
+{
+  "type": "greymatter:forge_stage",
+  "stage": 1,
+  "ring": "greymatter:forge_ring_01",
+  "note": "greymatter:engineer_note_01",
+  "duration": 3000,
+  "inputs": [
+    { "kind": "rotation", "min_rpm": 32, "stress": 2048 },
+    { "kind": "item", "ingredient": { "item": "hexerei:infused_fabric" }, "every": 300 }
+  ],
+  "result": { "id": "greymatter:cortex_create", "count": 1 },
+  "grants": ["greymatter:andesite_alloy", "greymatter:brass", "greymatter:precision_mechanism", "greymatter:infused_fabric"],
+  "chapter": 1
+}

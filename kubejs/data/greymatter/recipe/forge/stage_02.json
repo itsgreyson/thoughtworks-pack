@@ -1,0 +1,14 @@
+{
+  "type": "greymatter:forge_stage",
+  "stage": 2,
+  "ring": "greymatter:forge_ring_02",
+  "note": "greymatter:engineer_note_02",
+  "duration": 4000,
+  "inputs": [
+    { "kind": "fluid", "fluid": "#c:steam", "per_tick": 10 },
+    { "kind": "source", "per_tick": 4 }
+  ],
+  "result": { "id": "greymatter:cortex_arcane", "count": 1 },
+  "grants": ["greymatter:source_gem", "greymatter:thought_crystal", "greymatter:archwood", "greymatter:steam"],
+  "chapter": 2
+}

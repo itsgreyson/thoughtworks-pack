@@ -1,0 +1,118 @@
+// Thoughtworks ch1 Cogs and Candles: Create, Farmer's Delight, Iron Furnaces, Cooking for Blockheads,
+// early storage, Hexerei. Owns greymatter:empty_cortex and greymatter:forge_ring_01.
+// No Nether-only inputs anywhere in this chapter (the Nether opens in ch3).
+ServerEvents.recipes(event => {
+  var ID = n => 'greymatter:' + 'ch01/' + n
+  var RING1 = 'greymatter:' + 'forge_ring_01'
+
+  if (Platform.isLoaded('create')) {
+    // Brass WITHOUT heat (no Blaze Burner before the Nether): copper + zinc + dried sage. The heated recipe stays.
+    if (Platform.isLoaded('hexerei')) {
+      event.custom({
+        type: 'create:mixing',
+        ingredients: [{ tag: 'c:ingots/copper' }, { tag: 'c:ingots/zinc' }, { item: 'hexerei:dried_sage' }],
+        results: [{ count: 2, id: 'create:brass_ingot' }]
+      }).id(ID('brass_hexerei'))
+    }
+
+    // Precision mechanism: third step needs a brass nugget instead of an iron nugget
+    event.remove({ id: 'create:sequenced_assembly/precision_mechanism' })
+    event.custom({
+      type: 'create:sequenced_assembly',
+      ingredient: { tag: 'c:plates/gold' },
+      loops: 5,
+      results: [
+        { chance: 120.0, id: 'create:precision_mechanism' },
+        { chance: 8.0, id: 'create:golden_sheet' },
+        { chance: 8.0, id: 'create:andesite_alloy' },
+        { chance: 5.0, id: 'create:cogwheel' },
+        { chance: 3.0, id: 'minecraft:gold_nugget' },
+        { chance: 2.0, id: 'create:shaft' },
+        { chance: 2.0, id: 'create:crushed_raw_gold' },
+        { id: 'minecraft:iron_ingot' },
+        { id: 'minecraft:clock' }
+      ],
+      sequence: [
+        { type: 'create:deploying', ingredients: [{ item: 'create:incomplete_precision_mechanism' }, { item: 'create:cogwheel' }], results: [{ id: 'create:incomplete_precision_mechanism' }] },
+        { type: 'create:deploying', ingredients: [{ item: 'create:incomplete_precision_mechanism' }, { item: 'create:large_cogwheel' }], results: [{ id: 'create:incomplete_precision_mechanism' }] },
+        { type: 'create:deploying', ingredients: [{ item: 'create:incomplete_precision_mechanism' }, { tag: 'c:nuggets/brass' }], results: [{ id: 'create:incomplete_precision_mechanism' }] }
+      ],
+      transitional_item: { id: 'create:incomplete_precision_mechanism' }
+    }).id(ID('precision_mechanism'))
+
+    // Deployer and Mechanical Crafter use the brass tier
+    event.remove({ id: 'create:crafting/kinetics/deployer' })
+    event.shaped('create:deployer', ['E', 'C', 'H'], { E: 'create:electron_tube', C: 'create:brass_casing', H: 'create:brass_hand' }).id(ID('deployer'))
+    event.remove({ id: 'create:crafting/kinetics/mechanical_crafter' })
+    event.shaped(Item.of('create:mechanical_crafter', 3), ['EP', 'CR'], {
+      E: 'create:electron_tube', P: 'create:precision_mechanism', C: 'create:brass_casing', R: 'minecraft:crafting_table'
+    }).id(ID('mechanical_crafter'))
+  }
+
+  if (Platform.isLoaded('hexerei')) {
+    event.remove({ id: 'hexerei:mixing_cauldron' })
+    event.shaped('hexerei:mixing_cauldron', ['T T', 'ICI', 'III'], { T: 'minecraft:torch', I: 'create:iron_sheet', C: 'minecraft:cauldron' }).id(ID('mixing_cauldron'))
+  }
+
+  if (Platform.isLoaded('ironfurnaces')) {
+    event.remove({ id: 'ironfurnaces:furnaces/copper_furnace' })
+    event.shaped('ironfurnaces:copper_furnace', ['CPC', 'PXP', 'CPC'], { C: '#c:ingots/copper', P: 'create:copper_sheet', X: 'minecraft:furnace' }).id(ID('copper_furnace'))
+    event.remove({ id: 'ironfurnaces:furnaces/iron_furnace' })
+    event.remove({ id: 'ironfurnaces:furnaces/iron_furnace2' })
+    event.shaped('ironfurnaces:iron_furnace', ['IPI', 'AXA', 'IPI'], { I: '#c:ingots/iron', P: 'create:iron_sheet', A: 'create:andesite_alloy', X: '#c:furnaces/copper' }).id(ID('iron_furnace'))
+    event.remove({ id: 'ironfurnaces:furnaces/gold_furnace' })
+    event.remove({ id: 'ironfurnaces:furnaces/gold_furnace2' })
+    event.shaped('ironfurnaces:gold_furnace', ['SPS', 'SXS', 'SBS'], { S: 'create:golden_sheet', P: 'create:precision_mechanism', X: '#c:furnaces/iron', B: '#c:storage_blocks/gold' }).id(ID('gold_furnace'))
+  }
+
+  if (Platform.isLoaded('farmersdelight')) {
+    event.remove({ id: 'farmersdelight:cooking_pot' })
+    event.shaped('farmersdelight:cooking_pot', ['bSb', 'iWi', 'PPP'], { b: 'minecraft:brick', S: 'minecraft:wooden_shovel', W: '#c:buckets/water', i: '#c:ingots/iron', P: 'create:iron_sheet' }).id(ID('cooking_pot'))
+    event.remove({ id: 'farmersdelight:stove' })
+    event.shaped('farmersdelight:stove', ['PPP', 'B B', 'BCB'], { P: 'create:iron_sheet', B: 'minecraft:bricks', C: 'minecraft:campfire' }).id(ID('stove'))
+  }
+
+  if (Platform.isLoaded('cookingforblockheads')) {
+    event.remove({ id: 'cookingforblockheads:cooking_table' })
+    event.shaped('cookingforblockheads:cooking_table', ['SPS', 'CBC', 'CCC'], { S: '#c:stones', P: 'farmersdelight:cooking_pot', B: 'cookingforblockheads:crafting_book', C: 'minecraft:terracotta' }).id(ID('cooking_table'))
+    event.remove({ id: 'cookingforblockheads:white_oven' })
+    event.shaped('cookingforblockheads:white_oven', ['GGG', 'PFP', 'PPP'], { G: 'minecraft:black_stained_glass', P: 'create:iron_sheet', F: '#c:furnaces/iron' }).id(ID('white_oven'))
+    event.remove({ id: 'cookingforblockheads:sink' })
+    event.shaped('cookingforblockheads:sink', ['PPP', 'CMC', 'CCC'], { P: 'create:copper_sheet', M: 'create:mechanical_pump', C: 'minecraft:terracotta' }).id(ID('sink'))
+  }
+
+  // Early storage: drawers controller and compacting drawer need Create parts (in place, keeps ids)
+  if (Platform.isLoaded('functionalstorage')) {
+    event.replaceInput({ id: 'functionalstorage:storage_controller' }, 'minecraft:quartz_block', 'create:brass_casing')
+    event.replaceInput({ id: 'functionalstorage:compacting_drawer' }, 'minecraft:piston', 'create:andesite_casing')
+  }
+
+  // Empty Cortex Shell (Mechanical Crafter)
+  event.custom({
+    type: 'create:mechanical_crafting',
+    accept_mirrored: false,
+    category: 'misc',
+    key: {
+      B: { item: 'create:brass_sheet' }, S: { item: 'create:sturdy_sheet' }, P: { item: 'create:precision_mechanism' },
+      C: { item: 'create:brass_casing' }, E: { item: 'create:electron_tube' }
+    },
+    pattern: ['BSB', 'PCP', 'BEB'],
+    result: { count: 1, id: 'greymatter:empty_cortex' }
+  }).id(ID('empty_cortex'))
+
+  // Forge Ring 1: repair kit built from Create, kitchen, storage and Hexerei parts
+  event.custom({
+    type: 'create:mechanical_crafting',
+    accept_mirrored: false,
+    category: 'misc',
+    key: {
+      E: { item: 'greymatter:empty_cortex' }, B: { item: 'create:brass_sheet' }, R: { item: 'create:precision_mechanism' },
+      X: { item: 'create:brass_casing' }, D: { item: 'farmersdelight:roast_chicken_block' },
+      F: { item: 'ironfurnaces:iron_furnace' }, C: { item: 'cookingforblockheads:cooking_table' }, O: { item: 'cookingforblockheads:white_oven' },
+      H: { item: 'hexerei:crystal_ball' }, S: { item: 'functionalstorage:storage_controller' },
+      K: { item: 'sophisticatedbackpacks:backpack' }, N: { item: 'hexerei:candelabra' }
+    },
+    pattern: ['BRDRB', 'FCEOH', 'SXKXN'],
+    result: { count: 1, id: RING1 }
+  }).id(ID('forge_ring_01'))
+})
