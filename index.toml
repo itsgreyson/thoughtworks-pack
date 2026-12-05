@@ -45,6 +45,10 @@ file = "config/ftbquests/quests/lang/en_us.snbt"
 hash = "e2a77d8632f19a53ff7732ec338b0a0e06451b54c4e1f1bcd3d143434cb8fe43"
 
 [[files]]
+file = "config/iceandfire/iaf-common.json"
+hash = "339a2a4a0cc4d2de05724d83e0cef83dc3d5fcdc3f99a30938c9a70cf7cf00cd"
+
+[[files]]
 file = "config/lithium.properties"
 hash = "d6823c4656c1a997b8c4aa3c4437c5ddd46d08c45b82654803ea504e5a9cbd83"
 
@@ -279,6 +283,18 @@ hash = "42efaaba25345a6f82fbdc94826554c6a85ffe2ee77f76bf2facefd626209273"
 [[files]]
 file = "kubejs/assets/greymatter/tips/waystones.json"
 hash = "3ab647be41aa2cd10f826761bda6de47de1aec14abff6fdcb54f612c317ea974"
+
+[[files]]
+file = "kubejs/data/draconicevolution/neoforge/biome_modifier/nether_draconium_ore.json"
+hash = "2b925da45ae9ccc37f6f5ae1fd1f62fb64d9155a6df14a5d44e9d3ab6538cf9d"
+
+[[files]]
+file = "kubejs/data/draconicevolution/neoforge/biome_modifier/overworld_draconium_ore.json"
+hash = "2b925da45ae9ccc37f6f5ae1fd1f62fb64d9155a6df14a5d44e9d3ab6538cf9d"
+
+[[files]]
+file = "kubejs/data/greymatter/placement_gate/audit_ch02.json"
+hash = "f33e5dd3c025c7c5184d2590b8d25a077617db09eee344153d600c67d5fb2d8a"
 
 [[files]]
 file = "kubejs/data/greymatter/recipe/forge/stage_01.json"
@@ -947,8 +963,8 @@ hash = "d18f1ea4c6c1c2f99f18a8725d11e14c93abd29988df24c967794fc52e9c969c"
 metafile = true
 
 [[files]]
-file = "mods/greymatter-0.1.13.jar"
-hash = "495ef50dcc344d390d1d41bd12cc9ffc9102e368a2bb572314e8494a5d43c3a6"
+file = "mods/greymatter-0.1.14.jar"
+hash = "748d6adb861b1a21851be30cd7584d8420fb7602c32c05cd7b8e37e85afa1f2c"
 
 [[files]]
 file = "mods/guideme.pw.toml"

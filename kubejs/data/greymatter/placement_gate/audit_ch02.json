@@ -1,0 +1,4 @@
+{
+  "_doc": "Audit ch0-2 pass 4: CEI printer copies enchanted books from ch1.",
+  "gate": { "create_enchantment_industry": 2 }
+}
