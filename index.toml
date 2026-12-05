@@ -726,11 +726,6 @@ hash = "2245e143a7f25789d22a1807aeb0b240aba3bf542fe280d5759de9c49c48c564"
 metafile = true
 
 [[files]]
-file = "mods/every-compat.pw.toml"
-hash = "31883083979e7bb9439af3bf036ceefafd6c22ed3d98881dada573f7cdde9c98"
-metafile = true
-
-[[files]]
 file = "mods/evilcraft.pw.toml"
 hash = "f52c49ff770e2a940a56fa7fbdfa989f12cf97fb442ea8167756d10840d77e0c"
 metafile = true
