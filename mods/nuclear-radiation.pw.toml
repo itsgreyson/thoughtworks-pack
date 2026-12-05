@@ -1,0 +1,13 @@
+name = "Nuclear Radiation"
+filename = "NuclearRadiation-1.21.1-1.0.24.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/mSYf8LRC/versions/mD7a5eLW/NuclearRadiation-1.21.1-1.0.24.jar"
+hash-format = "sha512"
+hash = "c495a905ff1ec190c95c15e95c82686150d8f55c489c3ca182a6d9c5dab61198e48b12c39f6f37fa9aeb0b3d5ff98f83d1ae42b61e70ff04099acee063fc050e"
+
+[update]
+[update.modrinth]
+mod-id = "mSYf8LRC"
+version = "mD7a5eLW"

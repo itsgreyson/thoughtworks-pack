@@ -1,0 +1,13 @@
+name = "Simply Jetpacks 2"
+filename = "simplyjetpacks-1.21.1-3.0.1.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/ny77zKza/versions/HL7wcU9x/simplyjetpacks-1.21.1-3.0.1.jar"
+hash-format = "sha512"
+hash = "86e155bf7f338cbcfd90a3bf0f4325a6978ebbd5dca4b748753f0e365914f132f75ed64a270fc16bb786b60bceeeeec093a6c026d015bb03bbd2e72622cbce94"
+
+[update]
+[update.modrinth]
+mod-id = "ny77zKza"
+version = "HL7wcU9x"

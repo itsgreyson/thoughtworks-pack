@@ -1,0 +1,13 @@
+name = "Mantle"
+filename = "Mantle-1.21.1-1.12.35.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/Cg6Uc79H/versions/KmCa1VWK/Mantle-1.21.1-1.12.35.jar"
+hash-format = "sha512"
+hash = "c1f7410e5ad75ff215ca08dec7d623c028575bd93f469d25b2101c511382ed86792a2461cf60ada5c0b7f8376d452a409fdf9aca42faff5eb51ea97aa95ffc91"
+
+[update]
+[update.modrinth]
+mod-id = "Cg6Uc79H"
+version = "KmCa1VWK"

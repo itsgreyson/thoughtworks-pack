@@ -1,0 +1,13 @@
+name = "Nutritional"
+filename = "nutritional-1.21.1-1.2.0.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/SGFCDmgM/versions/WGTEBx8H/nutritional-1.21.1-1.2.0.jar"
+hash-format = "sha512"
+hash = "a0ce4b960e04e91230e3d40b497b4a6a3d35d3bc30a430ebf69b8873060764bb77d6c07c0aaa776f1c9d1936998015437387a9bdec66df733c31c4cc2fd6d0b3"
+
+[update]
+[update.modrinth]
+mod-id = "SGFCDmgM"
+version = "WGTEBx8H"

@@ -1,0 +1,13 @@
+name = "Thoughtworks"
+author = "Greyson"
+version = "0.1.0"
+pack-format = "packwiz:1.1.0"
+
+[index]
+file = "index.toml"
+hash-format = "sha256"
+hash = "dee8defe25619116ef43fd474cf1ba0fbd34dab1b0c4c79656bcf6a2d68eadc7"
+
+[versions]
+minecraft = "1.21.1"
+neoforge = "21.1.268"

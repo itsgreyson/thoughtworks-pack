@@ -1,0 +1,13 @@
+name = "Replication"
+filename = "Replication-1.21.1-1.2.8.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/BrYTsfWv/versions/Z3gj0nrU/Replication-1.21.1-1.2.8.jar"
+hash-format = "sha512"
+hash = "a72b1b2a9a9d7f65c7d525e2e49d34297ace3dd216c7c0a9bf200ae80f670bcb0669df2ebccd98960b54d60e941f0662ecf3a689660d66c64dd04134f1a8a91c"
+
+[update]
+[update.modrinth]
+mod-id = "BrYTsfWv"
+version = "Z3gj0nrU"
