@@ -3,12 +3,38 @@
   "stage": 1,
   "ring": "greymatter:forge_ring_01",
   "note": "greymatter:engineer_note_01",
-  "duration": 3000,
+  "duration": 6000,
   "inputs": [
-    { "kind": "rotation", "min_rpm": 32, "stress": 2048 },
-    { "kind": "item", "ingredient": { "item": "hexerei:infused_fabric" }, "every": 300 }
+    {
+      "kind": "item",
+      "ingredient": {
+        "item": "greymatter:empty_cortex"
+      },
+      "count": 1,
+      "once": true
+    },
+    {
+      "kind": "rotation",
+      "min_rpm": 32,
+      "stress": 2048
+    },
+    {
+      "kind": "item",
+      "ingredient": {
+        "item": "hexerei:infused_fabric"
+      },
+      "every": 600
+    }
   ],
-  "result": { "id": "greymatter:cortex_create", "count": 1 },
-  "grants": ["greymatter:copper", "greymatter:zinc"],
+  "result": {
+    "id": "greymatter:cortex_create",
+    "count": 1
+  },
+  "grants": [
+    "greymatter:copper",
+    "greymatter:zinc",
+    "greymatter:iron",
+    "greymatter:coal"
+  ],
   "chapter": 1
 }

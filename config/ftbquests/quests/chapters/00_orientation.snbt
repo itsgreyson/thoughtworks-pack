@@ -17,12 +17,12 @@
 			y: 0.0d
 		}
 		{
-			dependencies: ["6D00000000000001"]
+			dependencies: ["6D00000000000006"]
 			icon: { count: 1, id: "greymatter:engineer_cache" }
 			id: "6D00000000000003"
 			rewards: [{ count: 8, id: "6F00BA159A6D11BF", item: { count: 1, id: "minecraft:bread" }, type: "item" }, { id: "6F00DA67C2299631", type: "xp", xp: 20 }]
 			tasks: [{ count: 1L, id: "6E000AABA21DB9AB", item: { count: 1, id: "greymatter:cortex_forge" }, type: "item" }]
-			x: 2.0d
+			x: 4.0d
 			y: 0.0d
 		}
 		{
@@ -30,7 +30,7 @@
 			id: "6D00000000000004"
 			rewards: [{ count: 16, id: "6F00442022C5ABCB", item: { count: 1, id: "minecraft:torch" }, type: "item" }]
 			tasks: [{ count: 1L, id: "6E00474212E5ECCF", item: { count: 1, id: "greymatter:engineer_compass" }, type: "item" }]
-			x: 4.0d
+			x: 6.0d
 			y: -1.5d
 		}
 		{
@@ -38,20 +38,20 @@
 			id: "6D00000000000005"
 			rewards: [{ id: "6F0008F4D6116D0C", type: "xp", xp: 25 }, { command: "/greymatter knowledge grant {p} greymatter:note_01", elevate_perms: true, id: "6F0045E0BAB4D1F3", permission_level: 2, silent: true, type: "command" }]
 			tasks: [{ count: 1L, id: "6E0050F3DDEAB0EF", item: { count: 1, id: "greymatter:engineer_note_01" }, type: "item" }]
-			x: 4.0d
+			x: 6.0d
 			y: 1.5d
 		}
 		{
-			dependencies: ["6D00000000000004", "6D00000000000005"]
+			dependencies: ["6D00000000000001"]
 			icon: { count: 1, id: "minecraft:paper" }
 			id: "6D00000000000006"
 			rewards: [{ id: "6F0048B2D24E9546", type: "xp", xp: 15 }]
 			tasks: [{ id: "6E008616BBD0D260", type: "checkmark" }]
-			x: 6.0d
+			x: 2.0d
 			y: 0.0d
 		}
 		{
-			dependencies: ["6D00000000000006"]
+			dependencies: ["6D00000000000004", "6D00000000000005"]
 			icon: { count: 1, id: "minecraft:filled_map" }
 			id: "6D00000000000007"
 			rewards: [{ id: "6F00B004683A60E9", type: "xp", xp: 15 }]
@@ -159,9 +159,10 @@
 		}
 		{
 			dependencies: ["6D00000000000001"]
+			icon: { count: 1, id: "minecraft:white_bed" }
 			id: "6D00000000000012"
 			rewards: [{ count: 24, id: "6F0080398FA188E9", item: { count: 1, id: "minecraft:torch" }, type: "item" }]
-			tasks: [{ count: 1L, id: "6E007A9AA5851469", item: { count: 1, id: "minecraft:white_bed" }, type: "item" }]
+			tasks: [{ advancement: "minecraft:adventure/sleep_in_bed", criterion: "", id: "6E007A9AA5851469", type: "advancement" }]
 			x: 0.0d
 			y: -4.5d
 		}
@@ -235,8 +236,8 @@
 			icon: { count: 1, id: "minecraft:paper" }
 			id: "6D0000000000001B"
 			tasks: [{ id: "6E007FFC72A60366", type: "checkmark" }]
-			x: 3.0d
-			y: -8.0d
+			x: 4.0d
+			y: -2.0d
 		}
 	]
 }

@@ -62,7 +62,7 @@ ServerEvents.recipes(event => {
     event.shaped('ironfurnaces:iron_furnace', ['IPI', 'AXA', 'IPI'], { I: '#c:ingots/iron', P: 'create:iron_sheet', A: 'create:andesite_alloy', X: '#c:furnaces/copper' }).id(ID('iron_furnace'))
     event.remove({ id: 'ironfurnaces:furnaces/gold_furnace' })
     event.remove({ id: 'ironfurnaces:furnaces/gold_furnace2' })
-    event.shaped('ironfurnaces:gold_furnace', ['SPS', 'SXS', 'SBS'], { S: 'create:golden_sheet', P: 'create:precision_mechanism', X: '#c:furnaces/iron', B: '#c:storage_blocks/gold' }).id(ID('gold_furnace'))
+    event.shaped('ironfurnaces:gold_furnace', ['SPS', 'BXB', 'SBS'], { S: 'create:golden_sheet', P: 'create:precision_mechanism', X: '#c:furnaces/iron', B: 'create:brass_ingot' }).id(ID('gold_furnace'))
   }
 
   // Farmer's Delight cooking pot and stove stay at their vanilla cost (plain iron ingots) so ch0 food quests work.
@@ -120,13 +120,14 @@ ServerEvents.recipes(event => {
     result: { count: 1, id: 'greymatter:empty_cortex' }
   }).id(ID('empty_cortex'))
 
-  // Forge Ring 1: repair kit built from Create, kitchen, storage and Hexerei parts
+  // Forge Ring 1: repair kit built from Create, kitchen, storage and Hexerei parts.
+  // No cortex inside (F4, 2026-12-05): every Forge run consumes the empty cortex instead.
   event.custom({
     type: 'create:mechanical_crafting',
     accept_mirrored: false,
     category: 'misc',
     key: {
-      E: { item: 'greymatter:empty_cortex' }, B: { item: 'create:brass_sheet' }, R: { item: 'create:precision_mechanism' },
+      E: { item: 'create:electron_tube' }, B: { item: 'create:brass_sheet' }, R: { item: 'create:precision_mechanism' },
       X: { item: 'create:brass_casing' }, D: { item: 'farmersdelight:roast_chicken_block' },
       F: { item: 'ironfurnaces:iron_furnace' }, C: { item: 'cookingforblockheads:cooking_table' }, O: { item: 'cookingforblockheads:white_oven' },
       H: { item: 'hexerei:crystal_ball' }, S: { item: 'functionalstorage:storage_controller' },

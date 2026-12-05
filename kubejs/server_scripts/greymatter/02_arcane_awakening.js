@@ -42,13 +42,13 @@ ServerEvents.recipes(event => {
       }).id(ID('arcane_essence'))
     }
 
-    // Thought Crystal (Ars imbuement chamber)
+    // Thought Crystal (Greyson 2026-12-05): on the Enchanting Apparatus, which only draws source from jars.
+    // The imbuement chamber self-generates 10 source/s with no jar nearby, which made the crystal nearly free.
     event.custom({
-      type: 'ars_nouveau:imbuement',
-      input: { item: 'create:polished_rose_quartz' },
-      output: { count: 1, id: 'greymatter:thought_crystal' },
+      type: 'ars_nouveau:enchanting_apparatus', keepNbtOfReagent: false,
       pedestalItems: [{ tag: 'c:gems/source' }, { tag: 'c:gems/source' }, { item: 'create:electron_tube' }],
-      source: 2000
+      reagent: { item: 'create:polished_rose_quartz' },
+      result: { count: 1, id: 'greymatter:thought_crystal' }, sourceCost: 4000
     }).id(ID('thought_crystal'))
 
     // Mid-tier Ars machines need Create brass
@@ -137,15 +137,15 @@ ServerEvents.recipes(event => {
     })
   }
 
-  // Forge Ring 2: built on the Kinetic Cortex
+  // Forge Ring 2. No cortex inside (F4, 2026-12-05): the stage consumes an empty cortex and a Kinetic Cortex.
   event.custom({
     type: 'ars_nouveau:enchanting_apparatus', keepNbtOfReagent: false,
     pedestalItems: [
-      { item: 'greymatter:empty_cortex' }, { item: 'createaddition:electric_motor' }, { item: 'ars_nouveau:relay' },
+      { item: 'create:precision_mechanism' }, { item: 'createaddition:electric_motor' }, { item: 'ars_nouveau:relay' },
       { item: 'ars_elemental:advanced_prism' }, { item: 'ars_additions:handy_haversack' }, { item: 'irons_spellbooks:common_ink' },
-      { item: 'greymatter:thought_crystal' }, { item: 'ars_nouveau:source_gem_block' }
+      { item: 'ars_nouveau:source_gem_block' }, { item: 'ars_nouveau:source_gem_block' }
     ],
-    reagent: { item: 'greymatter:cortex_create' },
+    reagent: { item: 'greymatter:thought_crystal' },
     result: { count: 1, id: RING2 }, sourceCost: 5000
   }).id(ID('forge_ring_02'))
 })

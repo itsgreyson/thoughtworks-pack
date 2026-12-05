@@ -119,47 +119,47 @@
 			rewards: [{ id: "6FF25FAD3D91B37B", type: "xp", xp: 10 }]
 			tasks: [{ id: "6EF2CABF5B1A3832", type: "checkmark" }]
 			x: 0.0d
-			y: 7.0d
+			y: 7.5d
 		}
 		{
 			dependencies: ["6DF200000000000D"]
 			id: "6DF200000000000E"
 			rewards: [{ id: "6FF23C9C052CECB9", type: "xp", xp: 10 }]
 			tasks: [{ count: 1L, id: "6EF22E3CFE8F0FAC", item: { count: 1, id: "minecraft:iron_sword" }, type: "item" }]
-			x: 2.0d
-			y: 7.0d
+			x: 3.0d
+			y: 4.5d
 		}
 		{
 			dependencies: ["6DF200000000000D"]
 			id: "6DF200000000000F"
 			rewards: [{ id: "6FF21B44A10E59FD", type: "xp", xp: 10 }]
 			tasks: [{ count: 1L, id: "6EF29132770F2395", item: { count: 1, id: "minecraft:crossbow" }, type: "item" }]
-			x: 4.0d
-			y: 7.0d
+			x: 3.0d
+			y: 6.0d
 		}
 		{
 			dependencies: ["6DF200000000000D"]
 			id: "6DF2000000000010"
 			rewards: [{ id: "6FF2C5323A566B35", type: "xp", xp: 15 }]
 			tasks: [{ count: 1L, id: "6EF2548308DFDEBD", item: { count: 1, id: "ars_nouveau:enchanters_sword" }, type: "item" }]
-			x: 6.0d
-			y: 7.0d
+			x: 3.0d
+			y: 7.5d
 		}
 		{
 			dependencies: ["6DF200000000000D"]
 			id: "6DF2000000000011"
 			rewards: [{ id: "6FF2C6D7F4D3E197", type: "xp", xp: 15 }]
 			tasks: [{ count: 1L, id: "6EF20B72AE6514E4", item: { count: 1, id: "irons_spellbooks:graybeard_staff" }, type: "item" }]
-			x: 8.0d
-			y: 7.0d
+			x: 3.0d
+			y: 9.0d
 		}
 		{
 			dependencies: ["6DF200000000000D"]
 			id: "6DF2000000000012"
 			rewards: [{ id: "6FF288702E34DD45", type: "xp", xp: 15 }]
 			tasks: [{ count: 1L, id: "6EF28D77B4F020C1", item: { count: 1, id: "irons_spellbooks:amethyst_rapier" }, type: "item" }]
-			x: 10.0d
-			y: 7.0d
+			x: 3.0d
+			y: 10.5d
 		}
 	]
 }

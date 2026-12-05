@@ -18,23 +18,23 @@ hash = "acc2528bfb834e136640bbdad2937a7503bf7353c9580c0511eced450c4386e2"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/00_orientation.snbt"
-hash = "4e00d84963c28f2eef45f6c04abf5c9e4f8e456318c2cf6761fa93615b963873"
+hash = "e86f453cd0a3c58b77c2a9e11193e05b133f9673632122cc3b49c5fd207ff0d5"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/01_cogs_and_candles.snbt"
-hash = "a311f588cb097987389a02ab51e7d9bf74a0217ef985511c797badcc52a47e38"
+hash = "b17fd26d043d59ff5884c5306c2a048965c84c58af2ea37fadceaccf15a25586"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/02_arcane_awakening.snbt"
-hash = "357b3e7577e2e6c04bf202e749812aae4e9c4f333189f9b2e043ac39c1dc7df4"
+hash = "93e78529c2df84a08f085ba2ad4dc51075f56c74ffd4890a29e12ecf205646ba"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/s1_kitchen.snbt"
-hash = "b01b6ee53f008adb0489b0b59d5549bbf3c9c43e891ed724034ae0f97a32671d"
+hash = "a5241f7a4fda273d47da0b47235bba8cf8cb5961a950fe0229e6939a774037f8"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/s2_armory.snbt"
-hash = "401ee9370d4e15d79feacf49e41af1cd2fcef73b158b8c02e38930bae3f7f616"
+hash = "fca58a57705abb3767eb4f179f91be24e22691f8e1602c650ca7e52bd9ad2f15"
 
 [[files]]
 file = "config/ftbquests/quests/data.snbt"
@@ -42,7 +42,7 @@ hash = "dda324a18f404d3acd947084001c3ff99c11fcd150099c1cb406276c8e07c9e5"
 
 [[files]]
 file = "config/ftbquests/quests/lang/en_us.snbt"
-hash = "e2a77d8632f19a53ff7732ec338b0a0e06451b54c4e1f1bcd3d143434cb8fe43"
+hash = "36e74dd5a0c60114222b3698125544cea4b63a5cb7e1588e125f643fe519616b"
 
 [[files]]
 file = "config/iceandfire/iaf-common.json"
@@ -298,11 +298,11 @@ hash = "f33e5dd3c025c7c5184d2590b8d25a077617db09eee344153d600c67d5fb2d8a"
 
 [[files]]
 file = "kubejs/data/greymatter/recipe/forge/stage_01.json"
-hash = "04ab7471a0c711343c3d5a0bdc14c56a1ad570209ffd383ba43e0ce31c704447"
+hash = "68599548c2d33eb1094240738709db4f56b2dace0961f473912da7c304109d7d"
 
 [[files]]
 file = "kubejs/data/greymatter/recipe/forge/stage_02.json"
-hash = "965777362a60ab20353861913dc76e53c9f4a0056873676154f5fd2eba35be2a"
+hash = "09eff28f70d0bb895ff0b414f78f2f103a5cfc67b93891fb0a28b37f31ee7f66"
 
 [[files]]
 file = "kubejs/data/greymatter/structure/ruined_lab.nbt"
@@ -334,11 +334,19 @@ hash = "15e22702cb2ac7acdc196c97a0263e6e9f5e76b2b787176fc1058839b6cf0b8e"
 
 [[files]]
 file = "kubejs/server_scripts/greymatter/01_cogs_and_candles.js"
-hash = "40a57833d7be4ac086330259ec2bbfa1f35b47eaee2adaff7dfddb35c516b6cb"
+hash = "42586281a9a925234c83ef513a4db5c10712161fcdb701da338397a82e82e562"
+
+[[files]]
+file = "kubejs/server_scripts/greymatter/01b_basics.js"
+hash = "833f81c888d3fb07c27034d7f43e82f2c086c06bb6f93f8c8171052e534cb3a8"
 
 [[files]]
 file = "kubejs/server_scripts/greymatter/02_arcane_awakening.js"
-hash = "98185b64a11cd3e9cab23c17991e565a6332dcd8cd603a20e48abeae319aa818"
+hash = "55d96edbd6c1a82f704521038daed309ea458551037803cc45eaa0e6f8a46e67"
+
+[[files]]
+file = "kubejs/server_scripts/greymatter/03_mystical_agriculture.js"
+hash = "7ac8e5605bf0f070f9040fc10594181b3c51c9f43bdd87891ecd64f6827c3a6b"
 
 [[files]]
 file = "kubejs/server_scripts/greymatter/90_audit_bypasses.js"
@@ -963,8 +971,8 @@ hash = "d18f1ea4c6c1c2f99f18a8725d11e14c93abd29988df24c967794fc52e9c969c"
 metafile = true
 
 [[files]]
-file = "mods/greymatter-0.1.14.jar"
-hash = "748d6adb861b1a21851be30cd7584d8420fb7602c32c05cd7b8e37e85afa1f2c"
+file = "mods/greymatter-0.1.20.jar"
+hash = "9c353063b39711605ca0ea33cf9809031b252b2622eec65cb43fa99bf2b7ed76"
 
 [[files]]
 file = "mods/guideme.pw.toml"

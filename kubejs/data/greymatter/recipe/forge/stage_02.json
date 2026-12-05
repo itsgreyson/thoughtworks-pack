@@ -3,12 +3,41 @@
   "stage": 2,
   "ring": "greymatter:forge_ring_02",
   "note": "greymatter:engineer_note_02",
-  "duration": 4000,
+  "duration": 8400,
   "inputs": [
-    { "kind": "fluid", "fluid": "#c:steam", "per_tick": 10 },
-    { "kind": "source", "per_tick": 4 }
+    {
+      "kind": "item",
+      "ingredient": {
+        "item": "greymatter:empty_cortex"
+      },
+      "count": 1,
+      "once": true
+    },
+    {
+      "kind": "item",
+      "ingredient": {
+        "item": "greymatter:cortex_create"
+      },
+      "count": 1,
+      "once": true
+    },
+    {
+      "kind": "energy",
+      "per_tick": 100
+    },
+    {
+      "kind": "source",
+      "per_tick": 2
+    }
   ],
-  "result": { "id": "greymatter:cortex_arcane", "count": 1 },
-  "grants": ["greymatter:gold", "greymatter:lapis"],
+  "result": {
+    "id": "greymatter:cortex_arcane",
+    "count": 1
+  },
+  "grants": [
+    "greymatter:gold",
+    "greymatter:lapis",
+    "greymatter:redstone"
+  ],
   "chapter": 2
 }

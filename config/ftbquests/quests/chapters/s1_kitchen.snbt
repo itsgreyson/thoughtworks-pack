@@ -142,7 +142,7 @@
 			id: "6DF1000000000010"
 			rewards: [{ id: "6FF17B13DCDC362A", type: "xp", xp: 30 }]
 			tasks: [{ id: "6EF1F79E4F0461B7", type: "checkmark" }]
-			x: 15.0d
+			x: 13.0d
 			y: 5.0d
 		}
 		{
