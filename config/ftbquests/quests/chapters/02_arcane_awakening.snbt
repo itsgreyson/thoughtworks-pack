@@ -38,7 +38,7 @@
 		{
 			dependencies: ["6D02000000000003"]
 			id: "6D02000000000004"
-			rewards: [{ id: "6F028B8A90D25CF0", type: "xp", xp: 30 }, { command: "/greymatter knowledge grant {p} greymatter:steam", elevate_perms: true, id: "6F025B13959B152F", permission_level: 2, silent: true, type: "command" }]
+			rewards: [{ id: "6F028B8A90D25CF0", type: "xp", xp: 30 }]
 			tasks: [{ count: 1L, id: "6E02781F3B127FF7", item: { count: 1, id: "steampowered:bronze_boiler" }, type: "item" }]
 			x: 14.0d
 			y: -6.0d
@@ -90,7 +90,7 @@
 		{
 			dependencies: ["6D02000000000009"]
 			id: "6D0200000000000A"
-			rewards: [{ count: 8, id: "6F025A1D852631B5", item: { count: 1, id: "ars_nouveau:magebloom_fiber" }, type: "item" }, { command: "/greymatter knowledge grant {p} greymatter:source_gem", elevate_perms: true, id: "6F020DFB17400229", permission_level: 2, silent: true, type: "command" }]
+			rewards: [{ count: 8, id: "6F025A1D852631B5", item: { count: 1, id: "ars_nouveau:magebloom_fiber" }, type: "item" }]
 			tasks: [{ count: 16L, id: "6E02B03DE88C95FD", item: { count: 1, id: "ars_nouveau:source_gem" }, type: "item" }]
 			x: 4.5d
 			y: 5.0d

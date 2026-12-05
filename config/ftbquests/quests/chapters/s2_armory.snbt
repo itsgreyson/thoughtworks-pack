@@ -1,7 +1,7 @@
 {
 	default_hide_dependency_lines: false
 	default_quest_shape: ""
-	filename: "S2_armory"
+	filename: "s2_armory"
 	group: "6B00000000000011"
 	icon: { count: 1, id: "minecraft:iron_chestplate" }
 	id: "6CF2000000000000"

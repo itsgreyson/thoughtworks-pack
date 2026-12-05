@@ -42,4 +42,6 @@ ServerEvents.recipes(event => {
 // No Wandering Trader (Greyson): its trades bypass chapter gates (e.g. higher Iron's inks).
 ServerEvents.loaded(function (event) {
   event.server.runCommandSilent('gamerule doTraderSpawning false')
+  // Compact Machines ships its room templates as an opt-in datapack; enable it (fails silently if already on).
+  event.server.runCommandSilent('datapack enable "mod/compactmachines:data/compactmachines/datapacks/basic_templates"')
 })

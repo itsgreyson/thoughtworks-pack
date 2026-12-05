@@ -1,5 +1,5 @@
 // DEV ONLY (removed for releases): dump registry ids for the quest/recipe validator.
-// Writes kubejs/export_gm/registry.json at server start, or on demand: /kubejs custom_command gm_export
+// Writes kubejs/export_gm/registry.json at server start
 function gmExport() {
   let gmBR = Java.loadClass('net.minecraft.core.registries.BuiltInRegistries')
   let gmIds = reg => { let out = []; reg.keySet().forEach(k => out.push(String(k))); out.sort(); return out }
@@ -15,4 +15,3 @@ function gmExport() {
   }
 }
 ServerEvents.loaded(event => gmExport())
-ServerEvents.customCommand('gm_export', event => gmExport())

@@ -9,6 +9,6 @@
     { "kind": "source", "per_tick": 4 }
   ],
   "result": { "id": "greymatter:cortex_arcane", "count": 1 },
-  "grants": ["greymatter:source_gem", "greymatter:thought_crystal", "greymatter:archwood", "greymatter:steam"],
+  "grants": ["greymatter:gold", "greymatter:lapis"],
   "chapter": 2
 }

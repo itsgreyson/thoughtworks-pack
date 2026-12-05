@@ -30,7 +30,7 @@
 		{
 			dependencies: ["6D01000000000002"]
 			id: "6D01000000000003"
-			rewards: [{ count: 8, id: "6F0108F3AD360D75", item: { count: 1, id: "create:cogwheel" }, type: "item" }, { command: "/greymatter knowledge grant {p} greymatter:andesite_alloy", elevate_perms: true, id: "6F019C8C68837FB7", permission_level: 2, silent: true, type: "command" }]
+			rewards: [{ count: 8, id: "6F0108F3AD360D75", item: { count: 1, id: "create:cogwheel" }, type: "item" }]
 			tasks: [{ count: 16L, id: "6E01A3DD2F5C4878", item: { count: 1, id: "create:andesite_alloy" }, type: "item" }]
 			x: 4.5d
 			y: -5.0d
@@ -46,7 +46,7 @@
 		{
 			dependencies: ["6D01000000000004"]
 			id: "6D01000000000005"
-			rewards: [{ count: 8, id: "6F019D306EE52530", item: { count: 1, id: "create:brass_sheet" }, type: "item" }, { command: "/greymatter knowledge grant {p} greymatter:brass", elevate_perms: true, id: "6F015BD8923124DB", permission_level: 2, silent: true, type: "command" }]
+			rewards: [{ count: 8, id: "6F019D306EE52530", item: { count: 1, id: "create:brass_sheet" }, type: "item" }]
 			tasks: [{ count: 16L, id: "6E01C3887431C467", item: { count: 1, id: "create:brass_ingot" }, type: "item" }]
 			x: 11.0d
 			y: -6.5d

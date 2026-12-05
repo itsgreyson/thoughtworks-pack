@@ -1,13 +1,13 @@
 name = "Uranus"
-filename = "uranus-3.0-beta.1.jar"
+filename = "uranus-2.4.1-1.21.1-neoforge.jar"
 side = "both"
 
 [download]
-hash-format = "sha1"
-hash = "c87886ec34ba1282366801f84f6953dc42cb42b2"
-mode = "metadata:curseforge"
+url = "https://cdn.modrinth.com/data/3Acxy864/versions/1YdU56pR/uranus-2.4.1-1.21.1-neoforge.jar"
+hash-format = "sha512"
+hash = "bb7119fc18ed36095daa8dc0caffd5c5c3357ff1bae0ffce4edbab965d8a57a0fb7c63b7e07c1c790ffa4477a4cfc7625b0b23214b9ec7c5cfa10b7f0caa89b7"
 
 [update]
-[update.curseforge]
-file-id = 8682870
-project-id = 1010827
+[update.modrinth]
+mod-id = "3Acxy864"
+version = "1YdU56pR"

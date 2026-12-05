@@ -1,7 +1,7 @@
 {
 	default_hide_dependency_lines: false
 	default_quest_shape: ""
-	filename: "S1_kitchen"
+	filename: "s1_kitchen"
 	group: "6B00000000000011"
 	icon: { count: 1, id: "farmersdelight:cooking_pot" }
 	id: "6CF1000000000000"

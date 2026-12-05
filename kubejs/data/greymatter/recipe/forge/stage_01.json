@@ -9,6 +9,6 @@
     { "kind": "item", "ingredient": { "item": "hexerei:infused_fabric" }, "every": 300 }
   ],
   "result": { "id": "greymatter:cortex_create", "count": 1 },
-  "grants": ["greymatter:andesite_alloy", "greymatter:brass", "greymatter:precision_mechanism", "greymatter:infused_fabric"],
+  "grants": ["greymatter:copper", "greymatter:zinc"],
   "chapter": 1
 }

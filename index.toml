@@ -1,8 +1,16 @@
 hash-format = "sha256"
 
 [[files]]
+file = "config/accessories.json5"
+hash = "33eb699c26ca7961649a402dc4f634008f8f617c37e94e751c0d2f42e09bd3f8"
+
+[[files]]
 file = "config/ars_n_spells-server.toml"
 hash = "17922f7502bd460bc698a3b1f403576c599ae941d33be129a2c45f7b04b84249"
+
+[[files]]
+file = "config/carryon-common.toml"
+hash = "7ce72fff812a5d0fbf0066ef8c2d29a05126c37751bd4bb7f8f9fc41f5ec6092"
 
 [[files]]
 file = "config/ftbquests/quests/chapter_groups.snbt"
@@ -14,19 +22,19 @@ hash = "4e00d84963c28f2eef45f6c04abf5c9e4f8e456318c2cf6761fa93615b963873"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/01_cogs_and_candles.snbt"
-hash = "251218746808bbc638252fa427ab1b1dd17ff2ce8208e6e8421e350e4022dc0c"
+hash = "a311f588cb097987389a02ab51e7d9bf74a0217ef985511c797badcc52a47e38"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/02_arcane_awakening.snbt"
-hash = "d9d426b069740db005ba73b6c253290008315040034d5631986aaa3b5784f291"
+hash = "357b3e7577e2e6c04bf202e749812aae4e9c4f333189f9b2e043ac39c1dc7df4"
 
 [[files]]
-file = "config/ftbquests/quests/chapters/S1_kitchen.snbt"
-hash = "bef5307a0f6c73a5f94c9375fb236be33e79f94ea80e5e822309ae635112dc76"
+file = "config/ftbquests/quests/chapters/s1_kitchen.snbt"
+hash = "b01b6ee53f008adb0489b0b59d5549bbf3c9c43e891ed724034ae0f97a32671d"
 
 [[files]]
-file = "config/ftbquests/quests/chapters/S2_armory.snbt"
-hash = "c5febf486a77add5f9809e842edb2914562b2da098bb12623b9dc0c5575e4d66"
+file = "config/ftbquests/quests/chapters/s2_armory.snbt"
+hash = "401ee9370d4e15d79feacf49e41af1cd2fcef73b158b8c02e38930bae3f7f616"
 
 [[files]]
 file = "config/ftbquests/quests/data.snbt"
@@ -43,6 +51,10 @@ hash = "d6823c4656c1a997b8c4aa3c4437c5ddd46d08c45b82654803ea504e5a9cbd83"
 [[files]]
 file = "kubejs/assets/greymatter/lang/en_us.json"
 hash = "6c971515146b68542d8d2167ce091a43f6e4f73870bd03ace5e75be1391e06d7"
+
+[[files]]
+file = "kubejs/assets/greymatter/models/item/engineer_compass.json"
+hash = "b65b08e8e613160205c218785821b535a70aa5ff512a4f8bba8ca2400e8152fd"
 
 [[files]]
 file = "kubejs/assets/greymatter/textures/block/grey_matter_block.png"
@@ -270,11 +282,11 @@ hash = "3ab647be41aa2cd10f826761bda6de47de1aec14abff6fdcb54f612c317ea974"
 
 [[files]]
 file = "kubejs/data/greymatter/recipe/forge/stage_01.json"
-hash = "e9c0336062630beed984cdae304d93d12fac41f7a05782c37e758b3ca69d5956"
+hash = "04ab7471a0c711343c3d5a0bdc14c56a1ad570209ffd383ba43e0ce31c704447"
 
 [[files]]
 file = "kubejs/data/greymatter/recipe/forge/stage_02.json"
-hash = "9eb678bf4936ff87f10492330c6e483f87fa45911c3358bf4f92059e5ad67ea5"
+hash = "965777362a60ab20353861913dc76e53c9f4a0056873676154f5fd2eba35be2a"
 
 [[files]]
 file = "kubejs/data/greymatter/structure/ruined_lab.nbt"
@@ -302,7 +314,7 @@ hash = "fda5f8123c075a5801ecfc33b0999baf3c1d7308fc4dd5fa8e4f0298ba3b11f0"
 
 [[files]]
 file = "kubejs/server_scripts/greymatter/00_orientation.js"
-hash = "79babc6532098d77c833c7423da3323abb3d57b84bd0f7c64f242c75e9239626"
+hash = "15e22702cb2ac7acdc196c97a0263e6e9f5e76b2b787176fc1058839b6cf0b8e"
 
 [[files]]
 file = "kubejs/server_scripts/greymatter/01_cogs_and_candles.js"
@@ -314,7 +326,7 @@ hash = "98185b64a11cd3e9cab23c17991e565a6332dcd8cd603a20e48abeae319aa818"
 
 [[files]]
 file = "kubejs/server_scripts/zz_dev_export.js"
-hash = "d13efb8e55068f4ec2269d78684f50ae74395312315d40874484d223f8b3fecd"
+hash = "ad1d01510715adae7a88dd112706e38871aa3a95015866d9b4d87031455ad237"
 
 [[files]]
 file = "kubejs/startup_scripts/greymatter_items.js"
@@ -931,8 +943,8 @@ hash = "d18f1ea4c6c1c2f99f18a8725d11e14c93abd29988df24c967794fc52e9c969c"
 metafile = true
 
 [[files]]
-file = "mods/greymatter-0.1.1.jar"
-hash = "22e048b5c782681f4f2d574cf0ce5d08c3fc1b8fd667c6a69f60927702928134"
+file = "mods/greymatter-0.1.10.jar"
+hash = "ccedbadd0e1879b528adebe14f69148ee130285e00211d50733a3c9e426dfdbe"
 
 [[files]]
 file = "mods/guideme.pw.toml"
@@ -1491,7 +1503,7 @@ metafile = true
 
 [[files]]
 file = "mods/sodium.pw.toml"
-hash = "e6821991cf8e447f25b405812ab12ae78a6ff1223d3af2cca90826f1b6a8bdaa"
+hash = "2a001cdb3d5ac4970d422914083c27380eba8ebd40dfd435754fe6566ba78beb"
 metafile = true
 
 [[files]]
@@ -1606,7 +1618,7 @@ metafile = true
 
 [[files]]
 file = "mods/uranus.pw.toml"
-hash = "ba468b0e9e8ff229fdbaa7fc1efc6f43236cdafe7570b0ba2b51874ddbc1880b"
+hash = "c16ee91eeb20999c83deedbf93ce3787bb9bfefad56abd242d90a94dc0534ca0"
 metafile = true
 
 [[files]]
@@ -1708,3 +1720,8 @@ metafile = true
 file = "mods/zeta.pw.toml"
 hash = "4a7817ccda08202a8eeb61e696b4be8e6e9c5ea144c535940f78bade1032bb55"
 metafile = true
+
+[[files]]
+file = "servers.dat"
+hash = "9d6410acf21fd591ed67630ddaa8a74571f67a281a638e8fb2a45cc6d188810b"
+preserve = true
