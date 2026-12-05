@@ -65,12 +65,7 @@ ServerEvents.recipes(event => {
     event.shaped('ironfurnaces:gold_furnace', ['SPS', 'SXS', 'SBS'], { S: 'create:golden_sheet', P: 'create:precision_mechanism', X: '#c:furnaces/iron', B: '#c:storage_blocks/gold' }).id(ID('gold_furnace'))
   }
 
-  if (Platform.isLoaded('farmersdelight')) {
-    event.remove({ id: 'farmersdelight:cooking_pot' })
-    event.shaped('farmersdelight:cooking_pot', ['bSb', 'iWi', 'PPP'], { b: 'minecraft:brick', S: 'minecraft:wooden_shovel', W: '#c:buckets/water', i: '#c:ingots/iron', P: 'create:iron_sheet' }).id(ID('cooking_pot'))
-    event.remove({ id: 'farmersdelight:stove' })
-    event.shaped('farmersdelight:stove', ['PPP', 'B B', 'BCB'], { P: 'create:iron_sheet', B: 'minecraft:bricks', C: 'minecraft:campfire' }).id(ID('stove'))
-  }
+  // Farmer's Delight cooking pot and stove stay at their vanilla cost (plain iron ingots) so ch0 food quests work.
 
   if (Platform.isLoaded('cookingforblockheads')) {
     event.remove({ id: 'cookingforblockheads:cooking_table' })
@@ -85,6 +80,31 @@ ServerEvents.recipes(event => {
   if (Platform.isLoaded('functionalstorage')) {
     event.replaceInput({ id: 'functionalstorage:storage_controller' }, 'minecraft:quartz_block', 'create:brass_casing')
     event.replaceInput({ id: 'functionalstorage:compacting_drawer' }, 'minecraft:piston', 'create:andesite_casing')
+  }
+
+  // Overworld quartz without the Nether: crushing diorite gives quartz (replaces Create's 25 % recipe)
+  if (Platform.isLoaded('create')) {
+    event.remove({ id: 'create:crushing/diorite' })
+    event.custom({
+      type: 'create:crushing',
+      ingredients: [{ item: 'minecraft:diorite' }],
+      processing_time: 350,
+      results: [{ id: 'minecraft:quartz' }]
+    }).id(ID('crushing_diorite_quartz'))
+  }
+
+  // Mahogany Broom: brass instead of netherite (the Nether opens in ch3)
+  if (Platform.isLoaded('hexerei')) {
+    event.remove({ id: 'hexerei:mahogany_broom_from_mixing_cauldron' })
+    event.custom({
+      type: 'hexerei:mixingcauldron',
+      fluid: { id: 'minecraft:water', amount: 1000 },
+      ingredients: [
+        { item: 'create:brass_ingot' }, { item: 'hexerei:mahogany_log' }, { item: 'hexerei:blood_bottle' }, { item: 'create:brass_ingot' },
+        { item: 'hexerei:mandrake_root' }, { item: 'minecraft:wheat' }, { item: 'hexerei:blood_bottle' }, { item: 'hexerei:mahogany_log' }
+      ],
+      output: { id: 'hexerei:mahogany_broom' }
+    }).id(ID('mahogany_broom'))
   }
 
   // Empty Cortex Shell (Mechanical Crafter)

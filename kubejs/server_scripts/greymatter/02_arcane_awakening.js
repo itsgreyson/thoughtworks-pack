@@ -13,7 +13,35 @@ ServerEvents.recipes(event => {
     event.replaceInput({ id: 'modern_industrialization:electric_age/hull/lv_machine_hull_asbl' }, 'modern_industrialization:analog_circuit', 'greymatter:neural_circuit_advanced')
   }
 
+  // MI's bronze boiler would also give #c:steam in ch2: gate it so MI stays ch4
+  if (Platform.isLoaded('modern_industrialization')) {
+    event.replaceInput({ id: 'modern_industrialization:steam_age/bronze/boiler_asbl' }, 'minecraft:furnace', 'greymatter:neural_circuit_advanced')
+    event.remove({ id: 'modern_industrialization:assembler_generated/steam_age/bronze/boiler' })
+  }
+
+  // ch2 bronze for Create: Steam Powered (Mekanism/MI bronze routes are ch4): copper + tin in a Create mixer, no heat
+  event.custom({ type: 'create:mixing', ingredients: [{ tag: 'c:ingots/copper' }, { tag: 'c:ingots/copper' }, { tag: 'c:ingots/copper' }, { tag: 'c:ingots/tin' }],
+    results: [{ id: 'mekanism:ingot_bronze', count: 4 }] }).id('greymatter:ch02/bronze_mixing')
+
+  // Common ink (the only ink source): ink sac + glass bottle + source gem. Loot and trader ink above common is removed.
+  if (Platform.isLoaded('irons_spellbooks')) {
+    event.shapeless('irons_spellbooks:common_ink', ['minecraft:ink_sac', 'minecraft:glass_bottle', '#c:gems/source']).id(ID('common_ink'))
+    // Scroll Forge: ruined portals are rare, so plain obsidian replaces the crying obsidian
+    event.replaceInput({ id: 'irons_spellbooks:scroll_forge' }, 'minecraft:crying_obsidian', 'minecraft:obsidian')
+  }
+
   if (Platform.isLoaded('ars_nouveau')) {
+    // Arcane essence (ch2 source, for Wandering Magician robes): imbue a source gem with amethyst and glowstone
+    if (Platform.isLoaded('irons_spellbooks')) {
+      event.custom({
+        type: 'ars_nouveau:imbuement',
+        input: { tag: 'c:gems/source' },
+        output: { count: 1, id: 'irons_spellbooks:arcane_essence' },
+        pedestalItems: [{ item: 'minecraft:amethyst_shard' }, { item: 'minecraft:glowstone_dust' }],
+        source: 1000
+      }).id(ID('arcane_essence'))
+    }
+
     // Thought Crystal (Ars imbuement chamber)
     event.custom({
       type: 'ars_nouveau:imbuement',
@@ -69,6 +97,18 @@ ServerEvents.recipes(event => {
       event.replaceInput({ output: 'waystones:' + w }, 'minecraft:obsidian', 'greymatter:synaptic_alloy_plate')
     })
     event.replaceInput({ output: 'waystones:waystone' }, 'minecraft:stone_bricks', 'ars_nouveau:sourcestone_small_bricks')
+    // Rest of the waystone family is ch3 too: sharestones (obsidian), portstones (stone bricks), warp dust and scrolls get a Synaptic Alloy plate
+    ;['black', 'blue', 'brown', 'cyan', 'gray', 'green', 'light_blue', 'light_gray', 'lime', 'magenta', 'orange', 'pink', 'purple', 'red', 'yellow'].forEach(c => {
+      event.replaceInput({ output: 'waystones:' + c + '_sharestone' }, 'minecraft:obsidian', 'greymatter:synaptic_alloy_plate')
+    })
+    ;['black', 'blue', 'brown', 'cyan', 'gray', 'green', 'light_blue', 'light_gray', 'lime', 'magenta', 'orange', 'pink', 'purple', 'red', 'white', 'yellow'].forEach(c => {
+      event.replaceInput({ output: 'waystones:' + c + '_portstone' }, 'minecraft:stone_bricks', 'greymatter:synaptic_alloy_plate')
+    })
+    event.replaceInput({ output: 'waystones:warp_dust' }, 'minecraft:amethyst_shard', 'greymatter:synaptic_alloy_plate')
+    ;['warp_scroll', 'return_scroll', 'portal_scroll', 'twinbound_feather'].forEach(w => {
+      event.replaceInput({ output: 'waystones:' + w }, 'minecraft:ink_sac', 'greymatter:synaptic_alloy_plate')
+    })
+    event.replaceInput({ output: 'waystones:epitaph' }, 'minecraft:deepslate', 'greymatter:synaptic_alloy_plate')
   }
 
   // Ars Additions Warp Index is a fast-travel network: needs a ch3 Synaptic Alloy plate
@@ -101,7 +141,7 @@ ServerEvents.recipes(event => {
   event.custom({
     type: 'ars_nouveau:enchanting_apparatus', keepNbtOfReagent: false,
     pedestalItems: [
-      { item: 'greymatter:empty_cortex' }, { item: 'createaddition:electric_motor' }, { item: 'ars_creo:starbuncle_wheel' },
+      { item: 'greymatter:empty_cortex' }, { item: 'createaddition:electric_motor' }, { item: 'ars_nouveau:relay' },
       { item: 'ars_elemental:advanced_prism' }, { item: 'ars_additions:handy_haversack' }, { item: 'irons_spellbooks:common_ink' },
       { item: 'greymatter:thought_crystal' }, { item: 'ars_nouveau:source_gem_block' }
     ],
@@ -112,10 +152,4 @@ ServerEvents.recipes(event => {
 
 ServerEvents.tags('fluid', event => {
   if (Platform.isLoaded('steampowered')) event.add('c:steam', 'steampowered:steam')
-})
-
-ServerEvents.recipes(event => {
-  // ch2 bronze for Create: Steam Powered (Mekanism/MI bronze routes are ch4): copper + tin in a Create mixer, no heat
-  event.custom({ type: 'create:mixing', ingredients: [{ tag: 'c:ingots/copper' }, { tag: 'c:ingots/copper' }, { tag: 'c:ingots/copper' }, { tag: 'c:ingots/tin' }],
-    results: [{ id: 'mekanism:ingot_bronze', count: 4 }] }).id('greymatter:ch02/bronze_mixing')
 })

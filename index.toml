@@ -10,15 +10,15 @@ hash = "acc2528bfb834e136640bbdad2937a7503bf7353c9580c0511eced450c4386e2"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/00_orientation.snbt"
-hash = "855b9f5e98117da612d6202e2be92b0b8db3ff06f82e6daf9228f15407dd12f2"
+hash = "4e00d84963c28f2eef45f6c04abf5c9e4f8e456318c2cf6761fa93615b963873"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/01_cogs_and_candles.snbt"
-hash = "02f574ffb3a02902159bca607d7aaea415e7c263d20a78ebd9fb6d0a888b1bbd"
+hash = "251218746808bbc638252fa427ab1b1dd17ff2ce8208e6e8421e350e4022dc0c"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/02_arcane_awakening.snbt"
-hash = "243310fcfe6c56c8dfc7abb0f1845527911ee309cf6bc9c4cc868a2872ebd942"
+hash = "d9d426b069740db005ba73b6c253290008315040034d5631986aaa3b5784f291"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/S1_kitchen.snbt"
@@ -34,7 +34,7 @@ hash = "dda324a18f404d3acd947084001c3ff99c11fcd150099c1cb406276c8e07c9e5"
 
 [[files]]
 file = "config/ftbquests/quests/lang/en_us.snbt"
-hash = "defc7af9eb6401220e891f33776835a50e5e45116f478a14e2a924aae0030fa7"
+hash = "e2a77d8632f19a53ff7732ec338b0a0e06451b54c4e1f1bcd3d143434cb8fe43"
 
 [[files]]
 file = "config/lithium.properties"
@@ -281,16 +281,36 @@ file = "kubejs/data/greymatter/structure/ruined_lab.nbt"
 hash = "4b9204c08edbf5c213dfedc24e0ecdd563dec78bfe7d4c24030b013d7a21abf4"
 
 [[files]]
+file = "kubejs/data/irons_spellbooks/loot_table/magic_items/decent_ink.json"
+hash = "603afa8c0f858473bc3630c70df93385e3c6e449f44cd76726a4b68b3f26b37a"
+
+[[files]]
+file = "kubejs/data/irons_spellbooks/loot_table/magic_items/good_ink.json"
+hash = "a6dee3371e748bcd23ff2d3af201f2eceda2126561e5e0876753824b37a1f381"
+
+[[files]]
+file = "kubejs/data/irons_spellbooks/loot_table/magic_items/great_ink.json"
+hash = "fda5f8123c075a5801ecfc33b0999baf3c1d7308fc4dd5fa8e4f0298ba3b11f0"
+
+[[files]]
+file = "kubejs/data/irons_spellbooks/loot_table/magic_items/poor_ink.json"
+hash = "6693be290c8993fb8e877d5a5c32d74ed048500e89cece179b6c83706fa4722d"
+
+[[files]]
+file = "kubejs/data/irons_spellbooks/loot_table/magic_items/reward_ink.json"
+hash = "fda5f8123c075a5801ecfc33b0999baf3c1d7308fc4dd5fa8e4f0298ba3b11f0"
+
+[[files]]
 file = "kubejs/server_scripts/greymatter/00_orientation.js"
-hash = "3be8c37e48488dd61d0a5a51ec0ccfe0c255b7def2b23d0094dac91adb38d9ce"
+hash = "fdb55392f46e1e897cc0066d4676c35b1f28ae59f394f9d96636ba9550cf324d"
 
 [[files]]
 file = "kubejs/server_scripts/greymatter/01_cogs_and_candles.js"
-hash = "7cfcb6e6b05b23753c3d8fb9f8d1a6d507fb5c5c8971fd3e9a893c900e641372"
+hash = "40a57833d7be4ac086330259ec2bbfa1f35b47eaee2adaff7dfddb35c516b6cb"
 
 [[files]]
 file = "kubejs/server_scripts/greymatter/02_arcane_awakening.js"
-hash = "dbff6531b87a04fac59f8fcb2c9b6a7626b25e55b2857fa98d0d273b52952c31"
+hash = "98185b64a11cd3e9cab23c17991e565a6332dcd8cd603a20e48abeae319aa818"
 
 [[files]]
 file = "kubejs/server_scripts/zz_dev_export.js"
@@ -861,8 +881,8 @@ hash = "d18f1ea4c6c1c2f99f18a8725d11e14c93abd29988df24c967794fc52e9c969c"
 metafile = true
 
 [[files]]
-file = "mods/greymatter-0.1.0.jar"
-hash = "eb6e8c276a189ff54d155a6308ba6544e8c65141e0ea32d078b95f7919738580"
+file = "mods/greymatter-0.1.1.jar"
+hash = "22e048b5c782681f4f2d574cf0ce5d08c3fc1b8fd667c6a69f60927702928134"
 
 [[files]]
 file = "mods/guideme.pw.toml"

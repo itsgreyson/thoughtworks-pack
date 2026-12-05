@@ -32,4 +32,9 @@ ServerEvents.recipes(event => {
   if (Platform.isLoaded('mekanism')) {
     event.replaceInput({ id: 'mekanism:metallurgic_infuser' }, 'minecraft:furnace', 'greymatter:neural_circuit_advanced')
   }
+
+  // Oritech 2x2 steel (2 iron + 2 coal) bypasses the ch3 steel gate: removed (steel comes from Immersive Engineering in ch3)
+  if (Platform.isLoaded('oritech')) {
+    event.remove({ id: 'oritech:crafting/alloy/steel' })
+  }
 })

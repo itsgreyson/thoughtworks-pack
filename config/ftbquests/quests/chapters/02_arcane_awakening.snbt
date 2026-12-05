@@ -128,7 +128,7 @@
 			y: 5.0d
 		}
 		{
-			dependencies: ["6D0200000000000E"]
+			dependencies: ["6D0200000000000D"]
 			icon: { count: 1, id: "ars_nouveau:source_jar" }
 			id: "6D0200000000000F"
 			rewards: [{ id: "6F029C518A62D1C8", type: "xp", xp: 80 }, { count: 4, id: "6F02CB898127239C", item: { count: 1, id: "ars_nouveau:source_gem" }, type: "item" }]
@@ -148,7 +148,7 @@
 			y: -2.5d
 		}
 		{
-			dependencies: ["6D02000000000010"]
+			dependencies: ["6D02000000000010", "6D0200000000001F"]
 			icon: { count: 1, id: "greymatter:thought_crystal" }
 			id: "6D02000000000011"
 			rewards: [{ id: "6F0294DBADA5FE41", type: "xp", xp: 80 }]
@@ -179,7 +179,7 @@
 			y: 5.0d
 		}
 		{
-			dependencies: ["6D02000000000001"]
+			dependencies: ["6D010000000000FF"]
 			icon: { count: 1, id: "greymatter:engineer_note_02" }
 			id: "6D02000000000014"
 			rewards: [{ id: "6F02DA1E45D5C241", type: "xp", xp: 30 }, { command: "/greymatter knowledge grant {p} greymatter:note_02", elevate_perms: true, id: "6F02DC65A09BAFB5", permission_level: 2, silent: true, type: "command" }]
@@ -242,7 +242,7 @@
 			dependencies: ["6D02000000000001"]
 			id: "6D0200000000001A"
 			rewards: [{ count: 2, id: "6F027F0FB10C5D05", item: { count: 1, id: "ars_nouveau:source_gem" }, type: "item" }]
-			tasks: [{ count: 1L, id: "6E02203AFF983759", item: { count: 1, id: "ars_nouveau:starbuncle_charm" }, type: "item" }]
+			tasks: [{ id: "6E02203AFF983759", type: "checkmark" }]
 			x: 1.0d
 			y: 8.5d
 		}
@@ -270,7 +270,7 @@
 			id: "6D0200000000001D"
 			tasks: [{ id: "6E02044CB97249F6", type: "checkmark" }]
 			x: 8.0d
-			y: -3.5d
+			y: -4.5d
 		}
 		{
 			dependencies: ["6D02000000000004"]
@@ -279,6 +279,14 @@
 			tasks: [{ id: "6E020A9E9EB59EF7", type: "checkmark" }]
 			x: 8.0d
 			y: 3.5d
+		}
+		{
+			dependencies: ["6D0200000000000A"]
+			id: "6D0200000000001F"
+			rewards: [{ id: "6F02159FED809C4C", type: "xp", xp: 30 }]
+			tasks: [{ count: 1L, id: "6E02A4E97D48DAE6", item: { count: 1, id: "ars_nouveau:imbuement_chamber" }, type: "item" }, { count: 1L, id: "6E02403B2B042C4E", item: { count: 1, id: "create:polished_rose_quartz" }, type: "item" }]
+			x: 8.0d
+			y: 0.0d
 		}
 	]
 }

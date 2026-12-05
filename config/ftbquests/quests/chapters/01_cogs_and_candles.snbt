@@ -52,10 +52,10 @@
 			y: -6.5d
 		}
 		{
-			dependencies: ["6D01000000000005"]
+			dependencies: ["6D01000000000005", "6D0100000000001C"]
 			id: "6D01000000000006"
 			rewards: [{ count: 4, id: "6F0171666C926D81", item: { count: 1, id: "create:sturdy_sheet" }, type: "item" }]
-			tasks: [{ count: 4L, id: "6E016611B506BD56", item: { count: 1, id: "create:precision_mechanism" }, type: "item" }]
+			tasks: [{ count: 8L, id: "6E016611B506BD56", item: { count: 1, id: "create:precision_mechanism" }, type: "item" }]
 			x: 14.5d
 			y: -6.0d
 		}
@@ -79,20 +79,20 @@
 			y: -3.0d
 		}
 		{
-			dependencies: ["6D01000000000001"]
+			dependencies: ["6D0100000000000A"]
 			id: "6D01000000000009"
 			rewards: [{ count: 1, id: "6F0159C16B819453", item: { count: 1, id: "hexerei:herb_jar" }, type: "item" }]
 			tasks: [{ count: 1L, id: "6E01DBC4F04E386D", item: { count: 1, id: "hexerei:pestle_and_mortar" }, type: "item" }]
-			x: 2.0d
-			y: 3.5d
+			x: 4.5d
+			y: 5.0d
 		}
 		{
-			dependencies: ["6D01000000000009"]
+			dependencies: ["6D01000000000001"]
 			id: "6D0100000000000A"
 			rewards: [{ count: 4, id: "6F019996DA59D7A3", item: { count: 1, id: "hexerei:candle" }, type: "item" }]
 			tasks: [{ count: 1L, id: "6E01C73CD89420A7", item: { count: 1, id: "hexerei:mixing_cauldron" }, type: "item" }]
-			x: 4.5d
-			y: 5.0d
+			x: 2.0d
+			y: 3.5d
 		}
 		{
 			dependencies: ["6D0100000000000A"]
@@ -100,13 +100,13 @@
 			rewards: [{ count: 4, id: "6F0152D2A018F911", item: { count: 1, id: "hexerei:wax_blend" }, type: "item" }]
 			tasks: [{ count: 8L, id: "6E01A99ABB443178", item: { count: 1, id: "hexerei:candle" }, type: "item" }]
 			x: 7.5d
-			y: 6.0d
+			y: 1.5d
 		}
 		{
-			dependencies: ["6D0100000000000B"]
+			dependencies: ["6D0100000000000A"]
 			id: "6D0100000000000C"
-			rewards: [{ count: 8, id: "6F01474D92B1FF69", item: { count: 1, id: "hexerei:sage_seed" }, type: "item" }]
-			tasks: [{ count: 32L, id: "6E014822A00E36B9", item: { count: 1, id: "hexerei:dried_mugwort_leaves" }, type: "item" }]
+			rewards: [{ id: "6F01474D92B1FF69", type: "xp", xp: 20 }]
+			tasks: [{ count: 20L, id: "6E014822A00E36B9", item: { count: 1, id: "minecraft:leather" }, type: "item" }, { count: 10L, id: "6E01FF3E0358C4B9", item: { count: 1, id: "minecraft:string" }, type: "item" }, { count: 10L, id: "6E01F3B188B8EFA9", item: { count: 1, id: "minecraft:black_dye" }, type: "item" }]
 			x: 11.0d
 			y: 6.5d
 		}
@@ -114,20 +114,20 @@
 			dependencies: ["6D0100000000000C"]
 			id: "6D0100000000000D"
 			rewards: [{ id: "6F01BBC0DBF218B6", type: "xp", xp: 40 }]
-			tasks: [{ count: 4L, id: "6E0163B181907275", item: { count: 1, id: "hexerei:sage_bundle" }, type: "item" }]
+			tasks: [{ count: 10L, id: "6E0163B181907275", item: { count: 1, id: "hexerei:infused_fabric" }, type: "item" }]
 			x: 14.5d
 			y: 6.0d
 		}
 		{
-			dependencies: ["6D0100000000000D"]
+			dependencies: ["6D0100000000000B"]
 			id: "6D0100000000000E"
 			rewards: [{ count: 4, id: "6F014E7E6670BB6C", item: { count: 1, id: "hexerei:candle" }, type: "item" }]
 			tasks: [{ count: 4L, id: "6E015C3D8B99C535", item: { count: 1, id: "hexerei:herb_jar" }, type: "item" }]
-			x: 17.5d
-			y: 5.0d
+			x: 14.5d
+			y: 3.0d
 		}
 		{
-			dependencies: ["6D0100000000000E"]
+			dependencies: ["6D0100000000000D"]
 			icon: { count: 1, id: "hexerei:mixing_cauldron" }
 			id: "6D0100000000000F"
 			rewards: [{ id: "6F0111C146EFFA2D", type: "xp", xp: 60 }, { count: 8, id: "6F0187C3BC1446BB", item: { count: 1, id: "hexerei:candle" }, type: "item" }]
@@ -171,7 +171,7 @@
 			dependencies: ["6D01000000000008", "6D0100000000000F", "6D01000000000011", "6D01000000000012"]
 			icon: { count: 1, id: "greymatter:cortex_create" }
 			id: "6D010000000000FF"
-			rewards: [{ id: "6F01329B10B24302", type: "xp", xp: 200 }, { count: 4, id: "6F015E8415A694B1", item: { count: 1, id: "create:precision_mechanism" }, type: "item" }, { count: 8, id: "6F01F3E7BB692B3A", item: { count: 1, id: "hexerei:candle" }, type: "item" }]
+			rewards: [{ id: "6F01329B10B24302", type: "xp", xp: 200 }, { count: 4, id: "6F015E8415A694B1", item: { count: 1, id: "create:precision_mechanism" }, type: "item" }, { count: 8, id: "6F01F3E7BB692B3A", item: { count: 1, id: "hexerei:candle" }, type: "item" }, { count: 1, id: "6F01A2FA49707DA2", item: { count: 1, id: "greymatter:engineer_note_02" }, type: "item" }]
 			shape: "gear"
 			size: 1.5d
 			tasks: [{ count: 1L, id: "6E017BCE2D64A4A7", item: { count: 1, id: "greymatter:cortex_create" }, type: "item" }]
@@ -251,6 +251,14 @@
 			tasks: [{ id: "6E01701C83AA5824", type: "checkmark" }]
 			x: 8.0d
 			y: 3.5d
+		}
+		{
+			dependencies: ["6D01000000000004"]
+			id: "6D0100000000001C"
+			rewards: [{ count: 2, id: "6F0105C90E61A828", item: { count: 1, id: "create:polished_rose_quartz" }, type: "item" }]
+			tasks: [{ count: 8L, id: "6E01DB1B4532E31B", item: { count: 1, id: "minecraft:quartz" }, type: "item" }]
+			x: 13.0d
+			y: -3.5d
 		}
 	]
 }
