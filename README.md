@@ -4,8 +4,8 @@ A kitchen-sink, full-expert modpack for Minecraft 1.21.1 (NeoForge). Grow sixtee
 
 This repo is the packwiz source. Players don't need to clone it: pick one of the two install options below.
 
-## Before you play: get whitelisted
-The server is whitelisted. Send Greyson your exact Minecraft username so he can add you. You can't join until he does.
+## Joining the server
+The server is whitelisted, but you don't need to ask first. Just try to join: Greyson gets a Discord ping with your username and can approve you from there. Once he does, join again.
 
 Server address: **`tw.greyson.cc`**
 
