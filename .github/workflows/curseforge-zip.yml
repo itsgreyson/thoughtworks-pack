@@ -6,6 +6,7 @@ name: CurseForge zip
 on:
   push:
     branches: [main]
+    paths-ignore: [README.md]   # README edits don't need a new zip
   workflow_dispatch: {}   # "Run workflow" button on the Actions tab
 
 permissions:
