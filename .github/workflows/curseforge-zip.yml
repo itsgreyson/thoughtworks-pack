@@ -1,0 +1,62 @@
+# Builds a CurseForge-app importable zip of the pack on every push to main
+# and publishes it as a GitHub Release. Stable download link:
+#   https://github.com/itsgreyson/thoughtworks-pack/releases/latest/download/Thoughtworks-CurseForge.zip
+name: CurseForge zip
+
+on:
+  push:
+    branches: [main]
+  workflow_dispatch: {}   # "Run workflow" button on the Actions tab
+
+permissions:
+  contents: write         # needed to create releases
+
+concurrency:
+  group: curseforge-zip
+  cancel-in-progress: true  # two quick pushes: only the newest one publishes
+
+env:
+  ZIP: Thoughtworks-CurseForge.zip
+  KEEP_RELEASES: 5
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-go@v5
+        with:
+          go-version: "1.24"
+          cache: false
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Install packwiz (pinned)
+        run: go install github.com/packwiz/packwiz@170b22d78595
+
+      - name: Build the zip from a copy of the pack
+        run: |
+          VERSION="$(grep -m1 '^version' pack.toml | cut -d'"' -f2)+build.${GITHUB_RUN_NUMBER}"
+          echo "VERSION=$VERSION" >> "$GITHUB_ENV"
+          mkdir -p "$RUNNER_TEMP/pack"
+          tar --exclude=./.git --exclude=./.github --exclude=./prism -cf - . | tar -xf - -C "$RUNNER_TEMP/pack"
+          cd "$RUNNER_TEMP/pack"
+          sed -i "0,/^version = .*/s//version = \"$VERSION\"/" pack.toml
+          PACKWIZ="$HOME/go/bin/packwiz" python "$GITHUB_WORKSPACE/.github/scripts/build-curseforge.py" "$GITHUB_WORKSPACE/$ZIP"
+
+      - name: Publish release
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          TAG="build-${GITHUB_RUN_NUMBER}"
+          gh release create "$TAG" "$ZIP" \
+            --target "$GITHUB_SHA" --latest \
+            --title "Thoughtworks $VERSION" \
+            --notes "CurseForge app: Create Custom Profile → Import → pick this zip. Built from ${GITHUB_SHA::7}."
+          # keep only the newest $KEEP_RELEASES builds
+          gh release list --limit 100 --json tagName --jq '.[].tagName' \
+            | grep '^build-' | sort -t- -k2 -n -r | tail -n +$((KEEP_RELEASES + 1)) \
+            | xargs -r -I{} gh release delete {} --yes --cleanup-tag
