@@ -9,12 +9,30 @@ ServerEvents.recipes(event => {
     event.remove({ id: p[0] })
     event.shapeless(Item.of(p[1], 2), [p[2]]).id(ID('planks/' + p[0].replace(':', '/')))
   })
-  // 2. Wooden chests: 4 logs + 4 planks (was 8 planks)
-  var CHESTS = [["minecraft:chest", "minecraft:chest", "#minecraft:planks", 1]]
-  CHESTS.forEach(c => {
-    event.remove({ id: c[0] })
-    event.shaped(Item.of(c[1], c[3]), ['LPL', 'P P', 'LPL'], { L: '#minecraft:logs', P: c[2] }).id(ID('chest/' + c[0].replace(':', '/')))
-  })
+  // 2. Wooden chests: 4 logs + 4 planks (was 8 planks). Greyson 2026-12-05: every crafted chest is a
+  //    Sophisticated Storage chest, so there is one chest to learn and it can be tier-upgraded in place.
+  //    The vanilla chest and the wood-variant chests (Quark, Twilight, Ars) can no longer be crafted; a looted
+  //    vanilla chest converts 1:1. Recipes that asked for minecraft:chest now take #c:chests/wooden (SS chest added).
+  if (Platform.isLoaded('sophisticatedstorage')) {
+    event.remove({ id: 'minecraft:chest' })
+    event.remove({ output: /^(quark|twilightforest):(?!.*trapped)[a-z_]+_chest$/ })
+    event.remove({ id: 'ars_nouveau:archwood_chest' })
+    event.remove({ output: 'sophisticatedstorage:chest' })
+    event.custom({
+      type: 'minecraft:crafting_shaped', category: 'misc',  // oak look; re-skin at the SS decoration table
+      key: { L: { tag: 'minecraft:logs' }, P: { tag: 'minecraft:planks' } },
+      pattern: ['LPL', 'P P', 'LPL'],
+      result: { count: 1, id: 'sophisticatedstorage:chest', components: { 'sophisticatedstorage:wood_type': 'oak' } }
+    }).id(ID('chest/sophisticated'))
+    event.custom({
+      type: 'minecraft:crafting_shapeless', category: 'misc', ingredients: [{ item: 'minecraft:chest' }],
+      result: { count: 1, id: 'sophisticatedstorage:chest', components: { 'sophisticatedstorage:wood_type': 'oak' } }
+    }).id(ID('chest/from_vanilla'))
+    event.replaceInput({ not: { id: ID('chest/from_vanilla') } }, 'minecraft:chest', '#c:chests/wooden')
+  } else {
+    event.remove({ id: 'minecraft:chest' })
+    event.shaped('minecraft:chest', ['LPL', 'P P', 'LPL'], { L: '#minecraft:logs', P: '#minecraft:planks' }).id(ID('chest/minecraft/chest'))
+  }
   if (Platform.isLoaded('create')) {
     // 3. Large cogwheel: shaft + log (was shaft + 2 planks); upgrading a small cogwheel takes a log too
     event.remove({ id: 'create:crafting/kinetics/large_cogwheel' })
@@ -34,10 +52,23 @@ ServerEvents.recipes(event => {
     // 8. Belt: 5 dried kelp + 1 leather (was 6 kelp)
     event.remove({ id: 'create:crafting/kinetics/belt_connector' })
     event.shaped('create:belt_connector', ['KKK', 'KLK'], { K: 'minecraft:dried_kelp', L: '#c:leathers' }).id(ID('belt_connector'))
+    // 9. Shafts and pipes (Greyson 2026-12-05, card): by hand half the old output. The saw keeps 1 alloy -> 6 shafts
+    //    (machine beats hand, same as planks). Cogwheels (shaft + plank) follow the shaft cost.
+    event.remove({ id: 'create:crafting/kinetics/shaft' })
+    event.shaped(Item.of('create:shaft', 4), ['A', 'A'], { A: 'create:andesite_alloy' }).id(ID('shaft'))
+    event.remove({ id: 'create:crafting/kinetics/fluid_pipe' })
+    event.shaped(Item.of('create:fluid_pipe', 2), ['SCS'], { S: '#c:plates/copper', C: '#c:ingots/copper' }).id(ID('fluid_pipe'))
+    event.remove({ id: 'create:crafting/kinetics/fluid_pipe_vertical' })
+    event.shaped(Item.of('create:fluid_pipe', 2), ['S', 'C', 'S'], { S: '#c:plates/copper', C: '#c:ingots/copper' }).id(ID('fluid_pipe_vertical'))
     // 5. Iron parts need a press: hopper, cauldron, rails take iron sheets. The press itself needs no sheet
     //    (shaft + andesite casing + iron block), so nothing here can softlock. Bucket stays vanilla (ch0 quest).
     ;['minecraft:hopper', 'minecraft:cauldron', 'minecraft:rail'].forEach(r => {
       event.replaceInput({ output: r }, 'minecraft:iron_ingot', 'create:iron_sheet')
     })
   }
+})
+
+// SS chest counts as a wooden chest everywhere a recipe asks for #c:chests/wooden (backpacks, minecarts, Ring I...)
+ServerEvents.tags('item', event => {
+  if (Platform.isLoaded('sophisticatedstorage')) event.add('c:chests/wooden', 'sophisticatedstorage:chest')
 })

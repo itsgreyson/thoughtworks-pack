@@ -9,6 +9,14 @@ file = "config/ars_n_spells-server.toml"
 hash = "17922f7502bd460bc698a3b1f403576c599ae941d33be129a2c45f7b04b84249"
 
 [[files]]
+file = "config/bluemap/core.conf"
+hash = "a52c5e314d45b9cd84af0cf23bd661ea8ef56794ab2f75b6de1fd3f694a45707"
+
+[[files]]
+file = "config/bluemap/webserver.conf"
+hash = "023326f6cf34cac07e64e9da4c6b04d604ae9938630e1b50b7f671e067b9fdfe"
+
+[[files]]
 file = "config/carryon-common.toml"
 hash = "7ce72fff812a5d0fbf0066ef8c2d29a05126c37751bd4bb7f8f9fc41f5ec6092"
 
@@ -18,7 +26,7 @@ hash = "acc2528bfb834e136640bbdad2937a7503bf7353c9580c0511eced450c4386e2"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/00_orientation.snbt"
-hash = "1d92046d9b1ba663eefba6ebd8808e99b0941f997692731f9aa49d045cf9914e"
+hash = "8d19c250cf81cc45d13d10c3761bb26a71e0119c014f519e18653d21506c1452"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/01_cogs_and_candles.snbt"
@@ -42,7 +50,7 @@ hash = "dda324a18f404d3acd947084001c3ff99c11fcd150099c1cb406276c8e07c9e5"
 
 [[files]]
 file = "config/ftbquests/quests/lang/en_us.snbt"
-hash = "2730ed038f63ff9e4ecca32c202fa288fbe12aa786892ea09895b581394e3641"
+hash = "e68ad8b8b746c8e2e334f7b9b3bdd6b0db445fafc9bd75cffe6eacad38d031ff"
 
 [[files]]
 file = "config/iceandfire/iaf-common.json"
@@ -334,11 +342,11 @@ hash = "15e22702cb2ac7acdc196c97a0263e6e9f5e76b2b787176fc1058839b6cf0b8e"
 
 [[files]]
 file = "kubejs/server_scripts/greymatter/01_cogs_and_candles.js"
-hash = "42586281a9a925234c83ef513a4db5c10712161fcdb701da338397a82e82e562"
+hash = "128c6a69dbffcd8386d1217b439dfe5196d09076c0f95b6b1efbc9bb5f9ea5b1"
 
 [[files]]
 file = "kubejs/server_scripts/greymatter/01b_basics.js"
-hash = "833f81c888d3fb07c27034d7f43e82f2c086c06bb6f93f8c8171052e534cb3a8"
+hash = "257a5242183f19cbaeedafac021f2e80471e659e42e08c6aaf866e0b9dc5364b"
 
 [[files]]
 file = "kubejs/server_scripts/greymatter/02_arcane_awakening.js"
@@ -351,6 +359,10 @@ hash = "7ac8e5605bf0f070f9040fc10594181b3c51c9f43bdd87891ecd64f6827c3a6b"
 [[files]]
 file = "kubejs/server_scripts/greymatter/90_audit_bypasses.js"
 hash = "1fc297bfb3a1111e766317a68f5f4878c196cd6b0bb91ac5af356b493e33e352"
+
+[[files]]
+file = "kubejs/server_scripts/greymatter/90_scaling.js"
+hash = "683b321184d753d9445f5d0d433d6859614f3e9496e472207cea0a49a249a121"
 
 [[files]]
 file = "kubejs/server_scripts/zz_dev_export.js"
@@ -528,6 +540,11 @@ metafile = true
 [[files]]
 file = "mods/biomes-o-plenty.pw.toml"
 hash = "a4931e5abbec081a08ab3a1d69b2d470596b6361d707a7756f6ad34c0f21f81e"
+metafile = true
+
+[[files]]
+file = "mods/bluemap.pw.toml"
+hash = "f33a4720ef4f315b6d1f778039e9f7bdb8f5ef1b58a57d565c30fd1d8adee207"
 metafile = true
 
 [[files]]
@@ -1751,5 +1768,5 @@ metafile = true
 
 [[files]]
 file = "servers.dat"
-hash = "9d6410acf21fd591ed67630ddaa8a74571f67a281a638e8fb2a45cc6d188810b"
+hash = "62a27055e570e19630f843f59ceb9208219d5a3974dd31e3b7e46934774b8e08"
 preserve = true

@@ -34,7 +34,7 @@
 	"quest.6D0000000000000B.title": "Food Lives in the Kitchen"
 	"quest.6D00000000000012.quest_desc": ["Build a closed shelter with light inside, craft a bed and sleep to set your spawn.", "Dying on Hard is costly; your bed is your way back."]
 	"quest.6D00000000000012.title": "A Roof and a Bed"
-	"quest.6D00000000000013.quest_desc": ["Chests for loot, a barrel for food. A chest now takes 4 logs and 4 planks.", "Tip: the first Sophisticated Backpack is a better chest you carry."]
+	"quest.6D00000000000013.quest_desc": ["Chests for loot, a barrel for food. A chest takes 4 logs and 4 planks, and every chest you craft is a Sophisticated Storage chest: later you can upgrade it in place to copper, iron and gold without emptying it.", "Tip: a vanilla chest from loot turns into a Sophisticated chest in the crafting grid.", "Tip: the first Sophisticated Backpack is a better chest you carry."]
 	"quest.6D00000000000013.title": "Storage"
 	"quest.6D00000000000014.quest_desc": ["Mine raw iron, smelt it in the furnace, and aim for 16 ingots.", "&7Brann's tip:&r dig below Y 16 in a branch mine, and bring a bucket of water. Lava doesn't care how good you are."]
 	"quest.6D00000000000014.title": "Iron Age"
@@ -92,7 +92,7 @@
 	"quest.6D01000000000013.title": "Iron Furnace"
 	"quest.6D01000000000014.quest_desc": ["Cooking for Blockheads: craft from nearby chests. See the Kitchen chapter.", "&2Hazel's tip:&r put it next to your food chest."]
 	"quest.6D01000000000014.title": "A Cooking Table"
-	"quest.6D01000000000015.quest_desc": ["The iron backpack is band A gear. More slots and upgrades.", "Tip: put a pickup upgrade in it for mining."]
+	"quest.6D01000000000015.quest_desc": ["The iron backpack is band A gear: more slots and upgrade slots. Put a basic backpack in the middle with 2 iron blocks and 6 iron ingots around it; a copper backpack needs only the 2 blocks and 2 ingots. It keeps everything inside.", "Tip: put a pickup upgrade in it for mining."]
 	"quest.6D01000000000015.title": "Backpack"
 	"quest.6D01000000000016.quest_desc": ["Functional Storage drawers hold a lot of one item.", "Tip: label a wall of drawers for your sorter."]
 	"quest.6D01000000000016.title": "Drawers"

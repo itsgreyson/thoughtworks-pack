@@ -63,6 +63,13 @@ ServerEvents.recipes(event => {
     event.remove({ id: 'ironfurnaces:furnaces/gold_furnace' })
     event.remove({ id: 'ironfurnaces:furnaces/gold_furnace2' })
     event.shaped('ironfurnaces:gold_furnace', ['SPS', 'BXB', 'SBS'], { S: 'create:golden_sheet', P: 'create:precision_mechanism', X: '#c:furnaces/iron', B: 'create:brass_ingot' }).id(ID('gold_furnace'))
+    // Upgrade kits upgrade a placed furnace in place. Make them cost the same as the furnace recipes
+    // above (stone in the middle instead of the old furnace), so the kits are no cheaper back door.
+    ;['upgrade_copper', 'upgrade_iron', 'upgrade_iron2', 'upgrade_gold', 'upgrade_gold2'].forEach(u => event.remove({ id: 'ironfurnaces:upgrades/' + u }))
+    var STONE = '#minecraft:stone_tool_materials'
+    event.shaped('ironfurnaces:upgrade_copper', ['CPC', 'PXP', 'CPC'], { C: '#c:ingots/copper', P: 'create:copper_sheet', X: STONE }).id(ID('upgrade_copper'))
+    event.shaped('ironfurnaces:upgrade_iron', ['IPI', 'AXA', 'IPI'], { I: '#c:ingots/iron', P: 'create:iron_sheet', A: 'create:andesite_alloy', X: STONE }).id(ID('upgrade_iron'))
+    event.shaped('ironfurnaces:upgrade_gold', ['SPS', 'BXB', 'SBS'], { S: 'create:golden_sheet', P: 'create:precision_mechanism', X: STONE, B: 'create:brass_ingot' }).id(ID('upgrade_gold'))
   }
 
   // Farmer's Delight cooking pot and stove stay at their vanilla cost (plain iron ingots) so ch0 food quests work.
@@ -80,6 +87,23 @@ ServerEvents.recipes(event => {
   if (Platform.isLoaded('functionalstorage')) {
     event.replaceInput({ id: 'functionalstorage:storage_controller' }, 'minecraft:quartz_block', 'create:brass_casing')
     event.replaceInput({ id: 'functionalstorage:compacting_drawer' }, 'minecraft:piston', 'create:andesite_casing')
+  }
+
+  // Iron backpack (Greyson 2026-12-05): 2 iron blocks + 6 ingots around the backpack (24 iron, was 8).
+  // backpack_upgrade type keeps the backpack's contents and upgrades.
+  if (Platform.isLoaded('sophisticatedbackpacks')) {
+    event.remove({ id: 'sophisticatedbackpacks:iron_backpack' })
+    event.remove({ id: 'sophisticatedbackpacks:iron_backpack_from_copper' })
+    event.custom({
+      type: 'sophisticatedbackpacks:backpack_upgrade', category: 'misc',
+      key: { B: { item: 'sophisticatedbackpacks:backpack' }, I: { tag: 'c:ingots/iron' }, K: { tag: 'c:storage_blocks/iron' } },
+      pattern: ['IKI', 'IBI', 'IKI'], result: { count: 1, id: 'sophisticatedbackpacks:iron_backpack' }
+    }).id(ID('iron_backpack'))
+    event.custom({
+      type: 'sophisticatedbackpacks:backpack_upgrade', category: 'misc',
+      key: { B: { item: 'sophisticatedbackpacks:copper_backpack' }, I: { tag: 'c:ingots/iron' }, K: { tag: 'c:storage_blocks/iron' } },
+      pattern: [' K ', 'IBI', ' K '], result: { count: 1, id: 'sophisticatedbackpacks:iron_backpack' }
+    }).id(ID('iron_backpack_from_copper'))
   }
 
   // Overworld quartz without the Nether: crushing diorite gives quartz (replaces Create's 25 % recipe)
