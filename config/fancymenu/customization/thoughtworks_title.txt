@@ -1,0 +1,238 @@
+type = fancymenu_layout
+
+layout-meta {
+  identifier = title_screen
+  render_custom_elements_behind_vanilla = false
+  last_edited_time = 1796597482196
+  is_enabled = true
+  randommode = false
+  randomgroup = 1
+  randomonlyfirsttime = false
+  layout_index = 0
+}
+
+menu_background {
+  background_type = image
+  image_path = [source:local]/config/fancymenu/assets/thoughtworks/background.png
+  slide = false
+  repeat_texture = false
+  parallax = false
+  restart_animated_on_menu_load = false
+}
+
+customization {
+  action = backgroundoptions
+  keepaspectratio = true
+}
+
+element {
+  element_type = image
+  instance_identifier = tw_logo
+  source = [source:local]/config/fancymenu/assets/thoughtworks/logo.png
+  anchor_point = top-left
+  x = 30
+  y = 34
+  width = 330
+  height = 60
+  stay_on_screen = true
+  repeat_texture = false
+  image_tint = #FFFFFF
+}
+
+vanilla_button {
+  element_type = vanilla_button
+  instance_identifier = mc_titlescreen_singleplayer_button
+  anchor_point = top-left
+  x = 36
+  y = 112
+  width = 160
+  height = 20
+  stay_on_screen = true
+  is_hidden = false
+  navigatable = true
+}
+
+vanilla_button {
+  element_type = vanilla_button
+  instance_identifier = mc_titlescreen_multiplayer_button
+  anchor_point = top-left
+  x = 36
+  y = 136
+  width = 160
+  height = 20
+  stay_on_screen = true
+  is_hidden = false
+  navigatable = true
+}
+
+vanilla_button {
+  element_type = vanilla_button
+  instance_identifier = forge_titlescreen_mods_button
+  anchor_point = top-left
+  x = 36
+  y = 160
+  width = 160
+  height = 20
+  stay_on_screen = true
+  is_hidden = false
+  navigatable = true
+}
+
+vanilla_button {
+  element_type = vanilla_button
+  instance_identifier = mc_titlescreen_options_button
+  anchor_point = top-left
+  x = 36
+  y = 184
+  width = 160
+  height = 20
+  stay_on_screen = true
+  is_hidden = false
+  navigatable = true
+}
+
+vanilla_button {
+  element_type = vanilla_button
+  instance_identifier = mc_titlescreen_quit_button
+  anchor_point = top-left
+  x = 36
+  y = 214
+  width = 160
+  height = 20
+  stay_on_screen = true
+  is_hidden = false
+  navigatable = true
+}
+
+vanilla_button {
+  element_type = vanilla_button
+  instance_identifier = mc_titlescreen_realms_button
+  anchor_point = vanilla
+  x = 0
+  y = 0
+  width = 20
+  height = 20
+  is_hidden = true
+  hidden = true
+}
+
+vanilla_button {
+  element_type = vanilla_button
+  instance_identifier = mc_titlescreen_language_button
+  anchor_point = vanilla
+  x = 0
+  y = 0
+  width = 20
+  height = 20
+  is_hidden = true
+  hidden = true
+}
+
+vanilla_button {
+  element_type = vanilla_button
+  instance_identifier = mc_titlescreen_accessibility_button
+  anchor_point = vanilla
+  x = 0
+  y = 0
+  width = 20
+  height = 20
+  is_hidden = true
+  hidden = true
+}
+
+vanilla_button {
+  element_type = vanilla_button
+  instance_identifier = minecraft_logo_widget
+  anchor_point = vanilla
+  x = 0
+  y = 0
+  width = 20
+  height = 20
+  is_hidden = true
+  hidden = true
+}
+
+vanilla_button {
+  element_type = vanilla_button
+  instance_identifier = minecraft_splash_widget
+  anchor_point = vanilla
+  x = 0
+  y = 0
+  width = 20
+  height = 20
+  is_hidden = true
+  hidden = true
+}
+
+vanilla_button {
+  element_type = vanilla_button
+  instance_identifier = title_screen_logo
+  anchor_point = vanilla
+  x = 0
+  y = 0
+  width = 20
+  height = 20
+  is_hidden = true
+  hidden = true
+}
+
+vanilla_button {
+  element_type = vanilla_button
+  instance_identifier = title_screen_splash
+  anchor_point = vanilla
+  x = 0
+  y = 0
+  width = 20
+  height = 20
+  is_hidden = true
+  hidden = true
+}
+
+vanilla_button {
+  element_type = vanilla_button
+  instance_identifier = title_screen_realms_notification
+  anchor_point = vanilla
+  x = 0
+  y = 0
+  width = 20
+  height = 20
+  is_hidden = true
+  hidden = true
+}
+
+vanilla_button {
+  element_type = vanilla_button
+  instance_identifier = title_screen_forge_top
+  anchor_point = vanilla
+  x = 0
+  y = 0
+  width = 20
+  height = 20
+  is_hidden = true
+  hidden = true
+}
+
+vanilla_button {
+  element_type = vanilla_button
+  instance_identifier = minecraft_branding_widget
+  anchor_point = vanilla
+  x = 0
+  y = 0
+  width = 20
+  height = 20
+  is_hidden = true
+  hidden = true
+}
+
+vanilla_button {
+  element_type = vanilla_button
+  instance_identifier = title_screen_branding
+  anchor_point = vanilla
+  x = 0
+  y = 0
+  width = 20
+  height = 20
+  is_hidden = true
+  hidden = true
+}
+

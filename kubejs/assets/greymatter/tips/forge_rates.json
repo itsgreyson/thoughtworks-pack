@@ -1,1 +1,24 @@
-{"type": "tipsmod:simple", "title": {"text": "Thoughtworks tip"}, "text": {"text": "The Forge checks flow rates, not stockpiles. If one feed dries up, the ring pauses until it flows again."}}
+{
+  "type": "tipsmod:simple",
+  "title": {
+    "text": "Elias's tip",
+    "color": "#E8B04A"
+  },
+  "text": {
+    "text": "The Forge checks flow, not stockpiles. If one feed stops, the run pauses until it flows again."
+  },
+  "conditions": {
+    "screens": {
+      "any_of": [
+        "title_screen",
+        "pause_screen",
+        "level_loading_screen",
+        "receiving_level_screen",
+        "progress_screen",
+        "connect_screen",
+        "generic_message_screen",
+        "disconnected_screen"
+      ]
+    }
+  }
+}

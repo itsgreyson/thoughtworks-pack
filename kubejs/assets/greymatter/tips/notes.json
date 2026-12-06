@@ -1,1 +1,24 @@
-{"type": "tipsmod:simple", "title": {"text": "Thoughtworks tip"}, "text": {"text": "Every Forge ring needs that chapter's Engineer's Note. Follow the Engineer's Compass to the next outpost."}}
+{
+  "type": "tipsmod:simple",
+  "title": {
+    "text": "Elias's tip",
+    "color": "#E8B04A"
+  },
+  "text": {
+    "text": "Each ring needs that chapter's note, read by someone on your team. The compass points to the next one."
+  },
+  "conditions": {
+    "screens": {
+      "any_of": [
+        "title_screen",
+        "pause_screen",
+        "level_loading_screen",
+        "receiving_level_screen",
+        "progress_screen",
+        "connect_screen",
+        "generic_message_screen",
+        "disconnected_screen"
+      ]
+    }
+  }
+}

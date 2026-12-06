@@ -1,0 +1,20 @@
+{
+  "type": "tipsmod:simple",
+  "title": {
+    "text": "Cass's tip",
+    "color": "#5FD7D7"
+  },
+  "text": {
+    "text": "A Mahogany Broom is the fastest way around before jetpacks. Best thing I ever flew."
+  },
+  "conditions": {
+    "advancements": {
+      "all_of": [
+        "greymatter:chapter/01"
+      ],
+      "none_of": [
+        "greymatter:chapter/08"
+      ]
+    }
+  }
+}

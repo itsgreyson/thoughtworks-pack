@@ -1,0 +1,24 @@
+{
+  "type": "tipsmod:simple",
+  "title": {
+    "text": "Mira's tip",
+    "color": "#6FA8FF"
+  },
+  "text": {
+    "text": "Waypoint your base and your Forge. The minimap marks where you died, too."
+  },
+  "conditions": {
+    "screens": {
+      "any_of": [
+        "title_screen",
+        "pause_screen",
+        "level_loading_screen",
+        "receiving_level_screen",
+        "progress_screen",
+        "connect_screen",
+        "generic_message_screen",
+        "disconnected_screen"
+      ]
+    }
+  }
+}

@@ -1,0 +1,24 @@
+{
+  "type": "tipsmod:simple",
+  "title": {
+    "text": "Hazel's tip",
+    "color": "#7FCF6A"
+  },
+  "text": {
+    "text": "Everything about food lives in the Kitchen side chapter. It's optional, but it keeps you alive."
+  },
+  "conditions": {
+    "screens": {
+      "any_of": [
+        "title_screen",
+        "pause_screen",
+        "level_loading_screen",
+        "receiving_level_screen",
+        "progress_screen",
+        "connect_screen",
+        "generic_message_screen",
+        "disconnected_screen"
+      ]
+    }
+  }
+}

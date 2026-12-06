@@ -1,1 +1,24 @@
-{"type": "tipsmod:simple", "title": {"text": "Thoughtworks tip"}, "text": {"text": "Meals made from several food groups fill several diet bars at once. Varied cooking beats eating one thing."}}
+{
+  "type": "tipsmod:simple",
+  "title": {
+    "text": "Hazel's tip",
+    "color": "#7FCF6A"
+  },
+  "text": {
+    "text": "Five food groups: grain, protein, fruit, vegetables and dairy. Eat from all of them for extra hearts."
+  },
+  "conditions": {
+    "screens": {
+      "any_of": [
+        "title_screen",
+        "pause_screen",
+        "level_loading_screen",
+        "receiving_level_screen",
+        "progress_screen",
+        "connect_screen",
+        "generic_message_screen",
+        "disconnected_screen"
+      ]
+    }
+  }
+}

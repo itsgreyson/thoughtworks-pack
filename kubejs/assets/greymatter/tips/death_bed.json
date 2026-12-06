@@ -1,0 +1,17 @@
+{
+  "type": "tipsmod:simple",
+  "title": {
+    "text": "Mira's tip",
+    "color": "#6FA8FF"
+  },
+  "text": {
+    "text": "Sleep in a bed near your base so you respawn close to your stuff."
+  },
+  "conditions": {
+    "screens": {
+      "any_of": [
+        "death_screen"
+      ]
+    }
+  }
+}

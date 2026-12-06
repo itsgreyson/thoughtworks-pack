@@ -191,7 +191,7 @@
 			dependencies: ["6D02000000000008", "6D0200000000000F", "6D02000000000013", "6D02000000000014"]
 			icon: { count: 1, id: "greymatter:cortex_arcane" }
 			id: "6D020000000000FF"
-			rewards: [{ id: "6F02AB5FA8138479", type: "xp", xp: 250 }, { count: 8, id: "6F027E7B9E67F54F", item: { count: 1, id: "ars_nouveau:source_gem" }, type: "item" }, { count: 4, id: "6F0244F50B9A26F9", item: { count: 1, id: "create:precision_mechanism" }, type: "item" }]
+			rewards: [{ id: "6F02AB5FA8138479", type: "xp", xp: 250 }, { count: 8, id: "6F027E7B9E67F54F", item: { count: 1, id: "ars_nouveau:source_gem" }, type: "item" }, { count: 4, id: "6F0244F50B9A26F9", item: { count: 1, id: "create:precision_mechanism" }, type: "item" }, { command: "/advancement grant {p} only greymatter:chapter/03", elevate_perms: true, id: "6F02F627A3299A3E", permission_level: 2, silent: true, type: "command" }]
 			shape: "gear"
 			size: 1.5d
 			tasks: [{ count: 1L, id: "6E02C91507EA34F7", item: { count: 1, id: "greymatter:cortex_arcane" }, type: "item" }]

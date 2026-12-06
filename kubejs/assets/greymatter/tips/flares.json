@@ -1,1 +1,17 @@
-{"type": "tipsmod:simple", "title": {"text": "Thoughtworks tip"}, "text": {"text": "Flare weeks set attackers' blows on fire and pause exposed solar panels. Roof your arrays."}}
+{
+  "type": "tipsmod:simple",
+  "title": {
+    "text": "Cass's tip",
+    "color": "#5FD7D7"
+  },
+  "text": {
+    "text": "Flare weeks set attackers' blows on fire and pause exposed solar panels. Roof your arrays."
+  },
+  "conditions": {
+    "advancements": {
+      "all_of": [
+        "greymatter:chapter/12"
+      ]
+    }
+  }
+}

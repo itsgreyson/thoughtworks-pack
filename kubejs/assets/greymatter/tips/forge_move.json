@@ -1,1 +1,24 @@
-{"type": "tipsmod:simple", "title": {"text": "Thoughtworks tip"}, "text": {"text": "Your Forge isn't stuck where you placed it. Pick it up with a wrench and every installed ring comes with it."}}
+{
+  "type": "tipsmod:simple",
+  "title": {
+    "text": "Elias's tip",
+    "color": "#E8B04A"
+  },
+  "text": {
+    "text": "The Forge isn't stuck where you put it. Pick it up with a wrench and its rings come with it."
+  },
+  "conditions": {
+    "screens": {
+      "any_of": [
+        "title_screen",
+        "pause_screen",
+        "level_loading_screen",
+        "receiving_level_screen",
+        "progress_screen",
+        "connect_screen",
+        "generic_message_screen",
+        "disconnected_screen"
+      ]
+    }
+  }
+}

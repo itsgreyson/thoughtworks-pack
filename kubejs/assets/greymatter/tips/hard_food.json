@@ -1,1 +1,24 @@
-{"type": "tipsmod:simple", "title": {"text": "Thoughtworks tip"}, "text": {"text": "This server runs on Hard: an empty hunger bar can kill you. Get a food supply going early."}}
+{
+  "type": "tipsmod:simple",
+  "title": {
+    "text": "Hazel's tip",
+    "color": "#7FCF6A"
+  },
+  "text": {
+    "text": "This world runs on Hard: an empty hunger bar can kill you. Keep bread in your pocket."
+  },
+  "conditions": {
+    "screens": {
+      "any_of": [
+        "title_screen",
+        "pause_screen",
+        "level_loading_screen",
+        "receiving_level_screen",
+        "progress_screen",
+        "connect_screen",
+        "generic_message_screen",
+        "disconnected_screen"
+      ]
+    }
+  }
+}

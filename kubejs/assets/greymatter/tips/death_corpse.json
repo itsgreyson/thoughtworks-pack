@@ -1,0 +1,17 @@
+{
+  "type": "tipsmod:simple",
+  "title": {
+    "text": "Hazel's tip",
+    "color": "#7FCF6A"
+  },
+  "text": {
+    "text": "Your things wait in your corpse where you fell. The minimap has a waypoint to it."
+  },
+  "conditions": {
+    "screens": {
+      "any_of": [
+        "death_screen"
+      ]
+    }
+  }
+}

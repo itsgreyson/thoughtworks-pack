@@ -1,1 +1,17 @@
-{"type": "tipsmod:simple", "title": {"text": "Thoughtworks tip"}, "text": {"text": "Cold snaps slow you when mobs hit and freeze outdoor pipes. Heaters from any mod keep lines running."}}
+{
+  "type": "tipsmod:simple",
+  "title": {
+    "text": "Brann's tip",
+    "color": "#C08A5A"
+  },
+  "text": {
+    "text": "Cold snaps slow you when mobs hit and freeze outdoor pipes. Heaters keep lines running."
+  },
+  "conditions": {
+    "advancements": {
+      "all_of": [
+        "greymatter:chapter/14"
+      ]
+    }
+  }
+}

@@ -1,1 +1,24 @@
-{"type": "tipsmod:simple", "title": {"text": "Thoughtworks tip"}, "text": {"text": "Every chapter has a tech side and a magic side, and every Forge ring needs a little of both."}}
+{
+  "type": "tipsmod:simple",
+  "title": {
+    "text": "Silas's tip",
+    "color": "#B98AE0"
+  },
+  "text": {
+    "text": "Every chapter has a tech side and a magic side, and every ring needs some of both."
+  },
+  "conditions": {
+    "screens": {
+      "any_of": [
+        "title_screen",
+        "pause_screen",
+        "level_loading_screen",
+        "receiving_level_screen",
+        "progress_screen",
+        "connect_screen",
+        "generic_message_screen",
+        "disconnected_screen"
+      ]
+    }
+  }
+}

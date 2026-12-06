@@ -1,1 +1,24 @@
-{"type": "tipsmod:simple", "title": {"text": "Thoughtworks tip"}, "text": {"text": "Don't tear down old factories. Late-game recipes still need early-game products."}}
+{
+  "type": "tipsmod:simple",
+  "title": {
+    "text": "Brann's tip",
+    "color": "#C08A5A"
+  },
+  "text": {
+    "text": "Don't tear down old factories. Later rings still eat early products."
+  },
+  "conditions": {
+    "screens": {
+      "any_of": [
+        "title_screen",
+        "pause_screen",
+        "level_loading_screen",
+        "receiving_level_screen",
+        "progress_screen",
+        "connect_screen",
+        "generic_message_screen",
+        "disconnected_screen"
+      ]
+    }
+  }
+}

@@ -1,1 +1,24 @@
-{"type": "tipsmod:simple", "title": {"text": "Thoughtworks tip"}, "text": {"text": "Shift-use your Cortex Forge to see exactly what the next ring needs, how fast, and for how long."}}
+{
+  "type": "tipsmod:simple",
+  "title": {
+    "text": "Elias's tip",
+    "color": "#E8B04A"
+  },
+  "text": {
+    "text": "Sneak and right-click the Forge to see what the next ring needs, how fast, and for how long."
+  },
+  "conditions": {
+    "screens": {
+      "any_of": [
+        "title_screen",
+        "pause_screen",
+        "level_loading_screen",
+        "receiving_level_screen",
+        "progress_screen",
+        "connect_screen",
+        "generic_message_screen",
+        "disconnected_screen"
+      ]
+    }
+  }
+}

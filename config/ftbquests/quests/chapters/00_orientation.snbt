@@ -82,7 +82,7 @@
 			dependencies: ["6D00000000000009"]
 			icon: { count: 1, id: "greymatter:cortex_forge" }
 			id: "6D000000000000FF"
-			rewards: [{ id: "6F00D22E9C0CCD8E", type: "xp", xp: 50 }, { count: 8, id: "6F000E0FDEF0993D", item: { count: 1, id: "minecraft:golden_carrot" }, type: "item" }]
+			rewards: [{ id: "6F00D22E9C0CCD8E", type: "xp", xp: 50 }, { count: 8, id: "6F000E0FDEF0993D", item: { count: 1, id: "minecraft:golden_carrot" }, type: "item" }, { command: "/advancement grant {p} only greymatter:chapter/01", elevate_perms: true, id: "6F00E63796A15A66", permission_level: 2, silent: true, type: "command" }]
 			shape: "hexagon"
 			size: 1.5d
 			tasks: [{ id: "6E003F0A4741A7B4", type: "checkmark" }]

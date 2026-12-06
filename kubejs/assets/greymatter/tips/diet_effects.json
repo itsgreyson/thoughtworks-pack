@@ -1,0 +1,24 @@
+{
+  "type": "tipsmod:simple",
+  "title": {
+    "text": "Hazel's tip",
+    "color": "#7FCF6A"
+  },
+  "text": {
+    "text": "Tired arms, then weak hits, slow legs and a wobbling screen: that's your diet failing. Eat from every group."
+  },
+  "conditions": {
+    "screens": {
+      "any_of": [
+        "title_screen",
+        "pause_screen",
+        "level_loading_screen",
+        "receiving_level_screen",
+        "progress_screen",
+        "connect_screen",
+        "generic_message_screen",
+        "disconnected_screen"
+      ]
+    }
+  }
+}

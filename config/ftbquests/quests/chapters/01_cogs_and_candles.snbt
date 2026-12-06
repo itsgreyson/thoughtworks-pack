@@ -162,7 +162,7 @@
 			dependencies: ["6D01000000000008", "6D0100000000000F", "6D01000000000011"]
 			icon: { count: 1, id: "greymatter:cortex_create" }
 			id: "6D010000000000FF"
-			rewards: [{ id: "6F01329B10B24302", type: "xp", xp: 200 }, { count: 4, id: "6F015E8415A694B1", item: { count: 1, id: "create:precision_mechanism" }, type: "item" }, { count: 8, id: "6F01F3E7BB692B3A", item: { count: 1, id: "hexerei:candle" }, type: "item" }, { count: 1, id: "6F01A2FA49707DA2", item: { count: 1, id: "greymatter:engineer_note_02" }, type: "item" }]
+			rewards: [{ id: "6F01329B10B24302", type: "xp", xp: 200 }, { count: 4, id: "6F015E8415A694B1", item: { count: 1, id: "create:precision_mechanism" }, type: "item" }, { count: 8, id: "6F01F3E7BB692B3A", item: { count: 1, id: "hexerei:candle" }, type: "item" }, { count: 1, id: "6F01A2FA49707DA2", item: { count: 1, id: "greymatter:engineer_note_02" }, type: "item" }, { command: "/advancement grant {p} only greymatter:chapter/02", elevate_perms: true, id: "6F0179DAADD5586E", permission_level: 2, silent: true, type: "command" }]
 			shape: "gear"
 			size: 1.5d
 			tasks: [{ count: 1L, id: "6E017BCE2D64A4A7", item: { count: 1, id: "greymatter:cortex_create" }, type: "item" }]

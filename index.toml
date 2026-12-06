@@ -21,20 +21,40 @@ file = "config/carryon-common.toml"
 hash = "7ce72fff812a5d0fbf0066ef8c2d29a05126c37751bd4bb7f8f9fc41f5ec6092"
 
 [[files]]
+file = "config/fancymenu/assets/thoughtworks/background.png"
+hash = "37d2af3c05a552a3210578efbb08537a08a15c051a631a78ad8ecf80a5ebb014"
+
+[[files]]
+file = "config/fancymenu/assets/thoughtworks/logo.png"
+hash = "4ecb1cb97723dec6256afd93ba3c790aecb98965bd6244ee01dea14e31a2364b"
+
+[[files]]
+file = "config/fancymenu/customizablemenus.txt"
+hash = "4c68ab99c906dd487952f61bf33c0635039a8bbff3f02099e3cd8272fe51b4aa"
+
+[[files]]
+file = "config/fancymenu/customization/thoughtworks_title.txt"
+hash = "b86b9f128528facc28859bc9d6cbd828fcb8db4cfcabf59b5da9def4cbe5500c"
+
+[[files]]
+file = "config/fancymenu/options.txt"
+hash = "11c8bebd06d4910cd9617e0585ad8b67132af26a4b936a3d75c5d637cf93322e"
+
+[[files]]
 file = "config/ftbquests/quests/chapter_groups.snbt"
 hash = "acc2528bfb834e136640bbdad2937a7503bf7353c9580c0511eced450c4386e2"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/00_orientation.snbt"
-hash = "8d19c250cf81cc45d13d10c3761bb26a71e0119c014f519e18653d21506c1452"
+hash = "dcc2ce2b8f3c166d46c8311d485d23f68a55c4ac8aba2460aa56a002c25e8040"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/01_cogs_and_candles.snbt"
-hash = "b17fd26d043d59ff5884c5306c2a048965c84c58af2ea37fadceaccf15a25586"
+hash = "2961639bbbd0598d421217db15949cc28d9bc16399296fdff55120b65cae9435"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/02_arcane_awakening.snbt"
-hash = "93e78529c2df84a08f085ba2ad4dc51075f56c74ffd4890a29e12ecf205646ba"
+hash = "8f75fc1745bb21edb1755f8e7093701fd07b8b2f396a4fc9fae112fe4713d84b"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/s1_kitchen.snbt"
@@ -59,6 +79,10 @@ hash = "339a2a4a0cc4d2de05724d83e0cef83dc3d5fcdc3f99a30938c9a70cf7cf00cd"
 [[files]]
 file = "config/lithium.properties"
 hash = "d6823c4656c1a997b8c4aa3c4437c5ddd46d08c45b82654803ea504e5a9cbd83"
+
+[[files]]
+file = "config/tipsmod.json"
+hash = "1c34f87086e0fe9f9c6b0222c96a26041b80afb0a7c62c2bfa360c877de01105"
 
 [[files]]
 file = "kubejs/assets/greymatter/lang/en_us.json"
@@ -182,115 +206,187 @@ hash = "2c8f3311adf5b2b3cf84409bc564532128cacdfa40f3ed6d24952ac76e9a9141"
 
 [[files]]
 file = "kubejs/assets/greymatter/tips/air_gear.json"
-hash = "dfb2e6caf6d2c4c2d1565b5c312d105473fa2e2020aa29828a838d542ad226a8"
+hash = "e1026dfcbf393da16a9035af9f78b63e23d0f13d0ec9be9fce703e810629ea95"
 
 [[files]]
 file = "kubejs/assets/greymatter/tips/armory.json"
-hash = "80c4a1d8bd70cfd78ce085d20c848adffa8e267a40ac0914209398611fa14b17"
+hash = "c8b35294097a61ce2b3982bb000adc10fb41b64608358eba84ed2ef9391677b9"
 
 [[files]]
 file = "kubejs/assets/greymatter/tips/bosses.json"
-hash = "23be7c98e42262f1769395b7574314d76481bff6cc7da50feee137ef7c5aacc0"
+hash = "cfabbe71ea1cc2ac9fb3ea41b3fa5a6cab68dd9291ee2aa439ce69a9b58fa5b5"
+
+[[files]]
+file = "kubejs/assets/greymatter/tips/brass.json"
+hash = "99bcfc72f1fa138591338d0039bb06d9dfc1d21584bba3d4e199d116c9b93d2e"
+
+[[files]]
+file = "kubejs/assets/greymatter/tips/broom.json"
+hash = "47b8600ca93bc3384ca47f86cfe019225191bb6c0a5df3940ae85915c0837e34"
+
+[[files]]
+file = "kubejs/assets/greymatter/tips/chests.json"
+hash = "a2ccca2239eea701ef6448cc424796672bcfc2c6e3cd25f10659f99b78b98d12"
+
+[[files]]
+file = "kubejs/assets/greymatter/tips/claims.json"
+hash = "aad373ffbd73fc5fe4f3bf559a4cade39a3cbba707560da596bb01bee4ca0552"
 
 [[files]]
 file = "kubejs/assets/greymatter/tips/cold.json"
-hash = "9cde4cd2ec5b1ef370b25d99036a61e0fe8ef4e869e4e91b63c5c3c46478115e"
-
-[[files]]
-file = "kubejs/assets/greymatter/tips/corpse.json"
-hash = "7624a0722e7b0b2e9dad1a3ae1d2f8813fe2ff88bd94f43327cd9fee0997a981"
+hash = "2bc63899f2f955205682a807160dc771ce6b701ac9bcb9b27c692371c7d79b0e"
 
 [[files]]
 file = "kubejs/assets/greymatter/tips/cosmetic.json"
-hash = "f3a5071a2f828231e2f3f91db5a4dca2dba0b2556acc0f4f629183e98785f93c"
+hash = "bf726de9c9fd75272f5d5a0df25bc055f9d96991f0b58674da7890462dec8cda"
 
 [[files]]
-file = "kubejs/assets/greymatter/tips/cultivation.json"
-hash = "a0ddbb9a0b2404222bfc94580af42991a035426becaff9ef189352ed9d1bca5b"
+file = "kubejs/assets/greymatter/tips/death_bed.json"
+hash = "a768c62b0042ea8bce426f8e4bc9f6a7b032dc2d09438f2fe12add8af8a9d9bb"
+
+[[files]]
+file = "kubejs/assets/greymatter/tips/death_corpse.json"
+hash = "16fc403b56cb12603bda3adbb31e58701c38b18c02080f3f1c3d68f974d0a147"
 
 [[files]]
 file = "kubejs/assets/greymatter/tips/diet.json"
-hash = "6fba7962d640c12ea289dc627cfc96daeea3ce0ad8b306ab52e92a86c5aafada"
+hash = "28adae780b3a981faba9f845da01abfb57bd1e3c3599ffe4ebbd21e3daeab181"
 
 [[files]]
-file = "kubejs/assets/greymatter/tips/diet_nausea.json"
-hash = "438b91480be51613e76edec1657d3385f9830ba6a07ca9d051df91ab61cfa5ca"
+file = "kubejs/assets/greymatter/tips/diet_effects.json"
+hash = "9e847786175a4804fc3eab60b5fb91736c9021a862bec552f14b10fdf601cf73"
+
+[[files]]
+file = "kubejs/assets/greymatter/tips/fabric.json"
+hash = "3e5435db721bd7e5017d3f97f474724e50bfe2651a124733629b9d80220cc85f"
 
 [[files]]
 file = "kubejs/assets/greymatter/tips/flares.json"
-hash = "34c1203e3b12f8739126d57f8227fdba2565c7b9c4977999cc92ecd646afa056"
+hash = "bff09d6a5f212a230505bb2546d19e9af58deac77d637b5248a2f918b4978464"
 
 [[files]]
 file = "kubejs/assets/greymatter/tips/flight.json"
-hash = "7068b3ddbf4e2b17c4451673715277e611694be97544ae0a53df0a2b7d18db6e"
+hash = "4b1a53d83843b4bfe43565a580597ad4e835ee7dd90e77cbaeaa7ab840011b9c"
 
 [[files]]
 file = "kubejs/assets/greymatter/tips/forge_brief.json"
-hash = "637c2e64b0479c036d206d39ac21042e438296f5de7786b05616584a57b72177"
+hash = "3e6c6aebaa2b432d325dac1f4eeaf76f78c980b40558766a322fa79d1bec3b8f"
 
 [[files]]
 file = "kubejs/assets/greymatter/tips/forge_move.json"
-hash = "0c5dda6e70c10d687c229189c2219b4f7ef4b451e962315370d97c7dd5dc0b9c"
+hash = "4c089c0019784723efb70f2f3972c1e5a1a64b0c80c7c1bfd531837c5513b789"
 
 [[files]]
 file = "kubejs/assets/greymatter/tips/forge_rates.json"
-hash = "2e4dc2670e9bbd12037fb0e43731a9820ba17c2ce997d0612555dddbc01e2a2f"
+hash = "2e6d0807654787582eeaed3e19509c3ea3514fb259a25857aafa2a19a239ae89"
 
 [[files]]
 file = "kubejs/assets/greymatter/tips/hard_food.json"
-hash = "3e617817940f1215edc23fa98a3d63e9835397e11caad14fb7cc378b5ca421dc"
+hash = "c8911d7128f2b851a1ff8f057ecad82272af04e43ff1c6b26f11b55290d7cb3d"
 
 [[files]]
 file = "kubejs/assets/greymatter/tips/hnn.json"
-hash = "4f5a5f34d2f7e09d65ed430011ac38961163322fb8d25a3d0efbb2fd64dc54cb"
+hash = "ae86132831e2cd3008e273697b653bbb0309eca7c5e2cfd1bfc8b92cf61ad5a0"
+
+[[files]]
+file = "kubejs/assets/greymatter/tips/kitchen.json"
+hash = "da90672836afb51a41494a069fe4577f541db08be5df95889b8d4cdb68837d21"
 
 [[files]]
 file = "kubejs/assets/greymatter/tips/knowledge.json"
-hash = "68c29096cc9b9679b1d9255f10780a24a537eb46723baab6e683871aef1c668b"
+hash = "e549c053894247ce0b244d2543fef532a986f21a4f6fab3a6ebf8630bd302df5"
+
+[[files]]
+file = "kubejs/assets/greymatter/tips/lab.json"
+hash = "d4a912f987e91237d489fb13c4987b7a577248ca69a8708593dc03fdbcf502c3"
+
+[[files]]
+file = "kubejs/assets/greymatter/tips/machines.json"
+hash = "2db9e88d5228199b65df389474bf9e2bf68f8b0ddc95ed1bb059b7b4f11c1d07"
 
 [[files]]
 file = "kubejs/assets/greymatter/tips/no_obsolete.json"
-hash = "aa6727cdb247221231a8a9fa6cbf1a666e248ba83df17e922a7b7376648792e7"
+hash = "c0186fc9ddfc9ac013d51ed331ef518565239a4f1689fcd68b39861080061093"
 
 [[files]]
 file = "kubejs/assets/greymatter/tips/notes.json"
-hash = "3252e5c9082d78256f0eb28e50fd2d5a4bb80bff9f4084a7184db5e014f73821"
+hash = "2e18349aa216b1d3902591576fe93633f2c19972a4d423f95e49a2db74eed05d"
 
 [[files]]
 file = "kubejs/assets/greymatter/tips/pillars.json"
-hash = "fe47fd0a10bbbbbffb9464d87b89da54c18e86fa66d6701928dc693b2b1b5e4f"
+hash = "a8c4b4f9db2266481eff104132e47d3cd3fdccb1b41a66e44815b3d7f7c9d2b5"
+
+[[files]]
+file = "kubejs/assets/greymatter/tips/planks.json"
+hash = "298195e4a37aad75e05b4e602b1093f9f4b4082a2350961275c90eac47628d26"
+
+[[files]]
+file = "kubejs/assets/greymatter/tips/quartz.json"
+hash = "6501be8e6550b61176211e771709cc5145a8b6233efb201c11383d0774108472"
 
 [[files]]
 file = "kubejs/assets/greymatter/tips/recall.json"
-hash = "05a86a8619fbfd1475bd7cc36f39647f7d939e8cb027df8085d61116f746c4f0"
+hash = "9e37e21838534ae6278de221f14caf3eb8833a12a80e0c1867645c267dbf6b7d"
 
 [[files]]
 file = "kubejs/assets/greymatter/tips/relics.json"
-hash = "cabe436c2a3c53a6117cbf16d324924ccc78655b49c408383c6d243bcb7f4384"
+hash = "4881eac6c012fa1e65a88632767139efcdfba38377f5451a6af0d0901a65f124"
+
+[[files]]
+file = "kubejs/assets/greymatter/tips/repeat.json"
+hash = "e824f05abbfb82cf69eabe3caa182b2c917b3b653378d79cd639d5c652f8d938"
 
 [[files]]
 file = "kubejs/assets/greymatter/tips/restless.json"
-hash = "cfff1da79e648a05e36a22448e1551e4bc38f7f25bb1bfb43f6c7229d58ef12d"
+hash = "5066d35c4c89e8f1109155bfdceba8531c581541e42c54f39c2f7f7a4f79feb8"
+
+[[files]]
+file = "kubejs/assets/greymatter/tips/shells.json"
+hash = "32a8f248e35ce05265a5797cd100d3eb54f9a026f613e2a43776669009315268"
+
+[[files]]
+file = "kubejs/assets/greymatter/tips/source_jars.json"
+hash = "4864ddad687d254667b0d6989f89fd7f0544c2e04ba48efbc31471a5cb792da3"
+
+[[files]]
+file = "kubejs/assets/greymatter/tips/steam.json"
+hash = "c4b42792e40d4028e9cca2337ec0d6338778f396c008cea030f10b018be717aa"
 
 [[files]]
 file = "kubejs/assets/greymatter/tips/storm_hunger.json"
-hash = "853fad69c21e2e346168534bccb23b20a15cface05294a39066fd3922c6883ce"
+hash = "85b9a3b4a812ed696819e2a1edb470f7b6ae99d99008596b0af1c35d93bbb5b7"
+
+[[files]]
+file = "kubejs/assets/greymatter/tips/stress.json"
+hash = "1ea711ed300c7aa7fdde59fce0368381ad214f9a1d81ec40f90236e637c57ea6"
 
 [[files]]
 file = "kubejs/assets/greymatter/tips/suit.json"
-hash = "858ebd7a733caff56fcb2fb8fd733e10bf816918e2fce21812096f473939118d"
+hash = "e2fdc5b5009b2d4a05a18ebf8c9e2aada0c999191ee2846197497bc84cb20790"
+
+[[files]]
+file = "kubejs/assets/greymatter/tips/team.json"
+hash = "424f295b34c9ee676057222ba95ab39b2601a8f91d3e3a954193af2109dd10c9"
 
 [[files]]
 file = "kubejs/assets/greymatter/tips/thin_air.json"
-hash = "46fbb55383f04df72882685c88539f4fdbfaef3b8673ee6c2e4fa11c850176da"
+hash = "04a31923450699d67b89550f41e736a45bad97533a3dcfec66ae2cc905222a5d"
+
+[[files]]
+file = "kubejs/assets/greymatter/tips/warp.json"
+hash = "a5a7941910b9e1b7bc9883e5ed3d7d03512bb1e51bf24c643c5cfef93a8cb7e2"
+
+[[files]]
+file = "kubejs/assets/greymatter/tips/waypoints.json"
+hash = "be00886a6650ee19d912fff788dacd8c7f680b15364eef576266c99eabb6d042"
 
 [[files]]
 file = "kubejs/assets/greymatter/tips/waystone_dim.json"
-hash = "42efaaba25345a6f82fbdc94826554c6a85ffe2ee77f76bf2facefd626209273"
+hash = "fc8f576f05e161e251a01650f733f7bd2ea66c7c0d66f0d13c7ca09ff43a2292"
 
 [[files]]
 file = "kubejs/assets/greymatter/tips/waystones.json"
-hash = "3ab647be41aa2cd10f826761bda6de47de1aec14abff6fdcb54f612c317ea974"
+hash = "5da9c937b32ed6940c3282ac086fb37939124a68c81402e163e501bce7dc2251"
 
 [[files]]
 file = "kubejs/data/draconicevolution/neoforge/biome_modifier/nether_draconium_ore.json"
@@ -299,6 +395,66 @@ hash = "2b925da45ae9ccc37f6f5ae1fd1f62fb64d9155a6df14a5d44e9d3ab6538cf9d"
 [[files]]
 file = "kubejs/data/draconicevolution/neoforge/biome_modifier/overworld_draconium_ore.json"
 hash = "2b925da45ae9ccc37f6f5ae1fd1f62fb64d9155a6df14a5d44e9d3ab6538cf9d"
+
+[[files]]
+file = "kubejs/data/greymatter/advancement/chapter/01.json"
+hash = "b4cec753e9b1c699889d97c6b66c73642c295662c309cb7f24ea9e9f96df9787"
+
+[[files]]
+file = "kubejs/data/greymatter/advancement/chapter/02.json"
+hash = "b4cec753e9b1c699889d97c6b66c73642c295662c309cb7f24ea9e9f96df9787"
+
+[[files]]
+file = "kubejs/data/greymatter/advancement/chapter/03.json"
+hash = "b4cec753e9b1c699889d97c6b66c73642c295662c309cb7f24ea9e9f96df9787"
+
+[[files]]
+file = "kubejs/data/greymatter/advancement/chapter/04.json"
+hash = "b4cec753e9b1c699889d97c6b66c73642c295662c309cb7f24ea9e9f96df9787"
+
+[[files]]
+file = "kubejs/data/greymatter/advancement/chapter/05.json"
+hash = "b4cec753e9b1c699889d97c6b66c73642c295662c309cb7f24ea9e9f96df9787"
+
+[[files]]
+file = "kubejs/data/greymatter/advancement/chapter/06.json"
+hash = "b4cec753e9b1c699889d97c6b66c73642c295662c309cb7f24ea9e9f96df9787"
+
+[[files]]
+file = "kubejs/data/greymatter/advancement/chapter/07.json"
+hash = "b4cec753e9b1c699889d97c6b66c73642c295662c309cb7f24ea9e9f96df9787"
+
+[[files]]
+file = "kubejs/data/greymatter/advancement/chapter/08.json"
+hash = "b4cec753e9b1c699889d97c6b66c73642c295662c309cb7f24ea9e9f96df9787"
+
+[[files]]
+file = "kubejs/data/greymatter/advancement/chapter/09.json"
+hash = "b4cec753e9b1c699889d97c6b66c73642c295662c309cb7f24ea9e9f96df9787"
+
+[[files]]
+file = "kubejs/data/greymatter/advancement/chapter/10.json"
+hash = "b4cec753e9b1c699889d97c6b66c73642c295662c309cb7f24ea9e9f96df9787"
+
+[[files]]
+file = "kubejs/data/greymatter/advancement/chapter/11.json"
+hash = "b4cec753e9b1c699889d97c6b66c73642c295662c309cb7f24ea9e9f96df9787"
+
+[[files]]
+file = "kubejs/data/greymatter/advancement/chapter/12.json"
+hash = "b4cec753e9b1c699889d97c6b66c73642c295662c309cb7f24ea9e9f96df9787"
+
+[[files]]
+file = "kubejs/data/greymatter/advancement/chapter/13.json"
+hash = "b4cec753e9b1c699889d97c6b66c73642c295662c309cb7f24ea9e9f96df9787"
+
+[[files]]
+file = "kubejs/data/greymatter/advancement/chapter/14.json"
+hash = "b4cec753e9b1c699889d97c6b66c73642c295662c309cb7f24ea9e9f96df9787"
+
+[[files]]
+file = "kubejs/data/greymatter/advancement/chapter/15.json"
+hash = "b4cec753e9b1c699889d97c6b66c73642c295662c309cb7f24ea9e9f96df9787"
 
 [[files]]
 file = "kubejs/data/greymatter/placement_gate/audit_ch02.json"

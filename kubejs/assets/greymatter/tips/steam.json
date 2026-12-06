@@ -1,0 +1,20 @@
+{
+  "type": "tipsmod:simple",
+  "title": {
+    "text": "Cass's tip",
+    "color": "#5FD7D7"
+  },
+  "text": {
+    "text": "Burner, boiler and engine must run for the whole Forge run. An accumulator smooths out a boiler hiccup."
+  },
+  "conditions": {
+    "advancements": {
+      "all_of": [
+        "greymatter:chapter/02"
+      ],
+      "none_of": [
+        "greymatter:chapter/04"
+      ]
+    }
+  }
+}
