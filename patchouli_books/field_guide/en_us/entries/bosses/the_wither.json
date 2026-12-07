@@ -3,7 +3,7 @@
  "icon": "minecraft:wither_skeleton_skull",
  "category": "patchouli:bosses",
  "advancement": "thoughtworks:field_guide/the_wither",
- "sortnum": 47,
+ "sortnum": 49,
  "secret": true,
  "pages": [
   {

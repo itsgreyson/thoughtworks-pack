@@ -3,7 +3,7 @@
  "icon": "minecraft:sculk_shrieker",
  "category": "patchouli:bosses",
  "advancement": "thoughtworks:field_guide/the_warden",
- "sortnum": 48,
+ "sortnum": 50,
  "secret": true,
  "pages": [
   {

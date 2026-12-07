@@ -1,0 +1,14 @@
+{
+ "name": "The Ferrous Wroughtnaut",
+ "icon": "mowziesmobs:wrought_axe",
+ "category": "patchouli:bosses",
+ "advancement": "thoughtworks:field_guide/the_wroughtnaut",
+ "sortnum": 44,
+ "secret": true,
+ "pages": [
+  {
+   "type": "patchouli:text",
+   "text": "$(o)Brann:$() Somebody built that armour to last, and something moved into it when they left. It stands in its hall and waits. Don't trade blows from the front; you're only ringing a bell. Let it swing, step round, and hit it where the plates don't meet. Its axe is the best iron I've ever held."
+  }
+ ]
+}

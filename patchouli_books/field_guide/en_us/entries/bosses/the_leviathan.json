@@ -3,7 +3,7 @@
  "icon": "cataclysm:tidal_claws",
  "category": "patchouli:bosses",
  "advancement": "thoughtworks:field_guide/the_leviathan",
- "sortnum": 51,
+ "sortnum": 53,
  "secret": true,
  "pages": [
   {

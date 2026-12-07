@@ -3,7 +3,7 @@
  "icon": "twilightforest:lich_trophy",
  "category": "patchouli:bosses",
  "advancement": "thoughtworks:field_guide/the_lich",
- "sortnum": 45,
+ "sortnum": 47,
  "secret": true,
  "pages": [
   {

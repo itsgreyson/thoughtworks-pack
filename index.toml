@@ -100,7 +100,7 @@ hash = "387ddb59a9277dcc6c18d300900fd881af7151c194e9bdd8b8882d464da1e5b6"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/02_arcane_awakening.snbt"
-hash = "0aaa96362abfa5408bb92a799dd71f2afc38c22b606765def4872133292b92ac"
+hash = "eb514bd3d31e0cb9b25b77e7370831903d278c779495a71adb20cffcfc1d188c"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/s1_kitchen.snbt"
@@ -116,7 +116,7 @@ hash = "4c79be07014b3b3d3384822724bcd1cc6b79cb8fb824a99271187845064101cb"
 
 [[files]]
 file = "config/ftbquests/quests/lang/en_us.snbt"
-hash = "7f703727b49070faf8bd06250e489af58cbe22c21fb5f837fa296e7dc5ed261c"
+hash = "15cb44e2ccef5761ba1764b564f4e5576c714e9b20e2f420aa411f4a835dbcf2"
 
 [[files]]
 file = "config/iceandfire/iaf-client.json"
@@ -450,10 +450,6 @@ file = "kubejs/assets/thoughtworks/tips/kitchen.json"
 hash = "da90672836afb51a41494a069fe4577f541db08be5df95889b8d4cdb68837d21"
 
 [[files]]
-file = "kubejs/assets/thoughtworks/tips/knowledge.json"
-hash = "4e13717b967fe6a1586a6a0e3143e64e502bcb440244969e08acb7f1f7d74c48"
-
-[[files]]
 file = "kubejs/assets/thoughtworks/tips/lab.json"
 hash = "d746db7f67e20e95f295129ddb1a3a9b4be5bae81e483964e8edd6d2b52b4618"
 
@@ -467,7 +463,7 @@ hash = "c0186fc9ddfc9ac013d51ed331ef518565239a4f1689fcd68b39861080061093"
 
 [[files]]
 file = "kubejs/assets/thoughtworks/tips/notes.json"
-hash = "d97338a16573e2878f3218ac560899ede59a1ff5f608cf5fa80c67ddf450b3ab"
+hash = "1c19b4270f83a86d964c68444c02a987a5a503ee2e0e9fe24d493bf7f5cb10a5"
 
 [[files]]
 file = "kubejs/assets/thoughtworks/tips/pillars.json"
@@ -479,7 +475,7 @@ hash = "2926063a8f87a47b5d19fa9ce845361525c79f93ba12b2162b79ab77bdf66151"
 
 [[files]]
 file = "kubejs/assets/thoughtworks/tips/quartz.json"
-hash = "01b0de35288373a9423d1d7aa3c2587e4feb3dd0d5d9e735d1f2dc485a5c027f"
+hash = "1328201ba3323911f116725a493cff91874586bb790137258788f260c52e509d"
 
 [[files]]
 file = "kubejs/assets/thoughtworks/tips/recall.json"
@@ -539,7 +535,7 @@ hash = "be00886a6650ee19d912fff788dacd8c7f680b15364eef576266c99eabb6d042"
 
 [[files]]
 file = "kubejs/assets/thoughtworks/tips/waystone_dim.json"
-hash = "b108031bacdb58c979ef40f1dd4ba180e273ca88e28fcda2bea1e8e061c58a3b"
+hash = "df09a605ac3ef58e9cb7f246b481e130756299f35921ceae78aa018b65689c0d"
 
 [[files]]
 file = "kubejs/assets/thoughtworks/tips/waystones.json"
@@ -914,6 +910,10 @@ file = "kubejs/data/thoughtworks/advancement/field_guide/the_deep_dark.json"
 hash = "27cb6aad12f13a6dda771c3e316ac1354e91154b0771c0c9356b09fd74c7e900"
 
 [[files]]
+file = "kubejs/data/thoughtworks/advancement/field_guide/the_elder_guardian.json"
+hash = "580fdad0f739e9a9803f8a40cdedd8d151967c8d1d776d8cf92502baafbe0a73"
+
+[[files]]
 file = "kubejs/data/thoughtworks/advancement/field_guide/the_end.json"
 hash = "38c3d261c30b0b06ce8ac943eeabda816d643f3224bbac406917c62c7d290a5b"
 
@@ -972,6 +972,10 @@ hash = "e4acf5a90322c4c5c69257eb0ef1aff87fcf6c45a6380f0501bc7f8981015318"
 [[files]]
 file = "kubejs/data/thoughtworks/advancement/field_guide/the_wither.json"
 hash = "09f5272ba2895c245479752de9a28261adcf249daedaa71c6db8764eb23c8aa4"
+
+[[files]]
+file = "kubejs/data/thoughtworks/advancement/field_guide/the_wroughtnaut.json"
+hash = "6ad33437df463c96a51fd8858471e41e376000017ecf88b3c757b1f56861bac5"
 
 [[files]]
 file = "kubejs/data/thoughtworks/advancement/field_guide/venus.json"
@@ -3182,39 +3186,47 @@ hash = "f46223e3376227369959a6b7490527ce122d584ac2a5f9de71bfe79fd9d9c0b9"
 
 [[files]]
 file = "patchouli_books/field_guide/en_us/entries/bosses/the_ancient_remnant.json"
-hash = "07d9530ce29a0df9d716195d7fcd03055810fb890de75e625e8d25c399854951"
+hash = "21d91a38d19b71f148b3bedabcd1b48a4b7e53902c05530afba206086e2425ee"
+
+[[files]]
+file = "patchouli_books/field_guide/en_us/entries/bosses/the_elder_guardian.json"
+hash = "daeab19a45288ed0b11f402b5973f3503b9630364b490dc43989264ddd86d213"
 
 [[files]]
 file = "patchouli_books/field_guide/en_us/entries/bosses/the_ender_dragon.json"
-hash = "7c4d0e2a207e0930cf7200401197868bc12b5f4b30761ef8e5153958c59fb248"
+hash = "377bc30a0b0b4c953c3d6d267bf18587e9f90af49391cb4ae1d08bbff9d3c1ff"
 
 [[files]]
 file = "patchouli_books/field_guide/en_us/entries/bosses/the_hydra.json"
-hash = "67a45f82fd4c6bb7deb400f402b8cecafa8611a1f6c1e0f361a4b4a49c0e042c"
+hash = "25b554a0ae510f43c104917ba754935904721c630e5a80986b97ce41c71f0c24"
 
 [[files]]
 file = "patchouli_books/field_guide/en_us/entries/bosses/the_leviathan.json"
-hash = "430c5a4a91b3248ac01ab59ab82a2408ef7f9a5740696413dd5b765a5cf56ca1"
+hash = "c2ac1342ccc82a6d26e2e9d4aac01c7c8065fbe7005e2e9675ac21c5ba8a048e"
 
 [[files]]
 file = "patchouli_books/field_guide/en_us/entries/bosses/the_lich.json"
-hash = "72b7f373fc5a743fd99e2de15837465e7575dc69c035510fefa9be60721fa7af"
+hash = "85b995ca6bc5f7db01879699298ce62996c2a15e6c68c400cd79d4fb1ad4b1c5"
 
 [[files]]
 file = "patchouli_books/field_guide/en_us/entries/bosses/the_naga.json"
-hash = "a94bc9a9d6a53aa13ae64870481f95ed78b2173e72026e7c9142aecb46b646d1"
+hash = "5cff820d8febecc96d2687560e9206146f8b137ec3182f060ed0ab434de19537"
 
 [[files]]
 file = "patchouli_books/field_guide/en_us/entries/bosses/the_netherite_monstrosity.json"
-hash = "ac7f912e96a4aef3c61d49a1a078eb6750526a389c52625a8065a4a9215d7fcc"
+hash = "ed551a677ca1f299757b67f5579306555a7a4f25296f20f40f923d81987839dd"
 
 [[files]]
 file = "patchouli_books/field_guide/en_us/entries/bosses/the_warden.json"
-hash = "739cb43177818123d545dd5f2f064b738cde6bd6398eef5430409ac0c755aa96"
+hash = "167ce011b804fcc1caefb9cd4ebd763193e4e911565fa2958aee45a5122a93f6"
 
 [[files]]
 file = "patchouli_books/field_guide/en_us/entries/bosses/the_wither.json"
-hash = "4e24a5eeb1281e3283a9d9be5ccaab8b8c0ec2d15f0684aae38098c076b76b86"
+hash = "06dada7260c76cef9c7d3aa7f9c70d5c2a66a8da0e98fe57b14b740ba2d6e752"
+
+[[files]]
+file = "patchouli_books/field_guide/en_us/entries/bosses/the_wroughtnaut.json"
+hash = "7dbfbbaf3d77a994c2fd2560ec71ace0fd1ab77803e659cfd7c300e5aad7d9cf"
 
 [[files]]
 file = "patchouli_books/field_guide/en_us/entries/creatures/bees.json"
@@ -3318,7 +3330,7 @@ hash = "9d894816ff523950b2c9b0b956edb246a21e01f6a721982292f2527476e9debc"
 
 [[files]]
 file = "patchouli_books/field_guide/en_us/entries/events/blight.json"
-hash = "4a194d1225cbd93922067bc0ca3072aae0e92034fbc5d02f2aa8c90e2eb8d2f8"
+hash = "4eb000c8bb3d834a655f6f027f3a91ec048243f65dc098ebc504b85f4e3ba683"
 
 [[files]]
 file = "patchouli_books/field_guide/en_us/entries/events/blood_moon.json"
@@ -3326,15 +3338,15 @@ hash = "2a1e9c182faf4a3be893223c14a61081df9a13bf0a32f706ca4c7aeba0e5a84a"
 
 [[files]]
 file = "patchouli_books/field_guide/en_us/entries/events/cold_snap.json"
-hash = "223fc6450d75e34837b7850c8056235f9faf0bcd19a58f1262f01605599d9f83"
+hash = "9bbc12955573c4f0abc20b1d9ea9dd8291009e04ec610b5caea9ea0ff0dad170"
 
 [[files]]
 file = "patchouli_books/field_guide/en_us/entries/events/delirium.json"
-hash = "c0367b830845c555f7f39759aac5b75b7e8e56144f9deca44abe36ec5d954d8b"
+hash = "68f390561be2528be9735de0e92d9745f17e542ad42d4d57c35b6d1b132a0ee5"
 
 [[files]]
 file = "patchouli_books/field_guide/en_us/entries/events/haze.json"
-hash = "25e79984983676b04f37a82dde18a94ba0183d600cc092f2ab689aec9538bf49"
+hash = "1bdd27ba32892247f8d4eda2f1d26dfbfcb381b2b8d23f29b758b70d988587c7"
 
 [[files]]
 file = "patchouli_books/field_guide/en_us/entries/events/knowledge.json"
@@ -3350,11 +3362,11 @@ hash = "14333cc054000bbd436e2a1b1cee990ef3583bab3067f525e06d255610332460"
 
 [[files]]
 file = "patchouli_books/field_guide/en_us/entries/events/smog.json"
-hash = "cea9e12786e36a2bb3af69aff9d96042c4aab73068d0df349a11cb21b3f0be0a"
+hash = "24c8e10b098ab400a2ebfada16155968a63ccf3efd2b1ede8888c513a418cac8"
 
 [[files]]
 file = "patchouli_books/field_guide/en_us/entries/events/solar_flare.json"
-hash = "2f0b5f230cf19f8a77910d3a4bf5d222c6b9990ae247d87d25cc8849f57d40b7"
+hash = "19416f21ddfbc35fcac465e3dd7af7b54d1ea1c4fe9de34347c94b179a87d99c"
 
 [[files]]
 file = "patchouli_books/field_guide/en_us/entries/events/the_forge_s_hum.json"
@@ -3362,11 +3374,11 @@ hash = "6733507e3c2698e0497b48a1215fd7b1ba61a0d0b3de06211d078108cf837f1a"
 
 [[files]]
 file = "patchouli_books/field_guide/en_us/entries/events/the_scrubber.json"
-hash = "ce5629ad228ba2100e0cdf270685555c7f36ba2938d667ee846d72a6629098be"
+hash = "b8b52d11e0e253d16a23563821d8649bd230fae5c867f69983217b9580b41b28"
 
 [[files]]
 file = "patchouli_books/field_guide/en_us/entries/events/thin_air.json"
-hash = "d0c80dd550a76dc355e40ace37245326acb11159923ce4c8bc8c2d33b74d85a3"
+hash = "85a9fbd70364718dfa9e7821e950b672cdfb664240310701fa64f6c9110fdc3f"
 
 [[files]]
 file = "patchouli_books/field_guide/en_us/entries/exodus_logs/ex_1.json"
@@ -3482,7 +3494,7 @@ hash = "bb856deb9ca3874c959bd2b168255967e427e4efd25d9e329bccab2a85bb1645"
 
 [[files]]
 file = "patchouli_books/field_guide/en_us/entries/places/swamps.json"
-hash = "1c9e814354573d8e6eda380738e21dfd4665a45a8d5c76b8f3c9a7f97130e300"
+hash = "6c6e67ab5ed550f4c79c5c9f2c9682303c27c82f4c93af9b35e4d607dfa0a96f"
 
 [[files]]
 file = "patchouli_books/field_guide/en_us/entries/places/the_aether.json"

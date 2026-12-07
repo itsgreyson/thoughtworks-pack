@@ -3,7 +3,7 @@
  "icon": "minecraft:dead_bush",
  "category": "patchouli:events",
  "advancement": "thoughtworks:event/fever_smog_first",
- "sortnum": 57,
+ "sortnum": 59,
  "secret": true,
  "pages": [
   {

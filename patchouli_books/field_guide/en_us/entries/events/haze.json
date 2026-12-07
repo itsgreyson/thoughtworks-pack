@@ -3,7 +3,7 @@
  "icon": "minecraft:gray_dye",
  "category": "patchouli:events",
  "advancement": "thoughtworks:event/fever_haze",
- "sortnum": 56,
+ "sortnum": 58,
  "secret": true,
  "pages": [
   {

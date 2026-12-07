@@ -3,7 +3,7 @@
  "icon": "twilightforest:naga_scale",
  "category": "patchouli:bosses",
  "advancement": "thoughtworks:field_guide/the_naga",
- "sortnum": 44,
+ "sortnum": 46,
  "secret": true,
  "pages": [
   {

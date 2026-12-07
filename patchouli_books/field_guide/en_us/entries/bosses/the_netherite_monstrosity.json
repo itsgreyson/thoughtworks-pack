@@ -3,7 +3,7 @@
  "icon": "cataclysm:monstrous_horn",
  "category": "patchouli:bosses",
  "advancement": "thoughtworks:field_guide/the_netherite_monstrosity",
- "sortnum": 50,
+ "sortnum": 52,
  "secret": true,
  "pages": [
   {

@@ -3,7 +3,7 @@
  "icon": "minecraft:dragon_head",
  "category": "patchouli:bosses",
  "advancement": "thoughtworks:field_guide/the_ender_dragon",
- "sortnum": 49,
+ "sortnum": 51,
  "secret": true,
  "pages": [
   {

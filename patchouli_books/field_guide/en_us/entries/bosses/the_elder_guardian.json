@@ -1,0 +1,14 @@
+{
+ "name": "The Elder Guardian",
+ "icon": "minecraft:wet_sponge",
+ "category": "patchouli:bosses",
+ "advancement": "thoughtworks:field_guide/the_elder_guardian",
+ "sortnum": 45,
+ "secret": true,
+ "pages": [
+  {
+   "type": "patchouli:text",
+   "text": "$(o)Mira:$() Every monument keeps an old one, grey and patient, deep inside. It doesn't chase you. It makes your hands too slow to dig and waits for you to give up. Bring milk for the weariness, and air for the long swim. The sponge rooms are the one thing down there worth carrying home."
+  }
+ ]
+}

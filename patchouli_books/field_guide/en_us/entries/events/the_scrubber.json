@@ -3,7 +3,7 @@
  "icon": "thoughtworks:scrubber_controller",
  "category": "patchouli:events",
  "advancement": "thoughtworks:event/scrubber_first",
- "sortnum": 60,
+ "sortnum": 62,
  "secret": true,
  "pages": [
   {

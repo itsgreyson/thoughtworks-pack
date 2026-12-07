@@ -3,7 +3,7 @@
  "icon": "minecraft:black_dye",
  "category": "patchouli:events",
  "advancement": "thoughtworks:event/fever_blight_first",
- "sortnum": 59,
+ "sortnum": 61,
  "secret": true,
  "pages": [
   {
