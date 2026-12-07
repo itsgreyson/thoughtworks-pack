@@ -643,7 +643,7 @@ hash = "55a7bf281bfc211bb3033fbb11d47e7f37771c101602046b7425401963840c20"
 
 [[files]]
 file = "kubejs/data/neoforge/loot_modifiers/global_loot_modifiers.json"
-hash = "25540cc0eb84c7e114fe17919fa064c8293b7bdd82d252d8edd710a3d5de48b3"
+hash = "2f518066dc4259ddf6c104034d0c6d3224bee1f27b06913b572704d1de88f930"
 
 [[files]]
 file = "kubejs/data/nova_structures/enchantment/shulker_miniboss.json"
@@ -1158,6 +1158,46 @@ file = "kubejs/data/thoughtworks/loot_modifiers/lost_pages_undergarden.json"
 hash = "0c611a87fdb67c31a07bb48ab629d86eecabbf741e6d7240cb1159fd7bc147bf"
 
 [[files]]
+file = "kubejs/data/thoughtworks/loot_modifiers/outpost_ch03.json"
+hash = "c3fd56f6ec9f0d8f9f377f8d8474b0eb726dc9d7b906617117b830556021c16e"
+
+[[files]]
+file = "kubejs/data/thoughtworks/loot_modifiers/outpost_ch04.json"
+hash = "2b6403ae898b85b418d5bb7c22e2d1fff96183fd4084887a445c8d9782d40d7a"
+
+[[files]]
+file = "kubejs/data/thoughtworks/loot_modifiers/outpost_ch05.json"
+hash = "d16819eeed157a945ee490ac3cb8b9e34b2079f49273a41fc2a7ea741a9fb8d4"
+
+[[files]]
+file = "kubejs/data/thoughtworks/loot_modifiers/outpost_ch06.json"
+hash = "d170d3a6462097c8767e6b2cd13e6c6bdc94dbcd4ea6b647219f46383b4a3286"
+
+[[files]]
+file = "kubejs/data/thoughtworks/loot_modifiers/outpost_ch07.json"
+hash = "b87b47aa314d4f62012c85dbeb2108dfe7e2a09d023dd75efe49bf4d1f56ff03"
+
+[[files]]
+file = "kubejs/data/thoughtworks/loot_modifiers/outpost_ch08.json"
+hash = "afb52db85819594b649c103579cdae22d3a0f20cefa0704e859cdc422aadb5ce"
+
+[[files]]
+file = "kubejs/data/thoughtworks/loot_modifiers/outpost_ch09.json"
+hash = "6753868f7bdcda7c460ab3f87b3cf52b6f388768f460fc702063feca0d0e3f99"
+
+[[files]]
+file = "kubejs/data/thoughtworks/loot_modifiers/outpost_ch10.json"
+hash = "caa34039ef509b886d1ff7a9f379583abc68b098df51450689a10cea8e65a8c5"
+
+[[files]]
+file = "kubejs/data/thoughtworks/loot_modifiers/outpost_ch11.json"
+hash = "b3f15ffe0364b5a907ef75bb321d2c5d217df2eb0d77e84fceb64ec2dfaae510"
+
+[[files]]
+file = "kubejs/data/thoughtworks/loot_modifiers/outpost_ch13.json"
+hash = "712649acc97fb581cbe2e0dbc36a76a0fa793c13906846d0750ad99b23f4c0ea"
+
+[[files]]
 file = "kubejs/data/thoughtworks/loot_table/lost_pages/aether.json"
 hash = "3765e686e64a89a606fba437630050cb188e04f3a2d8c20f483d8eb26e722ab6"
 
@@ -1200,6 +1240,46 @@ hash = "3712cb22707a39295fd90320d63b30ad65fd7118d2fdf6ada36365ed345f6290"
 [[files]]
 file = "kubejs/data/thoughtworks/loot_table/lost_pages/undergarden.json"
 hash = "3d92f57c0d9e7d72b40cb9c5c15b6b8ec1a6ee7af6b6f16b3d9da2e38b5d560d"
+
+[[files]]
+file = "kubejs/data/thoughtworks/loot_table/outposts/ch03.json"
+hash = "5bbb52148323d73e1252cd8028cdbad198418a4c8625544d933b4162742c0b2a"
+
+[[files]]
+file = "kubejs/data/thoughtworks/loot_table/outposts/ch04.json"
+hash = "bdf298feffcec6b8c7e00151515a34009098ab8bbcf7378e52de79b2e6c2e0d8"
+
+[[files]]
+file = "kubejs/data/thoughtworks/loot_table/outposts/ch05.json"
+hash = "fba8f83c2524ef1797e7d3a19efa7c316e1e62dcd53b704dcd67f6f5422b71ce"
+
+[[files]]
+file = "kubejs/data/thoughtworks/loot_table/outposts/ch06.json"
+hash = "7e6f3d983e51f398d8b7c19aff5a02af9ebed88f8fd0e05d8c3d1a59f991cbf9"
+
+[[files]]
+file = "kubejs/data/thoughtworks/loot_table/outposts/ch07.json"
+hash = "7f694ea760d19043a8bfeeb7a4273bb4cbb7d9d394d6d7bf455e9bea3b50b0bb"
+
+[[files]]
+file = "kubejs/data/thoughtworks/loot_table/outposts/ch08.json"
+hash = "8912ddf4764a32f231b2f4e030e097c2fa4ce08bcba634511e52c9c5cb7eca81"
+
+[[files]]
+file = "kubejs/data/thoughtworks/loot_table/outposts/ch09.json"
+hash = "df0e363e4e7a12cfc39185c410d51aa9459c714238a95ef3d35fae407818dbcb"
+
+[[files]]
+file = "kubejs/data/thoughtworks/loot_table/outposts/ch10.json"
+hash = "dd0eb01ec3801679156b654450ff68378730f3c9c331cae1d5fd93d932a28644"
+
+[[files]]
+file = "kubejs/data/thoughtworks/loot_table/outposts/ch11.json"
+hash = "baf42015777514db18a29bd0ef10ba9598f1619bc3c63780b1d0f70d8af79fba"
+
+[[files]]
+file = "kubejs/data/thoughtworks/loot_table/outposts/ch13.json"
+hash = "ce183781994c78d5c35e4129d4768c58f317d60af6664e6250f2847525dfc496"
 
 [[files]]
 file = "kubejs/data/thoughtworks/machines/ring_cradle.json"
@@ -1352,6 +1432,50 @@ hash = "0f0108721ce569e2d290f65b6c67b5429c0c75896c4a816ff3cf5a8a292686f7"
 [[files]]
 file = "kubejs/data/thoughtworks/tags/item/gate/ch15.json"
 hash = "79e5e0236b92d1d15a2ac92d2659b2030386bff8d45d00155b282791d5ca724c"
+
+[[files]]
+file = "kubejs/data/thoughtworks/tags/worldgen/structure/outpost.json"
+hash = "29cec004c4e9b9218e647579c1bc337f28b84ef884f145e5ef44b1ae41069685"
+
+[[files]]
+file = "kubejs/data/thoughtworks/tags/worldgen/structure/outpost/ch03.json"
+hash = "d4a5e1ed99534d8fac348e90956eb515cd0e9ea4772eb30aab07dfe756727ef3"
+
+[[files]]
+file = "kubejs/data/thoughtworks/tags/worldgen/structure/outpost/ch04.json"
+hash = "c40c050a0dd21f558810d11733d71033f82da2907a82669b11b375a3c9b10fdb"
+
+[[files]]
+file = "kubejs/data/thoughtworks/tags/worldgen/structure/outpost/ch05.json"
+hash = "dfad2d8055d69b3720f2b0c72d74e83ef6265541574353cfdfa33463328402a6"
+
+[[files]]
+file = "kubejs/data/thoughtworks/tags/worldgen/structure/outpost/ch06.json"
+hash = "c7d3a3c3b3a40ff4f7d6393caa8430c9ece71d9d9749cd4d2d22b80603841647"
+
+[[files]]
+file = "kubejs/data/thoughtworks/tags/worldgen/structure/outpost/ch07.json"
+hash = "0c08dfd516da3cd7afb61f21724303fd6329ccae72d301cc54c435cca2991822"
+
+[[files]]
+file = "kubejs/data/thoughtworks/tags/worldgen/structure/outpost/ch08.json"
+hash = "23f7178e1aef5eeda692556c37c0fd138b26314c0a82406a032b01f213a936c2"
+
+[[files]]
+file = "kubejs/data/thoughtworks/tags/worldgen/structure/outpost/ch09.json"
+hash = "7c09037700c5d38f91cc1573d92eeecacd100d1627bec330f4240f2a93f439eb"
+
+[[files]]
+file = "kubejs/data/thoughtworks/tags/worldgen/structure/outpost/ch10.json"
+hash = "12eead310a5d65aa3fc5c698906887e0a6f1c2a1d59560a34db84f1d3b96eaa5"
+
+[[files]]
+file = "kubejs/data/thoughtworks/tags/worldgen/structure/outpost/ch11.json"
+hash = "537f269d1f071b8f57080f610a8ccd96676ef2c75013990c37456f7e1f32abaa"
+
+[[files]]
+file = "kubejs/data/thoughtworks/tags/worldgen/structure/outpost/ch13.json"
+hash = "a587466d5f38954a1d17c93474baab63efe49a606d5ad02c9cd496aa6b272ad2"
 
 [[files]]
 file = "kubejs/data/thoughtworks/team_cache/engineer_cache.json"

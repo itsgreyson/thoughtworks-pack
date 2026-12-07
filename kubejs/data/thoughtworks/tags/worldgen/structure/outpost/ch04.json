@@ -1,0 +1,13 @@
+{
+ "replace": false,
+ "values": [
+  {
+   "id": "idas:train_ruins",
+   "required": false
+  },
+  {
+   "id": "dungeons_arise:merchant_campsite",
+   "required": false
+  }
+ ]
+}

@@ -1,0 +1,29 @@
+{
+ "replace": false,
+ "values": [
+  {
+   "id": "minecraft:fortress",
+   "required": false
+  },
+  {
+   "id": "betterfortresses:fortress",
+   "required": false
+  },
+  {
+   "id": "nova_structures:skeleton_camp_waste",
+   "required": false
+  },
+  {
+   "id": "nova_structures:skeleton_camp_crimson",
+   "required": false
+  },
+  {
+   "id": "nova_structures:skeleton_camp_soul",
+   "required": false
+  },
+  {
+   "id": "nova_structures:skeleton_camp_warped",
+   "required": false
+  }
+ ]
+}

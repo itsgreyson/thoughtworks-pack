@@ -1,0 +1,13 @@
+{
+ "replace": false,
+ "values": [
+  {
+   "id": "dungeons_arise:lighthouse",
+   "required": false
+  },
+  {
+   "id": "idas:abandoned_lighthouse",
+   "required": false
+  }
+ ]
+}

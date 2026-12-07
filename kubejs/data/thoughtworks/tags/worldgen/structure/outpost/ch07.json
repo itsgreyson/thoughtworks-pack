@@ -1,0 +1,17 @@
+{
+ "replace": false,
+ "values": [
+  {
+   "id": "twilightforest:camp",
+   "required": false
+  },
+  {
+   "id": "twilightforest:small_hollow_hill",
+   "required": false
+  },
+  {
+   "id": "twilightforest:medium_hollow_hill",
+   "required": false
+  }
+ ]
+}

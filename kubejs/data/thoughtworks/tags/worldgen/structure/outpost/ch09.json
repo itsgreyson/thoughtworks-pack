@@ -1,0 +1,13 @@
+{
+ "replace": false,
+ "values": [
+  {
+   "id": "nova_structures:bunker",
+   "required": false
+  },
+  {
+   "id": "nuclearcraft:wasteland_village",
+   "required": false
+  }
+ ]
+}

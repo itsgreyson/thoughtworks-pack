@@ -1,0 +1,15 @@
+{
+ "replace": false,
+ "values": [
+  "#thoughtworks:outpost/ch03",
+  "#thoughtworks:outpost/ch04",
+  "#thoughtworks:outpost/ch05",
+  "#thoughtworks:outpost/ch06",
+  "#thoughtworks:outpost/ch07",
+  "#thoughtworks:outpost/ch08",
+  "#thoughtworks:outpost/ch09",
+  "#thoughtworks:outpost/ch10",
+  "#thoughtworks:outpost/ch11",
+  "#thoughtworks:outpost/ch13"
+ ]
+}

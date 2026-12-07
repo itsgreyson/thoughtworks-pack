@@ -1,0 +1,13 @@
+{
+ "replace": false,
+ "values": [
+  {
+   "id": "idas:botanist",
+   "required": false
+  },
+  {
+   "id": "idas:beekeepers_house",
+   "required": false
+  }
+ ]
+}

@@ -1,0 +1,25 @@
+{
+ "type": "neoforge:add_table",
+ "table": "thoughtworks:outposts/ch11",
+ "conditions": [
+  {
+   "condition": "minecraft:location_check",
+   "predicate": {
+    "structures": "#thoughtworks:outpost/ch11"
+   }
+  },
+  {
+   "condition": "minecraft:entity_properties",
+   "entity": "this",
+   "predicate": {
+    "type": "minecraft:player"
+   }
+  },
+  {
+   "condition": "minecraft:inverted",
+   "term": {
+    "condition": "minecraft:match_tool"
+   }
+  }
+ ]
+}
