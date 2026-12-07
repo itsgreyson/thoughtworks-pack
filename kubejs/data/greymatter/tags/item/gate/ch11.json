@@ -1,0 +1,13 @@
+{
+ "replace": false,
+ "values": [
+  {
+   "id": "justdirethings:upgrade_flight",
+   "required": false
+  },
+  {
+   "id": "justdirethings:upgrade_elytra",
+   "required": false
+  }
+ ]
+}

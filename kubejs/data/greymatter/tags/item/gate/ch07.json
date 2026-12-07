@@ -1,0 +1,45 @@
+{
+ "replace": false,
+ "values": [
+  {
+   "id": "pneumaticcraft:jet_boots_upgrade_2",
+   "required": false
+  },
+  {
+   "id": "pneumaticcraft:jet_boots_upgrade_3",
+   "required": false
+  },
+  {
+   "id": "pneumaticcraft:elytra_upgrade",
+   "required": false
+  },
+  {
+   "id": "ars_nouveau:belt_of_levitation",
+   "required": false
+  },
+  {
+   "id": "ars_nouveau:glyph_glide",
+   "required": false
+  },
+  {
+   "id": "simplyjetpacks:jetpack_mek4",
+   "required": false
+  },
+  {
+   "id": "simplyjetpacks:jetpack_mek4_armored",
+   "required": false
+  },
+  {
+   "id": "simplyjetpacks:jetpack_te5",
+   "required": false
+  },
+  {
+   "id": "simplyjetpacks:jetpack_te5_enderium",
+   "required": false
+  },
+  {
+   "id": "simplyjetpacks:flux_chestplate",
+   "required": false
+  }
+ ]
+}

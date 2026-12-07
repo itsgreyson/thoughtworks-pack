@@ -1,0 +1,61 @@
+{
+ "replace": false,
+ "values": [
+  {
+   "id": "ironjetpacks:jetpack",
+   "required": false
+  },
+  {
+   "id": "create_jetpack:jetpack",
+   "required": false
+  },
+  {
+   "id": "create_sa:andesite_jetpack_chestplate",
+   "required": false
+  },
+  {
+   "id": "create_sa:copper_jetpack_chestplate",
+   "required": false
+  },
+  {
+   "id": "create_sa:brass_jetpack_chestplate",
+   "required": false
+  },
+  {
+   "id": "create_sa:curios_jetpack",
+   "required": false
+  },
+  {
+   "id": "modern_industrialization:diesel_jetpack",
+   "required": false
+  },
+  {
+   "id": "simplyjetpacks:jetpack_vanilla1",
+   "required": false
+  },
+  {
+   "id": "simplyjetpacks:jetpack_vanilla1_armored",
+   "required": false
+  },
+  {
+   "id": "simplyjetpacks:jetpack_vanilla2",
+   "required": false
+  },
+  {
+   "id": "simplyjetpacks:jetpack_vanilla2_armored",
+   "required": false
+  },
+  {
+   "id": "simplyjetpacks:jetpack_ie1",
+   "required": false
+  },
+  {
+   "id": "simplyjetpacks:jetpack_ie1_armored",
+   "required": false
+  },
+  {
+   "id": "simplyjetpacks:jetpack_potato",
+   "required": false
+  }
+ ]
+}

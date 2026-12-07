@@ -1,0 +1,9 @@
+{
+ "replace": false,
+ "values": [
+  {
+   "id": "draconicevolution:item_wyvern_flight",
+   "required": false
+  }
+ ]
+}

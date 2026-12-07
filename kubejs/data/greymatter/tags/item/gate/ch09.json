@@ -1,0 +1,33 @@
+{
+ "replace": false,
+ "values": [
+  {
+   "id": "mekanism:module_gravitational_modulating_unit",
+   "required": false
+  },
+  {
+   "id": "mekanism:module_elytra_unit",
+   "required": false
+  },
+  {
+   "id": "ars_nouveau:ritual_flight",
+   "required": false
+  },
+  {
+   "id": "rftoolsutility:flight_module",
+   "required": false
+  },
+  {
+   "id": "mysticalagriculture:flight_augment",
+   "required": false
+  },
+  {
+   "id": "pneumaticcraft:jet_boots_upgrade_4",
+   "required": false
+  },
+  {
+   "id": "pneumaticcraft:jet_boots_upgrade_5",
+   "required": false
+  }
+ ]
+}

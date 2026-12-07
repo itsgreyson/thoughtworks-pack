@@ -1,0 +1,33 @@
+{
+ "replace": false,
+ "values": [
+  {
+   "id": "mekanism:jetpack",
+   "required": false
+  },
+  {
+   "id": "mekanism:jetpack_armored",
+   "required": false
+  },
+  {
+   "id": "mekanism:module_jetpack_unit",
+   "required": false
+  },
+  {
+   "id": "mekanism:hdpe_elytra",
+   "required": false
+  },
+  {
+   "id": "oritech:exo_jetpack",
+   "required": false
+  },
+  {
+   "id": "oritech:jetpack_elytra",
+   "required": false
+  },
+  {
+   "id": "oritech:jetpack_exo_elytra",
+   "required": false
+  }
+ ]
+}

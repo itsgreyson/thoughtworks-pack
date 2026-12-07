@@ -1,0 +1,25 @@
+{
+ "replace": false,
+ "values": [
+  {
+   "id": "minecraft:elytra",
+   "required": false
+  },
+  {
+   "id": "deeperdarker:soul_elytra",
+   "required": false
+  },
+  {
+   "id": "cataclysm:ignitium_elytra_chestplate",
+   "required": false
+  },
+  {
+   "id": "cataclysm_spellbooks:cursium_mage_elytra",
+   "required": false
+  },
+  {
+   "id": "cataclysm_spellbooks:ignis_chestplate_elytra",
+   "required": false
+  }
+ ]
+}

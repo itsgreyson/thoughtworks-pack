@@ -138,6 +138,10 @@ file = "config/tipsmod.json"
 hash = "1c34f87086e0fe9f9c6b0222c96a26041b80afb0a7c62c2bfa360c877de01105"
 
 [[files]]
+file = "defaultconfigs/nutritional-server.toml"
+hash = "3c29851444e7c8ceb1110705588b51c6451e997b9f751af20428717efb43ee1f"
+
+[[files]]
 file = "kubejs/assets/greymatter/lang/en_us.json"
 hash = "b3046e1be0b341fe1eedb45ad3079bd67e3d5592a52faa17c29f6954fbcd698c"
 
@@ -618,6 +622,54 @@ file = "kubejs/data/greymatter/structure/ruined_lab.nbt"
 hash = "4b9204c08edbf5c213dfedc24e0ecdd563dec78bfe7d4c24030b013d7a21abf4"
 
 [[files]]
+file = "kubejs/data/greymatter/tags/item/gate/ch03.json"
+hash = "ef1c07a2e278c76719091f39e76f56031d5bf76aead276c9913e7ca5654fae21"
+
+[[files]]
+file = "kubejs/data/greymatter/tags/item/gate/ch04.json"
+hash = "898a7ef50938e895c40a3a5349191e09195d1c37619150689d14482c2ac34b04"
+
+[[files]]
+file = "kubejs/data/greymatter/tags/item/gate/ch05.json"
+hash = "75a708381c45dc9d15365dc076ccf0b89c3fcacd9727cd7c42355d8065c42aa6"
+
+[[files]]
+file = "kubejs/data/greymatter/tags/item/gate/ch06.json"
+hash = "927b2711ed5e3dacebccd25f8f4703ffeaf3b34220a5e2c49c720c826dc8e76d"
+
+[[files]]
+file = "kubejs/data/greymatter/tags/item/gate/ch07.json"
+hash = "4f6d46030c01a46fe55812b36afa9e2c225f81a20f6494b1397eef7f3d4e4563"
+
+[[files]]
+file = "kubejs/data/greymatter/tags/item/gate/ch08.json"
+hash = "84daec4489d2c14b143a623112c0f2c9e3c64821e00d717f26ede9e14ed3e37a"
+
+[[files]]
+file = "kubejs/data/greymatter/tags/item/gate/ch09.json"
+hash = "1eb2c571c7dcac5a1a5c310f47ff563f2674a3c572c882d4bf827b1b4a187c13"
+
+[[files]]
+file = "kubejs/data/greymatter/tags/item/gate/ch11.json"
+hash = "7074f541cb42ba636299e22dc8488bdd5daf1bec1dbec4e3d60005b4f7e45d3c"
+
+[[files]]
+file = "kubejs/data/greymatter/tags/item/gate/ch12.json"
+hash = "ac261fa8373087858d931450dfb130952028d9fbc1cd6552d54a46289d120aca"
+
+[[files]]
+file = "kubejs/data/greymatter/tags/item/gate/ch13.json"
+hash = "a07bd75ad2848650842e13d414a0183580661a9bbfd4449f35c252a449dab2ac"
+
+[[files]]
+file = "kubejs/data/greymatter/tags/item/gate/ch14.json"
+hash = "0f0108721ce569e2d290f65b6c67b5429c0c75896c4a816ff3cf5a8a292686f7"
+
+[[files]]
+file = "kubejs/data/greymatter/tags/item/gate/ch15.json"
+hash = "79e5e0236b92d1d15a2ac92d2659b2030386bff8d45d00155b282791d5ca724c"
+
+[[files]]
 file = "kubejs/data/irons_spellbooks/loot_table/magic_items/decent_ink.json"
 hash = "603afa8c0f858473bc3630c70df93385e3c6e449f44cd76726a4b68b3f26b37a"
 
@@ -664,6 +716,14 @@ hash = "0828b22407c21b73587f4eb46cdfac8d47e149811e1f139f4724494e3bb46557"
 [[files]]
 file = "kubejs/server_scripts/greymatter/01c_no_hand_tools.js"
 hash = "50d37e047a0053c08e4c817b5914ad74cfe1642985488a741e4a5245141573b3"
+
+[[files]]
+file = "kubejs/server_scripts/greymatter/01d_no_duplication.js"
+hash = "dd75b481bafb5df470dfe95ae63ccbfa81470ffe9ffaf18441fdc0940bd4dc28"
+
+[[files]]
+file = "kubejs/server_scripts/greymatter/01e_no_shortcuts.js"
+hash = "347da15191b71fcb48223380ed79f50f2dcf1a387a69058af3b094ee81c7c14c"
 
 [[files]]
 file = "kubejs/server_scripts/greymatter/02_arcane_awakening.js"
