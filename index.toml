@@ -1562,8 +1562,16 @@ file = "kubejs/server_scripts/thoughtworks/03_mystical_agriculture.js"
 hash = "6f770892ad6d0b8697017f9258bcaedc2555eef8b8322db3594d357392f34080"
 
 [[files]]
+file = "kubejs/server_scripts/thoughtworks/03_steel_and_sparks.js"
+hash = "6d195abb9416aceeb8e4378d7079978d41f292df6fd842dc4b6017620eb57971"
+
+[[files]]
 file = "kubejs/server_scripts/thoughtworks/03b_botania.js"
 hash = "df2156e38ac5ed2b30c7e3624cdf17040dfa09b225069321efa9e2e2499c01b5"
+
+[[files]]
+file = "kubejs/server_scripts/thoughtworks/04_industrial_revolution.js"
+hash = "62a32f575a05b65f588b4c33baf8ac672b9e2594df4fd6bcfad2f381ee779695"
 
 [[files]]
 file = "kubejs/server_scripts/thoughtworks/06_mod_entries.js"
@@ -1611,11 +1619,11 @@ hash = "1fc297bfb3a1111e766317a68f5f4878c196cd6b0bb91ac5af356b493e33e352"
 
 [[files]]
 file = "kubejs/server_scripts/thoughtworks/90_scaling.js"
-hash = "9749ab11b2096eb3813959196a2c9ef131c033aeb1ef761b1a9af5c0218b3ac7"
+hash = "a0dc2df46dbfdc36d4821ff8715db92a1f3ff493bbe974ec15faaf3535ae7eeb"
 
 [[files]]
 file = "kubejs/server_scripts/thoughtworks/99_gate_selftest.js"
-hash = "25d57d6de106e5154d0e720bfab4e64b9ed7c9d014e221abef1e9a270789ffda"
+hash = "2735f065ef72a325afd0cb69b7baef89dcd0b3ed3e3271e02e528dd69678031c"
 
 [[files]]
 file = "kubejs/server_scripts/thoughtworks/astralsorcery_bees.js"
