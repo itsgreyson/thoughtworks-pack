@@ -75,6 +75,10 @@ file = "config/fancymenu/options.txt"
 hash = "11c8bebd06d4910cd9617e0585ad8b67132af26a4b936a3d75c5d637cf93322e"
 
 [[files]]
+file = "config/ftbchunks-world.snbt"
+hash = "5e4672b7728994a569477f3d4edc853de755dc9ea091e09c4754ca40c97ffc3a"
+
+[[files]]
 file = "config/ftbquests/quests/chapter_groups.snbt"
 hash = "acc2528bfb834e136640bbdad2937a7503bf7353c9580c0511eced450c4386e2"
 
