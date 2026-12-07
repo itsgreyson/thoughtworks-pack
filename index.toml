@@ -610,6 +610,18 @@ file = "kubejs/data/apothic_spawners/recipe/spawner_modifiers/youthful.json"
 hash = "ceaeb90c500443c771d6800d934dda86baa32c1eaf65ec4885c89e53763beea2"
 
 [[files]]
+file = "kubejs/data/astralsorcery/recipe/altar/altar_luminance.json"
+hash = "2699961ef49e9962f54300b49eded9212f96653b4bbfb294bc8deba083fe672d"
+
+[[files]]
+file = "kubejs/data/astralsorcery/recipe/altar/altar_radiance.json"
+hash = "70de7ed951c554d8c4e14863905eaa3b27e2887445e94b612215e7645c5fbcca"
+
+[[files]]
+file = "kubejs/data/astralsorcery/recipe/altar/altar_resonance.json"
+hash = "0696da9822a84b9301f9966a97b9a97a978d02d984993928edb9b66ddec66b5b"
+
+[[files]]
 file = "kubejs/data/astralsorcery/recipe/focal_combine/altar_illumination.json"
 hash = "c73a2c0f972fff645b9c2ce05716b9231b5154314e38eece5cc25e0d16e3eb38"
 
@@ -1536,6 +1548,10 @@ hash = "6f770892ad6d0b8697017f9258bcaedc2555eef8b8322db3594d357392f34080"
 [[files]]
 file = "kubejs/server_scripts/thoughtworks/06_mod_entries.js"
 hash = "6a5740d39ec7bce7e9702bcc636d915702628f7cef5a26993de3f7a6ecfd0d9d"
+
+[[files]]
+file = "kubejs/server_scripts/thoughtworks/06b_astral.js"
+hash = "17cd0cc574180944eae84599cdf61e8bfe8cbcbcca161db86eeee9895f406901"
 
 [[files]]
 file = "kubejs/server_scripts/thoughtworks/07_12_magic_entry.js"
