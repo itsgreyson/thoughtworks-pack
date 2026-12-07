@@ -23,10 +23,16 @@ hash = "7ce72fff812a5d0fbf0066ef8c2d29a05126c37751bd4bb7f8f9fc41f5ec6092"
 [[files]]
 file = "config/create-client.toml"
 hash = "eec64681017779e529ab998ca131d3c0532bd00509520cdaa19e1e0f9caa3b3c"
+preserve = true
 
 [[files]]
 file = "config/cumulus_menus-client.toml"
 hash = "a06ff5cb0b1dda3969f82471555ffa9dd8788a87bb9b352599172cafbb52c645"
+preserve = true
+
+[[files]]
+file = "config/defaultoptions/keybindings.txt"
+hash = "f4a778df4ec4ed10e57460fdeb5b63cceb09e0a2e1c316b6da72883a8f6f31db"
 
 [[files]]
 file = "config/fancymenu/assets/thoughtworks/background.apng"
@@ -83,10 +89,16 @@ hash = "e68ad8b8b746c8e2e334f7b9b3bdd6b0db445fafc9bd75cffe6eacad38d031ff"
 [[files]]
 file = "config/iceandfire/iaf-client.json"
 hash = "139c77cbd5c106862de2543f2809de827b8293a0648ec0e786887285ee63ae27"
+preserve = true
 
 [[files]]
 file = "config/iceandfire/iaf-common.json"
 hash = "339a2a4a0cc4d2de05724d83e0cef83dc3d5fcdc3f99a30938c9a70cf7cf00cd"
+
+[[files]]
+file = "config/iris.properties"
+hash = "2f03ddb02150bbdfc4b195f29effded77bbcb096bb9b3acde69dcac694883835"
+preserve = true
 
 [[files]]
 file = "config/lithium.properties"
@@ -99,6 +111,7 @@ hash = "9f03ade966f41db4836df91782030a5ce1aa213b96d69fa7e9ecd7151cb5ac4e"
 [[files]]
 file = "config/supplementaries-client.toml"
 hash = "749f139a5e6654b7ff13aea9bc4d13c61694b3bfdc9cf05e4acd872205f3536d"
+preserve = true
 
 [[files]]
 file = "config/tipsmod.json"
@@ -1946,3 +1959,13 @@ metafile = true
 file = "servers.dat"
 hash = "62a27055e570e19630f843f59ceb9208219d5a3974dd31e3b7e46934774b8e08"
 preserve = true
+
+[[files]]
+file = "shaderpacks/complementary-reimagined.pw.toml"
+hash = "49a78441f92ca290d17cbbb288c96e058f5cf34950b459eef79f92d002d7b80a"
+metafile = true
+
+[[files]]
+file = "shaderpacks/complementary-unbound.pw.toml"
+hash = "9367acc0c715d432bc3b99329cddf1f576046b4787679e5c9fcad99614585c5c"
+metafile = true

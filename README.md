@@ -9,7 +9,9 @@ The server is whitelisted, but you don't need to ask first. Just try to join: Gr
 
 Server address: **`tw.greyson.cc`**
 
-Recommended either way: give the game 8–10 GB of RAM. Shaders are optional.
+Recommended either way: give the game 8–10 GB of RAM. Shaders are optional and off by default: turn them on in Options → Video Settings → Shader Packs, then pick a Profile (Potato to Ultra) that fits your PC.
+
+Shaders: Complementary Reimagined and Complementary Unbound by Complementary Development (EminGT), off by default.
 
 ## Option A: CurseForge app
 1. Download the latest pack zip: **[Thoughtworks-CurseForge.zip](https://github.com/itsgreyson/thoughtworks-pack/releases/latest/download/Thoughtworks-CurseForge.zip)** (about 85 MB). This link always gives the newest build.
