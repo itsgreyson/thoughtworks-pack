@@ -662,6 +662,10 @@ file = "kubejs/server_scripts/greymatter/01b_basics.js"
 hash = "0828b22407c21b73587f4eb46cdfac8d47e149811e1f139f4724494e3bb46557"
 
 [[files]]
+file = "kubejs/server_scripts/greymatter/01c_no_hand_tools.js"
+hash = "d3bc8142a895a0f253d5297c406a644d555411cf6a930767bb55c4bdff5ac6df"
+
+[[files]]
 file = "kubejs/server_scripts/greymatter/02_arcane_awakening.js"
 hash = "55d96edbd6c1a82f704521038daed309ea458551037803cc45eaa0e6f8a46e67"
 
