@@ -1,5 +1,5 @@
 {
- "_doc": "Placement safety net (core). A block from namespace X that has a block entity cannot be placed until team chapter >= value. Value = chapter the mod opens minus 1 (same rule as the dimension gate). Blocks without a block entity (decor, ores) are never refused. Message: 'The Forge has not understood this yet.' Entry recipes are the main gate; this only catches misses. | Pack override (balance, review H1/H2 2026-12-07): productivebees 6 until its niche is scripted; solarflux 8 (opens ch9). Same path as core default so it REPLACES it: core merges files in random order, so never put one namespace in two files.",
+ "_doc": "Placement safety net (core). A block from namespace X that has a block entity cannot be placed until team chapter >= value. Value = chapter the mod opens minus 1 (same rule as the dimension gate). Blocks without a block entity (decor, ores) are never refused. Message: 'The Forge has not understood this yet.' Entry recipes are the main gate; this only catches misses. | Pack override (balance, review H1/H2 2026-12-07): productivebees 6 until its niche is scripted; solarflux 8 (opens ch9). Same path as core default so it REPLACES it: core merges files in random order, so never put one namespace in two files. aeronautics 4 (Greyson 2026-12-07: airships open ch5; simulated/offroad ground parts stay open).",
  "gate": {
   "apotheosis": 2,
   "apothic_enchanting": 2,
@@ -75,6 +75,7 @@
   "iceandfire": 12,
   "replication": 12,
   "eidolon_repraised": 4,
-  "solarflux": 8
+  "solarflux": 8,
+  "aeronautics": 4
  }
 }

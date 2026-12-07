@@ -1211,7 +1211,7 @@ hash = "f33e5dd3c025c7c5184d2590b8d25a077617db09eee344153d600c67d5fb2d8a"
 
 [[files]]
 file = "kubejs/data/thoughtworks/placement_gate/default.json"
-hash = "974a7779b2d49d23c9f41c9b6db8309b557feaeabb2045885a8f50c8b3f38350"
+hash = "1b66d26cd4706ec85131495afa6b8a48a9de151450effb0662efa5f20303be66"
 
 [[files]]
 file = "kubejs/data/thoughtworks/placement_gate/envirotech_legacy.json"
