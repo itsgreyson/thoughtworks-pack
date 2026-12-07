@@ -1,0 +1,6 @@
+{
+ "_doc": "Greyson 2026-12-07: Botania Revived opens ch3 (value = opening chapter minus 1). Entry gate in 03b_botania.js.",
+ "gate": {
+  "botania": 2
+ }
+}

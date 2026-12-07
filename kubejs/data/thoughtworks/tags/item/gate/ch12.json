@@ -24,6 +24,18 @@
   {
    "id": "ad_astra:jet_suit",
    "required": false
+  },
+  {
+   "id": "advanced_ae:quantum_chestplate",
+   "required": false
+  },
+  {
+   "id": "extended_industrialization:nano_gravichestplate",
+   "required": false
+  },
+  {
+   "id": "modern_industrialization:gravichestplate",
+   "required": false
   }
  ]
 }

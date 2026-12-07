@@ -1,0 +1,7 @@
+{
+ "_doc": "Greyson 2026-12-07: Thaumaturge opens ch8 (value = opening chapter minus 1). Advanced AE base opens with AE2 at ch5; its Quantum Computer/alloy is recipe-gated to ch12 in 12_advanced_ae.js.",
+ "gate": {
+  "thaumaturge": 7,
+  "advanced_ae": 4
+ }
+}

@@ -36,6 +36,10 @@
   {
    "id": "artifacts:helium_flamingo",
    "required": false
+  },
+  {
+   "id": "thaumaturge:thaumostatic_harness",
+   "required": false
   }
  ]
 }

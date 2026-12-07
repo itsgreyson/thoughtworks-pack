@@ -21,6 +21,10 @@ file = "config/bluemap/webserver.conf"
 hash = "023326f6cf34cac07e64e9da4c6b04d604ae9938630e1b50b7f671e067b9fdfe"
 
 [[files]]
+file = "config/botania-common.toml"
+hash = "fb6989c016e2a181e92389ad3c85386e5197c83f0686ca3f91a41d8e4fd9e15d"
+
+[[files]]
 file = "config/carryon-common.toml"
 hash = "04c2867114c51626ac4d0d6d45153eb5e1be088b51744299444cc1c9ef6352d2"
 
@@ -539,7 +543,7 @@ hash = "c138c3f4f9ee7450632f7b43784e6480918b3e94c86d8b6dc9307ef871b1a2cc"
 
 [[files]]
 file = "kubejs/client_scripts/thoughtworks_jei.js"
-hash = "4c725062fdced447b54dba7886092445a748e8808817933365af49c031d4edd8"
+hash = "9569c274078878586329f43c8e74a1da29207bcc39e5b1fe60a93c3eb05e60a4"
 
 [[files]]
 file = "kubejs/data/ae2/tags/worldgen/biome/has_meteorites.json"
@@ -1314,6 +1318,10 @@ file = "kubejs/data/thoughtworks/placement_gate/audit_ch02.json"
 hash = "f33e5dd3c025c7c5184d2590b8d25a077617db09eee344153d600c67d5fb2d8a"
 
 [[files]]
+file = "kubejs/data/thoughtworks/placement_gate/botania.json"
+hash = "689aac42e8ba72a0ee082bf5d12c0aeca8563c1e86b5cfb19f38d01f22017d6f"
+
+[[files]]
 file = "kubejs/data/thoughtworks/placement_gate/envirotech_legacy.json"
 hash = "27e7a50f00769b1576b3f1d575aba723cc26a61d4d14ace7b7235a864bafbee4"
 
@@ -1324,6 +1332,14 @@ hash = "1ef855f3b34a2d8d9c43b134715919a1850ec22f4057a28a4fad583c29fc8caf"
 [[files]]
 file = "kubejs/data/thoughtworks/placement_gate/pack_overrides.json"
 hash = "1b884d1691a8f7476b9d2a52cc217305ff3ae7bf7929d9778beee476075bde1c"
+
+[[files]]
+file = "kubejs/data/thoughtworks/placement_gate/tech_adds.json"
+hash = "cb07d9e7cba35c03b16d234e489a70310f830fc9753fdb94ab6e1e9566dfa171"
+
+[[files]]
+file = "kubejs/data/thoughtworks/placement_gate/thaumaturge_aae.json"
+hash = "747d6b0491d382ff53b1bc05883a19fba7c43e0685311eb9f867ff1d4a9edc33"
 
 [[files]]
 file = "kubejs/data/thoughtworks/recipe/forge/stage_01.json"
@@ -1427,7 +1443,7 @@ hash = "4f6d46030c01a46fe55812b36afa9e2c225f81a20f6494b1397eef7f3d4e4563"
 
 [[files]]
 file = "kubejs/data/thoughtworks/tags/item/gate/ch08.json"
-hash = "a68c67fcc80b331a4b51af34aa3360ed53e4be4012b901e48ace2e2140fee744"
+hash = "1f1af3273d94ba8605bf690bd44c1c648dbc944d7e71d0a14a69756b43a34dfa"
 
 [[files]]
 file = "kubejs/data/thoughtworks/tags/item/gate/ch09.json"
@@ -1439,7 +1455,7 @@ hash = "c75a57847e6f4616cfdab85366af1786192bb1c3fd5457bdc125f20a49f3691f"
 
 [[files]]
 file = "kubejs/data/thoughtworks/tags/item/gate/ch12.json"
-hash = "07bc38ccccbec16846f338f3747bb1ed98f444b5aa5623dbad1790791205275a"
+hash = "340bc26b197fc3ebb54f087b0e61cdc9f9e61547af4b3a17fcd1168ef77a717b"
 
 [[files]]
 file = "kubejs/data/thoughtworks/tags/item/gate/ch13.json"
@@ -1546,6 +1562,10 @@ file = "kubejs/server_scripts/thoughtworks/03_mystical_agriculture.js"
 hash = "6f770892ad6d0b8697017f9258bcaedc2555eef8b8322db3594d357392f34080"
 
 [[files]]
+file = "kubejs/server_scripts/thoughtworks/03b_botania.js"
+hash = "df2156e38ac5ed2b30c7e3624cdf17040dfa09b225069321efa9e2e2499c01b5"
+
+[[files]]
 file = "kubejs/server_scripts/thoughtworks/06_mod_entries.js"
 hash = "6a5740d39ec7bce7e9702bcc636d915702628f7cef5a26993de3f7a6ecfd0d9d"
 
@@ -1558,8 +1578,24 @@ file = "kubejs/server_scripts/thoughtworks/07_12_magic_entry.js"
 hash = "1dd52c662f095b55522e6723734c873d8b36765b7d13599604d8178955bf2532"
 
 [[files]]
+file = "kubejs/server_scripts/thoughtworks/08_tech_adds.js"
+hash = "676f098f3fd63ac4295a5ba92352d7f534f2968c034b1a6baeb7cb1711935bc0"
+
+[[files]]
+file = "kubejs/server_scripts/thoughtworks/08_thaumaturge.js"
+hash = "137c1f02903f377098c4a7acef2adc892b85af6b9e34cd22ab021fa75c42a193"
+
+[[files]]
 file = "kubejs/server_scripts/thoughtworks/09_envirotech.js"
 hash = "05274c4fb03dd51e3547edcfc87751a8ff2de57e2bb8038e08863559fb32e8fa"
+
+[[files]]
+file = "kubejs/server_scripts/thoughtworks/10_evolved_mekanism.js"
+hash = "8630fa55daedb5d1ea49ff9627edc26bbe65d6e7897cc9ccbe87a316913e1a62"
+
+[[files]]
+file = "kubejs/server_scripts/thoughtworks/12_advanced_ae.js"
+hash = "77cc97cd095b1afe808cf80630e18fa2c0b1700b7fe275e088a5d8f98efbb327"
 
 [[files]]
 file = "kubejs/server_scripts/thoughtworks/20_pollution.js"
@@ -1579,7 +1615,7 @@ hash = "9749ab11b2096eb3813959196a2c9ef131c033aeb1ef761b1a9af5c0218b3ac7"
 
 [[files]]
 file = "kubejs/server_scripts/thoughtworks/99_gate_selftest.js"
-hash = "0bffd54e3488a30402fae8f9db3b96208cf7df9444c50c8fdc189e0989d09e09"
+hash = "25d57d6de106e5154d0e720bfab4e64b9ed7c9d014e221abef1e9a270789ffda"
 
 [[files]]
 file = "kubejs/server_scripts/thoughtworks/astralsorcery_bees.js"
@@ -1597,6 +1633,11 @@ metafile = true
 [[files]]
 file = "mods/ad-astra.pw.toml"
 hash = "5386763a89493ea2c4ab581e66ace9317641e4c6c5f094769b13e83b1f6be7aa"
+metafile = true
+
+[[files]]
+file = "mods/advancedae.pw.toml"
+hash = "4c692c1eb6e0c946f296b31b797401d9e52370a2d194e6dc210821e7eefc8bcb"
 metafile = true
 
 [[files]]
@@ -1662,6 +1703,11 @@ metafile = true
 [[files]]
 file = "mods/appleskin.pw.toml"
 hash = "716d930feff599bf9ce732e05979fbae8025dc8a3c13ccf4f1cb207a70883bc6"
+metafile = true
+
+[[files]]
+file = "mods/applied-create.pw.toml"
+hash = "7d52126e351195c5f6db9d913cca6597c703d478412cf6015f933926949bd68f"
 metafile = true
 
 [[files]]
@@ -1772,6 +1818,11 @@ metafile = true
 [[files]]
 file = "mods/bookshelf-lib.pw.toml"
 hash = "68d6016fa3707c434b3aca5db041c7518c70feb53d0183faa2502cc6efd4c827"
+metafile = true
+
+[[files]]
+file = "mods/botania-revived.pw.toml"
+hash = "ec1046007c83f2ffadba34b0149bb202d207dbae6e591c60aca91b1aecd39f73"
 metafile = true
 
 [[files]]
@@ -2085,6 +2136,11 @@ hash = "f52c49ff770e2a940a56fa7fbdfa989f12cf97fb442ea8167756d10840d77e0c"
 metafile = true
 
 [[files]]
+file = "mods/evolved-mekanism.pw.toml"
+hash = "9b9dc5fa42e6c3f905bffc533ef428b67670e13468ed41d190e4c34be0938033"
+metafile = true
+
+[[files]]
 file = "mods/experiencelib.pw.toml"
 hash = "2b7322212c48fbc1a635096a51849dbbcbcb532da8feea9678b26d77e9150e46"
 metafile = true
@@ -2100,8 +2156,18 @@ hash = "ed08e8b297001487853204ec4dfbda883f9568aef6f61c9ba4825bdcd2c90c4b"
 metafile = true
 
 [[files]]
+file = "mods/extended-industrialization.pw.toml"
+hash = "9924b11b7f3224e043ddf494feb939c98fcc5cb5d27ef809845983d2e501aa08"
+metafile = true
+
+[[files]]
 file = "mods/extreme-reactors.pw.toml"
 hash = "a3d47e3c301ed2359820c2083dcddec8240a5d692a016c42a74eecc1193772e1"
+metafile = true
+
+[[files]]
+file = "mods/fairy-lights-fabric.pw.toml"
+hash = "77964669da7c811616a4ffd6cd381a35510d6014359557c4b09e4779d4b35c3b"
 metafile = true
 
 [[files]]
@@ -2245,6 +2311,11 @@ hash = "534542ea5df1738d5a0a4690fda61afd9c1bc04a2d7b35903218eb972b2d64ff"
 metafile = true
 
 [[files]]
+file = "mods/hypertube.pw.toml"
+hash = "f99e6cbd5e3f1838515edb52d3bce03c015fcabf4e160328a046816bebadba8e"
+metafile = true
+
+[[files]]
 file = "mods/iceandfire-ce.pw.toml"
 hash = "d32337d650f5b3aee6a54f5cd8cc43c7d05f5f9f353c61dda76f85427bb80409"
 metafile = true
@@ -2252,6 +2323,11 @@ metafile = true
 [[files]]
 file = "mods/idas.pw.toml"
 hash = "3dc25a0102e942f55ff18309e1a92461a5a65d4aae588446ee094cddee72720c"
+metafile = true
+
+[[files]]
+file = "mods/iglee-library.pw.toml"
+hash = "539577ee1a2d85583abd1535de4add1290fcba446f8677ea3ea996249fcc0a82"
 metafile = true
 
 [[files]]
@@ -2402,6 +2478,11 @@ metafile = true
 [[files]]
 file = "mods/lithium.pw.toml"
 hash = "51e129832b04acd57da470fc41725bad5e101b6a6b1d4901fd8ea7a92b14e13d"
+metafile = true
+
+[[files]]
+file = "mods/lithostitched.pw.toml"
+hash = "c0611d8448bc043f372a008a435e14aa238ba8fca52fd1d79634424576ea9e12"
 metafile = true
 
 [[files]]
@@ -2862,6 +2943,16 @@ metafile = true
 [[files]]
 file = "mods/terralith.pw.toml"
 hash = "da7ee99189ad35aac094919fe33cac647d98533b23c228f10d4811f08989e2b8"
+metafile = true
+
+[[files]]
+file = "mods/tesseract-api.pw.toml"
+hash = "d3e420a80b8feeb29696f12542386edf49b83c8ed77944a5060b758d8fbded5a"
+metafile = true
+
+[[files]]
+file = "mods/thaumaturge.pw.toml"
+hash = "3a0ee81efd2c5b5ab27045ed3ea9bcca5ae2f7afd8bcbc9468dc5f7a11153377"
 metafile = true
 
 [[files]]

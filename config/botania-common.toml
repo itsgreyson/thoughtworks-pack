@@ -1,0 +1,15 @@
+# Thoughtworks overrides for Botania Revived 3.0.1 (Greyson 2026-12-07). Partial file: NeoForge fills every
+# missing key with its default on first start and keeps these values. Check the regenerated file after boot.
+[modules]
+	# Craftable creative mana pool / tablet / corporea spark (Terra Plate, ~1M mana): breaks the expert curve.
+	creative = false
+	# Asgardandelion: 1,000,000 mana per tick.
+	asg = false
+	# Sophisticated Backpacks/Storage integration: Gaia x12B stack upgrade, Mana Pile, and upgrades that run the
+	# Runic Altar / Elven Portal / Brewery / Apothecary inside a backpack. Also Botania-tier backpacks and chests.
+	sophisticated = false
+
+[integrations.thaumaturge.node_boost]
+	# Default: an aura node within range makes flowers, spreaders, altar and portal run 20x. Off.
+	enabled = false
+	speed_multiplier = 1

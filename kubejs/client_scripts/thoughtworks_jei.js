@@ -47,3 +47,13 @@ RecipeViewerEvents.removeEntries('item', function (event) {
     'industrialforegoing:ore_laser_base', 'industrialforegoing:laser_drill', 'occultism:dimensional_mineshaft'
   ].forEach(function (id) { event.remove(id) })
 })
+
+// Botania Revived (2026-12-07): Orechid / Orechid Ignem make ores from stone (03b_botania.js removes them).
+RecipeViewerEvents.removeEntries('item', function (event) {
+  ;['botania:orechid', 'botania:orechid_ignem', 'botania:floating_orechid', 'botania:floating_orechid_ignem'].forEach(function (id) { event.remove(id) })
+})
+
+// Evolved Mekanism Capturing Unit (spawn eggs = mob duplication) and Applied Create's creative stress cell.
+RecipeViewerEvents.removeEntries('item', function (event) {
+  ;['evolvedmekanism:module_capturing_unit', 'appliedcreate:creative_stress_cell'].forEach(function (id) { event.remove(id) })
+})
