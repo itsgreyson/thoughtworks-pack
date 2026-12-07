@@ -104,7 +104,7 @@ hash = "dda324a18f404d3acd947084001c3ff99c11fcd150099c1cb406276c8e07c9e5"
 
 [[files]]
 file = "config/ftbquests/quests/lang/en_us.snbt"
-hash = "b13bc8a7e5fd5dce77456f74a9979f496c724697a46fb45122676c6a061cc28c"
+hash = "5a0943bf6e04cc354bc170b171c14c53f6aa3cf3deadbe2003d1ecda17e4d328"
 
 [[files]]
 file = "config/iceandfire/iaf-client.json"
