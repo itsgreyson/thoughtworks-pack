@@ -1295,7 +1295,7 @@ hash = "6fe1da623ab985355cf19c88597fc6819f49c25cc86bae5904820e519e163237"
 
 [[files]]
 file = "kubejs/data/thoughtworks/tags/entity_type/flight_mount.json"
-hash = "8fcd999ae86a739d99ccc56a0499e085a1fe36bc0766527038c69b313d6f6070"
+hash = "5b7f03b967c50f7556a560c7203bda8fe371a369b76bf613c289dc970df64a3c"
 
 [[files]]
 file = "kubejs/data/thoughtworks/tags/item/gate/ch03.json"
@@ -1319,7 +1319,7 @@ hash = "4f6d46030c01a46fe55812b36afa9e2c225f81a20f6494b1397eef7f3d4e4563"
 
 [[files]]
 file = "kubejs/data/thoughtworks/tags/item/gate/ch08.json"
-hash = "e44a942899dbfed7eed987be64eac6f2b9f18151509b5db05aadccfa1593ef0c"
+hash = "a68c67fcc80b331a4b51af34aa3360ed53e4be4012b901e48ace2e2140fee744"
 
 [[files]]
 file = "kubejs/data/thoughtworks/tags/item/gate/ch09.json"
