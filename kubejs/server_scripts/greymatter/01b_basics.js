@@ -24,7 +24,8 @@ ServerEvents.recipes(event => {
     event.remove({ id: /^quark:building\/crafting\/chests\/mixed_chest/ })
     event.remove({ id: 'modern_industrialization:vanilla_recipes/easy_chest' })
     event.custom({
-      type: 'minecraft:crafting_shaped', category: 'misc',  // oak look; re-skin at the SS decoration table
+      // SS's own 'any wood' recipe type (2026-12-07): JEI shows it as the base chest recipe; the wood look follows the planks used
+      type: 'sophisticatedstorage:generic_wood_storage', category: 'misc',
       key: { L: { tag: 'minecraft:logs' }, P: { tag: 'minecraft:planks' } },
       pattern: ['LPL', 'P P', 'LPL'],
       result: { count: 1, id: 'sophisticatedstorage:chest', components: { 'sophisticatedstorage:wood_type': 'oak' } }
@@ -42,7 +43,7 @@ ServerEvents.recipes(event => {
     event.remove({ id: 'modern_industrialization:vanilla_recipes/assembler/barrel' })
     event.remove({ output: 'sophisticatedstorage:barrel' })
     event.custom({
-      type: 'minecraft:crafting_shaped', category: 'misc',
+      type: 'sophisticatedstorage:generic_wood_storage', category: 'misc',
       key: { L: { tag: 'minecraft:logs' }, P: { tag: 'minecraft:planks' }, S: { tag: 'minecraft:wooden_slabs' } },
       pattern: ['LSL', 'P P', 'LSL'],
       result: { count: 1, id: 'sophisticatedstorage:barrel', components: { 'sophisticatedstorage:wood_type': 'oak' } }

@@ -80,7 +80,7 @@ hash = "acc2528bfb834e136640bbdad2937a7503bf7353c9580c0511eced450c4386e2"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/00_orientation.snbt"
-hash = "56096a617d2c1621cd97cc7e534ddf57081ace08169dfdc79b345de990fb5138"
+hash = "73bb6ad8f306a8577a85449775bfd223963154243ffb70e171be1116ceb6a6c3"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/01_cogs_and_candles.snbt"
@@ -510,6 +510,10 @@ file = "kubejs/assets/greymatter/tips/waystones.json"
 hash = "5da9c937b32ed6940c3282ac086fb37939124a68c81402e163e501bce7dc2251"
 
 [[files]]
+file = "kubejs/client_scripts/greymatter_jei.js"
+hash = "0c620060b7fbdbe6f06e65969ce0276082ff42e0ca2cdbc6336efc12e4e6a73d"
+
+[[files]]
 file = "kubejs/data/ae2/tags/worldgen/biome/has_meteorites.json"
 hash = "bef4d172fc1bfb34d342e79090726c4a0c272dd404783c3ea022b992e0e0415e"
 
@@ -655,7 +659,7 @@ hash = "128c6a69dbffcd8386d1217b439dfe5196d09076c0f95b6b1efbc9bb5f9ea5b1"
 
 [[files]]
 file = "kubejs/server_scripts/greymatter/01b_basics.js"
-hash = "0e4c257d5587a88af7c0f18611a6e674bf6e07f4431346caa2bb840f37f139b2"
+hash = "0828b22407c21b73587f4eb46cdfac8d47e149811e1f139f4724494e3bb46557"
 
 [[files]]
 file = "kubejs/server_scripts/greymatter/02_arcane_awakening.js"
