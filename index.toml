@@ -80,7 +80,7 @@ hash = "acc2528bfb834e136640bbdad2937a7503bf7353c9580c0511eced450c4386e2"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/00_orientation.snbt"
-hash = "380d81a0805baaa0cea3c96d4aea58efab60f0a5ab52d99b00613692cb9bfc6d"
+hash = "ad6687eacb8613beb5178d7bdbeaffe3f3529e8b4c4950d291aaab93026b9ac4"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/01_cogs_and_candles.snbt"
@@ -259,7 +259,7 @@ hash = "2c8f3311adf5b2b3cf84409bc564532128cacdfa40f3ed6d24952ac76e9a9141"
 
 [[files]]
 file = "kubejs/assets/greymatter/textures/quests/team_notes/ch00_crew_rota.png"
-hash = "ebdf61572e9716bcfde803e4b7f3d2ca139f4334bebe78a6ae8a69293405ae9e"
+hash = "7c86115e7c6fbf35e02fe7bb582ba212f43b921d037cb2a02bfbe7fe936069ee"
 
 [[files]]
 file = "kubejs/assets/greymatter/textures/quests/team_notes/ch01_brann_shaft.png"
