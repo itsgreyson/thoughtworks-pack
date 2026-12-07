@@ -9,7 +9,6 @@ darknessEffectScale:1.0
 glintSpeed:0.5
 glintStrength:0.75
 prioritizeChunkUpdates:0
-fullscreen:false
 gamma:0.5
 graphicsMode:1
 maxFps:260
@@ -25,3 +24,14 @@ damageTiltStrength:1.0
 attackIndicator:1
 showAutosaveIndicator:true
 menuBackgroundBlurriness:5
+soundDevice:""
+soundCategory_master:0.5022075055187638
+soundCategory_music:0.20422535211267606
+soundCategory_record:1.0
+soundCategory_weather:1.0
+soundCategory_block:1.0
+soundCategory_hostile:1.0
+soundCategory_neutral:1.0
+soundCategory_player:1.0
+soundCategory_ambient:1.0
+soundCategory_voice:1.0
