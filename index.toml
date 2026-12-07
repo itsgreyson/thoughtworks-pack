@@ -1887,8 +1887,8 @@ hash = "d18f1ea4c6c1c2f99f18a8725d11e14c93abd29988df24c967794fc52e9c969c"
 metafile = true
 
 [[files]]
-file = "mods/greymatter-0.1.30.jar"
-hash = "d4a424e5269344080ddb01e0aa63c91c869b1bc95f747238e80265c2d713c583"
+file = "mods/greymatter-0.1.32.jar"
+hash = "a4d0471ad2fec95876748fd57f34c8b4c54a56cc3ea2d6a2fa1975c753f05981"
 
 [[files]]
 file = "mods/guideme.pw.toml"
