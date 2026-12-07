@@ -35,6 +35,10 @@ file = "config/defaultoptions/keybindings.txt"
 hash = "f4a778df4ec4ed10e57460fdeb5b63cceb09e0a2e1c316b6da72883a8f6f31db"
 
 [[files]]
+file = "config/defaultoptions/options.txt"
+hash = "8f86691712e72880acc9afab65724baf55f8226ba564059239741bfd477d185a"
+
+[[files]]
 file = "config/fancymenu/assets/thoughtworks/background.apng"
 hash = "a5e1bc1b29979b2ab54bdf2f482d03c16566f5a44caf075738a155a721a216d8"
 
