@@ -112,7 +112,7 @@
 			icon: { count: 1, id: "minecraft:white_bed" }
 			id: "6D00000000000012"
 			rewards: [{ count: 24, id: "6F0080398FA188E9", item: { count: 1, id: "minecraft:torch" }, type: "item" }]
-			tasks: [{ count: 1L, id: "6E007A9AA5851469", item: { count: 1, id: "minecraft:white_bed" }, type: "item" }]
+			tasks: [{ count: 1L, icon: { count: 1, id: "minecraft:white_bed" }, id: "6E007A9AA5851469", item: { components: { "ftbfiltersystem:filter": "item_tag(minecraft:beds)" }, count: 1, id: "ftbfiltersystem:smart_filter" }, type: "item" }]
 			x: 0.0d
 			y: -4.5d
 		}

@@ -32,7 +32,7 @@
 	"quest.6D0000000000000A.title": "Hard Mode Rules"
 	"quest.6D0000000000000B.quest_desc": ["Everything about food is in the Kitchen side chapter: cutting board, stove and pot, crops, balanced meals and a full kitchen. Open it from the chapter list.", "It is optional and never needed for the Forge, but good food keeps you alive on Hard.", "&2Hazel's tip:&r a stack of bread in your pocket gets you through the first days."]
 	"quest.6D0000000000000B.title": "Food Lives in the Kitchen"
-	"quest.6D00000000000012.quest_desc": ["Build a closed shelter with light inside and craft a bed (the quest checks for a white bed; any colour sleeps the same). Sleep in it to set your spawn. Dying on Hard is costly; your bed is your way back."]
+	"quest.6D00000000000012.quest_desc": ["Build a closed shelter with light inside and craft a bed (any colour). Sleep in it to set your spawn. Dying on Hard is costly; your bed is your way back."]
 	"quest.6D00000000000012.title": "A Roof and a Bed"
 	"quest.6D00000000000013.quest_desc": ["Chests for loot, a barrel for food. A chest takes 4 logs and 4 planks, a barrel 4 logs in the corners with 2 slabs and 2 planks. Every chest and barrel you craft is Sophisticated Storage: later you can upgrade it in place to copper, iron and gold without emptying it.", "Tip: a vanilla chest or barrel from loot turns into a Sophisticated one in the crafting grid.", "Tip: the first Sophisticated Backpack is a better chest you carry."]
 	"quest.6D00000000000013.title": "Storage"

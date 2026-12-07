@@ -23,7 +23,7 @@
 			dependencies: ["6D02000000000001"]
 			id: "6D02000000000002"
 			rewards: [{ count: 8, id: "6F02F74E75C06601", item: { count: 1, id: "minecraft:copper_ingot" }, type: "item" }]
-			tasks: [{ count: 8L, id: "6E02E2EEBAE8768E", item: { count: 1, id: "mekanism:ingot_bronze" }, type: "item" }]
+			tasks: [{ count: 8L, icon: { count: 1, id: "mekanism:ingot_bronze" }, id: "6E02E2EEBAE8768E", item: { components: { "ftbfiltersystem:filter": "item_tag(c:ingots/bronze)" }, count: 1, id: "ftbfiltersystem:smart_filter" }, type: "item" }]
 			x: 2.5d
 			y: -6.0d
 		}

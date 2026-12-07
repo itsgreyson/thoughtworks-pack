@@ -96,7 +96,7 @@
 			dependencies: ["6DF100000000000A"]
 			id: "6DF100000000000B"
 			rewards: [{ count: 2, id: "6FF1E7EA2199864B", item: { count: 1, id: "cookingforblockheads:connector" }, type: "item" }]
-			tasks: [{ count: 1L, id: "6EF1ED5664E70BC2", item: { count: 1, id: "cookingforblockheads:counter" }, type: "item" }, { count: 1L, id: "6EF1A1EE3B747E17", item: { count: 1, id: "cookingforblockheads:cabinet" }, type: "item" }]
+			tasks: [{ count: 1L, icon: { count: 1, id: "cookingforblockheads:counter" }, id: "6EF1ED5664E70BC2", item: { components: { "ftbfiltersystem:filter": "item_tag(cookingforblockheads:counters)" }, count: 1, id: "ftbfiltersystem:smart_filter" }, type: "item" }, { count: 1L, id: "6EF1A1EE3B747E17", item: { count: 1, id: "cookingforblockheads:cabinet" }, type: "item" }]
 			x: 15.0d
 			y: -2.0d
 		}

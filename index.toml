@@ -80,19 +80,19 @@ hash = "acc2528bfb834e136640bbdad2937a7503bf7353c9580c0511eced450c4386e2"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/00_orientation.snbt"
-hash = "d78a77dc7e8873fa48f64eda126d6c00be4ecd909795fd21e6280c4f3a89e390"
+hash = "56096a617d2c1621cd97cc7e534ddf57081ace08169dfdc79b345de990fb5138"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/01_cogs_and_candles.snbt"
-hash = "edf3c8b07a7850d422015074f8f61ce5ce153630588a140680c6662dd20dc462"
+hash = "7a71f5514f51aea3c2e26ec77ae3ec6245e0098ca45204714ef298580cd06c7e"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/02_arcane_awakening.snbt"
-hash = "16b7c8db85cba977ba3cb5b2057935259c2e5a8015039e7befd20a2cce02bd5c"
+hash = "f3e05181cd266c5187dc75eed5d502ba72157b858ee1c0cf458282e1978423a1"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/s1_kitchen.snbt"
-hash = "079eefb7262665c744d6893d87b78c38e69baf454986e1a0da7465dffc54481d"
+hash = "3dcd0dc38181bb88ad2da8a3d4cd132453b78273f2d10121e2239f37c0bc2f66"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/s2_armory.snbt"
@@ -104,7 +104,7 @@ hash = "dda324a18f404d3acd947084001c3ff99c11fcd150099c1cb406276c8e07c9e5"
 
 [[files]]
 file = "config/ftbquests/quests/lang/en_us.snbt"
-hash = "75844a763d7506b58cd57e6307b5f0fbc7bc8abd62880cfc6f912fe851a5e354"
+hash = "b13bc8a7e5fd5dce77456f74a9979f496c724697a46fb45122676c6a061cc28c"
 
 [[files]]
 file = "config/iceandfire/iaf-client.json"
