@@ -1,0 +1,14 @@
+{
+ "name": "Fever Scrap 4: The Undergarden",
+ "icon": "greymatter:lost_page",
+ "category": "patchouli:fever_scraps",
+ "advancement": "greymatter:lost_pages/fs_4",
+ "sortnum": 24,
+ "secret": true,
+ "pages": [
+  {
+   "type": "patchouli:text",
+   "text": "$(o)unsigned:$() the lights eat if you watch them. the lights eat if you don't. light your own. always your own."
+  }
+ ]
+}

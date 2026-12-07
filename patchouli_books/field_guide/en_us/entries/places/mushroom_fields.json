@@ -1,0 +1,14 @@
+{
+ "name": "Mushroom Fields",
+ "icon": "minecraft:red_mushroom",
+ "category": "patchouli:places",
+ "advancement": "greymatter:field_guide/mushroom_fields",
+ "sortnum": 17,
+ "secret": true,
+ "pages": [
+  {
+   "type": "patchouli:text",
+   "text": "$(o)Hazel:$() No hostiles spawn here. None. I don't know why, and I've tried. My best guess is that the world finds this place too funny to be scared in."
+  }
+ ]
+}

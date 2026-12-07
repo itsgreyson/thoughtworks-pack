@@ -1,0 +1,14 @@
+{
+ "name": "The Naga",
+ "icon": "twilightforest:naga_scale",
+ "category": "patchouli:bosses",
+ "advancement": "greymatter:field_guide/the_naga",
+ "sortnum": 44,
+ "secret": true,
+ "pages": [
+  {
+   "type": "patchouli:text",
+   "text": "$(o)Mira:$() The first keeper past the veil. It coils around a courtyard of mossy stone laid in a pattern that means something. I think it's guarding the forest's idea of a wall. Run wide circles. It can't turn fast."
+  }
+ ]
+}

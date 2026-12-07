@@ -1,0 +1,15 @@
+{
+ "type": "neoforge:add_table",
+ "table": "greymatter:lost_pages/mars",
+ "conditions": [
+  {
+   "condition": "minecraft:any_of",
+   "terms": [
+    {
+     "condition": "neoforge:loot_table_id",
+     "loot_table_id": "ad_astra:chests/temple/mars/temple"
+    }
+   ]
+  }
+ ]
+}

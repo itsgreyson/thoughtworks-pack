@@ -1,0 +1,14 @@
+{
+ "name": "The Leviathan",
+ "icon": "cataclysm:tidal_claws",
+ "category": "patchouli:bosses",
+ "advancement": "greymatter:field_guide/the_leviathan",
+ "sortnum": 51,
+ "secret": true,
+ "pages": [
+  {
+   "type": "patchouli:text",
+   "text": "$(o)Mira:$() The deepest thought in the deepest water. The city it circles sank, but not by accident: the doors were sealed from the inside. Whoever lived there chose the sea over whatever was coming. Light, air, and a fast way up."
+  }
+ ]
+}

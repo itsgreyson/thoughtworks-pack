@@ -1,0 +1,14 @@
+{
+ "name": "The Netherite Monstrosity",
+ "icon": "cataclysm:monstrous_horn",
+ "category": "patchouli:bosses",
+ "advancement": "greymatter:field_guide/the_netherite_monstrosity",
+ "sortnum": 50,
+ "secret": true,
+ "pages": [
+  {
+   "type": "patchouli:text",
+   "text": "$(o)Hazel:$() A furnace that learned to walk. It sat down on the hottest vent it could find and armoured itself in whatever fell in. Let it overheat, then hit what's soft. Its scrap is the best metal you'll ever hold."
+  }
+ ]
+}

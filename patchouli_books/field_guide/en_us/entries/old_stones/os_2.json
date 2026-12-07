@@ -1,0 +1,14 @@
+{
+ "name": "Old Stones 2: Ancient city, rubbing",
+ "icon": "greymatter:lost_page",
+ "category": "patchouli:old_stones",
+ "advancement": "greymatter:lost_pages/os_2",
+ "sortnum": 11,
+ "secret": true,
+ "pages": [
+  {
+   "type": "patchouli:text",
+   "text": "$(o)Rowan's translation:$() \"...the deep one keeps the [fear]. do not wake the fear...\" Footnote: the Warden. They knew about the Warden. Footnote two: they wrote this in a hurry."
+  }
+ ]
+}

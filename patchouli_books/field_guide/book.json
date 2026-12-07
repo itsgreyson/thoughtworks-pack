@@ -1,0 +1,11 @@
+{
+ "name": "Field Guide",
+ "landing_text": "$(o)Mira:$() Everyone writes in this. That was the rule: see something new, write it down before supper, in your own hand, and sign it. Brann wrote the least and complained the most. Rowan wrote footnotes on everyone else's entries.$(br2)Entries fill in the first time you meet what they describe. Lost pages turn up in old chests, and once read they are bound in here for your whole team.$(br2)$(o)[margin, E] Keep writing in it. Someone should.$()",
+ "version": 1,
+ "model": "patchouli:book_brown",
+ "show_progress": true,
+ "show_toasts": false,
+ "text_overflow_mode": "resize",
+ "pause_game": false,
+ "i18n": false
+}

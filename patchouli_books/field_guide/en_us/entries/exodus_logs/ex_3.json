@@ -1,0 +1,14 @@
+{
+ "name": "Exodus Log 3: Mars colony",
+ "icon": "greymatter:lost_page",
+ "category": "patchouli:exodus_logs",
+ "advancement": "greymatter:lost_pages/ex_3",
+ "sortnum": 8,
+ "secret": true,
+ "pages": [
+  {
+   "type": "patchouli:text",
+   "text": "$(o)Rowan:$() Footnote to my earlier optimism: the air here also thins. Slower, but it thins. Silas was right. It isn't the world that's sick. It's the thing that held all of it. I should have stayed."
+  }
+ ]
+}

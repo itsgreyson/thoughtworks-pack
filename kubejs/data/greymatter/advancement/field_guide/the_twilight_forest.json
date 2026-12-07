@@ -1,0 +1,22 @@
+{
+ "parent": "greymatter:field_guide/root",
+ "display": {
+  "icon": {
+   "id": "twilightforest:twilight_oak_sapling"
+  },
+  "title": "The Twilight Forest",
+  "description": "Field Guide: Places",
+  "frame": "task",
+  "show_toast": true,
+  "announce_to_chat": false,
+  "hidden": true
+ },
+ "criteria": {
+  "entered": {
+   "trigger": "minecraft:changed_dimension",
+   "conditions": {
+    "to": "twilightforest:twilight_forest"
+   }
+  }
+ }
+}

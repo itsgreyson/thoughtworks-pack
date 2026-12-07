@@ -1,0 +1,43 @@
+{
+ "type": "neoforge:add_table",
+ "table": "greymatter:lost_pages/twilight",
+ "conditions": [
+  {
+   "condition": "minecraft:any_of",
+   "terms": [
+    {
+     "condition": "neoforge:loot_table_id",
+     "loot_table_id": "twilightforest:hedge_maze"
+    },
+    {
+     "condition": "neoforge:loot_table_id",
+     "loot_table_id": "twilightforest:labyrinth_room"
+    },
+    {
+     "condition": "neoforge:loot_table_id",
+     "loot_table_id": "twilightforest:tree_cache"
+    },
+    {
+     "condition": "neoforge:loot_table_id",
+     "loot_table_id": "twilightforest:darktower_cache"
+    },
+    {
+     "condition": "neoforge:loot_table_id",
+     "loot_table_id": "twilightforest:stronghold_cache"
+    },
+    {
+     "condition": "neoforge:loot_table_id",
+     "loot_table_id": "twilightforest:aurora_cache"
+    },
+    {
+     "condition": "neoforge:loot_table_id",
+     "loot_table_id": "twilightforest:foundation_basement"
+    },
+    {
+     "condition": "neoforge:loot_table_id",
+     "loot_table_id": "twilightforest:graveyard"
+    }
+   ]
+  }
+ ]
+}

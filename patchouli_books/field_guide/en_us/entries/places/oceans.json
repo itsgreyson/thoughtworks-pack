@@ -1,0 +1,14 @@
+{
+ "name": "Oceans",
+ "icon": "minecraft:prismarine_shard",
+ "category": "patchouli:places",
+ "advancement": "greymatter:field_guide/oceans",
+ "sortnum": 15,
+ "secret": true,
+ "pages": [
+  {
+   "type": "patchouli:text",
+   "text": "$(o)Mira:$() The world's deepest, oldest memories, kept somewhere cold and dark. The monuments down there were built by something that never needed to breathe. The guardians are still guarding. Whatever they're guarding, it isn't ours."
+  }
+ ]
+}

@@ -1,0 +1,14 @@
+{
+ "name": "Old Stones 4: Desert temple, second panel",
+ "icon": "greymatter:lost_page",
+ "category": "patchouli:old_stones",
+ "advancement": "greymatter:lost_pages/os_4",
+ "sortnum": 28,
+ "secret": true,
+ "pages": [
+  {
+   "type": "patchouli:text",
+   "text": "$(o)Rowan's translation:$() \"...the cradle sleeps. the [ones after] will wake it. let them be [kinder? fewer?]...\" Footnote: \"the ones after\". They expected someone. They expected us."
+  }
+ ]
+}

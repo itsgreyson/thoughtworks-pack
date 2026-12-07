@@ -1,0 +1,19 @@
+{
+ "parent": "greymatter:field_guide/root",
+ "display": {
+  "icon": {
+   "id": "greymatter:lost_page"
+  },
+  "title": "Fever Scrap 4: The Undergarden",
+  "description": "Lost Page: Fever Scraps",
+  "frame": "task",
+  "show_toast": true,
+  "announce_to_chat": false,
+  "hidden": true
+ },
+ "criteria": {
+  "read": {
+   "trigger": "minecraft:impossible"
+  }
+ }
+}

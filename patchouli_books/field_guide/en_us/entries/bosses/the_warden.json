@@ -1,0 +1,14 @@
+{
+ "name": "The Warden",
+ "icon": "minecraft:sculk_shrieker",
+ "category": "patchouli:bosses",
+ "advancement": "greymatter:field_guide/the_warden",
+ "sortnum": 48,
+ "secret": true,
+ "pages": [
+  {
+   "type": "patchouli:text",
+   "text": "$(o)Rowan:$() The old carvings say \"do not wake the fear\", and I've decided they're right. It's blind. It hears your heartbeat. It isn't a fight. It's a lesson. Leave the way you came. Footnote: they knew about it before we did."
+  }
+ ]
+}

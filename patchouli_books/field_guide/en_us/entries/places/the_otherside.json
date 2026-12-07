@@ -1,0 +1,14 @@
+{
+ "name": "The Otherside",
+ "icon": "minecraft:echo_shard",
+ "category": "patchouli:places",
+ "advancement": "greymatter:field_guide/the_otherside",
+ "sortnum": 37,
+ "secret": true,
+ "pages": [
+  {
+   "type": "patchouli:text",
+   "text": "$(o)Rowan:$() The world's nightmare about silence. Everything here listens. Walk softly, don't run, and if the ground starts to pulse, leave. Footnote: the ruins here are older than the ones in the desert. Footnote two: whoever built them came here on purpose."
+  }
+ ]
+}

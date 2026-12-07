@@ -1,0 +1,14 @@
+{
+ "name": "Crew Days 9",
+ "icon": "greymatter:lost_page",
+ "category": "patchouli:crew_days",
+ "advancement": "greymatter:lost_pages/cd_9",
+ "sortnum": 14,
+ "secret": true,
+ "pages": [
+  {
+   "type": "patchouli:text",
+   "text": "$(o)Mira:$() Found Cass on the roof at three in the morning, watching for dragons. Sat with her. We didn't see any. She said that's how you know they're real: they never come when you want them."
+  }
+ ]
+}

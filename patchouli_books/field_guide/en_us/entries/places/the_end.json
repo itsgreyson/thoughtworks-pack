@@ -1,0 +1,14 @@
+{
+ "name": "The End",
+ "icon": "minecraft:end_stone",
+ "category": "patchouli:places",
+ "advancement": "greymatter:field_guide/the_end",
+ "sortnum": 38,
+ "secret": true,
+ "pages": [
+  {
+   "type": "patchouli:text",
+   "text": "$(o)Mira:$() The edge of the mind, where thoughts run out. No sun, no stars, only the dark between. Past the dragon's island there are towers and ships that nobody on our team built, and nobody on our team could have. Somebody got this far before us.$(br2)$(o)[margin, E] She wanted to go back. I said after the rebuild.$()"
+  }
+ ]
+}

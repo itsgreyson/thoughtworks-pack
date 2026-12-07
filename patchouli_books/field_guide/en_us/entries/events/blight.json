@@ -1,0 +1,14 @@
+{
+ "name": "Blight",
+ "icon": "minecraft:black_dye",
+ "category": "patchouli:events",
+ "advancement": "greymatter:event/fever_blight_first",
+ "sortnum": 59,
+ "secret": true,
+ "pages": [
+  {
+   "type": "patchouli:text",
+   "text": "$(o)Elias:$() Dark at noon. Ash coming down like snow. It doesn't kill the land. The world just stops being able to see it. That is what I did to the whole mind, all at once, the night I broke it. You did it to one valley. You can undo a valley."
+  }
+ ]
+}

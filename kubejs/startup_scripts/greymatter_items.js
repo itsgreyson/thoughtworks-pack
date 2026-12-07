@@ -34,6 +34,8 @@ StartupEvents.registry('item', e => {
   e.create('greymatter:grey_matter_fragment').displayName('Grey Matter Fragment').rarity('uncommon')
   e.create('greymatter:thought_crystal').displayName('Thought Crystal').rarity('uncommon').tag('forge:gems/thought').tag('forge:gems')
   e.create('greymatter:empty_cortex').displayName('Empty Cortex Shell').maxStackSize(16)
+  // Lost Pages: one item, the page id lives in custom_data {page:"cd_1"} (see tools/build_field_guide.py, 80_field_guide.js)
+  e.create('greymatter:lost_page').displayName('Lost Page').rarity('uncommon').maxStackSize(16)
   e.create('greymatter:the_grey_matter').displayName('The Thought Engine').rarity('epic').maxStackSize(1).glow(true)
     .tooltip(Text.lightPurple('Everything you built, folded into one thought.'))
 })

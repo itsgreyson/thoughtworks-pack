@@ -1,0 +1,14 @@
+{
+ "name": "The Ancient Remnant",
+ "icon": "cataclysm:ancient_metal_ingot",
+ "category": "patchouli:bosses",
+ "advancement": "greymatter:field_guide/the_ancient_remnant",
+ "sortnum": 52,
+ "secret": true,
+ "pages": [
+  {
+   "type": "patchouli:text",
+   "text": "$(o)Rowan:$() Every other domain was claimed. This one was assigned. The temple builders left it in the sand to guard something, and it's still guarding long after its makers turned to dust. Footnote: so they had something worth guarding. Footnote two: they lost it anyway."
+  }
+ ]
+}

@@ -1,0 +1,14 @@
+{
+ "name": "Crew Days 1",
+ "icon": "greymatter:lost_page",
+ "category": "patchouli:crew_days",
+ "advancement": "greymatter:lost_pages/cd_1",
+ "sortnum": 0,
+ "secret": true,
+ "pages": [
+  {
+   "type": "patchouli:text",
+   "text": "$(o)Brann:$() Hazel made pie. Cass ate half before it cooled. Tobias measured the remaining half and announced it was 47%. I have never wanted to throw a man in a quench pool more."
+  }
+ ]
+}

@@ -1,0 +1,7 @@
+{
+ "name": "Crew Days",
+ "description": "Before the break: the crew, at home.",
+ "icon": "minecraft:cake",
+ "parent": "patchouli:lost_pages",
+ "sortnum": 0
+}

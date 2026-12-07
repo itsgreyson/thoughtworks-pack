@@ -1,0 +1,16 @@
+{
+ "replace": false,
+ "entries": [
+  "greymatter:lost_pages_aether",
+  "greymatter:lost_pages_ancient_city",
+  "greymatter:lost_pages_desert_pyramid",
+  "greymatter:lost_pages_end_city",
+  "greymatter:lost_pages_jungle_pyramid",
+  "greymatter:lost_pages_mars",
+  "greymatter:lost_pages_moon",
+  "greymatter:lost_pages_nether",
+  "greymatter:lost_pages_overworld",
+  "greymatter:lost_pages_twilight",
+  "greymatter:lost_pages_undergarden"
+ ]
+}

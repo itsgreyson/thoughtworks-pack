@@ -1,0 +1,14 @@
+{
+ "name": "Witches",
+ "icon": "minecraft:glass_bottle",
+ "category": "patchouli:creatures",
+ "advancement": "greymatter:field_guide/witches",
+ "sortnum": 23,
+ "secret": true,
+ "pages": [
+  {
+   "type": "patchouli:text",
+   "text": "$(o)Silas:$() People who stayed and listened too hard. The swamp spoke back and they stopped being entirely people. Potions, poison, laughter. I don't fight them. I leave them candles."
+  }
+ ]
+}

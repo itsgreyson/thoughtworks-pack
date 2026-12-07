@@ -1,0 +1,14 @@
+{
+ "name": "Smog",
+ "icon": "minecraft:dead_bush",
+ "category": "patchouli:events",
+ "advancement": "greymatter:event/fever_smog_first",
+ "sortnum": 57,
+ "secret": true,
+ "pages": [
+  {
+   "type": "patchouli:text",
+   "text": "$(o)Hazel:$() My seeds stopped. Not dying, just refusing, the way you push away food when you're running a fever. The bees came home empty. Nothing's broken. They're waiting for the air to cool. Cool it, and they'll forgive you."
+  }
+ ]
+}

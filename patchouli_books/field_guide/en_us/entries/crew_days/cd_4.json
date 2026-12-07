@@ -1,0 +1,14 @@
+{
+ "name": "Crew Days 4",
+ "icon": "greymatter:lost_page",
+ "category": "patchouli:crew_days",
+ "advancement": "greymatter:lost_pages/cd_4",
+ "sortnum": 3,
+ "secret": true,
+ "pages": [
+  {
+   "type": "patchouli:text",
+   "text": "$(o)Cass:$() Rule 1 of flying: there are no rules. Rule 2: Brann is not allowed in the glider. Rule 3: Brann is not allowed near the glider. Rule 4: see rule 1."
+  }
+ ]
+}

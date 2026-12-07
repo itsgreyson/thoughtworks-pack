@@ -1,0 +1,14 @@
+{
+ "name": "Wandering Traders",
+ "icon": "minecraft:lead",
+ "category": "patchouli:creatures",
+ "advancement": "greymatter:field_guide/wandering_traders",
+ "sortnum": 29,
+ "secret": true,
+ "pages": [
+  {
+   "type": "patchouli:text",
+   "text": "$(o)Mira:$() Someone the world half-remembers and keeps sending past your door. Same llamas, same stock, same expression. I've tried following one. They don't go anywhere. They just stop."
+  }
+ ]
+}

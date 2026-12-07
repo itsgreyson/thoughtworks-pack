@@ -1,0 +1,14 @@
+{
+ "name": "Crew Days 5",
+ "icon": "greymatter:lost_page",
+ "category": "patchouli:crew_days",
+ "advancement": "greymatter:lost_pages/cd_5",
+ "sortnum": 4,
+ "secret": true,
+ "pages": [
+  {
+   "type": "patchouli:text",
+   "text": "$(o)Silas:$() The candles are not superstition. The Forge's hum steadies when they're lit. I measured it with Tobias's instruments. Tobias was more upset about this than I expected."
+  }
+ ]
+}

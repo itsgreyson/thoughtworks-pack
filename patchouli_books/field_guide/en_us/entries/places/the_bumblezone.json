@@ -1,0 +1,14 @@
+{
+ "name": "The Bumblezone",
+ "icon": "minecraft:honey_block",
+ "category": "patchouli:places",
+ "advancement": "greymatter:field_guide/the_bumblezone",
+ "sortnum": 36,
+ "secret": true,
+ "pages": [
+  {
+   "type": "patchouli:text",
+   "text": "$(o)Hazel:$() A silly dream. Even a world gets those. Everything is honey and hive, and the bees are bigger than I am and mostly polite. Never take honey in front of them. I told Elias I'm never leaving. I left. Somebody has to water the greenhouse."
+  }
+ ]
+}

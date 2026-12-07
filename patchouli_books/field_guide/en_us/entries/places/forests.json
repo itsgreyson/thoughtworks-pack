@@ -1,0 +1,14 @@
+{
+ "name": "Forests",
+ "icon": "minecraft:oak_sapling",
+ "category": "patchouli:places",
+ "advancement": "greymatter:field_guide/forests",
+ "sortnum": 10,
+ "secret": true,
+ "pages": [
+  {
+   "type": "patchouli:text",
+   "text": "$(o)Mira:$() The world dreams trees better than anything else. Oak, birch, dark oak: it never gets them wrong. I think forests were its first idea after stone. Good place to camp. Bad place to get lost after dark."
+  }
+ ]
+}

@@ -1,0 +1,14 @@
+{
+ "name": "Glacio",
+ "icon": "ad_astra:glacio_stone",
+ "category": "patchouli:places",
+ "advancement": "greymatter:field_guide/glacio",
+ "sortnum": 43,
+ "secret": true,
+ "pages": [
+  {
+   "type": "patchouli:text",
+   "text": "$(o)Rowan:$() An ice world. The colony said it was the safest place left, because nothing grows here that can hurt you. Nothing grows here at all. Footnote: the cold is not weather. It's the world's warmth going out, one degree at a time."
+  }
+ ]
+}

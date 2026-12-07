@@ -1,0 +1,14 @@
+{
+ "name": "The Nether",
+ "icon": "minecraft:netherrack",
+ "category": "patchouli:places",
+ "advancement": "greymatter:field_guide/the_nether",
+ "sortnum": 2,
+ "secret": true,
+ "pages": [
+  {
+   "type": "patchouli:text",
+   "text": "$(o)Brann:$() The world's furnace. Its body heat. It doesn't burn you so much as drink you. Bring water, bring more water, and don't stay at the anvil longer than you have to.$(br2)$(o)[margin, E] He didn't follow his own advice.$()"
+  }
+ ]
+}

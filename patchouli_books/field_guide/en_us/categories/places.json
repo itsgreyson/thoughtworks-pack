@@ -1,0 +1,6 @@
+{
+ "name": "Places",
+ "description": "$(o)Mira:$() Where we went, and where you'll go. I left the edges unmapped on purpose.",
+ "icon": "minecraft:filled_map",
+ "sortnum": 0
+}

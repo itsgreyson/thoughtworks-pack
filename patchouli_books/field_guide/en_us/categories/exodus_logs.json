@@ -1,0 +1,7 @@
+{
+ "name": "Exodus Logs",
+ "description": "The people who left, getting further from home.",
+ "icon": "minecraft:firework_rocket",
+ "parent": "patchouli:lost_pages",
+ "sortnum": 1
+}

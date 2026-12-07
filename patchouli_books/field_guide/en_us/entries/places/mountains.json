@@ -1,0 +1,14 @@
+{
+ "name": "Mountains",
+ "icon": "minecraft:stone",
+ "category": "patchouli:places",
+ "advancement": "greymatter:field_guide/mountains",
+ "sortnum": 14,
+ "secret": true,
+ "pages": [
+  {
+   "type": "patchouli:text",
+   "text": "$(o)Cass:$() Best view in the world. You can see weather coming from up here, and lately it all looks wrong. Jumped off one with a glider once. Brann still hasn't forgiven me."
+  }
+ ]
+}

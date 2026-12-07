@@ -1,0 +1,7 @@
+{
+ "name": "Old Stones",
+ "description": "Carvings older than the crew, translated badly by Rowan.",
+ "icon": "minecraft:chiseled_stone_bricks",
+ "parent": "patchouli:lost_pages",
+ "sortnum": 3
+}

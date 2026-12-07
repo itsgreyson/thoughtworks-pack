@@ -1,0 +1,17 @@
+{
+ "display": {
+  "icon": {
+   "id": "patchouli:guide_book"
+  },
+  "title": "Field Guide",
+  "description": "What the crew wrote down. Open the Field Guide to read it.",
+  "background": "minecraft:textures/block/spruce_planks.png",
+  "show_toast": false,
+  "announce_to_chat": false
+ },
+ "criteria": {
+  "joined": {
+   "trigger": "minecraft:tick"
+  }
+ }
+}

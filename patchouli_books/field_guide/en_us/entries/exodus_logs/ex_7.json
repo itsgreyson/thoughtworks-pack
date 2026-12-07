@@ -1,0 +1,14 @@
+{
+ "name": "Exodus Log 7: Mars colony",
+ "icon": "greymatter:lost_page",
+ "category": "patchouli:exodus_logs",
+ "advancement": "greymatter:lost_pages/ex_7",
+ "sortnum": 19,
+ "secret": true,
+ "pages": [
+  {
+   "type": "patchouli:text",
+   "text": "$(o)Rowan:$() The children have started hearing a hum at night, half a tone above nothing. I told them it's the generators. Footnote: it isn't the generators. Footnote two: I hear it too."
+  }
+ ]
+}

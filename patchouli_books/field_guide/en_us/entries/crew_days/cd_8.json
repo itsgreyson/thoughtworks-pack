@@ -1,0 +1,14 @@
+{
+ "name": "Crew Days 8",
+ "icon": "greymatter:lost_page",
+ "category": "patchouli:crew_days",
+ "advancement": "greymatter:lost_pages/cd_8",
+ "sortnum": 13,
+ "secret": true,
+ "pages": [
+  {
+   "type": "patchouli:text",
+   "text": "$(o)Silas:$() Rowan asked me today whether spirits can lie. I said yes, the same way people do: mostly to themselves. She wrote it down. She writes everything down. I'll miss that when she goes."
+  }
+ ]
+}

@@ -1,0 +1,14 @@
+{
+ "name": "Mars",
+ "icon": "ad_astra:mars_stone",
+ "category": "patchouli:places",
+ "advancement": "greymatter:field_guide/mars",
+ "sortnum": 40,
+ "secret": true,
+ "pages": [
+  {
+   "type": "patchouli:text",
+   "text": "$(o)Hazel:$() Red, cold, dry and honest. The dust has iron in it, the rocks hold ostrum, and the colony domes are still standing, mostly. Rowan's people lived here, and they kept good notes. Find them.$(br2)$(o)[margin, E] She found Rowan's. Then she went looking for the titans.$()"
+  }
+ ]
+}

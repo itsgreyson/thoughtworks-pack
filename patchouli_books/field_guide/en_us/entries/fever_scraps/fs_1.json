@@ -1,0 +1,14 @@
+{
+ "name": "Fever Scrap 1: The Nether, scorched",
+ "icon": "greymatter:lost_page",
+ "category": "patchouli:fever_scraps",
+ "advancement": "greymatter:lost_pages/fs_1",
+ "sortnum": 21,
+ "secret": true,
+ "pages": [
+  {
+   "type": "patchouli:text",
+   "text": "$(o)unsigned:$() it is not hot. it is HUNGRY. we fed it the cart, the mule, the lantern. tomorrow it wants a name. i will not give it mine."
+  }
+ ]
+}

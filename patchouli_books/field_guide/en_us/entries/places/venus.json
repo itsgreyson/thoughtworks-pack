@@ -1,0 +1,14 @@
+{
+ "name": "Venus",
+ "icon": "ad_astra:venus_stone",
+ "category": "patchouli:places",
+ "advancement": "greymatter:field_guide/venus",
+ "sortnum": 41,
+ "secret": true,
+ "pages": [
+  {
+   "type": "patchouli:text",
+   "text": "$(o)Gideon:$() Acid rain, and pressure that folds a hull like a can. We built a station here anyway, because the calorite is worth it. The scrubbers ran for two years. Then the air started eating the scrubbers. Bring spares, and spares for your spares."
+  }
+ ]
+}

@@ -1,0 +1,14 @@
+{
+ "name": "Crew Days 10",
+ "icon": "greymatter:lost_page",
+ "category": "patchouli:crew_days",
+ "advancement": "greymatter:lost_pages/cd_10",
+ "sortnum": 15,
+ "secret": true,
+ "pages": [
+  {
+   "type": "patchouli:text",
+   "text": "$(o)Hazel:$() E fell asleep in the greenhouse again. I put a blanket on him and moved the watering can so he'd stop using it as a pillow. Seven people holding a world steady, and one of them can't hold himself upright."
+  }
+ ]
+}

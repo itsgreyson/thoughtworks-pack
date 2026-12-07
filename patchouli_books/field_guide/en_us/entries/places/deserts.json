@@ -1,0 +1,14 @@
+{
+ "name": "Deserts",
+ "icon": "minecraft:sand",
+ "category": "patchouli:places",
+ "advancement": "greymatter:field_guide/deserts",
+ "sortnum": 12,
+ "secret": true,
+ "pages": [
+  {
+   "type": "patchouli:text",
+   "text": "$(o)Mira:$() The world going quiet. Nothing to think about but heat and sand. The temples are older than us, and older than the Forge. Somebody else was here first. Don't step on the pressure plate."
+  }
+ ]
+}

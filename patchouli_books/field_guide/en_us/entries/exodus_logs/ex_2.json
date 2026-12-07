@@ -1,0 +1,14 @@
+{
+ "name": "Exodus Log 2: Moon colony",
+ "icon": "greymatter:lost_page",
+ "category": "patchouli:exodus_logs",
+ "advancement": "greymatter:lost_pages/ex_2",
+ "sortnum": 7,
+ "secret": true,
+ "pages": [
+  {
+   "type": "patchouli:text",
+   "text": "$(o)unsigned:$() Air's fine here. We're fine. The dome holds. Children are asking about the blue dot. We tell them it's home. We don't tell them why we left it."
+  }
+ ]
+}

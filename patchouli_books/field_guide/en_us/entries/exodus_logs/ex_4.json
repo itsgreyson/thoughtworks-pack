@@ -1,0 +1,14 @@
+{
+ "name": "Exodus Log 4: Glacio station, relayed to Mars",
+ "icon": "greymatter:lost_page",
+ "category": "patchouli:exodus_logs",
+ "advancement": "greymatter:lost_pages/ex_4",
+ "sortnum": 9,
+ "secret": true,
+ "pages": [
+  {
+   "type": "patchouli:text",
+   "text": "$(o)unsigned:$() Heaters at full. Still cold. Rationing coal. If anyone finds this: it was never the place. It was what we took with us."
+  }
+ ]
+}

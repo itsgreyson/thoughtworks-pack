@@ -1,0 +1,14 @@
+{
+ "name": "The Ender Dragon",
+ "icon": "minecraft:dragon_head",
+ "category": "patchouli:bosses",
+ "advancement": "greymatter:field_guide/the_ender_dragon",
+ "sortnum": 49,
+ "secret": true,
+ "pages": [
+  {
+   "type": "patchouli:text",
+   "text": "$(o)Cass:$() The oldest of the old thoughts, kept at the edge of the mind like a lock on a door. Every dragon I've seen since is smaller than her, and wants to be her. I don't want to fight her. I want to see her fly once. Don't tell E.$(br2)$(o)[margin, E] She saw.$()"
+  }
+ ]
+}

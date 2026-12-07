@@ -1,0 +1,14 @@
+{
+ "name": "Exodus Log 5: Moon colony",
+ "icon": "greymatter:lost_page",
+ "category": "patchouli:exodus_logs",
+ "advancement": "greymatter:lost_pages/ex_5",
+ "sortnum": 17,
+ "secret": true,
+ "pages": [
+  {
+   "type": "patchouli:text",
+   "text": "$(o)unsigned:$() Dome pressure down three percent. Maintenance says it's the seals. It isn't the seals. Moving the children to the inner ring tonight."
+  }
+ ]
+}

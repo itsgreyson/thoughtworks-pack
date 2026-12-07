@@ -1,0 +1,14 @@
+{
+ "name": "Spiders",
+ "icon": "minecraft:spider_eye",
+ "category": "patchouli:creatures",
+ "advancement": "greymatter:field_guide/spiders",
+ "sortnum": 21,
+ "secret": true,
+ "pages": [
+  {
+   "type": "patchouli:text",
+   "text": "$(o)Hazel:$() Calm in daylight, hunters at night. Same animal, different mood. I think it's the clearest proof that the world has moods. String's useful. Eyes are worth keeping."
+  }
+ ]
+}

@@ -1,0 +1,14 @@
+{
+ "name": "Zombies",
+ "icon": "minecraft:rotten_flesh",
+ "category": "patchouli:creatures",
+ "advancement": "greymatter:field_guide/zombies",
+ "sortnum": 18,
+ "secret": true,
+ "pages": [
+  {
+   "type": "patchouli:text",
+   "text": "$(o)Silas:$() Not the dead. The world's memory of the dead, worn thin. They walk toward the living because that's the only thing they remember doing. Fire works. So does pity, a little."
+  }
+ ]
+}

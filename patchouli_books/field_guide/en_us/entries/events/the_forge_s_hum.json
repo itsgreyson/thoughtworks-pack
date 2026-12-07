@@ -1,0 +1,14 @@
+{
+ "name": "The Forge's Hum",
+ "icon": "greymatter:cortex_forge",
+ "category": "patchouli:events",
+ "advancement": "greymatter:event/ring_installed",
+ "sortnum": 31,
+ "secret": true,
+ "pages": [
+  {
+   "type": "patchouli:text",
+   "text": "$(o)Elias:$() When it's running right, it hums half a tone above the shafts. You'll start hearing it when you're not near it. That's normal. Mostly normal."
+  }
+ ]
+}

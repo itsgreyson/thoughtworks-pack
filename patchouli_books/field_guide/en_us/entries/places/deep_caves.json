@@ -1,0 +1,14 @@
+{
+ "name": "Deep Caves",
+ "icon": "minecraft:deepslate",
+ "category": "patchouli:places",
+ "advancement": "greymatter:field_guide/deep_caves",
+ "sortnum": 16,
+ "secret": true,
+ "pages": [
+  {
+   "type": "patchouli:text",
+   "text": "$(o)Brann:$() Below the stone the world stops pretending. Deepslate, dark, and ore the world packed in tight because it didn't want to lose it. Bring water. Bring torches. Bring water."
+  }
+ ]
+}

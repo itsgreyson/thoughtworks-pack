@@ -1,0 +1,14 @@
+{
+ "name": "Skeletons",
+ "icon": "minecraft:bone",
+ "category": "patchouli:creatures",
+ "advancement": "greymatter:field_guide/skeletons",
+ "sortnum": 19,
+ "secret": true,
+ "pages": [
+  {
+   "type": "patchouli:text",
+   "text": "$(o)Hazel:$() Bone, a bow, and no meat. The fever strips memories down to the frame and leaves them the one thing that worked: shooting. They hate daylight because daylight is the world being certain."
+  }
+ ]
+}

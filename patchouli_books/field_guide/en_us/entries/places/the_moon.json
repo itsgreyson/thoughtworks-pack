@@ -1,0 +1,14 @@
+{
+ "name": "The Moon",
+ "icon": "ad_astra:moon_stone",
+ "category": "patchouli:places",
+ "advancement": "greymatter:field_guide/the_moon",
+ "sortnum": 7,
+ "secret": true,
+ "pages": [
+  {
+   "type": "patchouli:text",
+   "text": "$(o)Tobias:$() No air of its own. What we breathed there was borrowed from the Forge. Readings fine on approach. Pressure dropped 40 seconds after landing. Wear the suit before the hatch opens, not after."
+  }
+ ]
+}

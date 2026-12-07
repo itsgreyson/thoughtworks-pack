@@ -1,0 +1,14 @@
+{
+ "name": "Cold Snap",
+ "icon": "minecraft:blue_ice",
+ "category": "patchouli:events",
+ "advancement": "greymatter:event/cold_snap_first",
+ "sortnum": 55,
+ "secret": true,
+ "pages": [
+  {
+   "type": "patchouli:text",
+   "text": "$(o)Elias:$() Not weather. The Forge held the warmth, and out here it lets go in gusts. Fingers go first, then judgement. Stand near a real fire. Dragon fire, if you have it."
+  }
+ ]
+}

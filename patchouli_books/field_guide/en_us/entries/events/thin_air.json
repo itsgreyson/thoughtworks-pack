@@ -1,0 +1,14 @@
+{
+ "name": "Thin Air",
+ "icon": "ad_astra:gas_tank",
+ "category": "patchouli:events",
+ "advancement": "greymatter:event/thin_air_onset",
+ "sortnum": 53,
+ "secret": true,
+ "pages": [
+  {
+   "type": "patchouli:text",
+   "text": "$(o)Cass:$() You notice it at the top of a breath, and then you notice you didn't get one. The Moon's air was the Forge's, and it's leaking. Suit on before the hatch opens. I know. I've heard it.$(br2)$(o)[margin, E] Tobias carried her in.$()"
+  }
+ ]
+}

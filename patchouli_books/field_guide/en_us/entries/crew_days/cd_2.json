@@ -1,0 +1,14 @@
+{
+ "name": "Crew Days 2",
+ "icon": "greymatter:lost_page",
+ "category": "patchouli:crew_days",
+ "advancement": "greymatter:lost_pages/cd_2",
+ "sortnum": 1,
+ "secret": true,
+ "pages": [
+  {
+   "type": "patchouli:text",
+   "text": "$(o)Hazel:$() Planted the first wheat by the lab today. Elias asked if it needed the Forge running. I told him wheat has been growing without the Forge for longer than he's been alive. He looked hurt."
+  }
+ ]
+}

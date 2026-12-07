@@ -1,0 +1,14 @@
+{
+ "name": "The Wither",
+ "icon": "minecraft:wither_skeleton_skull",
+ "category": "patchouli:bosses",
+ "advancement": "greymatter:field_guide/the_wither",
+ "sortnum": 47,
+ "secret": true,
+ "pages": [
+  {
+   "type": "patchouli:text",
+   "text": "$(o)Silas:$() Not born. Built. Someone stacked soul sand and three skulls and asked the fever to fill them. The fever always answers. It eats light and life alike. Build it far from anything you love, deep underground, and never by accident."
+  }
+ ]
+}

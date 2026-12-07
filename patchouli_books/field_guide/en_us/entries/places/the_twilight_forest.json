@@ -1,0 +1,14 @@
+{
+ "name": "The Twilight Forest",
+ "icon": "twilightforest:twilight_oak_sapling",
+ "category": "patchouli:places",
+ "advancement": "greymatter:field_guide/the_twilight_forest",
+ "sortnum": 3,
+ "secret": true,
+ "pages": [
+  {
+   "type": "patchouli:text",
+   "text": "$(o)Mira:$() A dream of a forest that never ended. The trees are taller than the sky and the paths remember being walked. Something keeps the towers. I'm going to find out what.$(br2)$(o)[margin, E] She did.$()"
+  }
+ ]
+}

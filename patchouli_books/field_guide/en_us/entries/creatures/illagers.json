@@ -1,0 +1,14 @@
+{
+ "name": "Illagers",
+ "icon": "minecraft:white_banner",
+ "category": "patchouli:creatures",
+ "advancement": "greymatter:field_guide/illagers",
+ "sortnum": 30,
+ "secret": true,
+ "pages": [
+  {
+   "type": "patchouli:text",
+   "text": "$(o)Silas:$() People who stayed and decided the fever was a god. Their banners are prayers. Their raids are pilgrimages. They are the only people left in the world who chose to be here, and they chose wrong."
+  }
+ ]
+}

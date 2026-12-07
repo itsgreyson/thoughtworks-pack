@@ -1,0 +1,14 @@
+{
+ "name": "Delirium",
+ "icon": "minecraft:fermented_spider_eye",
+ "category": "patchouli:events",
+ "advancement": "greymatter:event/fever_delirium_first",
+ "sortnum": 58,
+ "secret": true,
+ "pages": [
+  {
+   "type": "patchouli:text",
+   "text": "$(o)Rowan:$() Past a point, the fever stops being weather and becomes a mood. The restless come at any hour, blood moons come twice as thick, and the air takes your strength if you breathe it straight. Wear a mask. Turn something off. Footnote: we never saw this before the break. The Forge swallowed our smoke for us."
+  }
+ ]
+}

@@ -1,0 +1,14 @@
+{
+ "name": "Fever Scrap 5: The Deep Dark",
+ "icon": "greymatter:lost_page",
+ "category": "patchouli:fever_scraps",
+ "advancement": "greymatter:lost_pages/fs_5",
+ "sortnum": 25,
+ "secret": true,
+ "pages": [
+  {
+   "type": "patchouli:text",
+   "text": "$(o)unsigned:$() quiet quiet quiet it hears quiet it hears the heart it hears the heart quiet"
+  }
+ ]
+}

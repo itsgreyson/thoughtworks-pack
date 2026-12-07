@@ -1,0 +1,14 @@
+{
+ "name": "The Overworld",
+ "icon": "minecraft:grass_block",
+ "category": "patchouli:places",
+ "advancement": "greymatter:field_guide/the_overworld",
+ "sortnum": 0,
+ "secret": true,
+ "pages": [
+  {
+   "type": "patchouli:text",
+   "text": "$(o)Mira:$() It's the world's waking mind. Everything here is what it's sure of: stone, water, wheat, weather. The further you walk from the lab, the less sure it gets. I've mapped where the edges start going soft. You'll feel it before you see it."
+  }
+ ]
+}

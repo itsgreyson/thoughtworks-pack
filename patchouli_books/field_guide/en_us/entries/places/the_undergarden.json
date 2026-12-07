@@ -1,0 +1,14 @@
+{
+ "name": "The Undergarden",
+ "icon": "undergarden:catalyst",
+ "category": "patchouli:places",
+ "advancement": "greymatter:field_guide/the_undergarden",
+ "sortnum": 35,
+ "secret": true,
+ "pages": [
+  {
+   "type": "patchouli:text",
+   "text": "$(o)Mira:$() A dream of what lies underneath everything. It's dark here in a way the caves never are, because nothing down here expects light. The plants glow so they can see each other. Carry your own light, and don't follow any you didn't light.$(br2)$(o)[margin, E] She went down twice. She came up quieter both times.$()"
+  }
+ ]
+}

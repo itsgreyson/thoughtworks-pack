@@ -1,0 +1,14 @@
+{
+ "name": "The Hydra",
+ "icon": "twilightforest:hydra_trophy",
+ "category": "patchouli:bosses",
+ "advancement": "greymatter:field_guide/the_hydra",
+ "sortnum": 46,
+ "secret": true,
+ "pages": [
+  {
+   "type": "patchouli:text",
+   "text": "$(o)Mira:$() A fire swamp, three heads, and it regrows whatever you cut. The forest's fear of things that won't stay dead. Strike the necks while the mouths are open. Bring fire resistance. Bring friends.$(br2)$(o)[margin, E] Her last waypoint was past this swamp.$()"
+  }
+ ]
+}

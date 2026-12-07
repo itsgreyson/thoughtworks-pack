@@ -1,0 +1,7 @@
+{
+ "name": "Fever Scraps",
+ "description": "The people who stayed, and listened too long.",
+ "icon": "minecraft:rotten_flesh",
+ "parent": "patchouli:lost_pages",
+ "sortnum": 2
+}

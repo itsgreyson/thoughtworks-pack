@@ -1,0 +1,14 @@
+{
+ "name": "Fever Scrap 6: The End, on an illager banner",
+ "icon": "greymatter:lost_page",
+ "category": "patchouli:fever_scraps",
+ "advancement": "greymatter:lost_pages/fs_6",
+ "sortnum": 26,
+ "secret": true,
+ "pages": [
+  {
+   "type": "patchouli:text",
+   "text": "$(o)unsigned:$() the banners said the fever is a god. it is not a god. it is a fever. something is sick, and we prayed to its temperature."
+  }
+ ]
+}

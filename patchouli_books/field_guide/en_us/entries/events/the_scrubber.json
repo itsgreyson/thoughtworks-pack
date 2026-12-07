@@ -1,0 +1,14 @@
+{
+ "name": "The Scrubber",
+ "icon": "greymatter:scrubber_controller",
+ "category": "patchouli:events",
+ "advancement": "greymatter:event/scrubber_first",
+ "sortnum": 60,
+ "secret": true,
+ "pages": [
+  {
+   "type": "patchouli:text",
+   "text": "$(o)Gideon:$() My design, and I'm not proud of why we needed it. Charcoal, a fan and a great deal of power, and it pulls the fever out of the air. It costs more the worse things get, so build it before you need it. I built mine after."
+  }
+ ]
+}

@@ -1,0 +1,14 @@
+{
+ "name": "Exodus Log 1: Launch pad, Overworld",
+ "icon": "greymatter:lost_page",
+ "category": "patchouli:exodus_logs",
+ "advancement": "greymatter:lost_pages/ex_1",
+ "sortnum": 6,
+ "secret": true,
+ "pages": [
+  {
+   "type": "patchouli:text",
+   "text": "$(o)Gideon:$() Ship three is fuelled. The air's worse every month and the Forge isn't helping. I told E we should push it harder. He went quiet. We leave at dawn. Someone has to build what comes next."
+  }
+ ]
+}

@@ -1,0 +1,14 @@
+{
+ "name": "Wilden",
+ "icon": "ars_nouveau:wilden_horn",
+ "category": "patchouli:creatures",
+ "advancement": "greymatter:field_guide/wilden",
+ "sortnum": 26,
+ "secret": true,
+ "pages": [
+  {
+   "type": "patchouli:text",
+   "text": "$(o)Rowan:$() Magic's own animals, born from wild source when it pools too thick. Since the second ring went dark they've been showing up at night, angry. They aren't the problem. They're the symptom."
+  }
+ ]
+}

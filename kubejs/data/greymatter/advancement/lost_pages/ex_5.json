@@ -1,0 +1,19 @@
+{
+ "parent": "greymatter:field_guide/root",
+ "display": {
+  "icon": {
+   "id": "greymatter:lost_page"
+  },
+  "title": "Exodus Log 5: Moon colony",
+  "description": "Lost Page: Exodus Logs",
+  "frame": "task",
+  "show_toast": true,
+  "announce_to_chat": false,
+  "hidden": true
+ },
+ "criteria": {
+  "read": {
+   "trigger": "minecraft:impossible"
+  }
+ }
+}

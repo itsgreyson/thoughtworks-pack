@@ -1,0 +1,40 @@
+{
+ "parent": "greymatter:field_guide/root",
+ "display": {
+  "icon": {
+   "id": "minecraft:honeycomb"
+  },
+  "title": "Bees",
+  "description": "Field Guide: Creatures",
+  "frame": "task",
+  "show_toast": true,
+  "announce_to_chat": false,
+  "hidden": true
+ },
+ "criteria": {
+  "used": {
+   "trigger": "minecraft:item_used_on_block",
+   "conditions": {
+    "location": [
+     {
+      "condition": "minecraft:location_check",
+      "predicate": {
+       "block": {
+        "blocks": [
+         "minecraft:beehive",
+         "minecraft:bee_nest"
+        ]
+       }
+      }
+     },
+     {
+      "condition": "minecraft:match_tool",
+      "predicate": {
+       "items": "minecraft:shears"
+      }
+     }
+    ]
+   }
+  }
+ }
+}

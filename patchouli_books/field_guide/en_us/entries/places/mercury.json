@@ -1,0 +1,14 @@
+{
+ "name": "Mercury",
+ "icon": "ad_astra:mercury_stone",
+ "category": "patchouli:places",
+ "advancement": "greymatter:field_guide/mercury",
+ "sortnum": 42,
+ "secret": true,
+ "pages": [
+  {
+   "type": "patchouli:text",
+   "text": "$(o)Tobias:$() Closest to the sun. The shade side is survivable. The bright side is an argument you will lose. The shield used to take the worst of it. I'm setting up the observatory to measure how much it still does.$(br2)$(o)[margin, E] Forty percent and falling.$()"
+  }
+ ]
+}

@@ -1,0 +1,14 @@
+{
+ "name": "Bees",
+ "icon": "minecraft:honeycomb",
+ "category": "patchouli:creatures",
+ "advancement": "greymatter:field_guide/bees",
+ "sortnum": 27,
+ "secret": true,
+ "pages": [
+  {
+   "type": "patchouli:text",
+   "text": "$(o)Hazel:$() The world's most hardworking idea. They'll learn almost anything you teach them, slowly, flower by flower. Give them space and they'll give you everything. My favourite creatures. Don't tell the cows."
+  }
+ ]
+}

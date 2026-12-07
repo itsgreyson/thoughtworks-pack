@@ -1,0 +1,14 @@
+{
+ "name": "Solar Flare",
+ "icon": "minecraft:sunflower",
+ "category": "patchouli:events",
+ "advancement": "greymatter:event/solar_flare_first",
+ "sortnum": 54,
+ "secret": true,
+ "pages": [
+  {
+   "type": "patchouli:text",
+   "text": "$(o)Tobias:$() With the shield thin, flares come in waves. The warning is in the air first: bright, dry, a taste like coins. Get under stone or near a shield machine. Eleven minutes, usually. I've timed it.$(br2)$(o)[margin, E] He timed the last one too.$()"
+  }
+ ]
+}

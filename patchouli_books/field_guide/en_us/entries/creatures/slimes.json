@@ -1,0 +1,14 @@
+{
+ "name": "Slimes",
+ "icon": "minecraft:slime_ball",
+ "category": "patchouli:creatures",
+ "advancement": "greymatter:field_guide/slimes",
+ "sortnum": 25,
+ "secret": true,
+ "pages": [
+  {
+   "type": "patchouli:text",
+   "text": "$(o)Hazel:$() A thought that never finished deciding what to be. They split when you hit them, which is honestly fair. Excellent for sticky things. Brann says they're disgusting. Brann says that about soup."
+  }
+ ]
+}

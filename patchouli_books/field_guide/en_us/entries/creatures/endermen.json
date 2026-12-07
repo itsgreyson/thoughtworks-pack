@@ -1,0 +1,14 @@
+{
+ "name": "Endermen",
+ "icon": "minecraft:ender_pearl",
+ "category": "patchouli:creatures",
+ "advancement": "greymatter:field_guide/endermen",
+ "sortnum": 22,
+ "secret": true,
+ "pages": [
+  {
+   "type": "patchouli:text",
+   "text": "$(o)Rowan:$() They come from the edge of the mind, where thoughts stop making sense. Don't look them in the eye. Footnote: they move blocks around. Nobody has worked out why. Footnote two: I have a theory. It isn't comforting."
+  }
+ ]
+}

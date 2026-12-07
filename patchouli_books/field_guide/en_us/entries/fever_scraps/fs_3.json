@@ -1,0 +1,14 @@
+{
+ "name": "Fever Scrap 3: The Aether",
+ "icon": "greymatter:lost_page",
+ "category": "patchouli:fever_scraps",
+ "advancement": "greymatter:lost_pages/fs_3",
+ "sortnum": 23,
+ "secret": true,
+ "pages": [
+  {
+   "type": "patchouli:text",
+   "text": "$(o)unsigned:$() up here nothing falls. not rain, not leaves, not us. the fever can't reach this high. it doesn't need to. we are forgetting the ground."
+  }
+ ]
+}

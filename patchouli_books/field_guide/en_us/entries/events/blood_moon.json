@@ -1,0 +1,14 @@
+{
+ "name": "Blood Moon",
+ "icon": "minecraft:redstone",
+ "category": "patchouli:events",
+ "advancement": "greymatter:event/blood_moon_first",
+ "sortnum": 5,
+ "secret": true,
+ "pages": [
+  {
+   "type": "patchouli:text",
+   "text": "$(o)Silas:$() Bleed for a spell, bargain with a spirit, and the fever learns your scent. On some nights the moon goes red and everything it remembers comes looking. Stay in. Light every candle. Don't answer the door.$(br2)$(o)[margin, E] The last page in his hand.$()"
+  }
+ ]
+}

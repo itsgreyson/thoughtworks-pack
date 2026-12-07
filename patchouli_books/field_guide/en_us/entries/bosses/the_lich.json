@@ -1,0 +1,14 @@
+{
+ "name": "The Lich",
+ "icon": "twilightforest:lich_trophy",
+ "category": "patchouli:bosses",
+ "advancement": "greymatter:field_guide/the_lich",
+ "sortnum": 45,
+ "secret": true,
+ "pages": [
+  {
+   "type": "patchouli:text",
+   "text": "$(o)Mira:$() A wizard the forest dreamed out of stories about wizards. A tower, three shields, and a great many opinions. Knock the shields away and there's only bone underneath.$(br2)$(o)[margin, E] Silas would have wanted to talk to it first.$()"
+  }
+ ]
+}

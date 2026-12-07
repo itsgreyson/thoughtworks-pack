@@ -1,0 +1,14 @@
+{
+ "name": "Haze",
+ "icon": "minecraft:gray_dye",
+ "category": "patchouli:events",
+ "advancement": "greymatter:event/fever_haze",
+ "sortnum": 56,
+ "secret": true,
+ "pages": [
+  {
+   "type": "patchouli:text",
+   "text": "$(o)Hazel:$() The first sign is the light: a little grey at the edges, as if the day forgot to finish. Burning things for power here doesn't just make smoke. It gives the world a temperature, right where you're standing. Plants notice before people do."
+  }
+ ]
+}

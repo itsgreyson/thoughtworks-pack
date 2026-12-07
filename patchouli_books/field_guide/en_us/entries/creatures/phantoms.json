@@ -1,0 +1,14 @@
+{
+ "name": "Phantoms",
+ "icon": "minecraft:phantom_membrane",
+ "category": "patchouli:creatures",
+ "advancement": "greymatter:field_guide/phantoms",
+ "sortnum": 24,
+ "secret": true,
+ "pages": [
+  {
+   "type": "patchouli:text",
+   "text": "$(o)Silas:$() The world's tiredness. Go three nights without sleep and it comes for you on wings. They aren't cruel. They're reminders. Sleep. Please, sleep."
+  }
+ ]
+}

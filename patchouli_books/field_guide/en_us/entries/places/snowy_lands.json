@@ -1,0 +1,14 @@
+{
+ "name": "Snowy lands",
+ "icon": "minecraft:snowball",
+ "category": "patchouli:places",
+ "advancement": "greymatter:field_guide/snowy_lands",
+ "sortnum": 13,
+ "secret": true,
+ "pages": [
+  {
+   "type": "patchouli:text",
+   "text": "$(o)Tobias:$() Temperature here is lower than the model says it should be. It's been dropping a fraction of a degree a year since the Forge started drawing power. Nobody believes me."
+  }
+ ]
+}

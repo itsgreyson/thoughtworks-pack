@@ -1,0 +1,14 @@
+{
+ "name": "Old Stones 1: Desert temple, rubbing",
+ "icon": "greymatter:lost_page",
+ "category": "patchouli:old_stones",
+ "advancement": "greymatter:lost_pages/os_1",
+ "sortnum": 10,
+ "secret": true,
+ "pages": [
+  {
+   "type": "patchouli:text",
+   "text": "$(o)Rowan's translation:$() \"...we raised the [mind? heart?] a cradle of stone... it held... until we asked it to [carry? lift?] us...\" Footnote: if this says what I think it says, we are not the first to try."
+  }
+ ]
+}

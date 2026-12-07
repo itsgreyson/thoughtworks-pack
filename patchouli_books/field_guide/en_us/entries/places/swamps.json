@@ -1,0 +1,14 @@
+{
+ "name": "Swamps",
+ "icon": "minecraft:lily_pad",
+ "category": "patchouli:places",
+ "advancement": "greymatter:field_guide/swamps",
+ "sortnum": 11,
+ "secret": true,
+ "pages": [
+  {
+   "type": "patchouli:text",
+   "text": "$(o)Silas:$() Slow water, slow thoughts. Herbs grow here that remember things: sage, belladonna, mandrake. The witches who used to live in these huts weren't witches. They were listening. Bring candles."
+  }
+ ]
+}

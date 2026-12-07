@@ -1,0 +1,24 @@
+{
+ "parent": "greymatter:field_guide/root",
+ "display": {
+  "icon": {
+   "id": "minecraft:slime_ball"
+  },
+  "title": "Slimes",
+  "description": "Field Guide: Creatures",
+  "frame": "task",
+  "show_toast": true,
+  "announce_to_chat": false,
+  "hidden": true
+ },
+ "criteria": {
+  "met": {
+   "trigger": "minecraft:player_killed_entity",
+   "conditions": {
+    "entity": {
+     "type": "minecraft:slime"
+    }
+   }
+  }
+ }
+}

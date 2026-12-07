@@ -1,0 +1,30 @@
+{
+ "parent": "greymatter:field_guide/root",
+ "display": {
+  "icon": {
+   "id": "minecraft:stone"
+  },
+  "title": "Mountains",
+  "description": "Field Guide: Places",
+  "frame": "task",
+  "show_toast": true,
+  "announce_to_chat": false,
+  "hidden": true
+ },
+ "criteria": {
+  "reached": {
+   "trigger": "minecraft:location",
+   "conditions": {
+    "player": {
+     "location": {
+      "position": {
+       "y": {
+        "min": 150
+       }
+      }
+     }
+    }
+   }
+  }
+ }
+}

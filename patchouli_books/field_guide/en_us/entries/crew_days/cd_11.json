@@ -1,0 +1,14 @@
+{
+ "name": "Crew Days 11",
+ "icon": "greymatter:lost_page",
+ "category": "patchouli:crew_days",
+ "advancement": "greymatter:lost_pages/cd_11",
+ "sortnum": 16,
+ "secret": true,
+ "pages": [
+  {
+   "type": "patchouli:text",
+   "text": "$(o)Brann:$() Made E a wrench for the Forge's tenth year. Proper steel, balanced right, his initial on the grip. He hasn't put it down since. Says it's the best tool he's ever owned. Told him I know."
+  }
+ ]
+}

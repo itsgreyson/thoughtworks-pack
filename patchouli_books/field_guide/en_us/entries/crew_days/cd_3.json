@@ -1,0 +1,14 @@
+{
+ "name": "Crew Days 3",
+ "icon": "greymatter:lost_page",
+ "category": "patchouli:crew_days",
+ "advancement": "greymatter:lost_pages/cd_3",
+ "sortnum": 2,
+ "secret": true,
+ "pages": [
+  {
+   "type": "patchouli:text",
+   "text": "$(o)Mira:$() Mapped a valley nobody had named. Named it after Silas, because it was quiet and full of fog. He pretended not to care. He went and visited it three times."
+  }
+ ]
+}

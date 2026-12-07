@@ -1,0 +1,14 @@
+{
+ "name": "Crew Days 6",
+ "icon": "greymatter:lost_page",
+ "category": "patchouli:crew_days",
+ "advancement": "greymatter:lost_pages/cd_6",
+ "sortnum": 5,
+ "secret": true,
+ "pages": [
+  {
+   "type": "patchouli:text",
+   "text": "$(o)Elias:$() Seven of us. One machine. A world that finally holds still. If I could stop time anywhere, it would be this evening, with everyone arguing about pie."
+  }
+ ]
+}

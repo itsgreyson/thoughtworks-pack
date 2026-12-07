@@ -1,0 +1,14 @@
+{
+ "name": "Knowledge",
+ "icon": "minecraft:book",
+ "category": "patchouli:events",
+ "advancement": "greymatter:event/knowledge_learned",
+ "sortnum": 33,
+ "secret": true,
+ "pages": [
+  {
+   "type": "patchouli:text",
+   "text": "$(o)Elias:$() The Forge remembered how to make everything. When it broke, it forgot. When you rebuild a ring, it remembers a little, and so does your team. You aren't learning recipes. You're helping a mind recover."
+  }
+ ]
+}

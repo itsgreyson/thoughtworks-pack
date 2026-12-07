@@ -1,0 +1,14 @@
+{
+ "name": "Fever Scrap 2: Twilight Forest, carved in bark",
+ "icon": "greymatter:lost_page",
+ "category": "patchouli:fever_scraps",
+ "advancement": "greymatter:lost_pages/fs_2",
+ "sortnum": 22,
+ "secret": true,
+ "pages": [
+  {
+   "type": "patchouli:text",
+   "text": "$(o)unsigned:$() the paths walk back. the paths walk back. i left the trail at the big oak and the big oak was waiting further on."
+  }
+ ]
+}

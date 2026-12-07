@@ -1,0 +1,14 @@
+{
+ "name": "Dragons",
+ "icon": "iceandfire:dragonscales_red",
+ "category": "patchouli:creatures",
+ "advancement": "greymatter:field_guide/dragons",
+ "sortnum": 6,
+ "secret": true,
+ "pages": [
+  {
+   "type": "patchouli:text",
+   "text": "$(o)Cass:$() The world's oldest thoughts, with wings: heat, cold, storm, from before anything held them. Everyone says leave them alone. I say look at them. Has anything ever looked more alive? I'm going to raise one. Don't tell E."
+  }
+ ]
+}

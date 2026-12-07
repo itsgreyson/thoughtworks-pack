@@ -1,0 +1,424 @@
+{
+ "type": "minecraft:chest",
+ "pools": [
+  {
+   "rolls": 1,
+   "conditions": [
+    {
+     "condition": "minecraft:random_chance",
+     "chance": 0.1
+    }
+   ],
+   "entries": [
+    {
+     "type": "minecraft:item",
+     "name": "greymatter:lost_page",
+     "functions": [
+      {
+       "function": "minecraft:set_custom_data",
+       "tag": "{page:\"cd_1\",set:\"crew_days\"}"
+      },
+      {
+       "function": "minecraft:set_name",
+       "target": "item_name",
+       "name": {
+        "text": "Crew Days 1",
+        "italic": false
+       }
+      },
+      {
+       "function": "minecraft:set_lore",
+       "mode": "append",
+       "lore": [
+        {
+         "text": "Crew Days, Brann",
+         "color": "gray",
+         "italic": true
+        },
+        {
+         "text": "Use to bind it into the Field Guide.",
+         "color": "dark_gray",
+         "italic": false
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "type": "minecraft:item",
+     "name": "greymatter:lost_page",
+     "functions": [
+      {
+       "function": "minecraft:set_custom_data",
+       "tag": "{page:\"cd_2\",set:\"crew_days\"}"
+      },
+      {
+       "function": "minecraft:set_name",
+       "target": "item_name",
+       "name": {
+        "text": "Crew Days 2",
+        "italic": false
+       }
+      },
+      {
+       "function": "minecraft:set_lore",
+       "mode": "append",
+       "lore": [
+        {
+         "text": "Crew Days, Hazel",
+         "color": "gray",
+         "italic": true
+        },
+        {
+         "text": "Use to bind it into the Field Guide.",
+         "color": "dark_gray",
+         "italic": false
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "type": "minecraft:item",
+     "name": "greymatter:lost_page",
+     "functions": [
+      {
+       "function": "minecraft:set_custom_data",
+       "tag": "{page:\"cd_3\",set:\"crew_days\"}"
+      },
+      {
+       "function": "minecraft:set_name",
+       "target": "item_name",
+       "name": {
+        "text": "Crew Days 3",
+        "italic": false
+       }
+      },
+      {
+       "function": "minecraft:set_lore",
+       "mode": "append",
+       "lore": [
+        {
+         "text": "Crew Days, Mira",
+         "color": "gray",
+         "italic": true
+        },
+        {
+         "text": "Use to bind it into the Field Guide.",
+         "color": "dark_gray",
+         "italic": false
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "type": "minecraft:item",
+     "name": "greymatter:lost_page",
+     "functions": [
+      {
+       "function": "minecraft:set_custom_data",
+       "tag": "{page:\"cd_4\",set:\"crew_days\"}"
+      },
+      {
+       "function": "minecraft:set_name",
+       "target": "item_name",
+       "name": {
+        "text": "Crew Days 4",
+        "italic": false
+       }
+      },
+      {
+       "function": "minecraft:set_lore",
+       "mode": "append",
+       "lore": [
+        {
+         "text": "Crew Days, Cass",
+         "color": "gray",
+         "italic": true
+        },
+        {
+         "text": "Use to bind it into the Field Guide.",
+         "color": "dark_gray",
+         "italic": false
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "type": "minecraft:item",
+     "name": "greymatter:lost_page",
+     "functions": [
+      {
+       "function": "minecraft:set_custom_data",
+       "tag": "{page:\"cd_5\",set:\"crew_days\"}"
+      },
+      {
+       "function": "minecraft:set_name",
+       "target": "item_name",
+       "name": {
+        "text": "Crew Days 5",
+        "italic": false
+       }
+      },
+      {
+       "function": "minecraft:set_lore",
+       "mode": "append",
+       "lore": [
+        {
+         "text": "Crew Days, Silas",
+         "color": "gray",
+         "italic": true
+        },
+        {
+         "text": "Use to bind it into the Field Guide.",
+         "color": "dark_gray",
+         "italic": false
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "type": "minecraft:item",
+     "name": "greymatter:lost_page",
+     "functions": [
+      {
+       "function": "minecraft:set_custom_data",
+       "tag": "{page:\"cd_6\",set:\"crew_days\"}"
+      },
+      {
+       "function": "minecraft:set_name",
+       "target": "item_name",
+       "name": {
+        "text": "Crew Days 6",
+        "italic": false
+       }
+      },
+      {
+       "function": "minecraft:set_lore",
+       "mode": "append",
+       "lore": [
+        {
+         "text": "Crew Days, Elias",
+         "color": "gray",
+         "italic": true
+        },
+        {
+         "text": "Use to bind it into the Field Guide.",
+         "color": "dark_gray",
+         "italic": false
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "type": "minecraft:item",
+     "name": "greymatter:lost_page",
+     "functions": [
+      {
+       "function": "minecraft:set_custom_data",
+       "tag": "{page:\"ex_1\",set:\"exodus_logs\"}"
+      },
+      {
+       "function": "minecraft:set_name",
+       "target": "item_name",
+       "name": {
+        "text": "Exodus Log 1: Launch pad, Overworld",
+        "italic": false
+       }
+      },
+      {
+       "function": "minecraft:set_lore",
+       "mode": "append",
+       "lore": [
+        {
+         "text": "Exodus Log, Gideon",
+         "color": "gray",
+         "italic": true
+        },
+        {
+         "text": "Use to bind it into the Field Guide.",
+         "color": "dark_gray",
+         "italic": false
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "type": "minecraft:item",
+     "name": "greymatter:lost_page",
+     "functions": [
+      {
+       "function": "minecraft:set_custom_data",
+       "tag": "{page:\"cd_7\",set:\"crew_days\"}"
+      },
+      {
+       "function": "minecraft:set_name",
+       "target": "item_name",
+       "name": {
+        "text": "Crew Days 7",
+        "italic": false
+       }
+      },
+      {
+       "function": "minecraft:set_lore",
+       "mode": "append",
+       "lore": [
+        {
+         "text": "Crew Days, Tobias",
+         "color": "gray",
+         "italic": true
+        },
+        {
+         "text": "Use to bind it into the Field Guide.",
+         "color": "dark_gray",
+         "italic": false
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "type": "minecraft:item",
+     "name": "greymatter:lost_page",
+     "functions": [
+      {
+       "function": "minecraft:set_custom_data",
+       "tag": "{page:\"cd_8\",set:\"crew_days\"}"
+      },
+      {
+       "function": "minecraft:set_name",
+       "target": "item_name",
+       "name": {
+        "text": "Crew Days 8",
+        "italic": false
+       }
+      },
+      {
+       "function": "minecraft:set_lore",
+       "mode": "append",
+       "lore": [
+        {
+         "text": "Crew Days, Silas",
+         "color": "gray",
+         "italic": true
+        },
+        {
+         "text": "Use to bind it into the Field Guide.",
+         "color": "dark_gray",
+         "italic": false
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "type": "minecraft:item",
+     "name": "greymatter:lost_page",
+     "functions": [
+      {
+       "function": "minecraft:set_custom_data",
+       "tag": "{page:\"cd_9\",set:\"crew_days\"}"
+      },
+      {
+       "function": "minecraft:set_name",
+       "target": "item_name",
+       "name": {
+        "text": "Crew Days 9",
+        "italic": false
+       }
+      },
+      {
+       "function": "minecraft:set_lore",
+       "mode": "append",
+       "lore": [
+        {
+         "text": "Crew Days, Mira",
+         "color": "gray",
+         "italic": true
+        },
+        {
+         "text": "Use to bind it into the Field Guide.",
+         "color": "dark_gray",
+         "italic": false
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "type": "minecraft:item",
+     "name": "greymatter:lost_page",
+     "functions": [
+      {
+       "function": "minecraft:set_custom_data",
+       "tag": "{page:\"cd_10\",set:\"crew_days\"}"
+      },
+      {
+       "function": "minecraft:set_name",
+       "target": "item_name",
+       "name": {
+        "text": "Crew Days 10",
+        "italic": false
+       }
+      },
+      {
+       "function": "minecraft:set_lore",
+       "mode": "append",
+       "lore": [
+        {
+         "text": "Crew Days, Hazel",
+         "color": "gray",
+         "italic": true
+        },
+        {
+         "text": "Use to bind it into the Field Guide.",
+         "color": "dark_gray",
+         "italic": false
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "type": "minecraft:item",
+     "name": "greymatter:lost_page",
+     "functions": [
+      {
+       "function": "minecraft:set_custom_data",
+       "tag": "{page:\"cd_11\",set:\"crew_days\"}"
+      },
+      {
+       "function": "minecraft:set_name",
+       "target": "item_name",
+       "name": {
+        "text": "Crew Days 11",
+        "italic": false
+       }
+      },
+      {
+       "function": "minecraft:set_lore",
+       "mode": "append",
+       "lore": [
+        {
+         "text": "Crew Days, Brann",
+         "color": "gray",
+         "italic": true
+        },
+        {
+         "text": "Use to bind it into the Field Guide.",
+         "color": "dark_gray",
+         "italic": false
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

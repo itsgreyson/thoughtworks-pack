@@ -1,0 +1,14 @@
+{
+ "name": "The Aether",
+ "icon": "minecraft:glowstone",
+ "category": "patchouli:places",
+ "advancement": "greymatter:field_guide/the_aether",
+ "sortnum": 34,
+ "secret": true,
+ "pages": [
+  {
+   "type": "patchouli:text",
+   "text": "$(o)Mira:$() A dream of open sky. Islands hang where the world forgot to put the ground, and the light comes from everywhere at once. Cass wants to live here. Look for the bronze doors in the hills: someone sealed something behind them, and they meant it to stay sealed.$(br2)$(o)[margin, E] Cass said she'd build us a house up here. After.$()"
+  }
+ ]
+}

@@ -1,0 +1,14 @@
+{
+ "name": "Villagers",
+ "icon": "minecraft:emerald",
+ "category": "patchouli:creatures",
+ "advancement": "greymatter:field_guide/villagers",
+ "sortnum": 1,
+ "secret": true,
+ "pages": [
+  {
+   "type": "patchouli:text",
+   "text": "$(o)Hazel:$() They farm, they trade, they go to bed on time. They don't speak, and they don't remember you. I think they're the world remembering us, and getting the details wrong. Be kind to them anyway.$(br2)$(o)[margin, E] Silas asked one its name for a week. Same smile every day.$()"
+  }
+ ]
+}

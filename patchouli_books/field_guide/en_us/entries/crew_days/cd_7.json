@@ -1,0 +1,14 @@
+{
+ "name": "Crew Days 7",
+ "icon": "greymatter:lost_page",
+ "category": "patchouli:crew_days",
+ "advancement": "greymatter:lost_pages/cd_7",
+ "sortnum": 12,
+ "secret": true,
+ "pages": [
+  {
+   "type": "patchouli:text",
+   "text": "$(o)Tobias:$() Logged 212 days of stable readings. Elias wants 300 before we call it a success. Cass wants a party now. Compromise reached: party at 300, cake at 212. Hazel is baking. Brann has been asked to stay out of the kitchen."
+  }
+ ]
+}

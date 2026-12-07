@@ -1,0 +1,14 @@
+{
+ "name": "Creepers",
+ "icon": "minecraft:gunpowder",
+ "category": "patchouli:creatures",
+ "advancement": "greymatter:field_guide/creepers",
+ "sortnum": 20,
+ "secret": true,
+ "pages": [
+  {
+   "type": "patchouli:text",
+   "text": "$(o)Brann:$() Walking powder kegs. Nobody knows what thought made these. I hope whoever had it felt bad. Shields, distance, and never, ever let one near the workshop."
+  }
+ ]
+}

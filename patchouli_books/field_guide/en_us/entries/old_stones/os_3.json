@@ -1,0 +1,14 @@
+{
+ "name": "Old Stones 3: Jungle temple, rubbing",
+ "icon": "greymatter:lost_page",
+ "category": "patchouli:old_stones",
+ "advancement": "greymatter:lost_pages/os_3",
+ "sortnum": 27,
+ "secret": true,
+ "pages": [
+  {
+   "type": "patchouli:text",
+   "text": "$(o)Rowan's translation:$() \"...we fed it [green? growing?] and it grew. we fed it [fire] and it burned. we fed it [ourselves]...\" Footnote: the rest of the panel was chiselled off. Deliberately, I think."
+  }
+ ]
+}

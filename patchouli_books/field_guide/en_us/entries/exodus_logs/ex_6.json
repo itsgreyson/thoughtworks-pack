@@ -1,0 +1,14 @@
+{
+ "name": "Exodus Log 6: Venus station, relayed to the Moon",
+ "icon": "greymatter:lost_page",
+ "category": "patchouli:exodus_logs",
+ "advancement": "greymatter:lost_pages/ex_6",
+ "sortnum": 18,
+ "secret": true,
+ "pages": [
+  {
+   "type": "patchouli:text",
+   "text": "$(o)Gideon:$() The calorite here could power a city for a century. I said something like that to E once, about the Forge: imagine what it could do if we asked. We all wanted it. I pushed hardest. I should write that down somewhere it'll last."
+  }
+ ]
+}

@@ -1,0 +1,14 @@
+{
+ "name": "Ignis",
+ "icon": "cataclysm:ignitium_ingot",
+ "category": "patchouli:bosses",
+ "advancement": "greymatter:field_guide/ignis",
+ "sortnum": 8,
+ "secret": true,
+ "pages": [
+  {
+   "type": "patchouli:text",
+   "text": "$(o)Hazel:$() It found the hottest wound on Mars and sat in it until it grew this big. Everything in its domain is concentrated: heat, iron, temper. What it drops is worth having. I need two of its cores.$(br2)$(o)[margin, E] She got one.$()"
+  }
+ ]
+}

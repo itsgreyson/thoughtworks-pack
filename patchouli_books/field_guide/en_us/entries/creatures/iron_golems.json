@@ -1,0 +1,14 @@
+{
+ "name": "Iron Golems",
+ "icon": "minecraft:poppy",
+ "category": "patchouli:creatures",
+ "advancement": "greymatter:field_guide/iron_golems",
+ "sortnum": 28,
+ "secret": true,
+ "pages": [
+  {
+   "type": "patchouli:text",
+   "text": "$(o)Hazel:$() The world's dream of someone keeping watch. They guard villages that don't need guarding, against things the villagers never notice. They're gentle with children. I've seen one hand a flower to a villager."
+  }
+ ]
+}
