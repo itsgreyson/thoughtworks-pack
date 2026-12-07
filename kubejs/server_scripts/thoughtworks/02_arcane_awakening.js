@@ -9,13 +9,13 @@ ServerEvents.recipes(event => {
   // Modern Industrialization (incl. its steam age) is ch4: its bronze machine casing needs an Advanced Neural Circuit.
   // Its ELECTRIC age entry (LV machine hull) needs an Advanced Neural Circuit (ch4).
   if (Platform.isLoaded('modern_industrialization')) {
-    event.replaceInput({ id: 'modern_industrialization:steam_age/bronze/machine_casing_asbl' }, '#c:gears/bronze', 'thoughtworks:neural_circuit_advanced')
-    event.replaceInput({ id: 'modern_industrialization:electric_age/hull/lv_machine_hull_asbl' }, 'modern_industrialization:analog_circuit', 'thoughtworks:neural_circuit_advanced')
+    event.replaceInput({ id: 'modern_industrialization:steam_age/bronze/machine_casing_asbl' }, '#c:gears/bronze', 'thoughtworks:neural_circuit_basic')
+    event.replaceInput({ id: 'modern_industrialization:electric_age/hull/lv_machine_hull_asbl' }, 'modern_industrialization:analog_circuit', 'thoughtworks:neural_circuit_basic')
   }
 
   // MI's bronze boiler would also give #c:steam in ch2: gate it so MI stays ch4
   if (Platform.isLoaded('modern_industrialization')) {
-    event.replaceInput({ id: 'modern_industrialization:steam_age/bronze/boiler_asbl' }, 'minecraft:furnace', 'thoughtworks:neural_circuit_advanced')
+    event.replaceInput({ id: 'modern_industrialization:steam_age/bronze/boiler_asbl' }, 'minecraft:furnace', 'thoughtworks:neural_circuit_basic')
     event.remove({ id: 'modern_industrialization:assembler_generated/steam_age/bronze/boiler' })
   }
 

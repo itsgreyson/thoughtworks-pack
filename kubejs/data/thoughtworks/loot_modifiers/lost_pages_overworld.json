@@ -88,6 +88,30 @@
     {
      "condition": "neoforge:loot_table_id",
      "loot_table_id": "minecraft:chests/underwater_ruin_big"
+    },
+    {
+     "condition": "neoforge:loot_table_id",
+     "loot_table_id": "betterdungeons:skeleton_dungeon/chests/common"
+    },
+    {
+     "condition": "neoforge:loot_table_id",
+     "loot_table_id": "betterdungeons:skeleton_dungeon/chests/middle"
+    },
+    {
+     "condition": "neoforge:loot_table_id",
+     "loot_table_id": "betterdungeons:zombie_dungeon/chests/common"
+    },
+    {
+     "condition": "neoforge:loot_table_id",
+     "loot_table_id": "betterdungeons:zombie_dungeon/chests/special"
+    },
+    {
+     "condition": "neoforge:loot_table_id",
+     "loot_table_id": "betterdungeons:zombie_dungeon/chests/tombstone"
+    },
+    {
+     "condition": "neoforge:loot_table_id",
+     "loot_table_id": "betterdungeons:spider_dungeon/chests/egg_room"
     }
    ]
   }

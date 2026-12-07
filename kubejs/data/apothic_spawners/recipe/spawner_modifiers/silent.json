@@ -1,0 +1,16 @@
+{
+ "type": "apothic_spawners:spawner_modifier",
+ "mainhand": {
+  "tag": "minecraft:wool"
+ },
+ "stat_changes": [
+  {
+   "type": "apothic_spawners:silent",
+   "value": true
+  }
+ ],
+ "offhand": {
+  "item": "thoughtworks:cortex_martian"
+ },
+ "consumes_offhand": false
+}

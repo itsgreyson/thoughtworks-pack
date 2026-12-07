@@ -1,6 +1,6 @@
 // Fever / Scrubber recipes (core 0.1.29 blocks, DESIGN_POLLUTION.md). Balance lane, 2026-12-07.
 // Pollution starts with Mekanism (ch4, Greyson 2026-12-07; core 0.1.36), so Tier I is ch4: Create + Mekanism parts, gated
-// by an Advanced Neural Circuit (the ch4 token). Tier II (ch5) and III (ch8) take the previous chapter's cortex/circuits. Scaling rule: metal goes up per tier.
+// by a Basic Neural Circuit (the ch4 token; review H3: the Advanced one is made with Mekanism, so it can't gate Mekanism). Tier II (ch5) and III (ch8) take the previous chapter's cortex/circuits. Scaling rule: metal goes up per tier.
 // No machine makes these, so hand recipes are fine (machine-only rule doesn't apply).
 ServerEvents.recipes(event => {
   // Structure (ch4). Casing is bulk (about 20 per scrubber), so 2 per craft.
@@ -12,7 +12,7 @@ ServerEvents.recipes(event => {
   })
   event.shaped('thoughtworks:scrubber_controller', ['BTB', 'PCP', 'BNB'], {
     B: '#c:plates/steel', T: 'mekanism:basic_control_circuit', P: 'create:precision_mechanism', C: 'thoughtworks:scrubber_casing',
-    N: 'thoughtworks:neural_circuit_advanced'
+    N: 'thoughtworks:neural_circuit_basic'
   })
   // Filter beds: the tier of the machine
   event.shaped('thoughtworks:filter_bed_charcoal', ['WKW', 'KCK', 'WKW'], {

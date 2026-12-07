@@ -8,6 +8,42 @@
     {
      "condition": "neoforge:loot_table_id",
      "loot_table_id": "minecraft:chests/desert_pyramid"
+    },
+    {
+     "condition": "neoforge:loot_table_id",
+     "loot_table_id": "betterdeserttemples:chests/library"
+    },
+    {
+     "condition": "neoforge:loot_table_id",
+     "loot_table_id": "betterdeserttemples:chests/storage"
+    },
+    {
+     "condition": "neoforge:loot_table_id",
+     "loot_table_id": "betterdeserttemples:chests/tomb"
+    },
+    {
+     "condition": "neoforge:loot_table_id",
+     "loot_table_id": "betterdeserttemples:chests/food_storage"
+    },
+    {
+     "condition": "neoforge:loot_table_id",
+     "loot_table_id": "betterdeserttemples:chests/lab"
+    },
+    {
+     "condition": "neoforge:loot_table_id",
+     "loot_table_id": "betterdeserttemples:chests/wardrobe"
+    },
+    {
+     "condition": "neoforge:loot_table_id",
+     "loot_table_id": "betterdeserttemples:chests/statue"
+    },
+    {
+     "condition": "neoforge:loot_table_id",
+     "loot_table_id": "betterdeserttemples:chests/tomb_pharaoh"
+    },
+    {
+     "condition": "neoforge:loot_table_id",
+     "loot_table_id": "betterdeserttemples:chests/pharaoh_hidden"
     }
    ]
   }

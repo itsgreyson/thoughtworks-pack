@@ -20,3 +20,30 @@ RecipeViewerEvents.removeEntries('item', function (event) {
     'advancedperipherals:geo_scanner', 'justdirethings:upgrade_orescanner', 'justdirethings:upgrade_orexray',
     'occultism:divination_rod'].forEach(function (id) { event.remove(id) })
 })
+
+// Review H1/H5 (2026-12-07): closed MA seeds (+ their essences), leftover chunk loaders, ore finders, ore generators.
+RecipeViewerEvents.removeEntries('item', function (event) {
+  // keep in sync with server_scripts/thoughtworks/03_mystical_agriculture.js
+  ;[
+    // crafted alloys and signature products
+    'steel', 'brass', 'bronze', 'electrum', 'invar', 'constantan', 'signalum', 'lumium', 'enderium',
+    'conductive_alloy', 'energetic_alloy', 'vibrant_alloy', 'pulsating_alloy', 'redstone_alloy', 'soularium', 'end_steel',
+    'dark_steel', 'energized_steel', 'refined_glowstone', 'refined_obsidian', 'fluix', 'sky_stone',
+    'blazing_crystal', 'niotic_crystal', 'spirited_crystal', 'nitro_crystal', 'compressed_iron', 'pig_iron',
+    'ironwood', 'knightmetal', 'fiery_ingot', 'awakened_draconium', 'nether_star', 'dragon_egg', 'netherite',
+    'amethyst_bronze', 'copper_alloy', 'rose_gold', 'quartz_enriched_iron', 'grains_of_infinity', 'hop_graphite',
+    'graphite', 'cyanite', 'flux_infused_ingot', 'flux_infused_gem', 'soulium',
+    // End/planet metals: mined until Replication (ch13)
+    'draconium',
+    // mods not in the pack
+    'manasteel', 'elementium', 'terrasteel', 'gaia_spirit', 'manyullyn', 'queens_slime', 'hepatizon', 'slimesteel',
+    'starmetal', 'rock_crystal', 'neutronium'
+  ].forEach(function (n) {
+    event.remove('mysticalagriculture:' + n + '_seeds')
+    event.remove('mysticalagriculture:' + n + '_essence')
+  })
+  ;['mekanism:dimensional_stabilizer', 'advancedperipherals:chunk_controller', 'ars_nouveau:ritual_scrying',
+    'ars_nouveau:scryer_scroll', 'twilightforest:ore_magnet', 'twilightforest:ore_meter',
+    'industrialforegoing:ore_laser_base', 'industrialforegoing:laser_drill', 'occultism:dimensional_mineshaft'
+  ].forEach(function (id) { event.remove(id) })
+})

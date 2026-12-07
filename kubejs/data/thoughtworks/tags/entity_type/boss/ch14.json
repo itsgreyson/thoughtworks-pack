@@ -1,0 +1,21 @@
+{
+ "replace": false,
+ "values": [
+  {
+   "id": "mowziesmobs:frostmaw",
+   "required": false
+  },
+  {
+   "id": "twilightforest:snow_queen",
+   "required": false
+  },
+  {
+   "id": "twilightforest:alpha_yeti",
+   "required": false
+  },
+  {
+   "id": "cataclysm:the_leviathan",
+   "required": false
+  }
+ ]
+}

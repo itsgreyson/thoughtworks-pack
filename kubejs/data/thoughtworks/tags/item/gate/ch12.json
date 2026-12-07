@@ -20,6 +20,10 @@
   {
    "id": "cataclysm_spellbooks:ignis_chestplate_elytra",
    "required": false
+  },
+  {
+   "id": "ad_astra:jet_suit",
+   "required": false
   }
  ]
 }

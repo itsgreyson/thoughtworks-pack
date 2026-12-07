@@ -18,9 +18,20 @@ ServerEvents.recipes(event => {
     'mekanism:seismic_vibrator', 'mekanism:seismic_reader',
     'advancedperipherals:geo_scanner',
     'justdirethings:upgrade_orescanner', 'justdirethings:upgrade_orexray',
-    'occultism:divination_rod'
+    'occultism:divination_rod',
+    // review H5 (2026-12-07): leftovers
+    'mekanism:dimensional_stabilizer', 'advancedperipherals:chunk_controller',
+    'ars_nouveau:ritual_scrying', 'ars_nouveau:scryer_scroll',
+    // ore generators that are out (DESIGN.md: IF Laser Drill, Occultism Dimensional Mineshaft)
+    'industrialforegoing:ore_laser_base', 'industrialforegoing:laser_drill',
+    'occultism:dimensional_mineshaft'
   ]
   gone.forEach(id => event.remove({ output: id }))
+  // custom recipe types: also remove by id in case the output filter can't read them
+  event.remove({ id: 'occultism:ritual/craft_dimensional_mineshaft' })
+  event.remove({ id: 'ars_nouveau:ritual_scrying' })
+  // Twilight Forest ore magnet / ore meter have no recipe; they come from hill chests, overridden in
+  // kubejs/data/twilightforest/loot_table/hill_1..3.json
   // True Sight Staff ritual: the divination rod slot is a spyglass via a datapack override
   // (kubejs/data/occultism/recipe/ritual/craft_true_sight_staff.json); replaceInput doesn't reach occultism:ritual.
 })

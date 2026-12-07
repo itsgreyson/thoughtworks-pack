@@ -8,6 +8,10 @@
   {
    "id": "justdirethings:upgrade_elytra",
    "required": false
+  },
+  {
+   "id": "reliquary:rending_gale",
+   "required": false
   }
  ]
 }

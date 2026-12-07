@@ -24,6 +24,46 @@
     {
      "condition": "neoforge:loot_table_id",
      "loot_table_id": "minecraft:chests/bastion_hoglin_stable"
+    },
+    {
+     "condition": "neoforge:loot_table_id",
+     "loot_table_id": "betterfortresses:chests/hall"
+    },
+    {
+     "condition": "neoforge:loot_table_id",
+     "loot_table_id": "betterfortresses:chests/keep"
+    },
+    {
+     "condition": "neoforge:loot_table_id",
+     "loot_table_id": "betterfortresses:chests/quarters"
+    },
+    {
+     "condition": "neoforge:loot_table_id",
+     "loot_table_id": "betterfortresses:chests/storage"
+    },
+    {
+     "condition": "neoforge:loot_table_id",
+     "loot_table_id": "betterfortresses:chests/extra"
+    },
+    {
+     "condition": "neoforge:loot_table_id",
+     "loot_table_id": "betterfortresses:chests/worship"
+    },
+    {
+     "condition": "neoforge:loot_table_id",
+     "loot_table_id": "betterfortresses:chests/obsidian"
+    },
+    {
+     "condition": "neoforge:loot_table_id",
+     "loot_table_id": "betterfortresses:chests/puzzle"
+    },
+    {
+     "condition": "neoforge:loot_table_id",
+     "loot_table_id": "betterfortresses:chests/beacon"
+    },
+    {
+     "condition": "neoforge:loot_table_id",
+     "loot_table_id": "betterdungeons:small_nether_dungeon/chests/common"
     }
    ]
   }

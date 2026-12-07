@@ -12,7 +12,7 @@ ServerEvents.recipes(event => {
   if (!Platform.isLoaded('envirotech_legacy')) return
   // ch4
   event.remove({ id: 'envirotech_legacy:m_multiblocks/m_solar/solar_array_cont_1' })
-  event.shaped('envirotech_legacy:solar_cont_1', ["TZT", "CBC", "TCT"], { T: '#c:storage_blocks/litherite', C: '#c:storage_blocks/lapis', B: '#envirotech_legacy:solar_cells', Z: 'thoughtworks:neural_circuit_advanced' }).id('thoughtworks:envirotech/solar_array_cont_1')
+  event.shaped('envirotech_legacy:solar_cont_1', ["TZT", "CBC", "TCT"], { T: '#c:storage_blocks/litherite', C: '#c:storage_blocks/lapis', B: '#envirotech_legacy:solar_cells', Z: 'thoughtworks:neural_circuit_basic' }).id('thoughtworks:envirotech/solar_array_cont_1')
   // ch9
   event.remove({ id: 'envirotech_legacy:m_multiblocks/m_lightning/lightning_cont_1' })
   event.shaped('envirotech_legacy:lightning_cont_1', ["CZC", "TRT", "TIT"], { R: 'envirotech_legacy:lightning_rod_insulated', T: '#c:storage_blocks/litherite', I: '#c:storage_blocks/iron', C: 'envirotech_legacy:interconnect', Z: 'thoughtworks:cortex_lunar' }).id('thoughtworks:envirotech/lightning_cont_1')
@@ -125,6 +125,19 @@ ServerEvents.recipes(event => {
   event.shaped('envirotech_legacy:structure_frame_2', [' a ', 'tBt', ' b '], {
     a: '#c:ingots/gold', b: '#c:gems/lapis', t: 'aether:zanite_gemstone', B: 'envirotech_legacy:structure_frame_1'
   }).id('thoughtworks:envirotech/structure_frame_2')
+  // Fit the pack's recipe rules (Greyson 2026-12-07): parts come from more than one crafting method.
+  // Photovoltaic cell: Create's polished rose quartz (sandpaper) instead of plain quartz. T1 solar cell: a Mekanism
+  // basic control circuit (Metallurgic Infuser) instead of redstone dust. Controllers already use storage blocks
+  // (the scaling rule); frames, connectors and panels are bulk building parts, so they stay as the mod has them.
+  event.remove({ id: 'envirotech_legacy:m_multiblocks/m_solar/photovoltaic_cell' })
+  event.shaped('envirotech_legacy:photovoltaic_cell', [' l ', 'lql', ' l '], {
+    l: '#c:gems/lapis', q: 'create:polished_rose_quartz'
+  }).id('thoughtworks:envirotech/photovoltaic_cell')
+  event.remove({ id: 'envirotech_legacy:m_multiblocks/m_solar/solar_cell_litherite' })
+  event.shaped('envirotech_legacy:solar_cell_litherite', ['ttt', 'sss', 'rir'], {
+    t: '#c:gems/litherite', s: 'envirotech_legacy:photovoltaic_cell', i: 'envirotech_legacy:interconnect',
+    r: 'mekanism:basic_control_circuit'
+  }).id('thoughtworks:envirotech/solar_cell_litherite')
   ;['draconicevolution_deepslate_draconium_ore', 'draconicevolution_end_draconium_ore', 'draconicevolution_nether_draconium_ore', 'draconicevolution_overworld_draconium_ore', 'iesnium', 'malum_blazing_quartz_ore', 'malum_deepslate_soulstone_ore', 'malum_soulstone_ore', 'charged_certus_quartz', 'soulium'].forEach(function (r) {
     event.remove({ id: 'envirotech_legacy:envirotech_legacy/void_ore_miner/' + r })
   })

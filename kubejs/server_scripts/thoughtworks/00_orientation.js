@@ -21,16 +21,16 @@ ServerEvents.recipes(event => {
   // Jetpacks are chapter 4: both strap recipes need an Advanced Neural Circuit
   if (Platform.isLoaded('simplyjetpacks')) {
     event.remove({ id: 'simplyjetpacks:leather_strap' })
-    event.shaped('simplyjetpacks:leather_strap', ['LIL', 'LNL'], { L: '#c:leathers', I: '#c:ingots/iron', N: 'thoughtworks:neural_circuit_advanced' }).id(ID('leather_strap'))
+    event.shaped('simplyjetpacks:leather_strap', ['LIL', 'LNL'], { L: '#c:leathers', I: '#c:ingots/iron', N: 'thoughtworks:neural_circuit_basic' }).id(ID('leather_strap'))
   }
   if (Platform.isLoaded('ironjetpacks')) {
     event.remove({ id: 'ironjetpacks:strap' })
-    event.shaped('ironjetpacks:strap', [' I ', 'LNL', ' I '], { L: '#c:leathers', I: '#c:nuggets/iron', N: 'thoughtworks:neural_circuit_advanced' }).id(ID('strap'))
+    event.shaped('ironjetpacks:strap', [' I ', 'LNL', ' I '], { L: '#c:leathers', I: '#c:nuggets/iron', N: 'thoughtworks:neural_circuit_basic' }).id(ID('strap'))
   }
 
   // Mekanism is chapter 4: its entry machine needs an Advanced Neural Circuit (in place, keeps the recipe id)
   if (Platform.isLoaded('mekanism')) {
-    event.replaceInput({ id: 'mekanism:metallurgic_infuser' }, 'minecraft:furnace', 'thoughtworks:neural_circuit_advanced')
+    event.replaceInput({ id: 'mekanism:metallurgic_infuser' }, 'minecraft:furnace', 'thoughtworks:neural_circuit_basic')
   }
 
   // Oritech 2x2 steel (2 iron + 2 coal) bypasses the ch3 steel gate: removed (steel comes from Immersive Engineering in ch3)

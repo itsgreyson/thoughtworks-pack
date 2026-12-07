@@ -28,6 +28,26 @@
   {
    "id": "oritech:jetpack_exo_elytra",
    "required": false
+  },
+  {
+   "id": "evilcraft:broom",
+   "required": false
+  },
+  {
+   "id": "hexerei:mahogany_broom",
+   "required": false
+  },
+  {
+   "id": "hexerei:willow_broom",
+   "required": false
+  },
+  {
+   "id": "hexerei:witch_hazel_broom",
+   "required": false
+  },
+  {
+   "id": "artifacts:helium_flamingo",
+   "required": false
   }
  ]
 }

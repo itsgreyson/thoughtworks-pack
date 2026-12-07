@@ -1,0 +1,17 @@
+{
+ "replace": false,
+ "values": [
+  {
+   "id": "minecraft:ender_dragon",
+   "required": false
+  },
+  {
+   "id": "cataclysm:ender_guardian",
+   "required": false
+  },
+  {
+   "id": "iceandfire:fire_dragon",
+   "required": false
+  }
+ ]
+}

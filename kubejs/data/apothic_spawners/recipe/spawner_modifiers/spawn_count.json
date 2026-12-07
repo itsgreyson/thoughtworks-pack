@@ -1,0 +1,17 @@
+{
+ "type": "apothic_spawners:spawner_modifier",
+ "mainhand": {
+  "item": "minecraft:fermented_spider_eye"
+ },
+ "stat_changes": [
+  {
+   "type": "apothic_spawners:spawn_count",
+   "value": 2,
+   "max": 16
+  }
+ ],
+ "offhand": {
+  "item": "thoughtworks:cortex_martian"
+ },
+ "consumes_offhand": false
+}

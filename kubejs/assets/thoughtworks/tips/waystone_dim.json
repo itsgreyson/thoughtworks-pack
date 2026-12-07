@@ -5,7 +5,7 @@
     "color": "#6FA8FF"
   },
   "text": {
-    "text": "Waystones only work inside one dimension. Portals and rockets cross between worlds."
+    "text": "Don't trust a waystone to carry you between worlds. Portals and rockets will."
   },
   "conditions": {
     "advancements": {

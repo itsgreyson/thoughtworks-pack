@@ -1,0 +1,13 @@
+{
+ "replace": false,
+ "values": [
+  {
+   "id": "twilightforest:ur_ghast",
+   "required": false
+  },
+  {
+   "id": "aether:sun_spirit",
+   "required": false
+  }
+ ]
+}

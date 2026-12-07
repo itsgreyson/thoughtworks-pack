@@ -1,0 +1,13 @@
+{
+ "replace": false,
+ "values": [
+  {
+   "id": "cataclysm:ignis",
+   "required": false
+  },
+  {
+   "id": "cataclysm:netherite_monstrosity",
+   "required": false
+  }
+ ]
+}

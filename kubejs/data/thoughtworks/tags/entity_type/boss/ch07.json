@@ -1,0 +1,17 @@
+{
+ "replace": false,
+ "values": [
+  {
+   "id": "twilightforest:naga",
+   "required": false
+  },
+  {
+   "id": "twilightforest:lich",
+   "required": false
+  },
+  {
+   "id": "aether:slider",
+   "required": false
+  }
+ ]
+}

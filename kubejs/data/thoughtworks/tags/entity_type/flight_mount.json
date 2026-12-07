@@ -1,0 +1,25 @@
+{
+ "replace": false,
+ "values": [
+  {
+   "id": "evilcraft:broom",
+   "required": false
+  },
+  {
+   "id": "hexerei:broom",
+   "required": false
+  },
+  {
+   "id": "aether:phyg",
+   "required": false
+  },
+  {
+   "id": "aether:flying_cow",
+   "required": false
+  },
+  {
+   "id": "mekanismadditions:balloon",
+   "required": false
+  }
+ ]
+}

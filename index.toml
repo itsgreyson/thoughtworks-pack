@@ -104,7 +104,7 @@ hash = "4c79be07014b3b3d3384822724bcd1cc6b79cb8fb824a99271187845064101cb"
 
 [[files]]
 file = "config/ftbquests/quests/lang/en_us.snbt"
-hash = "88191962ce080abfbbd1d8bebb0200f842d054a01db3cb8a9c1d6b5ac1d18ab9"
+hash = "81dc3a9cafe0e32161eb3987ba73affef7351ecf285f0a32ffdef9b7a06df3a8"
 
 [[files]]
 file = "config/iceandfire/iaf-client.json"
@@ -151,7 +151,7 @@ hash = "3c29851444e7c8ceb1110705588b51c6451e997b9f751af20428717efb43ee1f"
 
 [[files]]
 file = "kubejs/assets/thoughtworks/lang/en_us.json"
-hash = "df18724df496c4cbac5fa1a6b18daab9160d8e12383f436f4c3afc3a4f2af014"
+hash = "6ceb20f9b36a1c6cb2173139ee1e860973952176bb166adcb9c9f85a14d67ac6"
 
 [[files]]
 file = "kubejs/assets/thoughtworks/models/item/engineer_compass.json"
@@ -447,7 +447,7 @@ hash = "c0186fc9ddfc9ac013d51ed331ef518565239a4f1689fcd68b39861080061093"
 
 [[files]]
 file = "kubejs/assets/thoughtworks/tips/notes.json"
-hash = "2e18349aa216b1d3902591576fe93633f2c19972a4d423f95e49a2db74eed05d"
+hash = "d97338a16573e2878f3218ac560899ede59a1ff5f608cf5fa80c67ddf450b3ab"
 
 [[files]]
 file = "kubejs/assets/thoughtworks/tips/pillars.json"
@@ -519,7 +519,7 @@ hash = "be00886a6650ee19d912fff788dacd8c7f680b15364eef576266c99eabb6d042"
 
 [[files]]
 file = "kubejs/assets/thoughtworks/tips/waystone_dim.json"
-hash = "cb21c49baac49a481c5eaee4a4ee84c709897627c29151adcc0c0beccbf572cc"
+hash = "b108031bacdb58c979ef40f1dd4ba180e273ca88e28fcda2bea1e8e061c58a3b"
 
 [[files]]
 file = "kubejs/assets/thoughtworks/tips/waystones.json"
@@ -527,11 +527,75 @@ hash = "c138c3f4f9ee7450632f7b43784e6480918b3e94c86d8b6dc9307ef871b1a2cc"
 
 [[files]]
 file = "kubejs/client_scripts/thoughtworks_jei.js"
-hash = "8a25ee0e255449ff9b974cbd62815de1128b003ded63ea8f081ce336f4b20030"
+hash = "4c725062fdced447b54dba7886092445a748e8808817933365af49c031d4edd8"
 
 [[files]]
 file = "kubejs/data/ae2/tags/worldgen/biome/has_meteorites.json"
 hash = "bef4d172fc1bfb34d342e79090726c4a0c272dd404783c3ea022b992e0e0415e"
+
+[[files]]
+file = "kubejs/data/apothic_spawners/recipe/spawner_modifiers/burning.json"
+hash = "b8489d7e3c1d2ef31fb945b6fcc781ad3164fedd540bb452a6cb1b2a390637b0"
+
+[[files]]
+file = "kubejs/data/apothic_spawners/recipe/spawner_modifiers/echoing.json"
+hash = "9a17323fc31bf4c1e7e3edf2aa74098d84c053038aeaac64a9ff135824c5151b"
+
+[[files]]
+file = "kubejs/data/apothic_spawners/recipe/spawner_modifiers/ignore_conditions.json"
+hash = "596393d0755b31b0bb847efcd1d6bb3f382ed382273db4c0a7de0c8c1b09cc57"
+
+[[files]]
+file = "kubejs/data/apothic_spawners/recipe/spawner_modifiers/ignore_light.json"
+hash = "cae18f21e8e20516b52d02e3832bfddf64c9a4617afa5023c321c7a9b04f6edb"
+
+[[files]]
+file = "kubejs/data/apothic_spawners/recipe/spawner_modifiers/ignore_players.json"
+hash = "cb5c52467fc077529bf2c22da8ac1bd5fe321549543b8306736437df2e1c7630"
+
+[[files]]
+file = "kubejs/data/apothic_spawners/recipe/spawner_modifiers/initial_health.json"
+hash = "8e3ebf0947e145a01908c06e0a6df3507883f7098b7dce82430f1a0c834e9630"
+
+[[files]]
+file = "kubejs/data/apothic_spawners/recipe/spawner_modifiers/max_delay.json"
+hash = "5ad5eb7ba302698260df9b598c9cb52d1b01593f87b9b067eb2a0133f543f5cb"
+
+[[files]]
+file = "kubejs/data/apothic_spawners/recipe/spawner_modifiers/max_nearby.json"
+hash = "453edc7c1fba33747649be75ffe9d77fa6546548ebc39f7e53593a7f0a3233e8"
+
+[[files]]
+file = "kubejs/data/apothic_spawners/recipe/spawner_modifiers/min_delay.json"
+hash = "ae654ef86d2eacdafd693882e3f2197b0e5b2f381c67375f2c885b54c1bed887"
+
+[[files]]
+file = "kubejs/data/apothic_spawners/recipe/spawner_modifiers/no_ai.json"
+hash = "ca2b011361ee5c751322c7331d7553e9ce118ad4dc8ffcc8525bbcd02d2ba1aa"
+
+[[files]]
+file = "kubejs/data/apothic_spawners/recipe/spawner_modifiers/player_range.json"
+hash = "b792549c6bfaada50e0cb54d6b9b4974139c8e784fd7ac27787c91d0a0d0078e"
+
+[[files]]
+file = "kubejs/data/apothic_spawners/recipe/spawner_modifiers/redstone_control.json"
+hash = "df51e508169ae17aa630b782de2bc0613422cbe6e209faacd280707915e5c747"
+
+[[files]]
+file = "kubejs/data/apothic_spawners/recipe/spawner_modifiers/silent.json"
+hash = "742b35c2bbe3d19a4893f07387db4f9a0d0e43a9e83bea12f1a4e765ee9928ac"
+
+[[files]]
+file = "kubejs/data/apothic_spawners/recipe/spawner_modifiers/spawn_count.json"
+hash = "05f0e3eec16c55b3aecccc00db1b09183fe0154bc9017296cc2f3ff26b139dec"
+
+[[files]]
+file = "kubejs/data/apothic_spawners/recipe/spawner_modifiers/spawn_range.json"
+hash = "0148cfcdc2f5568bb38badc3ab1c9094115e5ab340cbad12ed602efcef459451"
+
+[[files]]
+file = "kubejs/data/apothic_spawners/recipe/spawner_modifiers/youthful.json"
+hash = "ceaeb90c500443c771d6800d934dda86baa32c1eaf65ec4885c89e53763beea2"
 
 [[files]]
 file = "kubejs/data/draconicevolution/neoforge/biome_modifier/nether_draconium_ore.json"
@@ -882,10 +946,6 @@ file = "kubejs/data/thoughtworks/advancement/field_guide/villagers.json"
 hash = "b8f5bebc5e9c9c4432b5d1f194ba9664ccb4bcd60f05c9c33dd846b98df79f9a"
 
 [[files]]
-file = "kubejs/data/thoughtworks/advancement/field_guide/wandering_traders.json"
-hash = "d14a2b52c6633605de9fd67f97e044b5908970e513eac7e7d69a2e9545c2de72"
-
-[[files]]
 file = "kubejs/data/thoughtworks/advancement/field_guide/wilden.json"
 hash = "7fa2376b9e29d38ceff8a2cc87b0db621067f2b9e1e8b4bfd8beb89ddfcd25ba"
 
@@ -1014,6 +1074,10 @@ file = "kubejs/data/thoughtworks/advancement/lost_pages/os_4.json"
 hash = "4015e4e85439d14b8c6de4efc66a1679dd5f811c029c103d7d478972839d0a25"
 
 [[files]]
+file = "kubejs/data/thoughtworks/boss_scaling/default.json"
+hash = "3370206e59569f41ffe27bb763a6ae200932e21302b432ada6d679836e63a4c1"
+
+[[files]]
 file = "kubejs/data/thoughtworks/fever/envirotech.json"
 hash = "4adc8d94e8c9e397387ece62c0489d990c12670002999c73db3b4a9ec3ebaeb2"
 
@@ -1031,7 +1095,7 @@ hash = "ae0a40b7f8909c4eeec05de82e2167e1076360f3906f632d65bed2ab260a6971"
 
 [[files]]
 file = "kubejs/data/thoughtworks/function/events/ch5_meteor_impact.mcfunction"
-hash = "7c239096d0f39d3a15b5207c73deb03d741fade290dde91613f700eabf24d22e"
+hash = "95d79f64da76d0ccb99e7b5f26bc17a8f7e0aeb8c1748110540665b919e66352"
 
 [[files]]
 file = "kubejs/data/thoughtworks/function/events/ch5_meteor_shower.mcfunction"
@@ -1051,7 +1115,7 @@ hash = "b0e90dab9c75e20c702401b93024a6c5b9cf117a42563da9d78410423af248e6"
 
 [[files]]
 file = "kubejs/data/thoughtworks/loot_modifiers/lost_pages_desert_pyramid.json"
-hash = "a64bdf85440262e3e06596839928489900b944943a8c566d073f2e90d7e23fd9"
+hash = "5fb1636d77a9e10737311e9c93b190211680b5f699a535c9a9d898324f87847b"
 
 [[files]]
 file = "kubejs/data/thoughtworks/loot_modifiers/lost_pages_end_city.json"
@@ -1059,7 +1123,7 @@ hash = "42f9785bb0c8dd3e3e1e712ec5794071f2e2953288893423e472a2b066e1a582"
 
 [[files]]
 file = "kubejs/data/thoughtworks/loot_modifiers/lost_pages_jungle_pyramid.json"
-hash = "b929379aadf1a367776f88fbc7ace74903aedb8d00060e3d323ec85d193bd2c2"
+hash = "ccdfa6e68395b8b797631b4bdb96801e4fa71ed4dfdcc6fa426672e08e828b63"
 
 [[files]]
 file = "kubejs/data/thoughtworks/loot_modifiers/lost_pages_mars.json"
@@ -1071,11 +1135,11 @@ hash = "1f4248a0372607c9dba56016c96cdb0cf6cf4667ba7b7aedd7b33c18fcb5fa30"
 
 [[files]]
 file = "kubejs/data/thoughtworks/loot_modifiers/lost_pages_nether.json"
-hash = "1a28baca7cd906da486a7b8761cf46230d0f611970f89cda98545b96c62a5fc9"
+hash = "f73a8bacd651f4a36d4ea7ee22814fb25e54a09d61cbbf605d9f8f3a4f37dc43"
 
 [[files]]
 file = "kubejs/data/thoughtworks/loot_modifiers/lost_pages_overworld.json"
-hash = "715ac988d78d996ce5dd69d26a91d6e746e2d7a579858510ce4fd63967091a28"
+hash = "34088d4c6c63a5e78e57973289e102d4a8345e4ad91dbaeeca320b61e0ed1aca"
 
 [[files]]
 file = "kubejs/data/thoughtworks/loot_modifiers/lost_pages_twilight.json"
@@ -1142,6 +1206,10 @@ file = "kubejs/data/thoughtworks/placement_gate/audit_ch02.json"
 hash = "f33e5dd3c025c7c5184d2590b8d25a077617db09eee344153d600c67d5fb2d8a"
 
 [[files]]
+file = "kubejs/data/thoughtworks/placement_gate/default.json"
+hash = "974a7779b2d49d23c9f41c9b6db8309b557feaeabb2045885a8f50c8b3f38350"
+
+[[files]]
 file = "kubejs/data/thoughtworks/placement_gate/envirotech_legacy.json"
 hash = "27e7a50f00769b1576b3f1d575aba723cc26a61d4d14ace7b7235a864bafbee4"
 
@@ -1162,6 +1230,58 @@ file = "kubejs/data/thoughtworks/structure/ruined_lab.nbt"
 hash = "e7c84e8802932889c2d625081d4da4d450ebebc8a3e91e448402c2a97481e7ec"
 
 [[files]]
+file = "kubejs/data/thoughtworks/tags/entity_type/boss/ch03.json"
+hash = "34c66a7423498b932016ae58583072475bc72dbfa6d3e5ecdae8ed97473be59b"
+
+[[files]]
+file = "kubejs/data/thoughtworks/tags/entity_type/boss/ch04.json"
+hash = "b362e1c6ae816507cfa728c74ba3c433eee906f0aca1410129fa93c206cf27df"
+
+[[files]]
+file = "kubejs/data/thoughtworks/tags/entity_type/boss/ch05.json"
+hash = "c907f01b9ff261402402dd971521fcd8ae00d12d0938194b5900245ca8bdbbc2"
+
+[[files]]
+file = "kubejs/data/thoughtworks/tags/entity_type/boss/ch06.json"
+hash = "af534cc2ee0c31b9d8f3cdff950c40834c2ed45803ba1a203e3f72ef1ea97b91"
+
+[[files]]
+file = "kubejs/data/thoughtworks/tags/entity_type/boss/ch07.json"
+hash = "8e6c82997f19b4697904dd855c19c0fac3478281534c67a3d5e8295f7a749383"
+
+[[files]]
+file = "kubejs/data/thoughtworks/tags/entity_type/boss/ch08.json"
+hash = "e18d58d436125d13fa343a089b73c3bf2b01a7c1eaa559da71481e9b4c97ecf9"
+
+[[files]]
+file = "kubejs/data/thoughtworks/tags/entity_type/boss/ch09.json"
+hash = "e7ed0097568a392f9aeccc94582f9f821387dca2be0bfc9063ad8f3373f81268"
+
+[[files]]
+file = "kubejs/data/thoughtworks/tags/entity_type/boss/ch10.json"
+hash = "b55f079fca5f50b5efcec6a7f12e03e9dca1107287d3ae33995c923bc9622836"
+
+[[files]]
+file = "kubejs/data/thoughtworks/tags/entity_type/boss/ch11.json"
+hash = "78f916bd0df0f1baca2dbec9cc2a897ffab8a448886d9bc956a79f47bfc8f48e"
+
+[[files]]
+file = "kubejs/data/thoughtworks/tags/entity_type/boss/ch12.json"
+hash = "f6a33adcefdd4d07bdf0dca4f09a3393593debd73595e07f1765d84179f90d07"
+
+[[files]]
+file = "kubejs/data/thoughtworks/tags/entity_type/boss/ch13.json"
+hash = "393591f566395df0576e56b96189ddecd814a56a76048d189d9d5c14e54b1274"
+
+[[files]]
+file = "kubejs/data/thoughtworks/tags/entity_type/boss/ch14.json"
+hash = "dafdd59a8a3136d3fad04b21f7f61628c9ad030f1f5bc199d7dabc85922cdeaa"
+
+[[files]]
+file = "kubejs/data/thoughtworks/tags/entity_type/boss/ch15.json"
+hash = "3756d6e0501d75206b4ee0f28fcc65eae86151318720dacd97f933d0e4c0e9f0"
+
+[[files]]
 file = "kubejs/data/thoughtworks/tags/entity_type/field_guide/dragons.json"
 hash = "25cc4f163206b7352870b902ea7a472def710527c8a9af739e003a9f2b5db66b"
 
@@ -1172,6 +1292,10 @@ hash = "01416853379d69ee1a950d39b3474e074294d719163dc292fd5a303a6019f107"
 [[files]]
 file = "kubejs/data/thoughtworks/tags/entity_type/field_guide/wilden.json"
 hash = "6fe1da623ab985355cf19c88597fc6819f49c25cc86bae5904820e519e163237"
+
+[[files]]
+file = "kubejs/data/thoughtworks/tags/entity_type/flight_mount.json"
+hash = "8fcd999ae86a739d99ccc56a0499e085a1fe36bc0766527038c69b313d6f6070"
 
 [[files]]
 file = "kubejs/data/thoughtworks/tags/item/gate/ch03.json"
@@ -1195,7 +1319,7 @@ hash = "4f6d46030c01a46fe55812b36afa9e2c225f81a20f6494b1397eef7f3d4e4563"
 
 [[files]]
 file = "kubejs/data/thoughtworks/tags/item/gate/ch08.json"
-hash = "84daec4489d2c14b143a623112c0f2c9e3c64821e00d717f26ede9e14ed3e37a"
+hash = "e44a942899dbfed7eed987be64eac6f2b9f18151509b5db05aadccfa1593ef0c"
 
 [[files]]
 file = "kubejs/data/thoughtworks/tags/item/gate/ch09.json"
@@ -1203,11 +1327,11 @@ hash = "1eb2c571c7dcac5a1a5c310f47ff563f2674a3c572c882d4bf827b1b4a187c13"
 
 [[files]]
 file = "kubejs/data/thoughtworks/tags/item/gate/ch11.json"
-hash = "7074f541cb42ba636299e22dc8488bdd5daf1bec1dbec4e3d60005b4f7e45d3c"
+hash = "c75a57847e6f4616cfdab85366af1786192bb1c3fd5457bdc125f20a49f3691f"
 
 [[files]]
 file = "kubejs/data/thoughtworks/tags/item/gate/ch12.json"
-hash = "ac261fa8373087858d931450dfb130952028d9fbc1cd6552d54a46289d120aca"
+hash = "07bc38ccccbec16846f338f3747bb1ed98f444b5aa5623dbad1790791205275a"
 
 [[files]]
 file = "kubejs/data/thoughtworks/tags/item/gate/ch13.json"
@@ -1222,8 +1346,20 @@ file = "kubejs/data/thoughtworks/tags/item/gate/ch15.json"
 hash = "79e5e0236b92d1d15a2ac92d2659b2030386bff8d45d00155b282791d5ca724c"
 
 [[files]]
+file = "kubejs/data/twilightforest/loot_table/hill_1.json"
+hash = "70976c0dbc6026de8bb0ded57e82cefe86f68d63acac02290d467faed06d909b"
+
+[[files]]
+file = "kubejs/data/twilightforest/loot_table/hill_2.json"
+hash = "1ad43c3267979bdaa2dd73b99a32a7ef44e302071eaa8669afca436591dc5066"
+
+[[files]]
+file = "kubejs/data/twilightforest/loot_table/hill_3.json"
+hash = "08bbe562f47a391174a319941b532278dd0eae7d8f813b8b24762be610c1147a"
+
+[[files]]
 file = "kubejs/server_scripts/thoughtworks/00_orientation.js"
-hash = "1abe10ce1c4fde272275dd07cafa724705c79183c431c2b5a7c86ff66aeaae09"
+hash = "4a7a8fdfa6271a3a563f34106a79c2cfe093c30bb40bc8a1887c72572d1e41af"
 
 [[files]]
 file = "kubejs/server_scripts/thoughtworks/01_cogs_and_candles.js"
@@ -1243,15 +1379,15 @@ hash = "ac9f6bca0fbc43b23f1d974d22f7f4691b7977c6470b24767a8bb69c0b9a190d"
 
 [[files]]
 file = "kubejs/server_scripts/thoughtworks/01e_no_shortcuts.js"
-hash = "5692d04ec237e09959973b7b599ccdd47eb15280a89e9349215f9d8831479f36"
+hash = "9bf635fa5bd4d7e3e5d2664c18697d47153365ebdbe1f03717453c36f668b868"
 
 [[files]]
 file = "kubejs/server_scripts/thoughtworks/02_arcane_awakening.js"
-hash = "06b1f56e32cf51d3c225640191abd799b70c72fcac845e64c45733b154d3324a"
+hash = "d04c3c811f8435d831ecd60f4abf72f4eb1552d5059c3f261d715c4adce2c847"
 
 [[files]]
 file = "kubejs/server_scripts/thoughtworks/03_mystical_agriculture.js"
-hash = "5971c828c073eb2978bd95de68ace9e825d85f7bfdc06807afe24841cecf62ff"
+hash = "6f770892ad6d0b8697017f9258bcaedc2555eef8b8322db3594d357392f34080"
 
 [[files]]
 file = "kubejs/server_scripts/thoughtworks/07_12_magic_entry.js"
@@ -1259,15 +1395,15 @@ hash = "1dd52c662f095b55522e6723734c873d8b36765b7d13599604d8178955bf2532"
 
 [[files]]
 file = "kubejs/server_scripts/thoughtworks/09_envirotech.js"
-hash = "d29517fac5872afc56cf2f4e87baa0a15c9bc3f8e8e40ca2368fc93440c2eee5"
+hash = "a1f34919152cce1a4f1f9cb005103f6624d3fb5ad74fb0b5cbd10c2a36c6d545"
 
 [[files]]
 file = "kubejs/server_scripts/thoughtworks/20_pollution.js"
-hash = "8ac6a29c492eee65a76bf5f6b99c5bb6f9e4ba06e44a6893d6ebf82bb9320818"
+hash = "719985fa2c98dbc1b69403114a8fa9619a92f8273d610a22a261ae5c5289bc11"
 
 [[files]]
 file = "kubejs/server_scripts/thoughtworks/80_field_guide.js"
-hash = "dbd011c6ef5c2c54eeafe53cd059e50839463e7da75a1f70dcc7568463847e81"
+hash = "8dc0e7a7583eb62b6c48f196908f3e8f34543bd0b9bf9766ce6b279c79e5bcfb"
 
 [[files]]
 file = "kubejs/server_scripts/thoughtworks/90_audit_bypasses.js"
@@ -1276,6 +1412,10 @@ hash = "1fc297bfb3a1111e766317a68f5f4878c196cd6b0bb91ac5af356b493e33e352"
 [[files]]
 file = "kubejs/server_scripts/thoughtworks/90_scaling.js"
 hash = "9749ab11b2096eb3813959196a2c9ef131c033aeb1ef761b1a9af5c0218b3ac7"
+
+[[files]]
+file = "kubejs/server_scripts/thoughtworks/99_gate_selftest.js"
+hash = "01167453f50c583e23b87c7d87ecf903e311deb20f8c6bafb7a8c62053213e61"
 
 [[files]]
 file = "kubejs/server_scripts/zz_dev_export.js"
@@ -2852,10 +2992,6 @@ hash = "0a1fad228a3b82a16ae747d8bf9af2518acdd0a6cd121ffa97830b8d788484b4"
 [[files]]
 file = "patchouli_books/field_guide/en_us/entries/creatures/villagers.json"
 hash = "f9c3a52c59e431997c7399e01ad332f384b08c5915aeb2822318afdf74db65a0"
-
-[[files]]
-file = "patchouli_books/field_guide/en_us/entries/creatures/wandering_traders.json"
-hash = "a3abf3b6a6e49ae2b078de95cbf264d36e06375f8569691e2db7f4aecc480657"
 
 [[files]]
 file = "patchouli_books/field_guide/en_us/entries/creatures/wilden.json"

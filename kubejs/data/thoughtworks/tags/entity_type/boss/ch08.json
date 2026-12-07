@@ -1,0 +1,17 @@
+{
+ "replace": false,
+ "values": [
+  {
+   "id": "twilightforest:hydra",
+   "required": false
+  },
+  {
+   "id": "twilightforest:knight_phantom",
+   "required": false
+  },
+  {
+   "id": "undergarden:forgotten_guardian",
+   "required": false
+  }
+ ]
+}
