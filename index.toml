@@ -21,8 +21,16 @@ file = "config/carryon-common.toml"
 hash = "7ce72fff812a5d0fbf0066ef8c2d29a05126c37751bd4bb7f8f9fc41f5ec6092"
 
 [[files]]
-file = "config/fancymenu/assets/thoughtworks/background.png"
-hash = "37d2af3c05a552a3210578efbb08537a08a15c051a631a78ad8ecf80a5ebb014"
+file = "config/create-client.toml"
+hash = "eec64681017779e529ab998ca131d3c0532bd00509520cdaa19e1e0f9caa3b3c"
+
+[[files]]
+file = "config/cumulus_menus-client.toml"
+hash = "a06ff5cb0b1dda3969f82471555ffa9dd8788a87bb9b352599172cafbb52c645"
+
+[[files]]
+file = "config/fancymenu/assets/thoughtworks/background.apng"
+hash = "a5e1bc1b29979b2ab54bdf2f482d03c16566f5a44caf075738a155a721a216d8"
 
 [[files]]
 file = "config/fancymenu/assets/thoughtworks/logo.png"
@@ -34,7 +42,7 @@ hash = "4c68ab99c906dd487952f61bf33c0635039a8bbff3f02099e3cd8272fe51b4aa"
 
 [[files]]
 file = "config/fancymenu/customization/thoughtworks_title.txt"
-hash = "b86b9f128528facc28859bc9d6cbd828fcb8db4cfcabf59b5da9def4cbe5500c"
+hash = "897ea29e18cddb5d9da8129ef0d3f9f8d61c318b3a4678efaf3a7edfe6fb05a6"
 
 [[files]]
 file = "config/fancymenu/options.txt"
@@ -73,12 +81,24 @@ file = "config/ftbquests/quests/lang/en_us.snbt"
 hash = "e68ad8b8b746c8e2e334f7b9b3bdd6b0db445fafc9bd75cffe6eacad38d031ff"
 
 [[files]]
+file = "config/iceandfire/iaf-client.json"
+hash = "139c77cbd5c106862de2543f2809de827b8293a0648ec0e786887285ee63ae27"
+
+[[files]]
 file = "config/iceandfire/iaf-common.json"
 hash = "339a2a4a0cc4d2de05724d83e0cef83dc3d5fcdc3f99a30938c9a70cf7cf00cd"
 
 [[files]]
 file = "config/lithium.properties"
 hash = "d6823c4656c1a997b8c4aa3c4437c5ddd46d08c45b82654803ea504e5a9cbd83"
+
+[[files]]
+file = "config/quark-common.toml"
+hash = "9f03ade966f41db4836df91782030a5ce1aa213b96d69fa7e9ecd7151cb5ac4e"
+
+[[files]]
+file = "config/supplementaries-client.toml"
+hash = "749f139a5e6654b7ff13aea9bc4d13c61694b3bfdc9cf05e4acd872205f3536d"
 
 [[files]]
 file = "config/tipsmod.json"

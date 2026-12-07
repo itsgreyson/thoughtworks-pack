@@ -13,7 +13,7 @@ layout-meta {
 
 menu_background {
   background_type = image
-  image_path = [source:local]/config/fancymenu/assets/thoughtworks/background.png
+  image_path = [source:local]/config/fancymenu/assets/thoughtworks/background.apng
   slide = false
   repeat_texture = false
   parallax = false
@@ -23,6 +23,17 @@ menu_background {
 customization {
   action = backgroundoptions
   keepaspectratio = true
+}
+
+customization {
+  action = setscale
+  scale = 2
+}
+
+customization {
+  action = autoscale
+  basewidth = 1440
+  baseheight = 810
 }
 
 element {
