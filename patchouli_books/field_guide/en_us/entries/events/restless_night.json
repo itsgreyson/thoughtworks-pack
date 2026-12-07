@@ -2,7 +2,7 @@
  "name": "Restless Night",
  "icon": "ars_nouveau:wilden_horn",
  "category": "patchouli:events",
- "advancement": "greymatter:event/restless_night_first",
+ "advancement": "thoughtworks:event/restless_night_first",
  "sortnum": 4,
  "secret": true,
  "pages": [

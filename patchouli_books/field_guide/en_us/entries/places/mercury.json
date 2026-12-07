@@ -2,7 +2,7 @@
  "name": "Mercury",
  "icon": "ad_astra:mercury_stone",
  "category": "patchouli:places",
- "advancement": "greymatter:field_guide/mercury",
+ "advancement": "thoughtworks:field_guide/mercury",
  "sortnum": 42,
  "secret": true,
  "pages": [

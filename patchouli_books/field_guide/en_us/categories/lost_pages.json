@@ -1,6 +1,6 @@
 {
  "name": "Lost Pages",
  "description": "$(o)Rowan:$() Pages that went missing, or were left on purpose. Read one and it's bound in here for everyone.",
- "icon": "greymatter:lost_page",
+ "icon": "thoughtworks:lost_page",
  "sortnum": 9
 }

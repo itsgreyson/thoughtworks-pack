@@ -1,0 +1,26 @@
+{
+ "parent": "thoughtworks:field_guide/root",
+ "display": {
+  "icon": {
+   "id": "minecraft:red_mushroom"
+  },
+  "title": "Mushroom Fields",
+  "description": "Field Guide: Places",
+  "frame": "task",
+  "show_toast": true,
+  "announce_to_chat": false,
+  "hidden": true
+ },
+ "criteria": {
+  "visited": {
+   "trigger": "minecraft:location",
+   "conditions": {
+    "player": {
+     "location": {
+      "biomes": "minecraft:mushroom_fields"
+     }
+    }
+   }
+  }
+ }
+}

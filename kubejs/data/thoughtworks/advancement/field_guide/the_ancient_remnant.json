@@ -1,0 +1,24 @@
+{
+ "parent": "thoughtworks:field_guide/root",
+ "display": {
+  "icon": {
+   "id": "cataclysm:ancient_metal_ingot"
+  },
+  "title": "The Ancient Remnant",
+  "description": "Field Guide: Bosses",
+  "frame": "task",
+  "show_toast": true,
+  "announce_to_chat": false,
+  "hidden": true
+ },
+ "criteria": {
+  "met": {
+   "trigger": "minecraft:player_hurt_entity",
+   "conditions": {
+    "entity": {
+     "type": "cataclysm:ancient_remnant"
+    }
+   }
+  }
+ }
+}

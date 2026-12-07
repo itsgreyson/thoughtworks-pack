@@ -2,7 +2,7 @@
  "name": "The Otherside",
  "icon": "minecraft:echo_shard",
  "category": "patchouli:places",
- "advancement": "greymatter:field_guide/the_otherside",
+ "advancement": "thoughtworks:field_guide/the_otherside",
  "sortnum": 37,
  "secret": true,
  "pages": [

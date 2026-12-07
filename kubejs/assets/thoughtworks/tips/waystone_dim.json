@@ -1,0 +1,17 @@
+{
+  "type": "tipsmod:simple",
+  "title": {
+    "text": "Mira's tip",
+    "color": "#6FA8FF"
+  },
+  "text": {
+    "text": "Waystones only work inside one dimension. Portals and rockets cross between worlds."
+  },
+  "conditions": {
+    "advancements": {
+      "all_of": [
+        "thoughtworks:chapter/03"
+      ]
+    }
+  }
+}

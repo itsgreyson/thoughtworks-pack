@@ -2,7 +2,7 @@
  "name": "Solar Flare",
  "icon": "minecraft:sunflower",
  "category": "patchouli:events",
- "advancement": "greymatter:event/solar_flare_first",
+ "advancement": "thoughtworks:event/solar_flare_first",
  "sortnum": 54,
  "secret": true,
  "pages": [

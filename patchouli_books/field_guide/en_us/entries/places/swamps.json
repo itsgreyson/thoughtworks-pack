@@ -2,7 +2,7 @@
  "name": "Swamps",
  "icon": "minecraft:lily_pad",
  "category": "patchouli:places",
- "advancement": "greymatter:field_guide/swamps",
+ "advancement": "thoughtworks:field_guide/swamps",
  "sortnum": 11,
  "secret": true,
  "pages": [

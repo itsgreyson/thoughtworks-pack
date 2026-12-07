@@ -2,7 +2,7 @@
  "name": "The Undergarden",
  "icon": "undergarden:catalyst",
  "category": "patchouli:places",
- "advancement": "greymatter:field_guide/the_undergarden",
+ "advancement": "thoughtworks:field_guide/the_undergarden",
  "sortnum": 35,
  "secret": true,
  "pages": [

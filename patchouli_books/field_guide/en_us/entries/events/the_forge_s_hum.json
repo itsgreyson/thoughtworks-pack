@@ -1,8 +1,8 @@
 {
  "name": "The Forge's Hum",
- "icon": "greymatter:cortex_forge",
+ "icon": "thoughtworks:cortex_forge",
  "category": "patchouli:events",
- "advancement": "greymatter:event/ring_installed",
+ "advancement": "thoughtworks:event/ring_installed",
  "sortnum": 31,
  "secret": true,
  "pages": [

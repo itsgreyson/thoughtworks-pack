@@ -2,7 +2,7 @@
  "name": "Haze",
  "icon": "minecraft:gray_dye",
  "category": "patchouli:events",
- "advancement": "greymatter:event/fever_haze",
+ "advancement": "thoughtworks:event/fever_haze",
  "sortnum": 56,
  "secret": true,
  "pages": [

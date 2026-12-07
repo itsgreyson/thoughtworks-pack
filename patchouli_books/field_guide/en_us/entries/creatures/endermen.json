@@ -2,7 +2,7 @@
  "name": "Endermen",
  "icon": "minecraft:ender_pearl",
  "category": "patchouli:creatures",
- "advancement": "greymatter:field_guide/endermen",
+ "advancement": "thoughtworks:field_guide/endermen",
  "sortnum": 22,
  "secret": true,
  "pages": [

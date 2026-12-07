@@ -1,0 +1,17 @@
+{
+  "type": "tipsmod:simple",
+  "title": {
+    "text": "Cass's tip",
+    "color": "#5FD7D7"
+  },
+  "text": {
+    "text": "True flight comes in chapter 9. Until then: brooms, jetpacks and jet boots."
+  },
+  "conditions": {
+    "advancements": {
+      "all_of": [
+        "thoughtworks:chapter/01"
+      ]
+    }
+  }
+}

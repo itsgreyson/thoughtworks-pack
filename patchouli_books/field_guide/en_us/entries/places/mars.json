@@ -2,7 +2,7 @@
  "name": "Mars",
  "icon": "ad_astra:mars_stone",
  "category": "patchouli:places",
- "advancement": "greymatter:field_guide/mars",
+ "advancement": "thoughtworks:field_guide/mars",
  "sortnum": 40,
  "secret": true,
  "pages": [

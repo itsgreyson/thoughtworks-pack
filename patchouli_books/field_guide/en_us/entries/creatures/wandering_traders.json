@@ -2,7 +2,7 @@
  "name": "Wandering Traders",
  "icon": "minecraft:lead",
  "category": "patchouli:creatures",
- "advancement": "greymatter:field_guide/wandering_traders",
+ "advancement": "thoughtworks:field_guide/wandering_traders",
  "sortnum": 29,
  "secret": true,
  "pages": [

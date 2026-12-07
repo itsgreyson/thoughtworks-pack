@@ -2,7 +2,7 @@
  "name": "Skeletons",
  "icon": "minecraft:bone",
  "category": "patchouli:creatures",
- "advancement": "greymatter:field_guide/skeletons",
+ "advancement": "thoughtworks:field_guide/skeletons",
  "sortnum": 19,
  "secret": true,
  "pages": [

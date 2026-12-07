@@ -2,7 +2,7 @@
  "name": "Phantoms",
  "icon": "minecraft:phantom_membrane",
  "category": "patchouli:creatures",
- "advancement": "greymatter:field_guide/phantoms",
+ "advancement": "thoughtworks:field_guide/phantoms",
  "sortnum": 24,
  "secret": true,
  "pages": [

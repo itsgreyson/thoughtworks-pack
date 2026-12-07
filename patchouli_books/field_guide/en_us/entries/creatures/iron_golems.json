@@ -2,7 +2,7 @@
  "name": "Iron Golems",
  "icon": "minecraft:poppy",
  "category": "patchouli:creatures",
- "advancement": "greymatter:field_guide/iron_golems",
+ "advancement": "thoughtworks:field_guide/iron_golems",
  "sortnum": 28,
  "secret": true,
  "pages": [

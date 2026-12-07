@@ -1,8 +1,8 @@
 {
  "name": "The Scrubber",
- "icon": "greymatter:scrubber_controller",
+ "icon": "thoughtworks:scrubber_controller",
  "category": "patchouli:events",
- "advancement": "greymatter:event/scrubber_first",
+ "advancement": "thoughtworks:event/scrubber_first",
  "sortnum": 60,
  "secret": true,
  "pages": [

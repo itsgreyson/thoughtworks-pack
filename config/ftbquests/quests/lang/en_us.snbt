@@ -84,9 +84,9 @@
 	"quest.6D0100000000000E.title": "Herb Jars"
 	"quest.6D0100000000000F.quest_desc": ["Feed Infused Fabric into the Forge with a hopper or pipe. It takes one piece every 600 ticks (30 seconds).", "&8Tobias's tip:&r the Forge holds a stack of fabric and takes a piece when it needs one, so a plain hopper from a chest is enough."]
 	"quest.6D0100000000000F.title": "Brew Line"
-	"quest.6D01000000000010.quest_desc": ["Craft the Empty Cortex Shell from brass and precision mechanisms.", "It is the body of every cortex you will ever make: every Forge run consumes one, so this is your first thing worth automating."]
+	"quest.6D01000000000010.quest_desc": ["Load the Cradle's input buses with 4 brass sheets, a sturdy sheet, 2 precision mechanisms, a brass casing and an electron tube, and spin it at 64 stress units. Ten seconds later the shell drops into the output bus.", "It is the body of every cortex you will ever make: every Forge run consumes one, so this is your first thing worth automating. Hoppers and funnels can feed the buses."]
 	"quest.6D01000000000010.title": "Empty Cortex Shell"
-	"quest.6D01000000000011.quest_desc": ["Craft Forge Ring I on a 3x5 grid of mechanical crafters, then install it by right-clicking the core while holding it.", "Installing needs Note 01 read by your team."]
+	"quest.6D01000000000011.quest_desc": ["Build Forge Ring I in the Cradle: load the ring parts (brass sheets, mechanisms, electron tube, 2 brass casings and everything from Ring I Parts) and give it 128 stress units for a minute.", "Install it by right-clicking the core while holding it. Installing needs Note 01 read by your team."]
 	"quest.6D01000000000011.title": "Forge Ring I"
 	"quest.6D01000000000013.quest_desc": ["Iron Furnaces climb a ladder: a copper furnace (copper and copper sheets around a furnace), then the iron furnace (iron, iron sheets and andesite alloy around it). Each tier smelts faster.", "Tip: Ring I needs one iron furnace."]
 	"quest.6D01000000000013.title": "Iron Furnace"
@@ -109,12 +109,17 @@
 	"quest.6D0100000000001C.quest_desc": ["Electron tubes, comparators, the pestle and the storage controller (two quartz blocks) all need quartz: about 16 for this chapter. Put diorite under a Create crushing wheel pair and it drops quartz.", "&7Brann's tip:&r the Nether is closed until Chapter 3, so build a diorite farm with a cobble-style setup."]
 	"quest.6D0100000000001C.quest_subtitle": "Crush diorite"
 	"quest.6D0100000000001C.title": "Quartz Without the Nether"
-	"quest.6D0100000000001D.quest_desc": ["Make 15 mechanical crafters (3 per craft: electron tube, precision mechanism, brass casing, crafting table).", "Ring I is a 3x5 grid and the Empty Cortex Shell a 3x3 grid. Chain them with a wrench so items flow into the last crafter."]
-	"quest.6D0100000000001D.quest_subtitle": "Fifteen hands"
-	"quest.6D0100000000001D.title": "Mechanical Crafters"
+	"quest.6D0100000000001D.quest_desc": ["Elias didn't build rings on a crafting grid. He built them in a cradle: an open Create frame that holds the parts while a turning shaft fits them together. Every Empty Cortex Shell and Forge Ring I comes from it.", "The frame is 7 x 7 and 6 tall. Floor: andesite casing rim around a 5 x 5 of brass casing. Andesite pillars on all four corners, 4 high, capped with brass casing. In the middle of each side wall, a mahogany log pillar 3 high with a Hexerei candle on top.", "Front row: the controller in the middle, an input bus to its left and an output bus to its right (as you look at its face). Back row: a kinetic input hatch in the middle with an input bus on each side.", "Open the controller and hover the structure, or check JEI, to see the full layout.", "&6Elias's tip:&r build it next to the Forge core so one shaft line can feed both."]
+	"quest.6D0100000000001D.quest_subtitle": "Where the rings were born"
+	"quest.6D0100000000001D.title": "Elias's Ring Cradle"
 	"quest.6D0100000000001E.quest_desc": ["Ring I is a repair kit built from everything this chapter teaches. Besides brass, mechanisms, casings and the iron furnace and cooking table, it needs:", "a Roast Chicken (Farmer's Delight feast block), a White Oven (Cooking for Blockheads), a Crystal Ball and a Candelabra (Hexerei mixing cauldron), a Storage Controller (Functional Storage) and a basic Backpack.", "Tip: the crystal ball needs heat under the cauldron; the candelabra does not. The oven has an iron furnace inside its recipe."]
 	"quest.6D0100000000001E.quest_subtitle": "A tour of the chapter"
 	"quest.6D0100000000001E.title": "Ring I Parts"
+	"quest.6D0100000000001F.quest_desc": ["Craft the Ring Cradle controller: brass sheets, an electron tube, precision mechanisms, a brass casing and andesite casing.", "Place it facing outward on the front row. It checks the frame and lights up when every block is right."]
+	"quest.6D0100000000001F.title": "Cradle Controller"
+	"quest.6D01000000000020.quest_desc": ["Build the frame. The ports are your own recipes here, no modularium needed: input and output buses from a hopper, a chest, brass sheets and andesite casing; the kinetic hatch from shafts and cogwheels.", "The kinetic hatch takes its shaft from the back. The Cradle asks for 64 stress units to shape a shell and 128 for a ring. A hatch gives speed x its size (tiny 1, normal 4), so a normal hatch at 16 RPM makes shells and at 32 RPM makes rings."]
+	"quest.6D01000000000020.quest_subtitle": "Forty casings and a shaft"
+	"quest.6D01000000000020.title": "Frame and Ports"
 	"quest.6D010000000000FF.quest_desc": ["Install the ring and put an Empty Cortex Shell in the Forge. Run rotation and the fabric line together until the cortex pops out.", "After the first run, the Forge runs again by itself every time an Empty Cortex Shell arrives, and makes another cortex in half the time. Unhook the shell hopper if you don't want that. Leftover inputs drop on top of the Forge when a run ends.", "Take the Kinetic Cortex and Engineer's Note 02. They are the key to Chapter 2."]
 	"quest.6D010000000000FF.title": "Ring Ready"
 	"quest.6D02000000000001.quest_desc": ["Ring II needs FE (100 per tick from a Crafts & Additions alternator) and Ars source (2 per tick from jars within 6 blocks), together for 7 minutes.", "Power: a steam engine spins a Crafts & Additions alternator. Source: Ars Nouveau jars and source links.", "&6Elias's tip:&r shift-use the core for exact rates. Both are checked every tick."]
@@ -147,13 +152,14 @@
 	"quest.6D0200000000000E.title": "Ars Creo Bridge (optional)"
 	"quest.6D0200000000000F.quest_desc": ["Fill a jar next to the core and keep 2 source per tick flowing for 7 minutes.", "&2Hazel's tip:&r a bank of agronomic links over crops keeps it fed, with relays between the jars."]
 	"quest.6D0200000000000F.title": "Source Line"
-	"quest.6D02000000000010.quest_desc": ["The apparatus binds items with source. Ring II is built on it.", "Tip: place pedestals around it. It crafts the Thought Crystal and Ring II, and draws source only from nearby jars."]
-	"quest.6D02000000000010.title": "Enchanting Apparatus"
-	"quest.6D02000000000011.quest_desc": ["Craft a Thought Crystal on the Enchanting Apparatus: polished rose quartz in the middle, two source gems and an electron tube on the pedestals, and 4,000 source from your jars. It is the heart of Ring II.", "&5Silas's tip:&r polished rose quartz comes from sanding rose quartz. The apparatus only drinks from jars, so get your source links running first."]
+	"quest.6D02000000000010.quest_desc": ["Cass found that hot steam carries source better than any relay. Her Still boils it through a glass column until the crystal and the ring form inside. It makes every Thought Crystal and Forge Ring II.", "The Still is 7 x 7 and 6 tall. Floor: a sourcestone rim around a 5 x 5 of large sourcestone bricks. On each corner a bronze burner with two bronze boilers stacked on it, capped with sourcestone up to the top. In the middle a source jar with three glass blocks above it and sourcestone on top.", "Front row: the controller in the middle, an input bus to its left and an output bus to its right (as you look at its face). Back row, left to right from the front: an input bus, a source input hatch and a fluid input hatch.", "&dRowan's tip:&r the jar in the middle is part of the frame, not the source supply. Feed the source hatch from your other jars with a relay."]
+	"quest.6D02000000000010.quest_subtitle": "Steam meets source"
+	"quest.6D02000000000010.title": "Cass's Source Still"
+	"quest.6D02000000000011.quest_desc": ["Make a Thought Crystal in the Still: two source gems, an electron tube and polished rose quartz in the buses, 4,000 source in the hatch and 500 mB of steam. It is the heart of Ring II.", "&5Silas's tip:&r polished rose quartz comes from sanding rose quartz."]
 	"quest.6D02000000000011.title": "Thought Crystal"
 	"quest.6D02000000000012.quest_desc": ["Craft a Warp Stone from an ender pearl, source gems and a Thought Crystal.", "It is the first piece of the waystone road. Full waystones, sharestones and scrolls wait for Chapter 3."]
 	"quest.6D02000000000012.title": "Warp Stone"
-	"quest.6D02000000000013.quest_desc": ["Craft Forge Ring II on the Enchanting Apparatus and install it on the core.", "Installing needs Note 02 read by your team."]
+	"quest.6D02000000000013.quest_desc": ["Build Forge Ring II in the Still: the Ring II parts plus a Thought Crystal, 4,500 source and 1,000 mB of steam, for a minute. Then install it on the core.", "Installing needs Note 02 read by your team."]
 	"quest.6D02000000000013.title": "Forge Ring II"
 	"quest.6D02000000000014.quest_desc": ["Use Note 02 (you got it with the Kinetic Cortex). The engineer's second voice is quieter.", "Keep it. The Forge needs the team to have read it."]
 	"quest.6D02000000000014.title": "Note 02"
@@ -183,6 +189,11 @@
 	"quest.6D02000000000020.quest_desc": ["Ring II is crafted on the Enchanting Apparatus around a Thought Crystal. The pedestals hold a precision mechanism, an electric motor, a relay, an advanced prism, a handy haversack, common ink and two source gem blocks (5,000 source).", "&5Silas's tip:&r the advanced prism takes brass plates and source gems around a spell prism; the haversack is from Ars Additions."]
 	"quest.6D02000000000020.quest_subtitle": "Pedestal by pedestal"
 	"quest.6D02000000000020.title": "Ring II Parts"
+	"quest.6D02000000000021.quest_desc": ["Craft the Source Still controller: sourcestone, a relay, bronze sheets, a brass casing and a source jar.", "Place it facing outward on the front row."]
+	"quest.6D02000000000021.title": "Still Controller"
+	"quest.6D02000000000022.quest_desc": ["Build the frame. The fluid hatch comes from bronze, fluid pipes and a fluid tank; the source hatch from a relay, sourcestone, a source jar and a brass casing. Reuse the item buses from the Ring Cradle.", "A source hatch must hold a whole recipe's source at once, so the Still uses a big hatch (4,500). Pipe steam from any bronze boiler into the fluid hatch: 500 mB per crystal, 1,000 per ring.", "&bCass's tip:&r the corner boilers are real boilers. Light their burners and pipe them straight into the hatch."]
+	"quest.6D02000000000022.quest_subtitle": "Four boilers and a glass heart"
+	"quest.6D02000000000022.title": "Frame and Ports"
 	"quest.6D020000000000FF.quest_desc": ["Install Ring II and give the Forge an Empty Cortex Shell and your Kinetic Cortex (the new mind is written over the old). Run power and source together until the cortex forms.", "Take the Arcane Cortex. Chapter 3 starts here."]
 	"quest.6D020000000000FF.title": "Ring Ready"
 	"quest.6DF1000000000001.quest_desc": ["Food is your first defense on Hard. This chapter walks you from a fire to a full pantry.", "Optional, but the Balanced Plate pays off for the whole pack."]

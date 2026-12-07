@@ -2,7 +2,7 @@
  "name": "The Overworld",
  "icon": "minecraft:grass_block",
  "category": "patchouli:places",
- "advancement": "greymatter:field_guide/the_overworld",
+ "advancement": "thoughtworks:field_guide/the_overworld",
  "sortnum": 0,
  "secret": true,
  "pages": [

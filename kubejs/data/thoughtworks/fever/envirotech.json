@@ -1,0 +1,77 @@
+{
+ "_doc": "Environmental Tech solar arrays and lightning rods are clean power (Greyson 2026-12-07): fpm 0, they count for the Forge's clean-power line.",
+ "sources": [
+  {
+   "block": "envirotech_legacy:solar_cont_1",
+   "fpm": 0,
+   "kind": "clean",
+   "active": "always"
+  },
+  {
+   "block": "envirotech_legacy:solar_cont_2",
+   "fpm": 0,
+   "kind": "clean",
+   "active": "always"
+  },
+  {
+   "block": "envirotech_legacy:solar_cont_3",
+   "fpm": 0,
+   "kind": "clean",
+   "active": "always"
+  },
+  {
+   "block": "envirotech_legacy:solar_cont_4",
+   "fpm": 0,
+   "kind": "clean",
+   "active": "always"
+  },
+  {
+   "block": "envirotech_legacy:solar_cont_5",
+   "fpm": 0,
+   "kind": "clean",
+   "active": "always"
+  },
+  {
+   "block": "envirotech_legacy:solar_cont_6",
+   "fpm": 0,
+   "kind": "clean",
+   "active": "always"
+  },
+  {
+   "block": "envirotech_legacy:lightning_cont_1",
+   "fpm": 0,
+   "kind": "clean",
+   "active": "always"
+  },
+  {
+   "block": "envirotech_legacy:lightning_cont_2",
+   "fpm": 0,
+   "kind": "clean",
+   "active": "always"
+  },
+  {
+   "block": "envirotech_legacy:lightning_cont_3",
+   "fpm": 0,
+   "kind": "clean",
+   "active": "always"
+  },
+  {
+   "block": "envirotech_legacy:lightning_cont_4",
+   "fpm": 0,
+   "kind": "clean",
+   "active": "always"
+  },
+  {
+   "block": "envirotech_legacy:lightning_cont_5",
+   "fpm": 0,
+   "kind": "clean",
+   "active": "always"
+  },
+  {
+   "block": "envirotech_legacy:lightning_cont_6",
+   "fpm": 0,
+   "kind": "clean",
+   "active": "always"
+  }
+ ]
+}

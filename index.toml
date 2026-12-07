@@ -22,7 +22,7 @@ hash = "023326f6cf34cac07e64e9da4c6b04d604ae9938630e1b50b7f671e067b9fdfe"
 
 [[files]]
 file = "config/carryon-common.toml"
-hash = "7ce72fff812a5d0fbf0066ef8c2d29a05126c37751bd4bb7f8f9fc41f5ec6092"
+hash = "04c2867114c51626ac4d0d6d45153eb5e1be088b51744299444cc1c9ef6352d2"
 
 [[files]]
 file = "config/create-client.toml"
@@ -80,15 +80,15 @@ hash = "acc2528bfb834e136640bbdad2937a7503bf7353c9580c0511eced450c4386e2"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/00_orientation.snbt"
-hash = "ad6687eacb8613beb5178d7bdbeaffe3f3529e8b4c4950d291aaab93026b9ac4"
+hash = "ca7c1d3fbdbdbaddca28ebef76db42c0bd2fdfab8976648f347d6ff219ac6731"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/01_cogs_and_candles.snbt"
-hash = "58a425a9dcd5cc31e680c8ef48eb7660cd383e4ceffac697d45a39444858102d"
+hash = "172642ec21b2999b245638915b93d2196cb4cb4963d2304521a0c4da0b5a77cf"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/02_arcane_awakening.snbt"
-hash = "3eb8395780120a4afac13677cf1502286a845cd04287ae5bc8d932c49cb73c5c"
+hash = "5a8f0a12863d5a2fa615e9e1147ede11bca58dd6696430cb71450a081e5bd727"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/s1_kitchen.snbt"
@@ -100,11 +100,11 @@ hash = "fca58a57705abb3767eb4f179f91be24e22691f8e1602c650ca7e52bd9ad2f15"
 
 [[files]]
 file = "config/ftbquests/quests/data.snbt"
-hash = "dda324a18f404d3acd947084001c3ff99c11fcd150099c1cb406276c8e07c9e5"
+hash = "4c79be07014b3b3d3384822724bcd1cc6b79cb8fb824a99271187845064101cb"
 
 [[files]]
 file = "config/ftbquests/quests/lang/en_us.snbt"
-hash = "5a0943bf6e04cc354bc170b171c14c53f6aa3cf3deadbe2003d1ecda17e4d328"
+hash = "88191962ce080abfbbd1d8bebb0200f842d054a01db3cb8a9c1d6b5ac1d18ab9"
 
 [[files]]
 file = "config/iceandfire/iaf-client.json"
@@ -142,387 +142,391 @@ file = "config/tipsmod.json"
 hash = "1c34f87086e0fe9f9c6b0222c96a26041b80afb0a7c62c2bfa360c877de01105"
 
 [[files]]
+file = "config/waystones-common.toml"
+hash = "a0092582c92b559286f07cbf7edea8a5d9d5aca8e30b19ebd5ec442a58cd415f"
+
+[[files]]
 file = "defaultconfigs/nutritional-server.toml"
 hash = "3c29851444e7c8ceb1110705588b51c6451e997b9f751af20428717efb43ee1f"
 
 [[files]]
-file = "kubejs/assets/greymatter/lang/en_us.json"
-hash = "b3046e1be0b341fe1eedb45ad3079bd67e3d5592a52faa17c29f6954fbcd698c"
+file = "kubejs/assets/thoughtworks/lang/en_us.json"
+hash = "df18724df496c4cbac5fa1a6b18daab9160d8e12383f436f4c3afc3a4f2af014"
 
 [[files]]
-file = "kubejs/assets/greymatter/models/item/engineer_compass.json"
+file = "kubejs/assets/thoughtworks/models/item/engineer_compass.json"
 hash = "b65b08e8e613160205c218785821b535a70aa5ff512a4f8bba8ca2400e8152fd"
 
 [[files]]
-file = "kubejs/assets/greymatter/textures/block/grey_matter_block.png"
+file = "kubejs/assets/thoughtworks/textures/block/grey_matter_block.png"
 hash = "beecf7380a2d8e6777513bd0fadb71f87eb71e6da0d380376099ac32ba127809"
 
 [[files]]
-file = "kubejs/assets/greymatter/textures/block/synaptic_alloy_block.png"
+file = "kubejs/assets/thoughtworks/textures/block/synaptic_alloy_block.png"
 hash = "febba5f3c7005114e43524d7a4c0b4ac3b079b4c0ed131b6b86b04986166c847"
 
 [[files]]
-file = "kubejs/assets/greymatter/textures/item/cortex_arcane.png"
+file = "kubejs/assets/thoughtworks/textures/item/cortex_arcane.png"
 hash = "4eff66cef95c1953a39cb765c52aefae2610192c95820c7cc4679319f530abe6"
 
 [[files]]
-file = "kubejs/assets/greymatter/textures/item/cortex_beyond.png"
+file = "kubejs/assets/thoughtworks/textures/item/cortex_beyond.png"
 hash = "03dd22a0e2998e0af0d9816ea1840e56e04b5da69bca4b6cf684465984ded5ea"
 
 [[files]]
-file = "kubejs/assets/greymatter/textures/item/cortex_create.png"
+file = "kubejs/assets/thoughtworks/textures/item/cortex_create.png"
 hash = "b9c8311c452fe67609acdc7bd214ec8882cd702742380b7a30a88d099e1b363e"
 
 [[files]]
-file = "kubejs/assets/greymatter/textures/item/cortex_draconic.png"
+file = "kubejs/assets/thoughtworks/textures/item/cortex_draconic.png"
 hash = "142e3c6e8bee127d2e857322f9e7cf7282aa30ea0b0bfdc6fd1616b03f067764"
 
 [[files]]
-file = "kubejs/assets/greymatter/textures/item/cortex_glacio.png"
+file = "kubejs/assets/thoughtworks/textures/item/cortex_glacio.png"
 hash = "218c6c20c12b72bd1665e5bb19ab1bf089447fcab21376eeb883405ca157801e"
 
 [[files]]
-file = "kubejs/assets/greymatter/textures/item/cortex_industrial.png"
+file = "kubejs/assets/thoughtworks/textures/item/cortex_industrial.png"
 hash = "1ff12292fb298d691fdcdfcea13737393fd8312be60552568337ca0bb7d98ac4"
 
 [[files]]
-file = "kubejs/assets/greymatter/textures/item/cortex_inner.png"
+file = "kubejs/assets/thoughtworks/textures/item/cortex_inner.png"
 hash = "b6f5fb434abf6894f0d3f6d7e065da5039c011f190bbb500e37944bf5653494a"
 
 [[files]]
-file = "kubejs/assets/greymatter/textures/item/cortex_life.png"
+file = "kubejs/assets/thoughtworks/textures/item/cortex_life.png"
 hash = "83b2acc5c4d9ca82fb921245622e58d0bcd7a6bc770a941f0c9f02ec20f19aba"
 
 [[files]]
-file = "kubejs/assets/greymatter/textures/item/cortex_lunar.png"
+file = "kubejs/assets/thoughtworks/textures/item/cortex_lunar.png"
 hash = "1d763aed3f76c120863d8ecf3f5fa2076d3486bd565d42fa298484598b935a9f"
 
 [[files]]
-file = "kubejs/assets/greymatter/textures/item/cortex_martian.png"
+file = "kubejs/assets/thoughtworks/textures/item/cortex_martian.png"
 hash = "03aa5d18acd3f2d2686266d8dae1fb7d43766bc1477635c755664a5a1ffcce05"
 
 [[files]]
-file = "kubejs/assets/greymatter/textures/item/cortex_network.png"
+file = "kubejs/assets/thoughtworks/textures/item/cortex_network.png"
 hash = "426e3bac00c99bfe82985a4a06f74fe613a99c83d208b4514299176d08c455be"
 
 [[files]]
-file = "kubejs/assets/greymatter/textures/item/cortex_occult.png"
+file = "kubejs/assets/thoughtworks/textures/item/cortex_occult.png"
 hash = "7a3d0f304d07261f5ebf906d798c4623ab2d32930797ae2b15fa24ecc38559f2"
 
 [[files]]
-file = "kubejs/assets/greymatter/textures/item/cortex_power.png"
+file = "kubejs/assets/thoughtworks/textures/item/cortex_power.png"
 hash = "c28195986cbb19969b52f35603bfe979a0642ff85b45b971039604e6e845599c"
 
 [[files]]
-file = "kubejs/assets/greymatter/textures/item/empty_cortex.png"
+file = "kubejs/assets/thoughtworks/textures/item/empty_cortex.png"
 hash = "5a66a945d944167bd8d78491c6199baa2e3b1a83a267fa0450f8d92237cffe29"
 
 [[files]]
-file = "kubejs/assets/greymatter/textures/item/grey_matter_fragment.png"
+file = "kubejs/assets/thoughtworks/textures/item/grey_matter_fragment.png"
 hash = "1e72f7b6e7b1028db37449e977af9980bedfeda52ec29ce5ab587b63e60c995c"
 
 [[files]]
-file = "kubejs/assets/greymatter/textures/item/lost_page.png"
+file = "kubejs/assets/thoughtworks/textures/item/lost_page.png"
 hash = "caec6727c234420883954c89105a6a5b8cd3cbe18e6703b4e8629c1a4c5a297b"
 
 [[files]]
-file = "kubejs/assets/greymatter/textures/item/neural_circuit_advanced.png"
+file = "kubejs/assets/thoughtworks/textures/item/neural_circuit_advanced.png"
 hash = "3db073de280d7ea24aabc4370a0d95a536a98eab7b77e8530b8d01c1e5676a92"
 
 [[files]]
-file = "kubejs/assets/greymatter/textures/item/neural_circuit_basic.png"
+file = "kubejs/assets/thoughtworks/textures/item/neural_circuit_basic.png"
 hash = "c0d67372c747e458afd1e61c3b4312250d4ebe6b5212e6f60ad451987f259a6e"
 
 [[files]]
-file = "kubejs/assets/greymatter/textures/item/neural_circuit_elite.png"
+file = "kubejs/assets/thoughtworks/textures/item/neural_circuit_elite.png"
 hash = "ce3737826867a23cd587a013cf04987e0a1d58ec644036150d4874c9846bc7ff"
 
 [[files]]
-file = "kubejs/assets/greymatter/textures/item/neural_circuit_omega.png"
+file = "kubejs/assets/thoughtworks/textures/item/neural_circuit_omega.png"
 hash = "46f55dce1cbc219e8d188d4b0d3320d930cb26f930b511d9b1f6adba42f3ce29"
 
 [[files]]
-file = "kubejs/assets/greymatter/textures/item/neural_circuit_ultimate.png"
+file = "kubejs/assets/thoughtworks/textures/item/neural_circuit_ultimate.png"
 hash = "faac5ab720ca9a838d3f17215dba33255435217b120f02311436ca53c627a94d"
 
 [[files]]
-file = "kubejs/assets/greymatter/textures/item/neural_dust.png"
+file = "kubejs/assets/thoughtworks/textures/item/neural_dust.png"
 hash = "33fabe815ef566b4464acf43868ed009b8c0fe40f7d0fcb5fd984266caa27e95"
 
 [[files]]
-file = "kubejs/assets/greymatter/textures/item/synaptic_alloy_ingot.png"
+file = "kubejs/assets/thoughtworks/textures/item/synaptic_alloy_ingot.png"
 hash = "5d4ed369058bccdeffeeb318f158948216549b28d09da435c430096df4ee3225"
 
 [[files]]
-file = "kubejs/assets/greymatter/textures/item/synaptic_alloy_nugget.png"
+file = "kubejs/assets/thoughtworks/textures/item/synaptic_alloy_nugget.png"
 hash = "4f2ed05db605dc9a13b0f2711be24c9a7c97203eeb998f866a9e31da60ce57d6"
 
 [[files]]
-file = "kubejs/assets/greymatter/textures/item/synaptic_alloy_plate.png"
+file = "kubejs/assets/thoughtworks/textures/item/synaptic_alloy_plate.png"
 hash = "69dc5884df6da6852ff606bb8e5b37be283215109cdf4a0431feb33829a96d46"
 
 [[files]]
-file = "kubejs/assets/greymatter/textures/item/the_grey_matter.png"
+file = "kubejs/assets/thoughtworks/textures/item/the_grey_matter.png"
 hash = "c7383435c226611326674ec495c1604d273e60556ed13d61835e1736d5d9f072"
 
 [[files]]
-file = "kubejs/assets/greymatter/textures/item/thought_crystal.png"
+file = "kubejs/assets/thoughtworks/textures/item/thought_crystal.png"
 hash = "2c8f3311adf5b2b3cf84409bc564532128cacdfa40f3ed6d24952ac76e9a9141"
 
 [[files]]
-file = "kubejs/assets/greymatter/textures/quests/team_notes/ch00_crew_rota.png"
+file = "kubejs/assets/thoughtworks/textures/quests/team_notes/ch00_crew_rota.png"
 hash = "7c86115e7c6fbf35e02fe7bb582ba212f43b921d037cb2a02bfbe7fe936069ee"
 
 [[files]]
-file = "kubejs/assets/greymatter/textures/quests/team_notes/ch01_brann_shaft.png"
+file = "kubejs/assets/thoughtworks/textures/quests/team_notes/ch01_brann_shaft.png"
 hash = "49df8b536b265c6d97e7614dfcd7e5ca5ba99e044b49083c1e79afcccd45128e"
 
 [[files]]
-file = "kubejs/assets/greymatter/textures/quests/team_notes/ch02_silas_jars.png"
+file = "kubejs/assets/thoughtworks/textures/quests/team_notes/ch02_silas_jars.png"
 hash = "091bb15af26a4b2fdfcd9ffff1943296eb173a52d0406c33d4c69251fa15c8cd"
 
 [[files]]
-file = "kubejs/assets/greymatter/textures/quests/team_notes/ch02_silas_villager.png"
+file = "kubejs/assets/thoughtworks/textures/quests/team_notes/ch02_silas_villager.png"
 hash = "2c9288889ff213c07b0962e09ec1bab639d1489d509a8038ef2daf1792232372"
 
 [[files]]
-file = "kubejs/assets/greymatter/textures/quests/team_notes/ch03_brann_last.png"
+file = "kubejs/assets/thoughtworks/textures/quests/team_notes/ch03_brann_last.png"
 hash = "8d5862cea2997de4032a2cc771b37b0a4c68950cee3a251e7b8e1e1cd4e532ca"
 
 [[files]]
-file = "kubejs/assets/greymatter/textures/quests/team_notes/ch04_cass_preflight.png"
+file = "kubejs/assets/thoughtworks/textures/quests/team_notes/ch04_cass_preflight.png"
 hash = "592c6da0adc783a78a0cb57420739957b435c47a21895be25af7f8290a0d5b36"
 
 [[files]]
-file = "kubejs/assets/greymatter/textures/quests/team_notes/ch05_mira_terminal.png"
+file = "kubejs/assets/thoughtworks/textures/quests/team_notes/ch05_mira_terminal.png"
 hash = "58e736d08a2a0a3f78e82742e69c6cfdb9adb29d2dea52feec0be08c711013a0"
 
 [[files]]
-file = "kubejs/assets/greymatter/textures/quests/team_notes/ch06_silas_circle.png"
+file = "kubejs/assets/thoughtworks/textures/quests/team_notes/ch06_silas_circle.png"
 hash = "723b5f7b6b19c9d509b534c0ef739a66932b23a3212602270101569dd3916f13"
 
 [[files]]
-file = "kubejs/assets/greymatter/textures/quests/team_notes/ch07_mira_map.png"
+file = "kubejs/assets/thoughtworks/textures/quests/team_notes/ch07_mira_map.png"
 hash = "9946f03df545569a40e35eeccbee1a3a7023f680393872ef65532f4c87136ae0"
 
 [[files]]
-file = "kubejs/assets/greymatter/textures/quests/team_notes/ch08_cass_tminus.png"
+file = "kubejs/assets/thoughtworks/textures/quests/team_notes/ch08_cass_tminus.png"
 hash = "fe0e4a99f7f7fbbf94d995cb44940328af302fb0880e5b97bab4ac48264a71dd"
 
 [[files]]
-file = "kubejs/assets/greymatter/textures/quests/team_notes/ch09_tobias_log211.png"
+file = "kubejs/assets/thoughtworks/textures/quests/team_notes/ch09_tobias_log211.png"
 hash = "5216c09b0db552f0c51c4f5d926bd6aeb2c456a128e47c202a3b12696daedda7"
 
 [[files]]
-file = "kubejs/assets/greymatter/textures/quests/team_notes/ch10_hazel_list.png"
+file = "kubejs/assets/thoughtworks/textures/quests/team_notes/ch10_hazel_list.png"
 hash = "d6a151262e11bbd1f3a999e1f61a1575fa56f336614d895b41ba9acb966262ca"
 
 [[files]]
-file = "kubejs/assets/greymatter/textures/quests/team_notes/ch11_hazel_water.png"
+file = "kubejs/assets/thoughtworks/textures/quests/team_notes/ch11_hazel_water.png"
 hash = "a4f46266c8a63577747a1eb22ccd5995dca19d4441caf50d7fb9f56f8dac50be"
 
 [[files]]
-file = "kubejs/assets/greymatter/textures/quests/team_notes/ch12_tobias_log340.png"
+file = "kubejs/assets/thoughtworks/textures/quests/team_notes/ch12_tobias_log340.png"
 hash = "f8592113d6b070e8a0297d62613e14fe9de45e136e75e58bd8589fbbcdf0759f"
 
 [[files]]
-file = "kubejs/assets/greymatter/textures/quests/team_notes/ch13_cass_roost.png"
+file = "kubejs/assets/thoughtworks/textures/quests/team_notes/ch13_cass_roost.png"
 hash = "bf8ecba33f980bf074a968b08f524d20730a177bf561d5b8ef1fa25b8ea7ad3f"
 
 [[files]]
-file = "kubejs/assets/greymatter/textures/quests/team_notes/ch14_elias_unsent.png"
+file = "kubejs/assets/thoughtworks/textures/quests/team_notes/ch14_elias_unsent.png"
 hash = "f780fdc4d33f5f55fdf3d6aa939f9c1852f4275739335d11e8d25c6811be24fa"
 
 [[files]]
-file = "kubejs/assets/greymatter/textures/quests/team_notes/ch14_hazel_sketch.png"
+file = "kubejs/assets/thoughtworks/textures/quests/team_notes/ch14_hazel_sketch.png"
 hash = "57a6e31a1ff52f561fd7e4e3b4af84ef781870511afbac3db204747e2797a96d"
 
 [[files]]
-file = "kubejs/assets/greymatter/tips/air_gear.json"
-hash = "e1026dfcbf393da16a9035af9f78b63e23d0f13d0ec9be9fce703e810629ea95"
+file = "kubejs/assets/thoughtworks/tips/air_gear.json"
+hash = "f22c5c62bc281364e127b3dc0b67129a050ca12bb4a15eb656267112f43365a2"
 
 [[files]]
-file = "kubejs/assets/greymatter/tips/armory.json"
+file = "kubejs/assets/thoughtworks/tips/armory.json"
 hash = "c8b35294097a61ce2b3982bb000adc10fb41b64608358eba84ed2ef9391677b9"
 
 [[files]]
-file = "kubejs/assets/greymatter/tips/bosses.json"
-hash = "cfabbe71ea1cc2ac9fb3ea41b3fa5a6cab68dd9291ee2aa439ce69a9b58fa5b5"
+file = "kubejs/assets/thoughtworks/tips/bosses.json"
+hash = "a93e9f19ae203362e1fbc7056b19b40de236675dbf081c3d90908c5969f85752"
 
 [[files]]
-file = "kubejs/assets/greymatter/tips/brass.json"
-hash = "99bcfc72f1fa138591338d0039bb06d9dfc1d21584bba3d4e199d116c9b93d2e"
+file = "kubejs/assets/thoughtworks/tips/brass.json"
+hash = "0e2e660e49dc72d9fb838784468c31a8f190c0c0d557871265a477ef34ded100"
 
 [[files]]
-file = "kubejs/assets/greymatter/tips/broom.json"
-hash = "47b8600ca93bc3384ca47f86cfe019225191bb6c0a5df3940ae85915c0837e34"
+file = "kubejs/assets/thoughtworks/tips/broom.json"
+hash = "7a33fb20fae4d0c62d5e9aca4e872a6154bd777114b2a9b617c277bc3550ee97"
 
 [[files]]
-file = "kubejs/assets/greymatter/tips/chests.json"
+file = "kubejs/assets/thoughtworks/tips/chests.json"
 hash = "a2ccca2239eea701ef6448cc424796672bcfc2c6e3cd25f10659f99b78b98d12"
 
 [[files]]
-file = "kubejs/assets/greymatter/tips/claims.json"
+file = "kubejs/assets/thoughtworks/tips/claims.json"
 hash = "aad373ffbd73fc5fe4f3bf559a4cade39a3cbba707560da596bb01bee4ca0552"
 
 [[files]]
-file = "kubejs/assets/greymatter/tips/cold.json"
-hash = "2bc63899f2f955205682a807160dc771ce6b701ac9bcb9b27c692371c7d79b0e"
+file = "kubejs/assets/thoughtworks/tips/cold.json"
+hash = "a141e7643b462eb08c3581b0d8f0cd2686ffa5bc5fd3053e7c0746df3c96c432"
 
 [[files]]
-file = "kubejs/assets/greymatter/tips/cosmetic.json"
-hash = "bf726de9c9fd75272f5d5a0df25bc055f9d96991f0b58674da7890462dec8cda"
+file = "kubejs/assets/thoughtworks/tips/cosmetic.json"
+hash = "c532d77eb6fd27169faba47d447f729a34c1092add8d28861589831ef3f60618"
 
 [[files]]
-file = "kubejs/assets/greymatter/tips/death_bed.json"
+file = "kubejs/assets/thoughtworks/tips/death_bed.json"
 hash = "a768c62b0042ea8bce426f8e4bc9f6a7b032dc2d09438f2fe12add8af8a9d9bb"
 
 [[files]]
-file = "kubejs/assets/greymatter/tips/death_corpse.json"
+file = "kubejs/assets/thoughtworks/tips/death_corpse.json"
 hash = "16fc403b56cb12603bda3adbb31e58701c38b18c02080f3f1c3d68f974d0a147"
 
 [[files]]
-file = "kubejs/assets/greymatter/tips/diet.json"
+file = "kubejs/assets/thoughtworks/tips/diet.json"
 hash = "28adae780b3a981faba9f845da01abfb57bd1e3c3599ffe4ebbd21e3daeab181"
 
 [[files]]
-file = "kubejs/assets/greymatter/tips/diet_effects.json"
+file = "kubejs/assets/thoughtworks/tips/diet_effects.json"
 hash = "9e847786175a4804fc3eab60b5fb91736c9021a862bec552f14b10fdf601cf73"
 
 [[files]]
-file = "kubejs/assets/greymatter/tips/fabric.json"
-hash = "3e5435db721bd7e5017d3f97f474724e50bfe2651a124733629b9d80220cc85f"
+file = "kubejs/assets/thoughtworks/tips/fabric.json"
+hash = "cc2cf7caf6d19d0ca1a3b0da3eefc4533655ea1cf9a4cb81babfb3bc5a4397de"
 
 [[files]]
-file = "kubejs/assets/greymatter/tips/flares.json"
-hash = "bff09d6a5f212a230505bb2546d19e9af58deac77d637b5248a2f918b4978464"
+file = "kubejs/assets/thoughtworks/tips/flares.json"
+hash = "6ef3a222f56327fa66237db9bb39ce48df1302a9b7d5b7304e7f1e5f8ed64635"
 
 [[files]]
-file = "kubejs/assets/greymatter/tips/flight.json"
-hash = "4b1a53d83843b4bfe43565a580597ad4e835ee7dd90e77cbaeaa7ab840011b9c"
+file = "kubejs/assets/thoughtworks/tips/flight.json"
+hash = "fa604014b772b010c892ac52ea29652ed3f227e994b38cdf900aee6fda8b5104"
 
 [[files]]
-file = "kubejs/assets/greymatter/tips/forge_brief.json"
+file = "kubejs/assets/thoughtworks/tips/forge_brief.json"
 hash = "3e6c6aebaa2b432d325dac1f4eeaf76f78c980b40558766a322fa79d1bec3b8f"
 
 [[files]]
-file = "kubejs/assets/greymatter/tips/forge_move.json"
+file = "kubejs/assets/thoughtworks/tips/forge_move.json"
 hash = "4c089c0019784723efb70f2f3972c1e5a1a64b0c80c7c1bfd531837c5513b789"
 
 [[files]]
-file = "kubejs/assets/greymatter/tips/forge_rates.json"
+file = "kubejs/assets/thoughtworks/tips/forge_rates.json"
 hash = "2e6d0807654787582eeaed3e19509c3ea3514fb259a25857aafa2a19a239ae89"
 
 [[files]]
-file = "kubejs/assets/greymatter/tips/hard_food.json"
+file = "kubejs/assets/thoughtworks/tips/hard_food.json"
 hash = "c8911d7128f2b851a1ff8f057ecad82272af04e43ff1c6b26f11b55290d7cb3d"
 
 [[files]]
-file = "kubejs/assets/greymatter/tips/hnn.json"
-hash = "ae86132831e2cd3008e273697b653bbb0309eca7c5e2cfd1bfc8b92cf61ad5a0"
+file = "kubejs/assets/thoughtworks/tips/hnn.json"
+hash = "0701c23e5fad4ec5b1db3dad6f1753bc7b1f926a73b98f516feddc14fa66b007"
 
 [[files]]
-file = "kubejs/assets/greymatter/tips/kitchen.json"
+file = "kubejs/assets/thoughtworks/tips/kitchen.json"
 hash = "da90672836afb51a41494a069fe4577f541db08be5df95889b8d4cdb68837d21"
 
 [[files]]
-file = "kubejs/assets/greymatter/tips/knowledge.json"
-hash = "e549c053894247ce0b244d2543fef532a986f21a4f6fab3a6ebf8630bd302df5"
+file = "kubejs/assets/thoughtworks/tips/knowledge.json"
+hash = "4e13717b967fe6a1586a6a0e3143e64e502bcb440244969e08acb7f1f7d74c48"
 
 [[files]]
-file = "kubejs/assets/greymatter/tips/lab.json"
-hash = "d4a912f987e91237d489fb13c4987b7a577248ca69a8708593dc03fdbcf502c3"
+file = "kubejs/assets/thoughtworks/tips/lab.json"
+hash = "d746db7f67e20e95f295129ddb1a3a9b4be5bae81e483964e8edd6d2b52b4618"
 
 [[files]]
-file = "kubejs/assets/greymatter/tips/machines.json"
+file = "kubejs/assets/thoughtworks/tips/machines.json"
 hash = "2db9e88d5228199b65df389474bf9e2bf68f8b0ddc95ed1bb059b7b4f11c1d07"
 
 [[files]]
-file = "kubejs/assets/greymatter/tips/no_obsolete.json"
+file = "kubejs/assets/thoughtworks/tips/no_obsolete.json"
 hash = "c0186fc9ddfc9ac013d51ed331ef518565239a4f1689fcd68b39861080061093"
 
 [[files]]
-file = "kubejs/assets/greymatter/tips/notes.json"
+file = "kubejs/assets/thoughtworks/tips/notes.json"
 hash = "2e18349aa216b1d3902591576fe93633f2c19972a4d423f95e49a2db74eed05d"
 
 [[files]]
-file = "kubejs/assets/greymatter/tips/pillars.json"
+file = "kubejs/assets/thoughtworks/tips/pillars.json"
 hash = "a8c4b4f9db2266481eff104132e47d3cd3fdccb1b41a66e44815b3d7f7c9d2b5"
 
 [[files]]
-file = "kubejs/assets/greymatter/tips/planks.json"
-hash = "298195e4a37aad75e05b4e602b1093f9f4b4082a2350961275c90eac47628d26"
+file = "kubejs/assets/thoughtworks/tips/planks.json"
+hash = "2926063a8f87a47b5d19fa9ce845361525c79f93ba12b2162b79ab77bdf66151"
 
 [[files]]
-file = "kubejs/assets/greymatter/tips/quartz.json"
-hash = "6501be8e6550b61176211e771709cc5145a8b6233efb201c11383d0774108472"
+file = "kubejs/assets/thoughtworks/tips/quartz.json"
+hash = "01b0de35288373a9423d1d7aa3c2587e4feb3dd0d5d9e735d1f2dc485a5c027f"
 
 [[files]]
-file = "kubejs/assets/greymatter/tips/recall.json"
-hash = "9e37e21838534ae6278de221f14caf3eb8833a12a80e0c1867645c267dbf6b7d"
+file = "kubejs/assets/thoughtworks/tips/recall.json"
+hash = "398ae0a78c5af56b9ba8f86505344edfe6f9e3f363911e0e473be794ca92e915"
 
 [[files]]
-file = "kubejs/assets/greymatter/tips/relics.json"
-hash = "4881eac6c012fa1e65a88632767139efcdfba38377f5451a6af0d0901a65f124"
+file = "kubejs/assets/thoughtworks/tips/relics.json"
+hash = "44f6377f44ca9dc5c698bce616bf4e00530eecabde925468eafa9571e49178e4"
 
 [[files]]
-file = "kubejs/assets/greymatter/tips/repeat.json"
-hash = "e824f05abbfb82cf69eabe3caa182b2c917b3b653378d79cd639d5c652f8d938"
+file = "kubejs/assets/thoughtworks/tips/repeat.json"
+hash = "bd709ef26218e0baf006333b97b21a359b380b6263af19a92a148363016c1a97"
 
 [[files]]
-file = "kubejs/assets/greymatter/tips/restless.json"
-hash = "5066d35c4c89e8f1109155bfdceba8531c581541e42c54f39c2f7f7a4f79feb8"
+file = "kubejs/assets/thoughtworks/tips/restless.json"
+hash = "97c2be93bfba966db6d4b9959465eaa56d7001ca7a4d6f74caf44cfc3fc32ce3"
 
 [[files]]
-file = "kubejs/assets/greymatter/tips/shells.json"
-hash = "32a8f248e35ce05265a5797cd100d3eb54f9a026f613e2a43776669009315268"
+file = "kubejs/assets/thoughtworks/tips/shells.json"
+hash = "65d19f2b709d942a8404d4d11426eb8259f20848b9aa32ecb47b9f70cef97380"
 
 [[files]]
-file = "kubejs/assets/greymatter/tips/source_jars.json"
-hash = "4864ddad687d254667b0d6989f89fd7f0544c2e04ba48efbc31471a5cb792da3"
+file = "kubejs/assets/thoughtworks/tips/source_jars.json"
+hash = "3bf127d2a467bb93001eb35b775a0e354ac2a373d4c7d837747641a7cc610c92"
 
 [[files]]
-file = "kubejs/assets/greymatter/tips/steam.json"
-hash = "c4b42792e40d4028e9cca2337ec0d6338778f396c008cea030f10b018be717aa"
+file = "kubejs/assets/thoughtworks/tips/steam.json"
+hash = "a32543448b95ca8ec69955c70e692f73f5ac4451123c3676cadddea7a30c2f2d"
 
 [[files]]
-file = "kubejs/assets/greymatter/tips/storm_hunger.json"
-hash = "85b9a3b4a812ed696819e2a1edb470f7b6ae99d99008596b0af1c35d93bbb5b7"
+file = "kubejs/assets/thoughtworks/tips/storm_hunger.json"
+hash = "97eb1fbaa6a35329bce5c15092aeb960cb4e94f6f63f4c536bdd4802cd16f8c0"
 
 [[files]]
-file = "kubejs/assets/greymatter/tips/stress.json"
-hash = "1ea711ed300c7aa7fdde59fce0368381ad214f9a1d81ec40f90236e637c57ea6"
+file = "kubejs/assets/thoughtworks/tips/stress.json"
+hash = "57501abb6456290ae9354f6b625bdefcf9c12e9516f037333c9d55af0ae0fd21"
 
 [[files]]
-file = "kubejs/assets/greymatter/tips/suit.json"
-hash = "e2fdc5b5009b2d4a05a18ebf8c9e2aada0c999191ee2846197497bc84cb20790"
+file = "kubejs/assets/thoughtworks/tips/suit.json"
+hash = "70255c2ac60cd11eb4c2aab840a9c9718362f44d3a736e7a3899305ce5b234b7"
 
 [[files]]
-file = "kubejs/assets/greymatter/tips/team.json"
+file = "kubejs/assets/thoughtworks/tips/team.json"
 hash = "424f295b34c9ee676057222ba95ab39b2601a8f91d3e3a954193af2109dd10c9"
 
 [[files]]
-file = "kubejs/assets/greymatter/tips/thin_air.json"
-hash = "04a31923450699d67b89550f41e736a45bad97533a3dcfec66ae2cc905222a5d"
+file = "kubejs/assets/thoughtworks/tips/thin_air.json"
+hash = "65f6506fb283b0befc4f7126fc9f245d3225527b8236ba705a3c8a119f8aa94d"
 
 [[files]]
-file = "kubejs/assets/greymatter/tips/warp.json"
-hash = "a5a7941910b9e1b7bc9883e5ed3d7d03512bb1e51bf24c643c5cfef93a8cb7e2"
+file = "kubejs/assets/thoughtworks/tips/warp.json"
+hash = "d37e867211748b6dfb4278b8a3fb9546eebbb6fae5b8499f7605eaa4d0250c07"
 
 [[files]]
-file = "kubejs/assets/greymatter/tips/waypoints.json"
+file = "kubejs/assets/thoughtworks/tips/waypoints.json"
 hash = "be00886a6650ee19d912fff788dacd8c7f680b15364eef576266c99eabb6d042"
 
 [[files]]
-file = "kubejs/assets/greymatter/tips/waystone_dim.json"
-hash = "fc8f576f05e161e251a01650f733f7bd2ea66c7c0d66f0d13c7ca09ff43a2292"
+file = "kubejs/assets/thoughtworks/tips/waystone_dim.json"
+hash = "cb21c49baac49a481c5eaee4a4ee84c709897627c29151adcc0c0beccbf572cc"
 
 [[files]]
-file = "kubejs/assets/greymatter/tips/waystones.json"
-hash = "5da9c937b32ed6940c3282ac086fb37939124a68c81402e163e501bce7dc2251"
+file = "kubejs/assets/thoughtworks/tips/waystones.json"
+hash = "c138c3f4f9ee7450632f7b43784e6480918b3e94c86d8b6dc9307ef871b1a2cc"
 
 [[files]]
-file = "kubejs/client_scripts/greymatter_jei.js"
+file = "kubejs/client_scripts/thoughtworks_jei.js"
 hash = "8a25ee0e255449ff9b974cbd62815de1128b003ded63ea8f081ce336f4b20030"
 
 [[files]]
@@ -536,622 +540,6 @@ hash = "2b925da45ae9ccc37f6f5ae1fd1f62fb64d9155a6df14a5d44e9d3ab6538cf9d"
 [[files]]
 file = "kubejs/data/draconicevolution/neoforge/biome_modifier/overworld_draconium_ore.json"
 hash = "2b925da45ae9ccc37f6f5ae1fd1f62fb64d9155a6df14a5d44e9d3ab6538cf9d"
-
-[[files]]
-file = "kubejs/data/greymatter/advancement/chapter/01.json"
-hash = "b4cec753e9b1c699889d97c6b66c73642c295662c309cb7f24ea9e9f96df9787"
-
-[[files]]
-file = "kubejs/data/greymatter/advancement/chapter/02.json"
-hash = "b4cec753e9b1c699889d97c6b66c73642c295662c309cb7f24ea9e9f96df9787"
-
-[[files]]
-file = "kubejs/data/greymatter/advancement/chapter/03.json"
-hash = "b4cec753e9b1c699889d97c6b66c73642c295662c309cb7f24ea9e9f96df9787"
-
-[[files]]
-file = "kubejs/data/greymatter/advancement/chapter/04.json"
-hash = "b4cec753e9b1c699889d97c6b66c73642c295662c309cb7f24ea9e9f96df9787"
-
-[[files]]
-file = "kubejs/data/greymatter/advancement/chapter/05.json"
-hash = "b4cec753e9b1c699889d97c6b66c73642c295662c309cb7f24ea9e9f96df9787"
-
-[[files]]
-file = "kubejs/data/greymatter/advancement/chapter/06.json"
-hash = "b4cec753e9b1c699889d97c6b66c73642c295662c309cb7f24ea9e9f96df9787"
-
-[[files]]
-file = "kubejs/data/greymatter/advancement/chapter/07.json"
-hash = "b4cec753e9b1c699889d97c6b66c73642c295662c309cb7f24ea9e9f96df9787"
-
-[[files]]
-file = "kubejs/data/greymatter/advancement/chapter/08.json"
-hash = "b4cec753e9b1c699889d97c6b66c73642c295662c309cb7f24ea9e9f96df9787"
-
-[[files]]
-file = "kubejs/data/greymatter/advancement/chapter/09.json"
-hash = "b4cec753e9b1c699889d97c6b66c73642c295662c309cb7f24ea9e9f96df9787"
-
-[[files]]
-file = "kubejs/data/greymatter/advancement/chapter/10.json"
-hash = "b4cec753e9b1c699889d97c6b66c73642c295662c309cb7f24ea9e9f96df9787"
-
-[[files]]
-file = "kubejs/data/greymatter/advancement/chapter/11.json"
-hash = "b4cec753e9b1c699889d97c6b66c73642c295662c309cb7f24ea9e9f96df9787"
-
-[[files]]
-file = "kubejs/data/greymatter/advancement/chapter/12.json"
-hash = "b4cec753e9b1c699889d97c6b66c73642c295662c309cb7f24ea9e9f96df9787"
-
-[[files]]
-file = "kubejs/data/greymatter/advancement/chapter/13.json"
-hash = "b4cec753e9b1c699889d97c6b66c73642c295662c309cb7f24ea9e9f96df9787"
-
-[[files]]
-file = "kubejs/data/greymatter/advancement/chapter/14.json"
-hash = "b4cec753e9b1c699889d97c6b66c73642c295662c309cb7f24ea9e9f96df9787"
-
-[[files]]
-file = "kubejs/data/greymatter/advancement/chapter/15.json"
-hash = "b4cec753e9b1c699889d97c6b66c73642c295662c309cb7f24ea9e9f96df9787"
-
-[[files]]
-file = "kubejs/data/greymatter/advancement/event/blood_moon_first.json"
-hash = "5db39b42425423bf23f47b4bb9302b4fb9cad37264875fc239acac69d4c7729f"
-
-[[files]]
-file = "kubejs/data/greymatter/advancement/event/ch5_meteor.json"
-hash = "a583e153a44af567a05f9e2d60abbd210fdf3010e3374869c44ca4bb932abe50"
-
-[[files]]
-file = "kubejs/data/greymatter/advancement/event/cold_snap_first.json"
-hash = "89b71b28834f69f2fcfa1717796c6294d9e03f3fe20ba7350e7390a1cab4c5b8"
-
-[[files]]
-file = "kubejs/data/greymatter/advancement/event/fever_blight_first.json"
-hash = "337332b6e0f8cd9a88e29139263613593a79a3f0738cbd68d16591f46c6ff90a"
-
-[[files]]
-file = "kubejs/data/greymatter/advancement/event/fever_delirium_first.json"
-hash = "8da17408c5d059eaa5be058ad21a4aff18b0922caa8ca3c3f08a51379d7346b3"
-
-[[files]]
-file = "kubejs/data/greymatter/advancement/event/fever_haze.json"
-hash = "a9a99421a29827151a2de8a5df7ae2c2dd4fe716ddac114fa8a779f5aa7d9602"
-
-[[files]]
-file = "kubejs/data/greymatter/advancement/event/fever_smog_first.json"
-hash = "0f6f98874f10b76215ce02dcf2f4eb8c757dd44ee66f5bfb109d11c84d0a72fc"
-
-[[files]]
-file = "kubejs/data/greymatter/advancement/event/knowledge_learned.json"
-hash = "715319ce09b14339d95ed65c6f691064496b74014cc804e65723c601dc726f3c"
-
-[[files]]
-file = "kubejs/data/greymatter/advancement/event/restless_night_first.json"
-hash = "56ec9f4161750f6c607a15a078726a52bcadfecf278b90f15e39aa9e92384ab6"
-
-[[files]]
-file = "kubejs/data/greymatter/advancement/event/ring_installed.json"
-hash = "f863e96414d8db8c900a04999f30181ff8aae453b1faca64c363c27b222edaae"
-
-[[files]]
-file = "kubejs/data/greymatter/advancement/event/scrubber_first.json"
-hash = "9a14dcfdf625875f8e57717d46c44e3e77f252e50dd4b373d7ec1a07d1d4a752"
-
-[[files]]
-file = "kubejs/data/greymatter/advancement/event/solar_flare_first.json"
-hash = "6b6889e4b3b7cdadc9cbcb3b96a62b1548243eba491ff9905e8c96caed954f99"
-
-[[files]]
-file = "kubejs/data/greymatter/advancement/event/thin_air_onset.json"
-hash = "31b923539185e98fa56f0085c9a075ef87791794268ce15473c7cfce8a4fbad3"
-
-[[files]]
-file = "kubejs/data/greymatter/advancement/field_guide/bees.json"
-hash = "e2f661deb90eaa837bb05c08cbe1d0e6438069ee909f9d7af1c8518ce37afb5d"
-
-[[files]]
-file = "kubejs/data/greymatter/advancement/field_guide/creepers.json"
-hash = "1cdf70346e4988989599c87bf1330a50f5b761530e718b3467af6bf999c5fddb"
-
-[[files]]
-file = "kubejs/data/greymatter/advancement/field_guide/deep_caves.json"
-hash = "538c3e7ee4c54adfce4c0ed7d37eb479c1c0af06dcd3b5618dec29a5e62ba012"
-
-[[files]]
-file = "kubejs/data/greymatter/advancement/field_guide/deserts.json"
-hash = "4a52326f94fa069998d866501dbfcc57a5053f07b91fe9f0fc85bdd29e2ebab1"
-
-[[files]]
-file = "kubejs/data/greymatter/advancement/field_guide/dragons.json"
-hash = "09626fb722b7ef0679ddf185a08c8bffdf510a0eec125a74bb983a7bca450bf4"
-
-[[files]]
-file = "kubejs/data/greymatter/advancement/field_guide/endermen.json"
-hash = "465a74ce2dbc7fa272b7542df4be2f73488fb63e7bd4a61dfd9e4ed85f38dc66"
-
-[[files]]
-file = "kubejs/data/greymatter/advancement/field_guide/forests.json"
-hash = "e77b72e46e1707fa17471f2f5c33454960f861db8b10a30c9acc5e018500d4bc"
-
-[[files]]
-file = "kubejs/data/greymatter/advancement/field_guide/glacio.json"
-hash = "ff84d90a7fe307ed6096b024d7ed075387dc76b033b372a7541aeba0127465f6"
-
-[[files]]
-file = "kubejs/data/greymatter/advancement/field_guide/ignis.json"
-hash = "72985a8a4260a087fa549fb23e164e12f72c976c16c4bfc24009ef2092b1b1e3"
-
-[[files]]
-file = "kubejs/data/greymatter/advancement/field_guide/illagers.json"
-hash = "2a1f5f06cb998b2105ea67bf2583d552e9fcd53ea1929d56f307d18eb223f56e"
-
-[[files]]
-file = "kubejs/data/greymatter/advancement/field_guide/iron_golems.json"
-hash = "27f857333e5a9a8e27fb872896dc9cf8d98c0296a42e8f29b56307679efceaa0"
-
-[[files]]
-file = "kubejs/data/greymatter/advancement/field_guide/mars.json"
-hash = "25b559520de657ef0fad9272ceb4432a8350855f474060ce636c78994e5c05c5"
-
-[[files]]
-file = "kubejs/data/greymatter/advancement/field_guide/mercury.json"
-hash = "af6e0b7a512184a6debf1e88b7d5025188703a5a944fc92663761c8f82d098d2"
-
-[[files]]
-file = "kubejs/data/greymatter/advancement/field_guide/mountains.json"
-hash = "c534e7753a697e9cd3a940771dcda28a32b760df08b0f9bf4a3789ba9ff2491c"
-
-[[files]]
-file = "kubejs/data/greymatter/advancement/field_guide/mushroom_fields.json"
-hash = "a98f1fcca0fcee67d5e82f05a39d7d9492fe4b633ca67d9243f7c00ad6ce1187"
-
-[[files]]
-file = "kubejs/data/greymatter/advancement/field_guide/oceans.json"
-hash = "697447ba27b86d5e0af110e83f628f681961cf398eadb744593daa995f49c1a7"
-
-[[files]]
-file = "kubejs/data/greymatter/advancement/field_guide/phantoms.json"
-hash = "d0269c8d6d18ca54db187db4c7709b4ef2e37416ea59bc1446ebfaa9fc8ba1f3"
-
-[[files]]
-file = "kubejs/data/greymatter/advancement/field_guide/root.json"
-hash = "1f8fa1d45a3ba800eefa9d6991da04bdcbc55b377914c03e593d11e63b0ae7de"
-
-[[files]]
-file = "kubejs/data/greymatter/advancement/field_guide/skeletons.json"
-hash = "603dd9c62a5638c4bdc07649e09cba48b72fdf7c56da2f901586b9e2d7795db4"
-
-[[files]]
-file = "kubejs/data/greymatter/advancement/field_guide/slimes.json"
-hash = "806c2c559a944676df60b2858d32107425bdc3780d6b9b0169dc83e3f1b94ac6"
-
-[[files]]
-file = "kubejs/data/greymatter/advancement/field_guide/snowy_lands.json"
-hash = "3de899d6aee42d7afa8ce74e82d02b9224bf45bfe04ddbcda109e907b288554a"
-
-[[files]]
-file = "kubejs/data/greymatter/advancement/field_guide/spiders.json"
-hash = "3896f429f7e9c703d0359801c09451cf9749a1c2533336d314219a23d728a1d0"
-
-[[files]]
-file = "kubejs/data/greymatter/advancement/field_guide/swamps.json"
-hash = "42abbe3666dd08837bb737772b8aae8fa3ef7bc32bd2674f3695c6797fef0078"
-
-[[files]]
-file = "kubejs/data/greymatter/advancement/field_guide/the_aether.json"
-hash = "44878deee460bd1056dccb9f05a3239e8e0fb08cd10f87c333958eb4e58b704a"
-
-[[files]]
-file = "kubejs/data/greymatter/advancement/field_guide/the_ancient_remnant.json"
-hash = "5244c3f08e8a8ca222f1e169e6a1627cd3e551dfb8ee4de5f51aebef6d5f64a7"
-
-[[files]]
-file = "kubejs/data/greymatter/advancement/field_guide/the_bumblezone.json"
-hash = "261961578d9609338d81e952a92a5a817bfb72fcb2aef3521afc7b1e72f9be14"
-
-[[files]]
-file = "kubejs/data/greymatter/advancement/field_guide/the_deep_dark.json"
-hash = "c860e0b99fa81e4cca2ba245a5cf2b825199059c44b11eb3b888ef6b4d2b7f2a"
-
-[[files]]
-file = "kubejs/data/greymatter/advancement/field_guide/the_end.json"
-hash = "6a2ccee605062e4083d6eae975465d5b801996756bf5a3d170409be253b8b093"
-
-[[files]]
-file = "kubejs/data/greymatter/advancement/field_guide/the_ender_dragon.json"
-hash = "f0d4e2cb0c52b6e6ad13c8205d1a07ddb8c971218716ab6dd9128717e5f60164"
-
-[[files]]
-file = "kubejs/data/greymatter/advancement/field_guide/the_hydra.json"
-hash = "5e9772db0641ee86f67b608fa8fe7e1eaa6186c6cfb3a9da8806163064e3a828"
-
-[[files]]
-file = "kubejs/data/greymatter/advancement/field_guide/the_leviathan.json"
-hash = "debd3809d9f83d5db7414263e249be14815a9a083dbe374d80dea48778592029"
-
-[[files]]
-file = "kubejs/data/greymatter/advancement/field_guide/the_lich.json"
-hash = "15e17125e42e4fdcadc1073536f6493419af27a316e4b7c26633ef8657df3a1d"
-
-[[files]]
-file = "kubejs/data/greymatter/advancement/field_guide/the_moon.json"
-hash = "9a32eb98b23a118863eea4bbbc9e0add9df6caa4260fb38f764971d106472643"
-
-[[files]]
-file = "kubejs/data/greymatter/advancement/field_guide/the_naga.json"
-hash = "bddf3ba6374a041e2271799238b5eacf731b2dff04e253cf273ee13b6254346d"
-
-[[files]]
-file = "kubejs/data/greymatter/advancement/field_guide/the_nether.json"
-hash = "9d95b36b2573a833ebebb1a9372a34fc146f33d777e09486f08b0cede38a83e1"
-
-[[files]]
-file = "kubejs/data/greymatter/advancement/field_guide/the_netherite_monstrosity.json"
-hash = "2752d17177e0dcd37cc7c0357df82c37863badd6edcab2f098c9bc6b5a68bc52"
-
-[[files]]
-file = "kubejs/data/greymatter/advancement/field_guide/the_otherside.json"
-hash = "1340e29564a2be108224fabf20bb27b889f265385e5c02a964dc73f60f848afb"
-
-[[files]]
-file = "kubejs/data/greymatter/advancement/field_guide/the_overworld.json"
-hash = "37bad369f261f884601d8c6a93ffe8d54958de9509788e1b5540626d107be2b6"
-
-[[files]]
-file = "kubejs/data/greymatter/advancement/field_guide/the_twilight_forest.json"
-hash = "2f9b0614c57198e0b44c1391b2288f94a7fd865b622e5d80d36cc1a3a8868c90"
-
-[[files]]
-file = "kubejs/data/greymatter/advancement/field_guide/the_undergarden.json"
-hash = "ffd7adbb75371dac9ae024f670da2e63c69d2aeef423c43b9a440b48af29a3a1"
-
-[[files]]
-file = "kubejs/data/greymatter/advancement/field_guide/the_warden.json"
-hash = "e9ea0aff7d8409cfa25569fef839843852d0de9fdffdd883be188c3d19a51efa"
-
-[[files]]
-file = "kubejs/data/greymatter/advancement/field_guide/the_wither.json"
-hash = "779023a0afd26c875ac3e01bf93099252ea7c7ebcd3a20b479607a574e2179fd"
-
-[[files]]
-file = "kubejs/data/greymatter/advancement/field_guide/venus.json"
-hash = "9a28a7edf3915e69b60f15f9772d68169fbf229166aa6ad43bcf6218f1fa2b38"
-
-[[files]]
-file = "kubejs/data/greymatter/advancement/field_guide/villagers.json"
-hash = "bd2499ba5d400b8fb1d78ff1b58135df72cd707dd5ee3834dc0698b3881e5d1f"
-
-[[files]]
-file = "kubejs/data/greymatter/advancement/field_guide/wandering_traders.json"
-hash = "0427626fa0636074e16364921cbd2c2dba9fbc98d43dc37484d0ef3d3aedb81e"
-
-[[files]]
-file = "kubejs/data/greymatter/advancement/field_guide/wilden.json"
-hash = "c545c8d50a2e654a7f8a0f4cab20fb066652ce3978ecd3e3aff688655c570e1e"
-
-[[files]]
-file = "kubejs/data/greymatter/advancement/field_guide/witches.json"
-hash = "90a54a91463c6841a5626734b2cc5f5d2619aef2d5429a36bc4b139ceb713057"
-
-[[files]]
-file = "kubejs/data/greymatter/advancement/field_guide/zombies.json"
-hash = "8946fc7f89ff7eba36a7d330a20940891425034249c8f6e083c7f737c2960a50"
-
-[[files]]
-file = "kubejs/data/greymatter/advancement/lost_pages/cd_1.json"
-hash = "1ec3e0e7cded64d123ac2f9883e43c4c024fff99497c81c941316dc75642cb2d"
-
-[[files]]
-file = "kubejs/data/greymatter/advancement/lost_pages/cd_10.json"
-hash = "a3082e6d85a3d82cfc0b10bb3d58a6b7bd28c2154aa9f584366542f11a77c25e"
-
-[[files]]
-file = "kubejs/data/greymatter/advancement/lost_pages/cd_11.json"
-hash = "c82593e78cd73b6584eb24174df007b9dba324899ff53d59fdf2f15870bafa4e"
-
-[[files]]
-file = "kubejs/data/greymatter/advancement/lost_pages/cd_2.json"
-hash = "16cf88d6a1582a74ca887a8462ab7a3779b1684df102f5ff484dccbf2c087bef"
-
-[[files]]
-file = "kubejs/data/greymatter/advancement/lost_pages/cd_3.json"
-hash = "2497944f8c4f134f4ca9bc93347511958467c9ef01fe0716f5a69e28ae841f2a"
-
-[[files]]
-file = "kubejs/data/greymatter/advancement/lost_pages/cd_4.json"
-hash = "adce484e3bb1c05edb7c9c0f6ab2ea216cf84ab74469c0b39b0bf588efb01e5d"
-
-[[files]]
-file = "kubejs/data/greymatter/advancement/lost_pages/cd_5.json"
-hash = "738f8382bac2b0856628df5f625b37b590a342abb4be56b5e9169ce6a1327163"
-
-[[files]]
-file = "kubejs/data/greymatter/advancement/lost_pages/cd_6.json"
-hash = "8d896e1e06143d27e6fe935cb227a8c11e268555f64a618a664cee91bdf4b005"
-
-[[files]]
-file = "kubejs/data/greymatter/advancement/lost_pages/cd_7.json"
-hash = "8f0053fd8afa6a610b0991a760dd7868498c0cdf3a45b459fd4344622da3896b"
-
-[[files]]
-file = "kubejs/data/greymatter/advancement/lost_pages/cd_8.json"
-hash = "f195133c5f468fabbbba6828a2a0f53bcb6fc93901b295f37bfe6025cc228bb1"
-
-[[files]]
-file = "kubejs/data/greymatter/advancement/lost_pages/cd_9.json"
-hash = "f6e239213441d05b5bd9e9935ccc54b86e92f923160e39e8b43cc782368f0a47"
-
-[[files]]
-file = "kubejs/data/greymatter/advancement/lost_pages/ex_1.json"
-hash = "48e93944ef03d9b2e0b5b964e38ecfc97206dd0569d7f16aa7415350e284601b"
-
-[[files]]
-file = "kubejs/data/greymatter/advancement/lost_pages/ex_2.json"
-hash = "951d3d66d7b7dc95ccc6293e01e4fb02f8a5c90729f29de2dc444d9381cd3015"
-
-[[files]]
-file = "kubejs/data/greymatter/advancement/lost_pages/ex_3.json"
-hash = "af6807b361a32cc5b4086c288eaa82c803e9b3bdd495fc4a20e8fb431270bc24"
-
-[[files]]
-file = "kubejs/data/greymatter/advancement/lost_pages/ex_4.json"
-hash = "ebbc934cd99a221e5f618a6f86c82122e4b15a8690a8f9a1f2aabb8aa50b41ee"
-
-[[files]]
-file = "kubejs/data/greymatter/advancement/lost_pages/ex_5.json"
-hash = "ab5ce3fbb2191b147cad3c3ec5cf5126a07bc45f6c3a827f01c76dbbf353bade"
-
-[[files]]
-file = "kubejs/data/greymatter/advancement/lost_pages/ex_6.json"
-hash = "b162c420b206d1584185664a61ecffc23a46b5b409b655220890963739ae8603"
-
-[[files]]
-file = "kubejs/data/greymatter/advancement/lost_pages/ex_7.json"
-hash = "b7adfd869d77420b18f199428e9d5b89a3b23289a27b1a8e48000266341fd887"
-
-[[files]]
-file = "kubejs/data/greymatter/advancement/lost_pages/ex_8.json"
-hash = "ddca45e3a44d2ce67a90f72c18f8a2a9f148f2bca0e6970551f1b3608f2c367e"
-
-[[files]]
-file = "kubejs/data/greymatter/advancement/lost_pages/fs_1.json"
-hash = "63d3b4c7f5e96f2481a5ebd3b9ca5a14fe0fcd52f0d99fe463d9bc143de6ce93"
-
-[[files]]
-file = "kubejs/data/greymatter/advancement/lost_pages/fs_2.json"
-hash = "b0b1d5af2d0ce349a8de88358bd43695cb4b3d6a2c4fe004c478429e0c5c4e0a"
-
-[[files]]
-file = "kubejs/data/greymatter/advancement/lost_pages/fs_3.json"
-hash = "b3cdf58dea302eb90f5114fcff789434821c3fb2ce52f5082aaa2e20516d485f"
-
-[[files]]
-file = "kubejs/data/greymatter/advancement/lost_pages/fs_4.json"
-hash = "843a7c8ac35f799b48c79e6332a77c8ba3b9e711004fc416757652f5692b9686"
-
-[[files]]
-file = "kubejs/data/greymatter/advancement/lost_pages/fs_5.json"
-hash = "178ca58f32b9e427a51a22a3f8f8406871f1d3a2cfa49867acaaedd1aaaa1aef"
-
-[[files]]
-file = "kubejs/data/greymatter/advancement/lost_pages/fs_6.json"
-hash = "2fd063cbe218071555488c12d74b5f4f615458ea3359c550da201c124efa4d64"
-
-[[files]]
-file = "kubejs/data/greymatter/advancement/lost_pages/os_1.json"
-hash = "553207004d794fe9818db44b3094ff15e4de43ce287c0eae82cafb6353d1cac5"
-
-[[files]]
-file = "kubejs/data/greymatter/advancement/lost_pages/os_2.json"
-hash = "c676054bdadbce66da3f1c8c79ba6b294dd5329493aa514ace38201cc9cf942d"
-
-[[files]]
-file = "kubejs/data/greymatter/advancement/lost_pages/os_3.json"
-hash = "d441fd92cadbde31d6457e47193550f765e52e9ff0c3797383855e2d878839db"
-
-[[files]]
-file = "kubejs/data/greymatter/advancement/lost_pages/os_4.json"
-hash = "d9529ea893a10fb94186ace682c62a4616a50d7dbd072da8c79d77970fe41cd3"
-
-[[files]]
-file = "kubejs/data/greymatter/function/events/ch5_meteor_fall.mcfunction"
-hash = "77b41c9569b3e341bef05e3cfae0e8268a0c3136d0e5af2d04c7e1b2de06f63f"
-
-[[files]]
-file = "kubejs/data/greymatter/function/events/ch5_meteor_fall_2.mcfunction"
-hash = "b12b2c4bad799c166a88b64b5431bd80915823cd970f2f44ef9b916fcadde342"
-
-[[files]]
-file = "kubejs/data/greymatter/function/events/ch5_meteor_fall_3.mcfunction"
-hash = "60b9334a0d2b26c7efecb4cce8e9a0dcc09af4a350aa674e5dfbd7180a58843b"
-
-[[files]]
-file = "kubejs/data/greymatter/function/events/ch5_meteor_impact.mcfunction"
-hash = "f706efaa2cf451649c2754b5566660f71d3af07fa3647b2d9113b8e50821f940"
-
-[[files]]
-file = "kubejs/data/greymatter/function/events/ch5_meteor_shower.mcfunction"
-hash = "971599426134c618d8e05926c6ace193b08b1ce4d6eec39ff0397b289d8b1cc8"
-
-[[files]]
-file = "kubejs/data/greymatter/function/events/ch5_meteor_warn.mcfunction"
-hash = "7283ea6c5f6167b6a0289207261f8807d64795e033e88266635c089f491a4e53"
-
-[[files]]
-file = "kubejs/data/greymatter/loot_modifiers/lost_pages_aether.json"
-hash = "7643d0735fc01a305953bbf60e0718bc6835e64e1f5e4ef3aabe2b7abad65810"
-
-[[files]]
-file = "kubejs/data/greymatter/loot_modifiers/lost_pages_ancient_city.json"
-hash = "16085d0033310e161498734a56055a571c400faef246015eac47d2ac4b23cdba"
-
-[[files]]
-file = "kubejs/data/greymatter/loot_modifiers/lost_pages_desert_pyramid.json"
-hash = "96f8820e6cdf842e8ccabdce00aa332bf32165885723c55568149f2135a86809"
-
-[[files]]
-file = "kubejs/data/greymatter/loot_modifiers/lost_pages_end_city.json"
-hash = "fb145cc2449d8375e5730e31d4f4309392533759b5fb6f6330dac1feeb1e2d11"
-
-[[files]]
-file = "kubejs/data/greymatter/loot_modifiers/lost_pages_jungle_pyramid.json"
-hash = "4b00ad5d4c85b95fba5dd3aef20db03fa0ea869ae809afcb281d86eb53212b7f"
-
-[[files]]
-file = "kubejs/data/greymatter/loot_modifiers/lost_pages_mars.json"
-hash = "45c01206374182e7aca957cb70cd630b8bc2263f37f95ed6b1d7b239093bc1c4"
-
-[[files]]
-file = "kubejs/data/greymatter/loot_modifiers/lost_pages_moon.json"
-hash = "5702b7500f488de70cb5a8d0bb5a8041cffb759119363806883f4a284385e3d7"
-
-[[files]]
-file = "kubejs/data/greymatter/loot_modifiers/lost_pages_nether.json"
-hash = "2363f6f3974aedafed8668bb7b1b53231d827ca2939b920c312bc1b0bc564b06"
-
-[[files]]
-file = "kubejs/data/greymatter/loot_modifiers/lost_pages_overworld.json"
-hash = "9379d111e5a11f75b79857af2eb6cd238ed577c92b63e5ecb68f444512fdd456"
-
-[[files]]
-file = "kubejs/data/greymatter/loot_modifiers/lost_pages_twilight.json"
-hash = "dec16a66d2552cf16a00722cb7c4611ba75735bd18a5f3265dbf6d9cd10e39ae"
-
-[[files]]
-file = "kubejs/data/greymatter/loot_modifiers/lost_pages_undergarden.json"
-hash = "4fb64a0979c7e50a79887fb92cc79c0e288e10c9c0cda007e695c59a65fc87cf"
-
-[[files]]
-file = "kubejs/data/greymatter/loot_table/lost_pages/aether.json"
-hash = "1b77a78188d27b2aaf04c823b530f2e9bd6c1763e6eaec395e763f5b04bcf352"
-
-[[files]]
-file = "kubejs/data/greymatter/loot_table/lost_pages/ancient_city.json"
-hash = "62dd797782904544d1bd94f6bbe6ff915298d7436c2f7bbf365c1209517c6638"
-
-[[files]]
-file = "kubejs/data/greymatter/loot_table/lost_pages/desert_pyramid.json"
-hash = "e75c8750e9757c7f9c8fc1d63a942b1893da0975c910cbcbc432724dce0e2a25"
-
-[[files]]
-file = "kubejs/data/greymatter/loot_table/lost_pages/end_city.json"
-hash = "27d4cc42a757f5c4adb692f89fd2daf782cb1c925425ef687d460f5be98eca8f"
-
-[[files]]
-file = "kubejs/data/greymatter/loot_table/lost_pages/jungle_pyramid.json"
-hash = "afc6965bcc92396b76687b15debbed6fb533f8583977b06ec6b3b10bfa51a4b6"
-
-[[files]]
-file = "kubejs/data/greymatter/loot_table/lost_pages/mars.json"
-hash = "6872c48bc1148c55b7facc13992f50f6fbbe0fcaabfb0773d6b4db23ef24d045"
-
-[[files]]
-file = "kubejs/data/greymatter/loot_table/lost_pages/moon.json"
-hash = "0d76883ddab93292c88d967b68dd7ae69168745b3afa3d5c5560d39ad4d136d4"
-
-[[files]]
-file = "kubejs/data/greymatter/loot_table/lost_pages/nether.json"
-hash = "600bff00dc718ab6076639e44872877ce9605ea8b0527ddfba5e7f73c190c9d0"
-
-[[files]]
-file = "kubejs/data/greymatter/loot_table/lost_pages/overworld.json"
-hash = "bcb4f5f95a82c90c09fa8b4eb6d2bbd9fd08bddc872a14aa08ee27562b114875"
-
-[[files]]
-file = "kubejs/data/greymatter/loot_table/lost_pages/twilight.json"
-hash = "edd9ed40bd36d4021fd9e07299a316b0c9efff0722ed95ceaad851e3f3f8dd4c"
-
-[[files]]
-file = "kubejs/data/greymatter/loot_table/lost_pages/undergarden.json"
-hash = "0934dd114e33c899867192a7be3978470996bc32f9c36ee165f22b513014261e"
-
-[[files]]
-file = "kubejs/data/greymatter/placement_gate/audit_ch02.json"
-hash = "f33e5dd3c025c7c5184d2590b8d25a077617db09eee344153d600c67d5fb2d8a"
-
-[[files]]
-file = "kubejs/data/greymatter/placement_gate/envirotech_legacy.json"
-hash = "e625c7a9ebacbb8abacaf748fe7d2f280a4c30faa41701d867906e69e919d802"
-
-[[files]]
-file = "kubejs/data/greymatter/placement_gate/magic_ch7_ch12.json"
-hash = "1ef855f3b34a2d8d9c43b134715919a1850ec22f4057a28a4fad583c29fc8caf"
-
-[[files]]
-file = "kubejs/data/greymatter/recipe/forge/stage_01.json"
-hash = "68599548c2d33eb1094240738709db4f56b2dace0961f473912da7c304109d7d"
-
-[[files]]
-file = "kubejs/data/greymatter/recipe/forge/stage_02.json"
-hash = "09eff28f70d0bb895ff0b414f78f2f103a5cfc67b93891fb0a28b37f31ee7f66"
-
-[[files]]
-file = "kubejs/data/greymatter/structure/ruined_lab.nbt"
-hash = "4b9204c08edbf5c213dfedc24e0ecdd563dec78bfe7d4c24030b013d7a21abf4"
-
-[[files]]
-file = "kubejs/data/greymatter/tags/entity_type/field_guide/dragons.json"
-hash = "25cc4f163206b7352870b902ea7a472def710527c8a9af739e003a9f2b5db66b"
-
-[[files]]
-file = "kubejs/data/greymatter/tags/entity_type/field_guide/illagers.json"
-hash = "01416853379d69ee1a950d39b3474e074294d719163dc292fd5a303a6019f107"
-
-[[files]]
-file = "kubejs/data/greymatter/tags/entity_type/field_guide/wilden.json"
-hash = "6fe1da623ab985355cf19c88597fc6819f49c25cc86bae5904820e519e163237"
-
-[[files]]
-file = "kubejs/data/greymatter/tags/item/gate/ch03.json"
-hash = "ef1c07a2e278c76719091f39e76f56031d5bf76aead276c9913e7ca5654fae21"
-
-[[files]]
-file = "kubejs/data/greymatter/tags/item/gate/ch04.json"
-hash = "898a7ef50938e895c40a3a5349191e09195d1c37619150689d14482c2ac34b04"
-
-[[files]]
-file = "kubejs/data/greymatter/tags/item/gate/ch05.json"
-hash = "75a708381c45dc9d15365dc076ccf0b89c3fcacd9727cd7c42355d8065c42aa6"
-
-[[files]]
-file = "kubejs/data/greymatter/tags/item/gate/ch06.json"
-hash = "927b2711ed5e3dacebccd25f8f4703ffeaf3b34220a5e2c49c720c826dc8e76d"
-
-[[files]]
-file = "kubejs/data/greymatter/tags/item/gate/ch07.json"
-hash = "4f6d46030c01a46fe55812b36afa9e2c225f81a20f6494b1397eef7f3d4e4563"
-
-[[files]]
-file = "kubejs/data/greymatter/tags/item/gate/ch08.json"
-hash = "84daec4489d2c14b143a623112c0f2c9e3c64821e00d717f26ede9e14ed3e37a"
-
-[[files]]
-file = "kubejs/data/greymatter/tags/item/gate/ch09.json"
-hash = "1eb2c571c7dcac5a1a5c310f47ff563f2674a3c572c882d4bf827b1b4a187c13"
-
-[[files]]
-file = "kubejs/data/greymatter/tags/item/gate/ch11.json"
-hash = "7074f541cb42ba636299e22dc8488bdd5daf1bec1dbec4e3d60005b4f7e45d3c"
-
-[[files]]
-file = "kubejs/data/greymatter/tags/item/gate/ch12.json"
-hash = "ac261fa8373087858d931450dfb130952028d9fbc1cd6552d54a46289d120aca"
-
-[[files]]
-file = "kubejs/data/greymatter/tags/item/gate/ch13.json"
-hash = "a07bd75ad2848650842e13d414a0183580661a9bbfd4449f35c252a449dab2ac"
-
-[[files]]
-file = "kubejs/data/greymatter/tags/item/gate/ch14.json"
-hash = "0f0108721ce569e2d290f65b6c67b5429c0c75896c4a816ff3cf5a8a292686f7"
-
-[[files]]
-file = "kubejs/data/greymatter/tags/item/gate/ch15.json"
-hash = "79e5e0236b92d1d15a2ac92d2659b2030386bff8d45d00155b282791d5ca724c"
 
 [[files]]
 file = "kubejs/data/irons_spellbooks/loot_table/magic_items/decent_ink.json"
@@ -1183,7 +571,7 @@ hash = "55a7bf281bfc211bb3033fbb11d47e7f37771c101602046b7425401963840c20"
 
 [[files]]
 file = "kubejs/data/neoforge/loot_modifiers/global_loot_modifiers.json"
-hash = "1eaa4334576643f6c793d77dcdde3cf26194dd2d464644b2261d4046bcf48d97"
+hash = "25540cc0eb84c7e114fe17919fa064c8293b7bdd82d252d8edd710a3d5de48b3"
 
 [[files]]
 file = "kubejs/data/nova_structures/enchantment/shulker_miniboss.json"
@@ -1195,79 +583,707 @@ hash = "fcfb66bbf92c15d3b0a24125e789adf8c9ea5ab07baa216370c302f0f968e004"
 
 [[files]]
 file = "kubejs/data/spectrum/recipe/crafting_table/pedestal_basic_amethyst.json"
-hash = "be8012af2a77765c7783f0aaf9646bdac7bf48098d23ce0a025813a5c031d1fc"
+hash = "b8a976efd6f87f4d6b11fc45ac932fffbfd5e2c3f01f92611092a313ab09c970"
 
 [[files]]
 file = "kubejs/data/spectrum/recipe/crafting_table/pedestal_basic_citrine.json"
-hash = "371b843b76d28afd43163331d3f26481a71f5abcf5886161254fc9b1265505dd"
+hash = "fb50bf898ea66f4829b3f7e1359a50e3df30154bfc35e51955e696762b9b66db"
 
 [[files]]
 file = "kubejs/data/spectrum/recipe/crafting_table/pedestal_basic_topaz.json"
-hash = "1dbaff418903bb33ee210eb33df369db2340f21a5572657e81981c649ed774fe"
+hash = "8941e7f6bd32259b677a39156f549d8d8955470fe41342160eb2abdbc999968d"
 
 [[files]]
-file = "kubejs/server_scripts/greymatter/00_orientation.js"
-hash = "15e22702cb2ac7acdc196c97a0263e6e9f5e76b2b787176fc1058839b6cf0b8e"
+file = "kubejs/data/thoughtworks/advancement/chapter/01.json"
+hash = "b4cec753e9b1c699889d97c6b66c73642c295662c309cb7f24ea9e9f96df9787"
 
 [[files]]
-file = "kubejs/server_scripts/greymatter/01_cogs_and_candles.js"
-hash = "128c6a69dbffcd8386d1217b439dfe5196d09076c0f95b6b1efbc9bb5f9ea5b1"
+file = "kubejs/data/thoughtworks/advancement/chapter/02.json"
+hash = "b4cec753e9b1c699889d97c6b66c73642c295662c309cb7f24ea9e9f96df9787"
 
 [[files]]
-file = "kubejs/server_scripts/greymatter/01b_basics.js"
-hash = "0828b22407c21b73587f4eb46cdfac8d47e149811e1f139f4724494e3bb46557"
+file = "kubejs/data/thoughtworks/advancement/chapter/03.json"
+hash = "b4cec753e9b1c699889d97c6b66c73642c295662c309cb7f24ea9e9f96df9787"
 
 [[files]]
-file = "kubejs/server_scripts/greymatter/01c_no_hand_tools.js"
+file = "kubejs/data/thoughtworks/advancement/chapter/04.json"
+hash = "b4cec753e9b1c699889d97c6b66c73642c295662c309cb7f24ea9e9f96df9787"
+
+[[files]]
+file = "kubejs/data/thoughtworks/advancement/chapter/05.json"
+hash = "b4cec753e9b1c699889d97c6b66c73642c295662c309cb7f24ea9e9f96df9787"
+
+[[files]]
+file = "kubejs/data/thoughtworks/advancement/chapter/06.json"
+hash = "b4cec753e9b1c699889d97c6b66c73642c295662c309cb7f24ea9e9f96df9787"
+
+[[files]]
+file = "kubejs/data/thoughtworks/advancement/chapter/07.json"
+hash = "b4cec753e9b1c699889d97c6b66c73642c295662c309cb7f24ea9e9f96df9787"
+
+[[files]]
+file = "kubejs/data/thoughtworks/advancement/chapter/08.json"
+hash = "b4cec753e9b1c699889d97c6b66c73642c295662c309cb7f24ea9e9f96df9787"
+
+[[files]]
+file = "kubejs/data/thoughtworks/advancement/chapter/09.json"
+hash = "b4cec753e9b1c699889d97c6b66c73642c295662c309cb7f24ea9e9f96df9787"
+
+[[files]]
+file = "kubejs/data/thoughtworks/advancement/chapter/10.json"
+hash = "b4cec753e9b1c699889d97c6b66c73642c295662c309cb7f24ea9e9f96df9787"
+
+[[files]]
+file = "kubejs/data/thoughtworks/advancement/chapter/11.json"
+hash = "b4cec753e9b1c699889d97c6b66c73642c295662c309cb7f24ea9e9f96df9787"
+
+[[files]]
+file = "kubejs/data/thoughtworks/advancement/chapter/12.json"
+hash = "b4cec753e9b1c699889d97c6b66c73642c295662c309cb7f24ea9e9f96df9787"
+
+[[files]]
+file = "kubejs/data/thoughtworks/advancement/chapter/13.json"
+hash = "b4cec753e9b1c699889d97c6b66c73642c295662c309cb7f24ea9e9f96df9787"
+
+[[files]]
+file = "kubejs/data/thoughtworks/advancement/chapter/14.json"
+hash = "b4cec753e9b1c699889d97c6b66c73642c295662c309cb7f24ea9e9f96df9787"
+
+[[files]]
+file = "kubejs/data/thoughtworks/advancement/chapter/15.json"
+hash = "b4cec753e9b1c699889d97c6b66c73642c295662c309cb7f24ea9e9f96df9787"
+
+[[files]]
+file = "kubejs/data/thoughtworks/advancement/event/blood_moon_first.json"
+hash = "b419689104370f79c72aca79eb1982f27a91baaaea6895e8ed9a7a8932a09795"
+
+[[files]]
+file = "kubejs/data/thoughtworks/advancement/event/ch5_meteor.json"
+hash = "63b1c02e1dfe63fafb334a394d066909d31275c6d022f7a6213746e0c970e250"
+
+[[files]]
+file = "kubejs/data/thoughtworks/advancement/event/cold_snap_first.json"
+hash = "6e1ece942f56ec472d4af56f065b6a17fba729583191d03d94b9553601c9f0ee"
+
+[[files]]
+file = "kubejs/data/thoughtworks/advancement/event/fever_blight_first.json"
+hash = "5f32a1425ffbfe1f390cdef16694450d97e50141203a82dee174ae77a22f292e"
+
+[[files]]
+file = "kubejs/data/thoughtworks/advancement/event/fever_delirium_first.json"
+hash = "a6359f4f312414eb5c7b63869c4200fc05598893139f73588e379f82a2b5e050"
+
+[[files]]
+file = "kubejs/data/thoughtworks/advancement/event/fever_haze.json"
+hash = "4846b7615bdd6eec9d95c52d80d1d9485e72090774128c11b47f11836278fa57"
+
+[[files]]
+file = "kubejs/data/thoughtworks/advancement/event/fever_smog_first.json"
+hash = "7f87496a0283cb69fa64c0f7028b34d5836a7ae3726b3ce1bf2470ad7ede70ee"
+
+[[files]]
+file = "kubejs/data/thoughtworks/advancement/event/knowledge_learned.json"
+hash = "19bce2e5917344effcf6613b5c5bc557d3d7835f47bf01d0d7eb81d5d9a30dd3"
+
+[[files]]
+file = "kubejs/data/thoughtworks/advancement/event/restless_night_first.json"
+hash = "3782322d95cc20d8884685135838b90a52cf699937252511d2264761d6378519"
+
+[[files]]
+file = "kubejs/data/thoughtworks/advancement/event/ring_installed.json"
+hash = "d99a31acd3a724be04afb23b51a0383255bede38d363f858638c12b06a6343d1"
+
+[[files]]
+file = "kubejs/data/thoughtworks/advancement/event/scrubber_first.json"
+hash = "d7baf588a14ed3b5fccc2069e310b0c21cc60df715606a6f46a4232d3c58ff86"
+
+[[files]]
+file = "kubejs/data/thoughtworks/advancement/event/solar_flare_first.json"
+hash = "91806fc3f2fe8a6f4ab2333362ede6325c109f887d2ba5b2dc39ccbcac29503f"
+
+[[files]]
+file = "kubejs/data/thoughtworks/advancement/event/thin_air_onset.json"
+hash = "d2d827e538be0ebcf9be4d393728f794683d7563ffa23fa0d6ab5b228a1ade44"
+
+[[files]]
+file = "kubejs/data/thoughtworks/advancement/field_guide/bees.json"
+hash = "737c348e96435066671eadac605ccba4397a955faa2c816bcbb8a02ef12123a4"
+
+[[files]]
+file = "kubejs/data/thoughtworks/advancement/field_guide/creepers.json"
+hash = "bd8210373868f8a198c555d0aa1e64d89e2169655f55d7a873af4c84360b75d2"
+
+[[files]]
+file = "kubejs/data/thoughtworks/advancement/field_guide/deep_caves.json"
+hash = "05e09175b12424a4ffd10558984a9edbf6e787e74104642a811d1dcf7d23c607"
+
+[[files]]
+file = "kubejs/data/thoughtworks/advancement/field_guide/deserts.json"
+hash = "a9da05808f3196f4d23c7e45b850e30cbcbcd5b1e9d916e17150653110f17f37"
+
+[[files]]
+file = "kubejs/data/thoughtworks/advancement/field_guide/dragons.json"
+hash = "1e05cdba26587ab5a7b3e281e88c2574a0173c9abea73beb7554a943229f030a"
+
+[[files]]
+file = "kubejs/data/thoughtworks/advancement/field_guide/endermen.json"
+hash = "b9e2088dad22b33e3ef6c071bc75e089f842265d222eeff173aad2ce953c0188"
+
+[[files]]
+file = "kubejs/data/thoughtworks/advancement/field_guide/forests.json"
+hash = "a88988bd709783fd521d77e4b52dcd7a8a9a1d10f64d725ed866451137aa5327"
+
+[[files]]
+file = "kubejs/data/thoughtworks/advancement/field_guide/glacio.json"
+hash = "713c9fd848e5510fbf0231b0b08d7e63899a314f9a5bcd8e7477abe9e12bea51"
+
+[[files]]
+file = "kubejs/data/thoughtworks/advancement/field_guide/ignis.json"
+hash = "709c5119eae8bf59fab61030ae360f75db5b0db9704d326e33f0a10816076096"
+
+[[files]]
+file = "kubejs/data/thoughtworks/advancement/field_guide/illagers.json"
+hash = "c54d97cf500e1323fbd60b22514e672f7aaf5ea9558bdff2d92506dbfcd5e676"
+
+[[files]]
+file = "kubejs/data/thoughtworks/advancement/field_guide/iron_golems.json"
+hash = "f0bf3efbfa3fc8ff8623c97db200bd9ffe3753cd988d2eb4db9626ab9fa9b296"
+
+[[files]]
+file = "kubejs/data/thoughtworks/advancement/field_guide/mars.json"
+hash = "aba8f4f30cc78a8ebc224716a816e29c7a32925b0d7079aeb3f83353cab13321"
+
+[[files]]
+file = "kubejs/data/thoughtworks/advancement/field_guide/mercury.json"
+hash = "f34d58139fbdae1ec3c307529cdd1f0804ab897441ac7ed61dd60946c4b2c87c"
+
+[[files]]
+file = "kubejs/data/thoughtworks/advancement/field_guide/mountains.json"
+hash = "04b8bade950b18a9c1504029ae9463c6c594898d5a6562e099bda00595d0f48b"
+
+[[files]]
+file = "kubejs/data/thoughtworks/advancement/field_guide/mushroom_fields.json"
+hash = "6f02a9bdad0a920abed79fe0f4f1b5af1120897692e7eb985fa9de9c258b7906"
+
+[[files]]
+file = "kubejs/data/thoughtworks/advancement/field_guide/oceans.json"
+hash = "62123cbe283dae1aaadf5ae0facb80c585bd3b1278418430366dbb6348e6d222"
+
+[[files]]
+file = "kubejs/data/thoughtworks/advancement/field_guide/phantoms.json"
+hash = "0d9d8a97cbb8d7a83c6078def3fb915587e2bb2a732a0079271c5d4dc07770b1"
+
+[[files]]
+file = "kubejs/data/thoughtworks/advancement/field_guide/root.json"
+hash = "1f8fa1d45a3ba800eefa9d6991da04bdcbc55b377914c03e593d11e63b0ae7de"
+
+[[files]]
+file = "kubejs/data/thoughtworks/advancement/field_guide/skeletons.json"
+hash = "a69174605d3b6d1f3ea80b2e63644938d430494ece4a8d06c2d2a84c2ed2b395"
+
+[[files]]
+file = "kubejs/data/thoughtworks/advancement/field_guide/slimes.json"
+hash = "2b5521c8e3a59ea51f0908d5084eaeb5b986a4f37240e19fe1e83cf4ddb93a56"
+
+[[files]]
+file = "kubejs/data/thoughtworks/advancement/field_guide/snowy_lands.json"
+hash = "f270d78f615af24d2c778515dbc65eb58be53f4ba75a7ba0d405221ef7d34804"
+
+[[files]]
+file = "kubejs/data/thoughtworks/advancement/field_guide/spiders.json"
+hash = "59b46b0b9e0a8f5b295f7a7256a9c55d8d633d3f08d4d91c5667e8f97b745cbd"
+
+[[files]]
+file = "kubejs/data/thoughtworks/advancement/field_guide/swamps.json"
+hash = "81a9c5e6d5cdc0764745fa4eb0b10e95c9738a9da57476b7f4ed61060ad39f24"
+
+[[files]]
+file = "kubejs/data/thoughtworks/advancement/field_guide/the_aether.json"
+hash = "cba5b46db36b29389ae8f19d9445bf283326d926a03dba79e82cd3e9de5d2b98"
+
+[[files]]
+file = "kubejs/data/thoughtworks/advancement/field_guide/the_ancient_remnant.json"
+hash = "6e4178f85792d081b47088be814e21cd23d0f23404127fbae2c37a6f49a8ebc5"
+
+[[files]]
+file = "kubejs/data/thoughtworks/advancement/field_guide/the_bumblezone.json"
+hash = "009d26defa9000ffba5bb886d427870d4e7087341233791bd45166f967d1b970"
+
+[[files]]
+file = "kubejs/data/thoughtworks/advancement/field_guide/the_deep_dark.json"
+hash = "27cb6aad12f13a6dda771c3e316ac1354e91154b0771c0c9356b09fd74c7e900"
+
+[[files]]
+file = "kubejs/data/thoughtworks/advancement/field_guide/the_end.json"
+hash = "38c3d261c30b0b06ce8ac943eeabda816d643f3224bbac406917c62c7d290a5b"
+
+[[files]]
+file = "kubejs/data/thoughtworks/advancement/field_guide/the_ender_dragon.json"
+hash = "660c2c7cb9f55fccb0553c8c9ae5af98dbba561d62e4edf6498eb4831bf7383f"
+
+[[files]]
+file = "kubejs/data/thoughtworks/advancement/field_guide/the_hydra.json"
+hash = "05d043915b5f3c02ab3ff0e3c766f1c6959a2b20465e6e8605e50d631b5aa304"
+
+[[files]]
+file = "kubejs/data/thoughtworks/advancement/field_guide/the_leviathan.json"
+hash = "f50099c84079c23576838bb81146540e7a2a3f81568c01b19ccc7911b9907fc7"
+
+[[files]]
+file = "kubejs/data/thoughtworks/advancement/field_guide/the_lich.json"
+hash = "b4ad95cadc32b13cc3828e619ed947b264ee5e0296a36d19463d65e88bf6282f"
+
+[[files]]
+file = "kubejs/data/thoughtworks/advancement/field_guide/the_moon.json"
+hash = "6a647d4e9207e177641d32e4192f3048db38673c38625cea9b3d2441de286369"
+
+[[files]]
+file = "kubejs/data/thoughtworks/advancement/field_guide/the_naga.json"
+hash = "1d4bee22a8bf6722f946bc154a7525466de29a6c5b805869b29b6b106e4d2326"
+
+[[files]]
+file = "kubejs/data/thoughtworks/advancement/field_guide/the_nether.json"
+hash = "f3c784fbea7d940056871977fff4a88fbb894c4ad1f65fc6df2f890d4f196c83"
+
+[[files]]
+file = "kubejs/data/thoughtworks/advancement/field_guide/the_netherite_monstrosity.json"
+hash = "44452934e254c6b29eb5dffc01a93a5addfc5f01f9604c9d6187b99370d9adf7"
+
+[[files]]
+file = "kubejs/data/thoughtworks/advancement/field_guide/the_otherside.json"
+hash = "4f6acd3db71fbab63a83ea027f805f6eb899fa967b681ef831ec13fbe0e79100"
+
+[[files]]
+file = "kubejs/data/thoughtworks/advancement/field_guide/the_overworld.json"
+hash = "98d955ecae3f4a3022b9367d5e61de5d393e91f01bef5b4c6e81cfb9857040d8"
+
+[[files]]
+file = "kubejs/data/thoughtworks/advancement/field_guide/the_twilight_forest.json"
+hash = "f31a77ace6e76b4f955f03e8d61c3a5c18f60f2325feea769d4eee327e55525a"
+
+[[files]]
+file = "kubejs/data/thoughtworks/advancement/field_guide/the_undergarden.json"
+hash = "96b4deed06184adc0c9a7d88f60d38662d63da8d154b52790dfe641ae70957d3"
+
+[[files]]
+file = "kubejs/data/thoughtworks/advancement/field_guide/the_warden.json"
+hash = "e4acf5a90322c4c5c69257eb0ef1aff87fcf6c45a6380f0501bc7f8981015318"
+
+[[files]]
+file = "kubejs/data/thoughtworks/advancement/field_guide/the_wither.json"
+hash = "09f5272ba2895c245479752de9a28261adcf249daedaa71c6db8764eb23c8aa4"
+
+[[files]]
+file = "kubejs/data/thoughtworks/advancement/field_guide/venus.json"
+hash = "8cc6c1d66e712e5156a33a4061b1389a95cf112f2421fcdff553a47a5502648b"
+
+[[files]]
+file = "kubejs/data/thoughtworks/advancement/field_guide/villagers.json"
+hash = "b8f5bebc5e9c9c4432b5d1f194ba9664ccb4bcd60f05c9c33dd846b98df79f9a"
+
+[[files]]
+file = "kubejs/data/thoughtworks/advancement/field_guide/wandering_traders.json"
+hash = "d14a2b52c6633605de9fd67f97e044b5908970e513eac7e7d69a2e9545c2de72"
+
+[[files]]
+file = "kubejs/data/thoughtworks/advancement/field_guide/wilden.json"
+hash = "7fa2376b9e29d38ceff8a2cc87b0db621067f2b9e1e8b4bfd8beb89ddfcd25ba"
+
+[[files]]
+file = "kubejs/data/thoughtworks/advancement/field_guide/witches.json"
+hash = "5dba2eff597a557b42dc4b1fa120ba178fcb14c081b662081bf907720e6e34a5"
+
+[[files]]
+file = "kubejs/data/thoughtworks/advancement/field_guide/zombies.json"
+hash = "191cba5af5325c149dd6a9d2709e2117f3b55178d5261506fdf33f9305a12d0f"
+
+[[files]]
+file = "kubejs/data/thoughtworks/advancement/lost_pages/cd_1.json"
+hash = "1dbebaa11a9ad49bc54f16b3bd746ab4c028968b64f2e7120952d7102e95db64"
+
+[[files]]
+file = "kubejs/data/thoughtworks/advancement/lost_pages/cd_10.json"
+hash = "a2947987b8d6e1b8b74339800c6bc3334b1628ae6546bed542fe95f070e775db"
+
+[[files]]
+file = "kubejs/data/thoughtworks/advancement/lost_pages/cd_11.json"
+hash = "b2f98e5805f69db1528fe49fcd981a374719af7c5b2ce9512d670290b0778464"
+
+[[files]]
+file = "kubejs/data/thoughtworks/advancement/lost_pages/cd_2.json"
+hash = "cbbfaa871ff6808f6bc16706383511d8c0f233689951dc3a5f060bd9ff7070b6"
+
+[[files]]
+file = "kubejs/data/thoughtworks/advancement/lost_pages/cd_3.json"
+hash = "faf5c09ebffb59ac0ce66441bfe3b217f43e95ff2ad6f64579d6aba7de77961f"
+
+[[files]]
+file = "kubejs/data/thoughtworks/advancement/lost_pages/cd_4.json"
+hash = "f4266943b08aa57c0f81b8f2f3481788ee9d00cb0b0a2879e80c2029ed4ce188"
+
+[[files]]
+file = "kubejs/data/thoughtworks/advancement/lost_pages/cd_5.json"
+hash = "ba968feffd2d2ce8a53124ac9030721b179505edba3abfe310f967961677b9d4"
+
+[[files]]
+file = "kubejs/data/thoughtworks/advancement/lost_pages/cd_6.json"
+hash = "df72516650de82296ab3572c43057b5f6b81074d086a462aa074793cc0f655af"
+
+[[files]]
+file = "kubejs/data/thoughtworks/advancement/lost_pages/cd_7.json"
+hash = "1a50f6fec4fdaed19adacd7bedd3958d7be2b27b8b3b83450bb8bf2dd096d884"
+
+[[files]]
+file = "kubejs/data/thoughtworks/advancement/lost_pages/cd_8.json"
+hash = "54653e98e443108b8654d366dabd23b9c967c8cf159a02a1623cbe5d4b631097"
+
+[[files]]
+file = "kubejs/data/thoughtworks/advancement/lost_pages/cd_9.json"
+hash = "2cc4be5f837e4b278ecbefe9245294bd05f7ad3cf085a146adc38e4564760c9b"
+
+[[files]]
+file = "kubejs/data/thoughtworks/advancement/lost_pages/ex_1.json"
+hash = "4e9a7aaff13b461bccae0c5d6916eeef79e12584fe2e6dde6c345ae086f42c48"
+
+[[files]]
+file = "kubejs/data/thoughtworks/advancement/lost_pages/ex_2.json"
+hash = "e90f2f071012b2a3346afa4a1b78b2d711d724a46afa9c3758042db1c46cb058"
+
+[[files]]
+file = "kubejs/data/thoughtworks/advancement/lost_pages/ex_3.json"
+hash = "6322d01f15fe94a0f8519f87af6ae1ebbd5ec5ccf3541b915370a2ba5dc8e76a"
+
+[[files]]
+file = "kubejs/data/thoughtworks/advancement/lost_pages/ex_4.json"
+hash = "8149461275fa38035583f57449e484c13a4f3cf4a6608cc6d8cbc17fb9b88704"
+
+[[files]]
+file = "kubejs/data/thoughtworks/advancement/lost_pages/ex_5.json"
+hash = "7ba1c06d1142ea418745104d198c9ed4cea304f20c6238dd2c9da14e6f0157f2"
+
+[[files]]
+file = "kubejs/data/thoughtworks/advancement/lost_pages/ex_6.json"
+hash = "551a5e15b4c4db804534afac099d202c32f284d5e4dc13ab29d9d89aa86d59ed"
+
+[[files]]
+file = "kubejs/data/thoughtworks/advancement/lost_pages/ex_7.json"
+hash = "46e01f5e5bbbc2f9bd8c7bf2f328dbbe623c531902f6f951d61f8e2334abf933"
+
+[[files]]
+file = "kubejs/data/thoughtworks/advancement/lost_pages/ex_8.json"
+hash = "1195dd433d1cb23a0393cb513f7379ab592eeed78682c084031db3f2c7d2ea46"
+
+[[files]]
+file = "kubejs/data/thoughtworks/advancement/lost_pages/fs_1.json"
+hash = "22d5d841ea4f5f831c20af7c7bf4ef2b06ba500491b6befbe9cbe1a724408186"
+
+[[files]]
+file = "kubejs/data/thoughtworks/advancement/lost_pages/fs_2.json"
+hash = "5176aa2d8fcd9852528954a85bc7c1011154893b269d312e26f713031d2cbbdb"
+
+[[files]]
+file = "kubejs/data/thoughtworks/advancement/lost_pages/fs_3.json"
+hash = "0f5ae406ccb162e732b7ee5928dade15463714826cac2b54548fc7156c2f5b97"
+
+[[files]]
+file = "kubejs/data/thoughtworks/advancement/lost_pages/fs_4.json"
+hash = "585958de0e6caf69f637e66a1c98a76c0f6111407d3197c7a8613f8fde118bc8"
+
+[[files]]
+file = "kubejs/data/thoughtworks/advancement/lost_pages/fs_5.json"
+hash = "4322feb24faf75599494254f6e9e591a0a590521d444c20b5f4c326bb06ceb28"
+
+[[files]]
+file = "kubejs/data/thoughtworks/advancement/lost_pages/fs_6.json"
+hash = "917ae12f5522a0a1c5f849e27fd3263ee4d24a57c68b7e5d47c6913d2f1165c0"
+
+[[files]]
+file = "kubejs/data/thoughtworks/advancement/lost_pages/os_1.json"
+hash = "031d15fcbc9ee7ab0d2faf2d0c923b957458bf6c2c53973090f193e50da854cf"
+
+[[files]]
+file = "kubejs/data/thoughtworks/advancement/lost_pages/os_2.json"
+hash = "e460975dadd4b34cac582507ce33f6532b86cb09349c990e11b4c2fe99c7bfd5"
+
+[[files]]
+file = "kubejs/data/thoughtworks/advancement/lost_pages/os_3.json"
+hash = "ffb70d13c79ae6c8da867863ab5ad010487e18751d0a107dc9d30baa4f1a6cf1"
+
+[[files]]
+file = "kubejs/data/thoughtworks/advancement/lost_pages/os_4.json"
+hash = "4015e4e85439d14b8c6de4efc66a1679dd5f811c029c103d7d478972839d0a25"
+
+[[files]]
+file = "kubejs/data/thoughtworks/fever/envirotech.json"
+hash = "4adc8d94e8c9e397387ece62c0489d990c12670002999c73db3b4a9ec3ebaeb2"
+
+[[files]]
+file = "kubejs/data/thoughtworks/function/events/ch5_meteor_fall.mcfunction"
+hash = "b55be0d35bfc2f54dd8255c047d2b438ed940f2e84be00d182b68c34a65b65cf"
+
+[[files]]
+file = "kubejs/data/thoughtworks/function/events/ch5_meteor_fall_2.mcfunction"
+hash = "647692856bc57a1ca7c3f80ad146de0a1c01d04845ea988ebd325de543887ddf"
+
+[[files]]
+file = "kubejs/data/thoughtworks/function/events/ch5_meteor_fall_3.mcfunction"
+hash = "ae0a40b7f8909c4eeec05de82e2167e1076360f3906f632d65bed2ab260a6971"
+
+[[files]]
+file = "kubejs/data/thoughtworks/function/events/ch5_meteor_impact.mcfunction"
+hash = "7c239096d0f39d3a15b5207c73deb03d741fade290dde91613f700eabf24d22e"
+
+[[files]]
+file = "kubejs/data/thoughtworks/function/events/ch5_meteor_shower.mcfunction"
+hash = "89eccf640c1909404741bcd3b0d757130d1576c59f2a308111ee90805b6c1fdc"
+
+[[files]]
+file = "kubejs/data/thoughtworks/function/events/ch5_meteor_warn.mcfunction"
+hash = "4e435413a212013698e8e1603c44b4dc8de8140bad92a07b5708ab177cdb4d15"
+
+[[files]]
+file = "kubejs/data/thoughtworks/loot_modifiers/lost_pages_aether.json"
+hash = "d69edb772324932c49ccc9fd94b16ac8ec44270ba030b48b919752a7c44e2162"
+
+[[files]]
+file = "kubejs/data/thoughtworks/loot_modifiers/lost_pages_ancient_city.json"
+hash = "b0e90dab9c75e20c702401b93024a6c5b9cf117a42563da9d78410423af248e6"
+
+[[files]]
+file = "kubejs/data/thoughtworks/loot_modifiers/lost_pages_desert_pyramid.json"
+hash = "a64bdf85440262e3e06596839928489900b944943a8c566d073f2e90d7e23fd9"
+
+[[files]]
+file = "kubejs/data/thoughtworks/loot_modifiers/lost_pages_end_city.json"
+hash = "42f9785bb0c8dd3e3e1e712ec5794071f2e2953288893423e472a2b066e1a582"
+
+[[files]]
+file = "kubejs/data/thoughtworks/loot_modifiers/lost_pages_jungle_pyramid.json"
+hash = "b929379aadf1a367776f88fbc7ace74903aedb8d00060e3d323ec85d193bd2c2"
+
+[[files]]
+file = "kubejs/data/thoughtworks/loot_modifiers/lost_pages_mars.json"
+hash = "89cbd195f7ba23df30d6030e3ef053b8e491b4a43ee59b89261316534f5e23ac"
+
+[[files]]
+file = "kubejs/data/thoughtworks/loot_modifiers/lost_pages_moon.json"
+hash = "1f4248a0372607c9dba56016c96cdb0cf6cf4667ba7b7aedd7b33c18fcb5fa30"
+
+[[files]]
+file = "kubejs/data/thoughtworks/loot_modifiers/lost_pages_nether.json"
+hash = "1a28baca7cd906da486a7b8761cf46230d0f611970f89cda98545b96c62a5fc9"
+
+[[files]]
+file = "kubejs/data/thoughtworks/loot_modifiers/lost_pages_overworld.json"
+hash = "715ac988d78d996ce5dd69d26a91d6e746e2d7a579858510ce4fd63967091a28"
+
+[[files]]
+file = "kubejs/data/thoughtworks/loot_modifiers/lost_pages_twilight.json"
+hash = "fafdce6d3329afb6c63aec0fbb3875aa2891024feb2abcf692c1b5e160d073f2"
+
+[[files]]
+file = "kubejs/data/thoughtworks/loot_modifiers/lost_pages_undergarden.json"
+hash = "0c611a87fdb67c31a07bb48ab629d86eecabbf741e6d7240cb1159fd7bc147bf"
+
+[[files]]
+file = "kubejs/data/thoughtworks/loot_table/lost_pages/aether.json"
+hash = "3765e686e64a89a606fba437630050cb188e04f3a2d8c20f483d8eb26e722ab6"
+
+[[files]]
+file = "kubejs/data/thoughtworks/loot_table/lost_pages/ancient_city.json"
+hash = "036b06afe5d40fd25343caa0540bf8d28777ce7e5c7a9dc0e66f68cb0d0364a1"
+
+[[files]]
+file = "kubejs/data/thoughtworks/loot_table/lost_pages/desert_pyramid.json"
+hash = "6beff089d0523e5924b0c15554d275dd5bb2ab2ec606e1d526774fce400d846e"
+
+[[files]]
+file = "kubejs/data/thoughtworks/loot_table/lost_pages/end_city.json"
+hash = "01dc0237a52bca825b210a39ac7b4648745b8d111aecda0019608518676acc5e"
+
+[[files]]
+file = "kubejs/data/thoughtworks/loot_table/lost_pages/jungle_pyramid.json"
+hash = "be220e291f4cb066c938ee28eee6b182a1a69aa2909d0d9382338081912bb21f"
+
+[[files]]
+file = "kubejs/data/thoughtworks/loot_table/lost_pages/mars.json"
+hash = "e6c9a7412111eaa3afada93097d658c940da6484a7ba98e445d6cbc1141a727b"
+
+[[files]]
+file = "kubejs/data/thoughtworks/loot_table/lost_pages/moon.json"
+hash = "d8e425053d5883e48d8fa70e251ea9882907a0dcba4c905491f3578ea39b1748"
+
+[[files]]
+file = "kubejs/data/thoughtworks/loot_table/lost_pages/nether.json"
+hash = "7313572ea80fd1d255f059a7caf8762fe9c726c038034853edf461b04276e715"
+
+[[files]]
+file = "kubejs/data/thoughtworks/loot_table/lost_pages/overworld.json"
+hash = "5e10f8b4da4fbd50ef4f6af0cc2b5584dfadd259772cf54ad26f93f872f2d981"
+
+[[files]]
+file = "kubejs/data/thoughtworks/loot_table/lost_pages/twilight.json"
+hash = "3712cb22707a39295fd90320d63b30ad65fd7118d2fdf6ada36365ed345f6290"
+
+[[files]]
+file = "kubejs/data/thoughtworks/loot_table/lost_pages/undergarden.json"
+hash = "3d92f57c0d9e7d72b40cb9c5c15b6b8ec1a6ee7af6b6f16b3d9da2e38b5d560d"
+
+[[files]]
+file = "kubejs/data/thoughtworks/machines/ring_cradle.json"
+hash = "8e02af20e8224f1d0f7f794e1897e3a8b582a5b0402372ac96ed15c9fe8e552d"
+
+[[files]]
+file = "kubejs/data/thoughtworks/machines/source_still.json"
+hash = "f74d9ecf10db32648eb1e1492c417c9c2de1722167231070575e4825af1b8e2a"
+
+[[files]]
+file = "kubejs/data/thoughtworks/placement_gate/audit_ch02.json"
+hash = "f33e5dd3c025c7c5184d2590b8d25a077617db09eee344153d600c67d5fb2d8a"
+
+[[files]]
+file = "kubejs/data/thoughtworks/placement_gate/envirotech_legacy.json"
+hash = "27e7a50f00769b1576b3f1d575aba723cc26a61d4d14ace7b7235a864bafbee4"
+
+[[files]]
+file = "kubejs/data/thoughtworks/placement_gate/magic_ch7_ch12.json"
+hash = "1ef855f3b34a2d8d9c43b134715919a1850ec22f4057a28a4fad583c29fc8caf"
+
+[[files]]
+file = "kubejs/data/thoughtworks/recipe/forge/stage_01.json"
+hash = "d5ca2a7406ce0f25de3a8ccbd745561d61af20f0d178663307f9505006ba0572"
+
+[[files]]
+file = "kubejs/data/thoughtworks/recipe/forge/stage_02.json"
+hash = "54069ef26b8f014012d12d866ca9214b8993b47615bc15b2e9bfa0fdbf102b68"
+
+[[files]]
+file = "kubejs/data/thoughtworks/structure/ruined_lab.nbt"
+hash = "e7c84e8802932889c2d625081d4da4d450ebebc8a3e91e448402c2a97481e7ec"
+
+[[files]]
+file = "kubejs/data/thoughtworks/tags/entity_type/field_guide/dragons.json"
+hash = "25cc4f163206b7352870b902ea7a472def710527c8a9af739e003a9f2b5db66b"
+
+[[files]]
+file = "kubejs/data/thoughtworks/tags/entity_type/field_guide/illagers.json"
+hash = "01416853379d69ee1a950d39b3474e074294d719163dc292fd5a303a6019f107"
+
+[[files]]
+file = "kubejs/data/thoughtworks/tags/entity_type/field_guide/wilden.json"
+hash = "6fe1da623ab985355cf19c88597fc6819f49c25cc86bae5904820e519e163237"
+
+[[files]]
+file = "kubejs/data/thoughtworks/tags/item/gate/ch03.json"
+hash = "ef1c07a2e278c76719091f39e76f56031d5bf76aead276c9913e7ca5654fae21"
+
+[[files]]
+file = "kubejs/data/thoughtworks/tags/item/gate/ch04.json"
+hash = "898a7ef50938e895c40a3a5349191e09195d1c37619150689d14482c2ac34b04"
+
+[[files]]
+file = "kubejs/data/thoughtworks/tags/item/gate/ch05.json"
+hash = "75a708381c45dc9d15365dc076ccf0b89c3fcacd9727cd7c42355d8065c42aa6"
+
+[[files]]
+file = "kubejs/data/thoughtworks/tags/item/gate/ch06.json"
+hash = "927b2711ed5e3dacebccd25f8f4703ffeaf3b34220a5e2c49c720c826dc8e76d"
+
+[[files]]
+file = "kubejs/data/thoughtworks/tags/item/gate/ch07.json"
+hash = "4f6d46030c01a46fe55812b36afa9e2c225f81a20f6494b1397eef7f3d4e4563"
+
+[[files]]
+file = "kubejs/data/thoughtworks/tags/item/gate/ch08.json"
+hash = "84daec4489d2c14b143a623112c0f2c9e3c64821e00d717f26ede9e14ed3e37a"
+
+[[files]]
+file = "kubejs/data/thoughtworks/tags/item/gate/ch09.json"
+hash = "1eb2c571c7dcac5a1a5c310f47ff563f2674a3c572c882d4bf827b1b4a187c13"
+
+[[files]]
+file = "kubejs/data/thoughtworks/tags/item/gate/ch11.json"
+hash = "7074f541cb42ba636299e22dc8488bdd5daf1bec1dbec4e3d60005b4f7e45d3c"
+
+[[files]]
+file = "kubejs/data/thoughtworks/tags/item/gate/ch12.json"
+hash = "ac261fa8373087858d931450dfb130952028d9fbc1cd6552d54a46289d120aca"
+
+[[files]]
+file = "kubejs/data/thoughtworks/tags/item/gate/ch13.json"
+hash = "a07bd75ad2848650842e13d414a0183580661a9bbfd4449f35c252a449dab2ac"
+
+[[files]]
+file = "kubejs/data/thoughtworks/tags/item/gate/ch14.json"
+hash = "0f0108721ce569e2d290f65b6c67b5429c0c75896c4a816ff3cf5a8a292686f7"
+
+[[files]]
+file = "kubejs/data/thoughtworks/tags/item/gate/ch15.json"
+hash = "79e5e0236b92d1d15a2ac92d2659b2030386bff8d45d00155b282791d5ca724c"
+
+[[files]]
+file = "kubejs/server_scripts/thoughtworks/00_orientation.js"
+hash = "1abe10ce1c4fde272275dd07cafa724705c79183c431c2b5a7c86ff66aeaae09"
+
+[[files]]
+file = "kubejs/server_scripts/thoughtworks/01_cogs_and_candles.js"
+hash = "2f63ac2b8b3b79283c172ee6b41d3c07bc2cf47cab4cfd6cb4cf07f4773328ac"
+
+[[files]]
+file = "kubejs/server_scripts/thoughtworks/01b_basics.js"
+hash = "cf6ab2bc000ff8773ca12ca96d0d151db96bb8c1ae2ffdb3169715935549dcf9"
+
+[[files]]
+file = "kubejs/server_scripts/thoughtworks/01c_no_hand_tools.js"
 hash = "50d37e047a0053c08e4c817b5914ad74cfe1642985488a741e4a5245141573b3"
 
 [[files]]
-file = "kubejs/server_scripts/greymatter/01d_no_duplication.js"
+file = "kubejs/server_scripts/thoughtworks/01d_no_duplication.js"
 hash = "ac9f6bca0fbc43b23f1d974d22f7f4691b7977c6470b24767a8bb69c0b9a190d"
 
 [[files]]
-file = "kubejs/server_scripts/greymatter/01e_no_shortcuts.js"
+file = "kubejs/server_scripts/thoughtworks/01e_no_shortcuts.js"
 hash = "5692d04ec237e09959973b7b599ccdd47eb15280a89e9349215f9d8831479f36"
 
 [[files]]
-file = "kubejs/server_scripts/greymatter/02_arcane_awakening.js"
-hash = "55d96edbd6c1a82f704521038daed309ea458551037803cc45eaa0e6f8a46e67"
+file = "kubejs/server_scripts/thoughtworks/02_arcane_awakening.js"
+hash = "06b1f56e32cf51d3c225640191abd799b70c72fcac845e64c45733b154d3324a"
 
 [[files]]
-file = "kubejs/server_scripts/greymatter/03_mystical_agriculture.js"
-hash = "7ac8e5605bf0f070f9040fc10594181b3c51c9f43bdd87891ecd64f6827c3a6b"
+file = "kubejs/server_scripts/thoughtworks/03_mystical_agriculture.js"
+hash = "5971c828c073eb2978bd95de68ace9e825d85f7bfdc06807afe24841cecf62ff"
 
 [[files]]
-file = "kubejs/server_scripts/greymatter/07_12_magic_entry.js"
-hash = "e33f2f1a8d070bbcf6affd21fbf0ed37a3398419e49b1bc1b18b9888f187de51"
+file = "kubejs/server_scripts/thoughtworks/07_12_magic_entry.js"
+hash = "1dd52c662f095b55522e6723734c873d8b36765b7d13599604d8178955bf2532"
 
 [[files]]
-file = "kubejs/server_scripts/greymatter/09_envirotech.js"
-hash = "62f6298a0a52f5234912c38b3862789c6e4dc300228c897c00a15037b65e2c77"
+file = "kubejs/server_scripts/thoughtworks/09_envirotech.js"
+hash = "d29517fac5872afc56cf2f4e87baa0a15c9bc3f8e8e40ca2368fc93440c2eee5"
 
 [[files]]
-file = "kubejs/server_scripts/greymatter/20_pollution.js"
-hash = "2066c8d90a941be219605979e84fb1a921af25af4629a80243497131d3e892bd"
+file = "kubejs/server_scripts/thoughtworks/20_pollution.js"
+hash = "8ac6a29c492eee65a76bf5f6b99c5bb6f9e4ba06e44a6893d6ebf82bb9320818"
 
 [[files]]
-file = "kubejs/server_scripts/greymatter/80_field_guide.js"
-hash = "f4a9d6dabe33a8d8600be0f4473ca12d9c18b12128722def06adccb3b22c1673"
+file = "kubejs/server_scripts/thoughtworks/80_field_guide.js"
+hash = "dbd011c6ef5c2c54eeafe53cd059e50839463e7da75a1f70dcc7568463847e81"
 
 [[files]]
-file = "kubejs/server_scripts/greymatter/90_audit_bypasses.js"
+file = "kubejs/server_scripts/thoughtworks/90_audit_bypasses.js"
 hash = "1fc297bfb3a1111e766317a68f5f4878c196cd6b0bb91ac5af356b493e33e352"
 
 [[files]]
-file = "kubejs/server_scripts/greymatter/90_scaling.js"
-hash = "683b321184d753d9445f5d0d433d6859614f3e9496e472207cea0a49a249a121"
+file = "kubejs/server_scripts/thoughtworks/90_scaling.js"
+hash = "9749ab11b2096eb3813959196a2c9ef131c033aeb1ef761b1a9af5c0218b3ac7"
 
 [[files]]
 file = "kubejs/server_scripts/zz_dev_export.js"
-hash = "ad1d01510715adae7a88dd112706e38871aa3a95015866d9b4d87031455ad237"
+hash = "70fb06ced6c60eb537848b4dc45e6ad80b0b0306990da642744cffa909df19d1"
 
 [[files]]
-file = "kubejs/startup_scripts/greymatter_items.js"
-hash = "977893d94279c0a55ca642ce5e037aec57973c76db384fdfb1782166fd3b9576"
+file = "kubejs/startup_scripts/thoughtworks_items.js"
+hash = "7b8bce4e2e73cac3082ebdd17b1575dfbb5b2701af572ebdc51c263d900a85c1"
 
 [[files]]
 file = "mods/aces-spell-utils.pw.toml"
@@ -1765,6 +1781,11 @@ hash = "f52c49ff770e2a940a56fa7fbdfa989f12cf97fb442ea8167756d10840d77e0c"
 metafile = true
 
 [[files]]
+file = "mods/experiencelib.pw.toml"
+hash = "2b7322212c48fbc1a635096a51849dbbcbcb532da8feea9678b26d77e9150e46"
+metafile = true
+
+[[files]]
 file = "mods/extended-ae.pw.toml"
 hash = "03494a76b42b1b79e4d36a93317b8e884cafdb7e08f6103ce47ecd4e4df57645"
 metafile = true
@@ -1898,10 +1919,6 @@ metafile = true
 file = "mods/gravestone-mod.pw.toml"
 hash = "d18f1ea4c6c1c2f99f18a8725d11e14c93abd29988df24c967794fc52e9c969c"
 metafile = true
-
-[[files]]
-file = "mods/greymatter-0.1.32.jar"
-hash = "a4d0471ad2fec95876748fd57f34c8b4c54a56cc3ea2d6a2fa1975c753f05981"
 
 [[files]]
 file = "mods/guideme.pw.toml"
@@ -2211,6 +2228,21 @@ metafile = true
 [[files]]
 file = "mods/modonomicon.pw.toml"
 hash = "f527b20bcb20d862d1679b4c02d40fd736690175a95789ec5a810c49063881c4"
+metafile = true
+
+[[files]]
+file = "mods/modular-machinery-reborn-ars-nouveau.pw.toml"
+hash = "7dfdf36135969c707c4302e6bd060cfd0ed89cd2cc9b4df78b7cfd88cc20432c"
+metafile = true
+
+[[files]]
+file = "mods/modular-machinery-reborn-create.pw.toml"
+hash = "cbae3985313485f37ffb32bbd5ff1dfb370e36fba66f4f3661dad54b2274eb9c"
+metafile = true
+
+[[files]]
+file = "mods/modular-machinery-reborn.pw.toml"
+hash = "d1c60449fcc367541e6cc0fe678de595280c6e53b8b30293bfa4b7a2dce4d999"
 metafile = true
 
 [[files]]
@@ -2544,6 +2576,10 @@ hash = "cf08653612ce37b29ebabf07c5dfce80c493927d4cb7760d68a361738fb54d1d"
 metafile = true
 
 [[files]]
+file = "mods/thoughtworks-0.1.37.jar"
+hash = "bf9f1f0d1501ab6a14afd792aa5613e5773f41575c02c9423bdeb778f6737f73"
+
+[[files]]
 file = "mods/tips.pw.toml"
 hash = "75ae1758ad2f9e85fc4c54767e41b872142d39b86c07b015e212f8097d56995d"
 metafile = true
@@ -2723,7 +2759,7 @@ hash = "7ea56a1108c671af5f2f83dfe6d35181c6bd8dce3cac73c01025bbf03072887e"
 
 [[files]]
 file = "patchouli_books/field_guide/en_us/categories/lost_pages.json"
-hash = "e0e16f1810c813bff30da322d405ec19835618fdae5885e55e444fdd90804f94"
+hash = "2d610418982fb55ed8cdfbc03df6dc7cb3e1844fe34dd5612d9cf38d1435e5b7"
 
 [[files]]
 file = "patchouli_books/field_guide/en_us/categories/old_stones.json"
@@ -2735,359 +2771,359 @@ hash = "b7300fca06c606315aa51ddbd62a657221faa8dff3fd56cc201c49913467b7b1"
 
 [[files]]
 file = "patchouli_books/field_guide/en_us/entries/bosses/ignis.json"
-hash = "2c4ed9a24237c1d8c142a15db645ec114ec643cffd44c9a11e53a176a5ab5658"
+hash = "f46223e3376227369959a6b7490527ce122d584ac2a5f9de71bfe79fd9d9c0b9"
 
 [[files]]
 file = "patchouli_books/field_guide/en_us/entries/bosses/the_ancient_remnant.json"
-hash = "70807ed93066c12f57ed2dc854b5f6d0d09e5a36811eb92e79acecd7fee6cac7"
+hash = "07d9530ce29a0df9d716195d7fcd03055810fb890de75e625e8d25c399854951"
 
 [[files]]
 file = "patchouli_books/field_guide/en_us/entries/bosses/the_ender_dragon.json"
-hash = "603a076acdc2a23ffb7e6b96dc8ab8917ffbbebc55ff5d8428fea0c6d35a9eb2"
+hash = "7c4d0e2a207e0930cf7200401197868bc12b5f4b30761ef8e5153958c59fb248"
 
 [[files]]
 file = "patchouli_books/field_guide/en_us/entries/bosses/the_hydra.json"
-hash = "e53e88d96d6533817b0455f19ce491dfab7f0140ab0f6ee7eb5265d1485bc6d1"
+hash = "67a45f82fd4c6bb7deb400f402b8cecafa8611a1f6c1e0f361a4b4a49c0e042c"
 
 [[files]]
 file = "patchouli_books/field_guide/en_us/entries/bosses/the_leviathan.json"
-hash = "6bcf566382a0a80728aca6c279879c6f4dfb395ee2a816cd93bd1c3b16763335"
+hash = "430c5a4a91b3248ac01ab59ab82a2408ef7f9a5740696413dd5b765a5cf56ca1"
 
 [[files]]
 file = "patchouli_books/field_guide/en_us/entries/bosses/the_lich.json"
-hash = "d72a7614c9f60e8f59a92c7cdd32ec2c233b3812a95db8125617602ecc4843eb"
+hash = "72b7f373fc5a743fd99e2de15837465e7575dc69c035510fefa9be60721fa7af"
 
 [[files]]
 file = "patchouli_books/field_guide/en_us/entries/bosses/the_naga.json"
-hash = "e83a029ddb7eef02a7fa2b97510bc1d282755859a30584dd0927dfb21c004ddb"
+hash = "a94bc9a9d6a53aa13ae64870481f95ed78b2173e72026e7c9142aecb46b646d1"
 
 [[files]]
 file = "patchouli_books/field_guide/en_us/entries/bosses/the_netherite_monstrosity.json"
-hash = "e09ef032f8ff735c627d1f0e8ce1d546111ddc95e9db93ba045fba49ac8eb689"
+hash = "ac7f912e96a4aef3c61d49a1a078eb6750526a389c52625a8065a4a9215d7fcc"
 
 [[files]]
 file = "patchouli_books/field_guide/en_us/entries/bosses/the_warden.json"
-hash = "02af19a2671d105ede4f35169c1a0b6594ca64d33d803eafe4502eb55d1c787f"
+hash = "739cb43177818123d545dd5f2f064b738cde6bd6398eef5430409ac0c755aa96"
 
 [[files]]
 file = "patchouli_books/field_guide/en_us/entries/bosses/the_wither.json"
-hash = "4f6bf64d01ed6f0ab65bb938b1a3194bf9de875a4b7a0434d29d1ce2f39e45b4"
+hash = "4e24a5eeb1281e3283a9d9be5ccaab8b8c0ec2d15f0684aae38098c076b76b86"
 
 [[files]]
 file = "patchouli_books/field_guide/en_us/entries/creatures/bees.json"
-hash = "7ff8e18af4b255424fd47c0b5b8a692189b2f205eb18066a470132551e86cd18"
+hash = "68509f54dbf92585a31f90d2543142c4d7727113b477b79dbc2046f587b93d10"
 
 [[files]]
 file = "patchouli_books/field_guide/en_us/entries/creatures/creepers.json"
-hash = "9080580b22bf7cc41020bf664e27577a4fe8d2a019f39c9b1300267cc0bddefc"
+hash = "eade9c4d70f8c456e9b6eaf685b2dea19d9a30b1294d6d16b229c736734e5790"
 
 [[files]]
 file = "patchouli_books/field_guide/en_us/entries/creatures/dragons.json"
-hash = "37ffa1d13c4de21dc3adf5daca5ba1708fc4e23fc9d9a4f68c70fb1dbb19e572"
+hash = "19b1e409eff2d69ff9fb25be678aca6730b20d9e1e6c1c3fe6e8429b94419d23"
 
 [[files]]
 file = "patchouli_books/field_guide/en_us/entries/creatures/endermen.json"
-hash = "c1da16cf0a14882d0200cc205daeb34ffbf121163ae387694114ea44d0512747"
+hash = "f9f17f539ae7113ef152370d8fbc31a852ffbe333f1945e84315b00e63ff9515"
 
 [[files]]
 file = "patchouli_books/field_guide/en_us/entries/creatures/illagers.json"
-hash = "1949fcd507e83ceccc679dde9a6d9824b8e9cb8700dde121e043b8c96384c49a"
+hash = "e59bd17dac73f896ba2f3d4cb17d73f97f526b182eeb372940d6ae286401f9eb"
 
 [[files]]
 file = "patchouli_books/field_guide/en_us/entries/creatures/iron_golems.json"
-hash = "0641840148132332a46d29df2cec2fb473df491020ea772effccc4e573568cd5"
+hash = "a57bc7601a43115f10d573a0e066fac22778c0fdfa627c67c58fcce5f26d4b55"
 
 [[files]]
 file = "patchouli_books/field_guide/en_us/entries/creatures/phantoms.json"
-hash = "f174d93c52650ff0cb0fccff1b71ccea3ea7fc35ef2127ec30123f9476946793"
+hash = "87ee602ace8305d1d6e5b1c3c6b42b7067edc20ca7e38e7323ec73e94ba50329"
 
 [[files]]
 file = "patchouli_books/field_guide/en_us/entries/creatures/skeletons.json"
-hash = "34cae7caba12d7f88f323aa3882d1a60edd13407feb19255ee3763853f50c0af"
+hash = "9f983dadaabb93e21ace2a087670d153580575829daf983b34c3b0e8d6b882bb"
 
 [[files]]
 file = "patchouli_books/field_guide/en_us/entries/creatures/slimes.json"
-hash = "58fdfb3ac703531a47177c73e82a3851cf0ac063983cdffd4f39159795f59d44"
+hash = "7bfbf32e431839e3594b28c7847a55e70bc5fd0f113c22c13070b15bfb357535"
 
 [[files]]
 file = "patchouli_books/field_guide/en_us/entries/creatures/spiders.json"
-hash = "a1b64134e840e98953e0281133f4824ba7995213ae4feea58702c8a6e7dc941a"
+hash = "0a1fad228a3b82a16ae747d8bf9af2518acdd0a6cd121ffa97830b8d788484b4"
 
 [[files]]
 file = "patchouli_books/field_guide/en_us/entries/creatures/villagers.json"
-hash = "9ad65a8c9e0c166fda2e5f4a3439951de42d5c7bc595abcaeb210eeb8e669ad0"
+hash = "f9c3a52c59e431997c7399e01ad332f384b08c5915aeb2822318afdf74db65a0"
 
 [[files]]
 file = "patchouli_books/field_guide/en_us/entries/creatures/wandering_traders.json"
-hash = "a2d54cb69c2dc6231d3911be67a671d91eddda77a9e455b03f60926561f21566"
+hash = "a3abf3b6a6e49ae2b078de95cbf264d36e06375f8569691e2db7f4aecc480657"
 
 [[files]]
 file = "patchouli_books/field_guide/en_us/entries/creatures/wilden.json"
-hash = "2f3da788d92e1a50912bd56c75efac427733f9fa867e672c01a3421df2f5d789"
+hash = "bdccf7f7f4fe214d93e9f81350470c1584b3059aef151948e10d1c7d907b64da"
 
 [[files]]
 file = "patchouli_books/field_guide/en_us/entries/creatures/witches.json"
-hash = "5925a3cfc4e7ecbedea0b6a441a4dd969eab5536275a53a691e8dedbe37744d6"
+hash = "76e2f65c3f455b851a53ed16100965fd4bf6831c40ec4c797efae0d4a490c5b1"
 
 [[files]]
 file = "patchouli_books/field_guide/en_us/entries/creatures/zombies.json"
-hash = "68f83f29c84e886678768c67cf209882116f40218115d501f9fc404e87173124"
+hash = "9c8243d3573414abb59edbfd8eff551998391af54fccca34eae939fa51ba8518"
 
 [[files]]
 file = "patchouli_books/field_guide/en_us/entries/crew_days/cd_1.json"
-hash = "1f1f18e9cb946dc2305a7a5710f917791e58b5319c5ead2673af3320c4acc455"
+hash = "b56efa0ddcbb2969fa786311ffe55bc18acaa0e129acf3c2c918ad827caf53dd"
 
 [[files]]
 file = "patchouli_books/field_guide/en_us/entries/crew_days/cd_10.json"
-hash = "30bec38008ad6d9fc96a253b1a13deee415f517e6e2cc74b4f81b171e4037f9e"
+hash = "e2dcf4845db3c93d8ebf83d6507702bccd5a08a1bf380ec3a2016049b4f6423b"
 
 [[files]]
 file = "patchouli_books/field_guide/en_us/entries/crew_days/cd_11.json"
-hash = "966ac45ae378a3efc1b657da1b9fa79218e508f046d6e4d311be1a722e2941b0"
+hash = "6c630e780a91949cd3df434ecd7671d7f9e022af9907f7bce62a418cf094f152"
 
 [[files]]
 file = "patchouli_books/field_guide/en_us/entries/crew_days/cd_2.json"
-hash = "e8412a9e86fc8f23bbbabcac534a047d0b4c809e9b3ac541c33a67ef8eaeac6b"
+hash = "a4e7b7a481c53ddbc3140bacac706a549d4a33b08a6ea46e4b79ad0446722a1c"
 
 [[files]]
 file = "patchouli_books/field_guide/en_us/entries/crew_days/cd_3.json"
-hash = "d78aa8a4279f42c9301d97cbc79eb1ac7611d007ca348c1e29851dcff31fe915"
+hash = "eb5ddde6634ee5ae1fa6859f8d5fea9c6dc8ef555a557fd66608c9f0f4681624"
 
 [[files]]
 file = "patchouli_books/field_guide/en_us/entries/crew_days/cd_4.json"
-hash = "38e6f198903ca547618cc2cd4ffa68bd13feca45e86b7ff58e74b368955851fb"
+hash = "4df6a7de56e72248f87db7fcd2fac8b6101caadf913ce44125cee1eae3fb65c7"
 
 [[files]]
 file = "patchouli_books/field_guide/en_us/entries/crew_days/cd_5.json"
-hash = "6aad163c4e1dc0468ff6af160b10189fbcc819904c73caab01c2dc40531c3a15"
+hash = "6f46eb738b46580889058c8177b19ab33d0110409acdcbb2a2807de7f2036819"
 
 [[files]]
 file = "patchouli_books/field_guide/en_us/entries/crew_days/cd_6.json"
-hash = "c3e08119c816f1c773289361f5af176c3dbeedd71be8d1f6a6d21b2971bb8497"
+hash = "7c38d81917a98914d2bd7611439db11a8989f6d7a10d0a9aacb18cb2a4ce2fb8"
 
 [[files]]
 file = "patchouli_books/field_guide/en_us/entries/crew_days/cd_7.json"
-hash = "1f4fda42c6d5cb99432631fab7433622a2d91c0e66c133b5746a63706d730be0"
+hash = "597ad8d4ce5ea0599f7d464848457123bbfbdd7838675a8a7310b0997eb6b55e"
 
 [[files]]
 file = "patchouli_books/field_guide/en_us/entries/crew_days/cd_8.json"
-hash = "9e6c1c186e775bf7cbb4cbb67ea876b800df220928b1dba5137a4a097b83283b"
+hash = "ce28d88dd3173b8750c795c7a18f8835803c48a65f1ef22eab18db69cf4350d6"
 
 [[files]]
 file = "patchouli_books/field_guide/en_us/entries/crew_days/cd_9.json"
-hash = "06c53d1f4d7cfab48ba7df370b9be370ad939ddd9fa2ffbea09c39d728b29c74"
+hash = "9d894816ff523950b2c9b0b956edb246a21e01f6a721982292f2527476e9debc"
 
 [[files]]
 file = "patchouli_books/field_guide/en_us/entries/events/blight.json"
-hash = "e404bfe9301e0f42ea74742e0c10b0395e68fe46e5e9e8ca3fda4e79b78d3ecf"
+hash = "4a194d1225cbd93922067bc0ca3072aae0e92034fbc5d02f2aa8c90e2eb8d2f8"
 
 [[files]]
 file = "patchouli_books/field_guide/en_us/entries/events/blood_moon.json"
-hash = "f0d13f9ee31814ff2a4126f7e787ced511f844e8e4a466c3ddb39b4fbab6fb44"
+hash = "2a1e9c182faf4a3be893223c14a61081df9a13bf0a32f706ca4c7aeba0e5a84a"
 
 [[files]]
 file = "patchouli_books/field_guide/en_us/entries/events/cold_snap.json"
-hash = "119e72c6fa0afff57ec2ed2fa7d5aa4fa9ad3d92b417c433ac2412568bb5eea3"
+hash = "223fc6450d75e34837b7850c8056235f9faf0bcd19a58f1262f01605599d9f83"
 
 [[files]]
 file = "patchouli_books/field_guide/en_us/entries/events/delirium.json"
-hash = "a0d1cf934ec4bc7050be8a10ef7d81e595c9e6f053dad02b37c4caf2cb78ab63"
+hash = "c0367b830845c555f7f39759aac5b75b7e8e56144f9deca44abe36ec5d954d8b"
 
 [[files]]
 file = "patchouli_books/field_guide/en_us/entries/events/haze.json"
-hash = "e290c3038c5d440befa21ffe7afc3c3d2edda5b1ac569c682430607227f4cfb8"
+hash = "25e79984983676b04f37a82dde18a94ba0183d600cc092f2ab689aec9538bf49"
 
 [[files]]
 file = "patchouli_books/field_guide/en_us/entries/events/knowledge.json"
-hash = "515be5643d5a4bbb5290e0f5d3e6098425e2ecb44aa5d73831464bd08720a6f5"
+hash = "f2973c4b28f1cc8c25028172043c7f3335f3763bbf8b0c510ae16add019c1cf7"
 
 [[files]]
 file = "patchouli_books/field_guide/en_us/entries/events/meteors.json"
-hash = "951cc055bd852f0206323a786cd2dfe24c74fa77e45d8184ec55249c8dbad5c0"
+hash = "5dab2e665a3bbf36b675016646f03f8638071df433ab58f40b1d0476bb88aad6"
 
 [[files]]
 file = "patchouli_books/field_guide/en_us/entries/events/restless_night.json"
-hash = "38bffd308e49fa7a2c7f39e86839c6b49a6d88aec049257e78d3e66dd137dbff"
+hash = "14333cc054000bbd436e2a1b1cee990ef3583bab3067f525e06d255610332460"
 
 [[files]]
 file = "patchouli_books/field_guide/en_us/entries/events/smog.json"
-hash = "85bc7ad65ed1cdc6b034ef8cca08e1ca16462603eaa479d938dcbe3e6a0988ec"
+hash = "cea9e12786e36a2bb3af69aff9d96042c4aab73068d0df349a11cb21b3f0be0a"
 
 [[files]]
 file = "patchouli_books/field_guide/en_us/entries/events/solar_flare.json"
-hash = "def8678713e390d208623a8d44cf2cde4284959d6303b71ec3c032ee215f951d"
+hash = "2f0b5f230cf19f8a77910d3a4bf5d222c6b9990ae247d87d25cc8849f57d40b7"
 
 [[files]]
 file = "patchouli_books/field_guide/en_us/entries/events/the_forge_s_hum.json"
-hash = "14cb25ff7d2f0fa97b7af4b0e141c8f3f1f8e45340393be2a61b17c11f2a224d"
+hash = "6733507e3c2698e0497b48a1215fd7b1ba61a0d0b3de06211d078108cf837f1a"
 
 [[files]]
 file = "patchouli_books/field_guide/en_us/entries/events/the_scrubber.json"
-hash = "879b37b96c55b2a10057486b4e44aa54ea8d17ab1e9e83b7d10177361e1ce182"
+hash = "ce5629ad228ba2100e0cdf270685555c7f36ba2938d667ee846d72a6629098be"
 
 [[files]]
 file = "patchouli_books/field_guide/en_us/entries/events/thin_air.json"
-hash = "e8dd8296dc066f3ff341ea83e97356abad3538de787dc028c96eeaf621fbc6fc"
+hash = "d0c80dd550a76dc355e40ace37245326acb11159923ce4c8bc8c2d33b74d85a3"
 
 [[files]]
 file = "patchouli_books/field_guide/en_us/entries/exodus_logs/ex_1.json"
-hash = "3e611bf228fd7c6be1cafa98cfba2a713639999766f4aff6c34cf0416d6ba94d"
+hash = "63dddd9ca84296c1d0c7bd739c3e6ef38e4fab741cd3dd61e0bab4465698e777"
 
 [[files]]
 file = "patchouli_books/field_guide/en_us/entries/exodus_logs/ex_2.json"
-hash = "2eb9ab41da945f81aadf7392ca044321314fb681fa9d1bafd6770dc5203f78bb"
+hash = "f4cc89184f9fceb36a2033fe47fb73099b2fe96cdb2ceaafb0e3552c28d4897e"
 
 [[files]]
 file = "patchouli_books/field_guide/en_us/entries/exodus_logs/ex_3.json"
-hash = "48ef005005ec25107806229ffca192a7bf293e4036c9c37bdc464e93d6d0e7ad"
+hash = "b76e1d67c4667e589a7f11d5c898d721463dacebc7bea4ee32d44700f3784a5b"
 
 [[files]]
 file = "patchouli_books/field_guide/en_us/entries/exodus_logs/ex_4.json"
-hash = "f716a85f7866efba58123861428d057ab64b617c94a6eb6a72e4e1a8f146f1d0"
+hash = "561555ecb33bba4184509fc95ccd8ef04020b588bc8c1c719a65eb99b33e9bd1"
 
 [[files]]
 file = "patchouli_books/field_guide/en_us/entries/exodus_logs/ex_5.json"
-hash = "79181929af7872c595cf8aa1a393638e4a6917348971125ee129c7e8f3c2d16d"
+hash = "ac32a9e7d25c67273fcce168a617ac2f7a3d57a2b0b8ee56376a8a5889c0da05"
 
 [[files]]
 file = "patchouli_books/field_guide/en_us/entries/exodus_logs/ex_6.json"
-hash = "d1384ef61d761061761822515cefff7fe00b2a5fd50e7d8fe2b73bd455b5456a"
+hash = "3960fae7971058f3c14884246849143ee84c6b7c478fd42c85e7d9fbdebc60fe"
 
 [[files]]
 file = "patchouli_books/field_guide/en_us/entries/exodus_logs/ex_7.json"
-hash = "c499c9d30da4af47179de8ae2cf5d6d6cd9af1581cec2c0cc46b5f630f2c52ca"
+hash = "26b78a5ceaf9f24a9f907ae6914f0b450ba868bb2254130af996cd1500d922c7"
 
 [[files]]
 file = "patchouli_books/field_guide/en_us/entries/exodus_logs/ex_8.json"
-hash = "c80ec8d7f605a4aa4fa1f614757278ae4f6fbb685ac353b36ec25cbe47e86dd7"
+hash = "05993c157c0d7e9e435eb3416ff82a41185637ad63e418358b93424ee0babc24"
 
 [[files]]
 file = "patchouli_books/field_guide/en_us/entries/fever_scraps/fs_1.json"
-hash = "d3cadb977d3366987d95dc86955d2d381ca1c4b02c72cb599cbba2e0dee5f5d0"
+hash = "99860246b55d3e7b02eefd33633cfbd9bebcb8310212fc11b7150bcaee2b3d38"
 
 [[files]]
 file = "patchouli_books/field_guide/en_us/entries/fever_scraps/fs_2.json"
-hash = "144a4e09cfa20eb3f62a767121e487e909e6b8ea9bcada6d382a9db66fed6471"
+hash = "f81462c985177a2cf0e559cffed70593b832e903348c8ed542efb1189b79dd21"
 
 [[files]]
 file = "patchouli_books/field_guide/en_us/entries/fever_scraps/fs_3.json"
-hash = "98ee9959511b451ffba73f43926b5bd845a09529198465c2eed96d9b3cfa0cd3"
+hash = "3e62e0337ba1708f0e2c1145ebd2fa473b8142646339a910e33f4f000669dd46"
 
 [[files]]
 file = "patchouli_books/field_guide/en_us/entries/fever_scraps/fs_4.json"
-hash = "0617c1c331121a5c59cc21923438e8ad139c569621086df093f675b578585459"
+hash = "d2e3ea6e7e9f1c04286e1e73e08c5ed073b232c1387a3f8d649a90795fb7709c"
 
 [[files]]
 file = "patchouli_books/field_guide/en_us/entries/fever_scraps/fs_5.json"
-hash = "ef9152b5e1b3da30ae006f431606c8412f8ca19d170e567efae44ebe63d13e83"
+hash = "2af59420673403a518898f360adc9a52f8dda79ae9f784ded68241d48fc56ba3"
 
 [[files]]
 file = "patchouli_books/field_guide/en_us/entries/fever_scraps/fs_6.json"
-hash = "9c19dce8b173e51ab7f915c80f58c1f7e70aa759d5334cc61a93da496f947993"
+hash = "ed95ea49bd41527aa1f1e26018bc0ed853fd18e23266be834d6180d334eddda2"
 
 [[files]]
 file = "patchouli_books/field_guide/en_us/entries/old_stones/os_1.json"
-hash = "378334fafbd4981130f3b6462ff816bc445439342c63d37a317e73120e634e63"
+hash = "a3e7b8e27007208738be3cb23164db0a2dcd3940083b037fa94ed202beee0da6"
 
 [[files]]
 file = "patchouli_books/field_guide/en_us/entries/old_stones/os_2.json"
-hash = "1a5faa74dc32bdb47c087cbc21a9caeb45c0737bc29eb8662c9ff7d27699b3fe"
+hash = "5698b3109a81fc8913d74cf2aef38539576e3f1eaf8781caafaa9df42760a822"
 
 [[files]]
 file = "patchouli_books/field_guide/en_us/entries/old_stones/os_3.json"
-hash = "0cf0b0d9059dabfaee0e44184fb8a4a2656f5100e013cb77509bfb2032678561"
+hash = "ac429481bf7524ab1f72bf97d6a1038b5196c009e0bfd797af8731e56d1e1840"
 
 [[files]]
 file = "patchouli_books/field_guide/en_us/entries/old_stones/os_4.json"
-hash = "8e8baebcfb3fc09180b66512e65bbd0d4252aaae1e632f537e4d18b8b5b18986"
+hash = "cf15514d25e02d1b82d7c886bc30a33a1b34686456fdc6879e94ee9b9219ce1d"
 
 [[files]]
 file = "patchouli_books/field_guide/en_us/entries/places/deep_caves.json"
-hash = "cebfe384be15073614c711126f1f47bc328d9e04d660ca0bf9647efcd648f37b"
+hash = "55edbcf71d7b86a1aac627adb1f548532f4b2257c4645fef65c0169807bf2afc"
 
 [[files]]
 file = "patchouli_books/field_guide/en_us/entries/places/deserts.json"
-hash = "41115ac5fa127f372d18bb73a32402d2eb6bc1fa1b1e964a161f045795224be1"
+hash = "ce089fe602bf36f49e51eb6bc96654b42a713ceb3cb5ba52951556aa01fc63f4"
 
 [[files]]
 file = "patchouli_books/field_guide/en_us/entries/places/forests.json"
-hash = "a71023f35292ffb031f409c887e8b384f6318a4e905d05c270afa5af9496b993"
+hash = "7c5fea0bbc512ace107876874d800f096838be6a7783a58486b6687239f36bd3"
 
 [[files]]
 file = "patchouli_books/field_guide/en_us/entries/places/glacio.json"
-hash = "e8b90fb70c4d1ad2898a3ba19a26c83e11249e11dd40f7285a623e738139d44f"
+hash = "696cc02b3e753048068a671aaa4706e0438b6294ba8cf01639c48ca6ce09e7fb"
 
 [[files]]
 file = "patchouli_books/field_guide/en_us/entries/places/mars.json"
-hash = "8c8657db3212607371fbac1acaa5105de8d001a1ead6a5e4ba79a3e9785af9a9"
+hash = "4c28c19ed7a8e45bee83812a6308400d82228ec9661176d25fd6519d7ada7098"
 
 [[files]]
 file = "patchouli_books/field_guide/en_us/entries/places/mercury.json"
-hash = "adf295b3e50616cc27855bc7015d00ddf6d0617890e296835950822b0a14f036"
+hash = "15697e046ddef93c431b561501074b8ca0c7fe248f8089eeedd0633582d519e1"
 
 [[files]]
 file = "patchouli_books/field_guide/en_us/entries/places/mountains.json"
-hash = "cfb3c31bd447485229d001b30a7727d97f5094322c6a04697307c3e0d7a69672"
+hash = "b4d0b875130f9d6a3f9dfd2a73ef816b9fd4f41e061c5e64ff2337566979af32"
 
 [[files]]
 file = "patchouli_books/field_guide/en_us/entries/places/mushroom_fields.json"
-hash = "186133b786ea11934c074fcb0ee9809cc30ebdfcd129ab8f8fe9193d985b4734"
+hash = "e3c020381b96a54c39dd20529656dcff86220bd417bf2f755257383d64a62377"
 
 [[files]]
 file = "patchouli_books/field_guide/en_us/entries/places/oceans.json"
-hash = "c3bb1f52b021611ed4a28eeab78463581e8c9e0444986c03cc782e24a8aa68a4"
+hash = "66332d530e2909f134f84e9879b4f736d790084271f5049370517708f3722906"
 
 [[files]]
 file = "patchouli_books/field_guide/en_us/entries/places/snowy_lands.json"
-hash = "53befd7711844ddbb525f9e0828a2060942e0204adc7c9b2da2af8a0b32a1101"
+hash = "bb856deb9ca3874c959bd2b168255967e427e4efd25d9e329bccab2a85bb1645"
 
 [[files]]
 file = "patchouli_books/field_guide/en_us/entries/places/swamps.json"
-hash = "9aca0f7da7c3d3e037c1de9d1bc297821993837f158653caa10b3ce916386aa8"
+hash = "1c9e814354573d8e6eda380738e21dfd4665a45a8d5c76b8f3c9a7f97130e300"
 
 [[files]]
 file = "patchouli_books/field_guide/en_us/entries/places/the_aether.json"
-hash = "1fa769fdeb6a9d9d069045357df143637960803c391a2aaceeead45449de6e63"
+hash = "d584af63e7c65628f399a42738fca13aa0cc84d9d5d79813ad544351f7be326b"
 
 [[files]]
 file = "patchouli_books/field_guide/en_us/entries/places/the_bumblezone.json"
-hash = "6eac4ae9389ec9be681f5a022fd59814ba165000da22ad596764a1db16d625de"
+hash = "892551a7d7f258b8af7f9c0fe6134e07310b8cb4afd325dca821cad2453c7d11"
 
 [[files]]
 file = "patchouli_books/field_guide/en_us/entries/places/the_deep_dark.json"
-hash = "19188aec7e10987d96eddb1b93a35315b34e86772c719aeb798796b82f06c723"
+hash = "53372e2cfb93e5b2f64ec398c77f03b27da2f01f4337983a46f1ecc4b210c503"
 
 [[files]]
 file = "patchouli_books/field_guide/en_us/entries/places/the_end.json"
-hash = "97185632af19224d7d7f993d5f0b0deb3ba3b546364274f521ce41414faa597e"
+hash = "627b846e27c03ba0210c3b0e92a5f07f2eb3848cd3c17e68ce501c447ca96680"
 
 [[files]]
 file = "patchouli_books/field_guide/en_us/entries/places/the_moon.json"
-hash = "4d720cf2a338ce29ea0e1b1285bf083005afcbcfbfc94bc35298525c6e91df1c"
+hash = "0d56c0d0918e42c56a9b8a029935bd7c7a5797dec30f4795a0e540e99fb9b5f9"
 
 [[files]]
 file = "patchouli_books/field_guide/en_us/entries/places/the_nether.json"
-hash = "408c4a9d1e32bacbeeb353e53cfe31d30e50802fd8b33e7d388d0ae41b6b6b86"
+hash = "191a0bf322a3225ec734609ca881cfafbb3a16c6ddb82db0b2bf49f846f6158c"
 
 [[files]]
 file = "patchouli_books/field_guide/en_us/entries/places/the_otherside.json"
-hash = "4f4cc5107cbf18b2e4da23a413d82ad3ddf248f2c22f418c5ed77348175c4e35"
+hash = "29f8b3ef2c0efad17ddbbf8a651805ddc8080a48ccf631317282a0c73175a9d6"
 
 [[files]]
 file = "patchouli_books/field_guide/en_us/entries/places/the_overworld.json"
-hash = "aa7212232e9156a3d2ac4c28af3c906e98eba27b524c0a8d07d3278464aba5ae"
+hash = "9b6369e312c27f20b94f356402bd74bf7534d151de535fab5f071afea61c1957"
 
 [[files]]
 file = "patchouli_books/field_guide/en_us/entries/places/the_twilight_forest.json"
-hash = "095ee5d38e7d839e58166f8d1793397b30236e3d3d2918bca9f6d3b602129dcf"
+hash = "52fb1ab1608117fe0c3567549a95a880dd1238772cf2d88a47fb21ade3d321b0"
 
 [[files]]
 file = "patchouli_books/field_guide/en_us/entries/places/the_undergarden.json"
-hash = "10d293092c02d870bc135fecd21fb89ca64fa0a32da57cb3262c72b6fce53f6e"
+hash = "fb2a401a76d7ae5f9d4211ac8f36d2d51ac3f3317a2216d30642a4821a0935f9"
 
 [[files]]
 file = "patchouli_books/field_guide/en_us/entries/places/venus.json"
-hash = "bdc81682937302edfbbe63cab684e25d6db39c8490e87cf1a338904a1b302a06"
+hash = "d861466abdec159db987f189e277e56b2c4fceaeda6536787c19ce693050c373"
 
 [[files]]
 file = "servers.dat"

@@ -1,16 +1,16 @@
 {
  "replace": false,
  "entries": [
-  "greymatter:lost_pages_aether",
-  "greymatter:lost_pages_ancient_city",
-  "greymatter:lost_pages_desert_pyramid",
-  "greymatter:lost_pages_end_city",
-  "greymatter:lost_pages_jungle_pyramid",
-  "greymatter:lost_pages_mars",
-  "greymatter:lost_pages_moon",
-  "greymatter:lost_pages_nether",
-  "greymatter:lost_pages_overworld",
-  "greymatter:lost_pages_twilight",
-  "greymatter:lost_pages_undergarden"
+  "thoughtworks:lost_pages_aether",
+  "thoughtworks:lost_pages_ancient_city",
+  "thoughtworks:lost_pages_desert_pyramid",
+  "thoughtworks:lost_pages_end_city",
+  "thoughtworks:lost_pages_jungle_pyramid",
+  "thoughtworks:lost_pages_mars",
+  "thoughtworks:lost_pages_moon",
+  "thoughtworks:lost_pages_nether",
+  "thoughtworks:lost_pages_overworld",
+  "thoughtworks:lost_pages_twilight",
+  "thoughtworks:lost_pages_undergarden"
  ]
 }

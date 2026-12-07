@@ -1,0 +1,19 @@
+{
+ "parent": "thoughtworks:field_guide/root",
+ "display": {
+  "icon": {
+   "id": "thoughtworks:lost_page"
+  },
+  "title": "Crew Days 8",
+  "description": "Lost Page: Crew Days",
+  "frame": "task",
+  "show_toast": true,
+  "announce_to_chat": false,
+  "hidden": true
+ },
+ "criteria": {
+  "read": {
+   "trigger": "minecraft:impossible"
+  }
+ }
+}

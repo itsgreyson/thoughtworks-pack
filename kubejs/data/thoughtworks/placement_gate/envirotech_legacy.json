@@ -1,0 +1,4 @@
+{
+  "_doc": "Environmental Tech: ch4 (Solar Array T1, Greyson 2026-12-07). Later tiers are gated by controller recipes (09_envirotech.js).",
+  "gate": { "envirotech_legacy": 3 }
+}

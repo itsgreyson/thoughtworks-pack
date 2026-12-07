@@ -2,7 +2,7 @@
  "name": "Witches",
  "icon": "minecraft:glass_bottle",
  "category": "patchouli:creatures",
- "advancement": "greymatter:field_guide/witches",
+ "advancement": "thoughtworks:field_guide/witches",
  "sortnum": 23,
  "secret": true,
  "pages": [

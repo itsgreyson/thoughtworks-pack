@@ -1,0 +1,17 @@
+{
+  "type": "tipsmod:simple",
+  "title": {
+    "text": "Brann's tip",
+    "color": "#C08A5A"
+  },
+  "text": {
+    "text": "No single hit can take more than 5% of a boss's health. Bring a plan, not just a big sword."
+  },
+  "conditions": {
+    "advancements": {
+      "all_of": [
+        "thoughtworks:chapter/04"
+      ]
+    }
+  }
+}

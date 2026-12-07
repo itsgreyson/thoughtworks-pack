@@ -1,0 +1,72 @@
+{
+ "registry_name": "thoughtworks:ring_cradle",
+ "name": "Elias's Ring Cradle",
+ "color": "#FFC9A55A",
+ "structure": {
+  "pattern": [
+   [
+    "AAAAAAA",
+    "ABBBBBA",
+    "ABBBBBA",
+    "ABBBBBA",
+    "ABBBBBA",
+    "ABBBBBA",
+    "AAAAAAA"
+   ],
+   [
+    "AO m IA",
+    "       ",
+    "       ",
+    "L     L",
+    "       ",
+    "       ",
+    "A IKI A"
+   ],
+   [
+    "A     A",
+    "       ",
+    "       ",
+    "L     L",
+    "       ",
+    "       ",
+    "A     A"
+   ],
+   [
+    "A     A",
+    "       ",
+    "       ",
+    "L     L",
+    "       ",
+    "       ",
+    "A     A"
+   ],
+   [
+    "A     A",
+    "       ",
+    "       ",
+    "C     C",
+    "       ",
+    "       ",
+    "A     A"
+   ],
+   [
+    "B     B",
+    "       ",
+    "       ",
+    "       ",
+    "       ",
+    "       ",
+    "B     B"
+   ]
+  ],
+  "keys": {
+   "A": "create:andesite_casing",
+   "B": "create:brass_casing",
+   "L": "hexerei:mahogany_log",
+   "C": "hexerei:candle",
+   "I": "#modular_machinery_reborn:inputbus",
+   "O": "#modular_machinery_reborn:outputbus",
+   "K": "#mmrcreate:kinetic_input_hatch"
+  }
+ }
+}

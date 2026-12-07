@@ -2,7 +2,7 @@
  "name": "Deserts",
  "icon": "minecraft:sand",
  "category": "patchouli:places",
- "advancement": "greymatter:field_guide/deserts",
+ "advancement": "thoughtworks:field_guide/deserts",
  "sortnum": 12,
  "secret": true,
  "pages": [

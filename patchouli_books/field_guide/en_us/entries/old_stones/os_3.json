@@ -1,8 +1,8 @@
 {
  "name": "Old Stones 3: Jungle temple, rubbing",
- "icon": "greymatter:lost_page",
+ "icon": "thoughtworks:lost_page",
  "category": "patchouli:old_stones",
- "advancement": "greymatter:lost_pages/os_3",
+ "advancement": "thoughtworks:lost_pages/os_3",
  "sortnum": 27,
  "secret": true,
  "pages": [

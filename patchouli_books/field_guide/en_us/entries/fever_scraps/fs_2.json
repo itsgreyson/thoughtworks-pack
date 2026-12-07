@@ -1,8 +1,8 @@
 {
  "name": "Fever Scrap 2: Twilight Forest, carved in bark",
- "icon": "greymatter:lost_page",
+ "icon": "thoughtworks:lost_page",
  "category": "patchouli:fever_scraps",
- "advancement": "greymatter:lost_pages/fs_2",
+ "advancement": "thoughtworks:lost_pages/fs_2",
  "sortnum": 22,
  "secret": true,
  "pages": [

@@ -2,7 +2,7 @@
  "name": "Blight",
  "icon": "minecraft:black_dye",
  "category": "patchouli:events",
- "advancement": "greymatter:event/fever_blight_first",
+ "advancement": "thoughtworks:event/fever_blight_first",
  "sortnum": 59,
  "secret": true,
  "pages": [

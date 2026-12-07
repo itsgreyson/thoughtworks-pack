@@ -1,8 +1,8 @@
 {
  "name": "Exodus Log 6: Venus station, relayed to the Moon",
- "icon": "greymatter:lost_page",
+ "icon": "thoughtworks:lost_page",
  "category": "patchouli:exodus_logs",
- "advancement": "greymatter:lost_pages/ex_6",
+ "advancement": "thoughtworks:lost_pages/ex_6",
  "sortnum": 18,
  "secret": true,
  "pages": [

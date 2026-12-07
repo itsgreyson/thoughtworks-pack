@@ -1,0 +1,40 @@
+{
+  "type": "thoughtworks:forge_stage",
+  "stage": 1,
+  "ring": "thoughtworks:forge_ring_01",
+  "note": "thoughtworks:engineer_note_01",
+  "duration": 6000,
+  "inputs": [
+    {
+      "kind": "item",
+      "ingredient": {
+        "item": "thoughtworks:empty_cortex"
+      },
+      "count": 1,
+      "once": true
+    },
+    {
+      "kind": "rotation",
+      "min_rpm": 32,
+      "stress": 2048
+    },
+    {
+      "kind": "item",
+      "ingredient": {
+        "item": "hexerei:infused_fabric"
+      },
+      "every": 600
+    }
+  ],
+  "result": {
+    "id": "thoughtworks:cortex_create",
+    "count": 1
+  },
+  "grants": [
+    "thoughtworks:copper",
+    "thoughtworks:zinc",
+    "thoughtworks:iron",
+    "thoughtworks:coal"
+  ],
+  "chapter": 1
+}

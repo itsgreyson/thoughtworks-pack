@@ -2,7 +2,7 @@
  "name": "Dragons",
  "icon": "iceandfire:dragonscales_red",
  "category": "patchouli:creatures",
- "advancement": "greymatter:field_guide/dragons",
+ "advancement": "thoughtworks:field_guide/dragons",
  "sortnum": 6,
  "secret": true,
  "pages": [

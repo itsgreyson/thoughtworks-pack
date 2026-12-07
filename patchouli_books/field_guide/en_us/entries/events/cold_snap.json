@@ -2,7 +2,7 @@
  "name": "Cold Snap",
  "icon": "minecraft:blue_ice",
  "category": "patchouli:events",
- "advancement": "greymatter:event/cold_snap_first",
+ "advancement": "thoughtworks:event/cold_snap_first",
  "sortnum": 55,
  "secret": true,
  "pages": [

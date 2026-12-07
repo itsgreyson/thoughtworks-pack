@@ -2,7 +2,7 @@
  "name": "The Bumblezone",
  "icon": "minecraft:honey_block",
  "category": "patchouli:places",
- "advancement": "greymatter:field_guide/the_bumblezone",
+ "advancement": "thoughtworks:field_guide/the_bumblezone",
  "sortnum": 36,
  "secret": true,
  "pages": [

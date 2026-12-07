@@ -2,7 +2,7 @@
  "name": "Forests",
  "icon": "minecraft:oak_sapling",
  "category": "patchouli:places",
- "advancement": "greymatter:field_guide/forests",
+ "advancement": "thoughtworks:field_guide/forests",
  "sortnum": 10,
  "secret": true,
  "pages": [

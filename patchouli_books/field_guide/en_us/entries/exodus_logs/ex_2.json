@@ -1,8 +1,8 @@
 {
  "name": "Exodus Log 2: Moon colony",
- "icon": "greymatter:lost_page",
+ "icon": "thoughtworks:lost_page",
  "category": "patchouli:exodus_logs",
- "advancement": "greymatter:lost_pages/ex_2",
+ "advancement": "thoughtworks:lost_pages/ex_2",
  "sortnum": 7,
  "secret": true,
  "pages": [

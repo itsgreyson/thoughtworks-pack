@@ -2,7 +2,7 @@
  "name": "Smog",
  "icon": "minecraft:dead_bush",
  "category": "patchouli:events",
- "advancement": "greymatter:event/fever_smog_first",
+ "advancement": "thoughtworks:event/fever_smog_first",
  "sortnum": 57,
  "secret": true,
  "pages": [

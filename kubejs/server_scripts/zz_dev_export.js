@@ -9,9 +9,9 @@ function gmExport() {
       recipe_types: gmIds(gmBR.RECIPE_SERIALIZER),
     }
     JsonIO.write('kubejs/export_gm/registry.json', data)
-    console.info(`[greymatter] registry export: ${data.items.length} items, ${data.recipe_types.length} recipe serializers`)
+    console.info(`[thoughtworks] registry export: ${data.items.length} items, ${data.recipe_types.length} recipe serializers`)
   } catch (err) {
-    console.error('[greymatter] registry export failed: ' + err)
+    console.error('[thoughtworks] registry export failed: ' + err)
   }
 }
 ServerEvents.loaded(event => gmExport())

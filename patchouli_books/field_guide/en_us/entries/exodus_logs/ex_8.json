@@ -1,8 +1,8 @@
 {
  "name": "Exodus Log 8: Glacio station, relayed to Mars",
- "icon": "greymatter:lost_page",
+ "icon": "thoughtworks:lost_page",
  "category": "patchouli:exodus_logs",
- "advancement": "greymatter:lost_pages/ex_8",
+ "advancement": "thoughtworks:lost_pages/ex_8",
  "sortnum": 20,
  "secret": true,
  "pages": [

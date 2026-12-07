@@ -2,7 +2,7 @@
  "name": "The Warden",
  "icon": "minecraft:sculk_shrieker",
  "category": "patchouli:bosses",
- "advancement": "greymatter:field_guide/the_warden",
+ "advancement": "thoughtworks:field_guide/the_warden",
  "sortnum": 48,
  "secret": true,
  "pages": [

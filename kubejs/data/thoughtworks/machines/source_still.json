@@ -1,0 +1,75 @@
+{
+ "registry_name": "thoughtworks:source_still",
+ "name": "Cass's Source Still",
+ "color": "#FF6A3FA0",
+ "structure": {
+  "pattern": [
+   [
+    "USSSSSU",
+    "STTTTTS",
+    "STTTTTS",
+    "STTTTTS",
+    "STTTTTS",
+    "STTTTTS",
+    "USSSSSU"
+   ],
+   [
+    "XO m IX",
+    "       ",
+    "       ",
+    "   J   ",
+    "       ",
+    "       ",
+    "X FHI X"
+   ],
+   [
+    "X     X",
+    "       ",
+    "       ",
+    "   G   ",
+    "       ",
+    "       ",
+    "X     X"
+   ],
+   [
+    "S     S",
+    "       ",
+    "       ",
+    "   G   ",
+    "       ",
+    "       ",
+    "S     S"
+   ],
+   [
+    "S     S",
+    "       ",
+    "       ",
+    "   G   ",
+    "       ",
+    "       ",
+    "S     S"
+   ],
+   [
+    "S     S",
+    "       ",
+    "       ",
+    "   S   ",
+    "       ",
+    "       ",
+    "S     S"
+   ]
+  ],
+  "keys": {
+   "S": "ars_nouveau:sourcestone",
+   "T": "ars_nouveau:sourcestone_large_bricks",
+   "U": "steampowered:bronze_burner",
+   "X": "steampowered:bronze_boiler",
+   "J": "ars_nouveau:source_jar",
+   "G": "#c:glass_blocks",
+   "I": "#modular_machinery_reborn:inputbus",
+   "O": "#modular_machinery_reborn:outputbus",
+   "F": "#modular_machinery_reborn:fluidinputhatch",
+   "H": "#modular_machinery_reborn_ars:sourceinputhatch"
+  }
+ }
+}

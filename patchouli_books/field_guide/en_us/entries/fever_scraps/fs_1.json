@@ -1,8 +1,8 @@
 {
  "name": "Fever Scrap 1: The Nether, scorched",
- "icon": "greymatter:lost_page",
+ "icon": "thoughtworks:lost_page",
  "category": "patchouli:fever_scraps",
- "advancement": "greymatter:lost_pages/fs_1",
+ "advancement": "thoughtworks:lost_pages/fs_1",
  "sortnum": 21,
  "secret": true,
  "pages": [

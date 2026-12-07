@@ -1,0 +1,17 @@
+{
+  "type": "tipsmod:simple",
+  "title": {
+    "text": "Elias's tip",
+    "color": "#E8B04A"
+  },
+  "text": {
+    "text": "A finished stage repeats on its own for every shell you feed it, and faster than the first run."
+  },
+  "conditions": {
+    "advancements": {
+      "all_of": [
+        "thoughtworks:chapter/01"
+      ]
+    }
+  }
+}

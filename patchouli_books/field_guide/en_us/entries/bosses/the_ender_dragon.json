@@ -2,7 +2,7 @@
  "name": "The Ender Dragon",
  "icon": "minecraft:dragon_head",
  "category": "patchouli:bosses",
- "advancement": "greymatter:field_guide/the_ender_dragon",
+ "advancement": "thoughtworks:field_guide/the_ender_dragon",
  "sortnum": 49,
  "secret": true,
  "pages": [

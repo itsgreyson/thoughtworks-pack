@@ -1,8 +1,8 @@
 {
  "name": "Old Stones 4: Desert temple, second panel",
- "icon": "greymatter:lost_page",
+ "icon": "thoughtworks:lost_page",
  "category": "patchouli:old_stones",
- "advancement": "greymatter:lost_pages/os_4",
+ "advancement": "thoughtworks:lost_pages/os_4",
  "sortnum": 28,
  "secret": true,
  "pages": [

@@ -1,0 +1,17 @@
+{
+  "type": "tipsmod:simple",
+  "title": {
+    "text": "Tobias's tip",
+    "color": "#B8B8B8"
+  },
+  "text": {
+    "text": "Your MekaSuit can hold Ars threads too. Tune it toward tech, magic or both."
+  },
+  "conditions": {
+    "advancements": {
+      "all_of": [
+        "thoughtworks:chapter/08"
+      ]
+    }
+  }
+}

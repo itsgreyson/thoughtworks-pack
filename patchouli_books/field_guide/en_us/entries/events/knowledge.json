@@ -2,7 +2,7 @@
  "name": "Knowledge",
  "icon": "minecraft:book",
  "category": "patchouli:events",
- "advancement": "greymatter:event/knowledge_learned",
+ "advancement": "thoughtworks:event/knowledge_learned",
  "sortnum": 33,
  "secret": true,
  "pages": [

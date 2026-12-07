@@ -1,8 +1,8 @@
 {
  "name": "Fever Scrap 6: The End, on an illager banner",
- "icon": "greymatter:lost_page",
+ "icon": "thoughtworks:lost_page",
  "category": "patchouli:fever_scraps",
- "advancement": "greymatter:lost_pages/fs_6",
+ "advancement": "thoughtworks:lost_pages/fs_6",
  "sortnum": 26,
  "secret": true,
  "pages": [

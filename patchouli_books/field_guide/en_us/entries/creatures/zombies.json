@@ -2,7 +2,7 @@
  "name": "Zombies",
  "icon": "minecraft:rotten_flesh",
  "category": "patchouli:creatures",
- "advancement": "greymatter:field_guide/zombies",
+ "advancement": "thoughtworks:field_guide/zombies",
  "sortnum": 18,
  "secret": true,
  "pages": [

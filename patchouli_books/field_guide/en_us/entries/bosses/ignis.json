@@ -2,7 +2,7 @@
  "name": "Ignis",
  "icon": "cataclysm:ignitium_ingot",
  "category": "patchouli:bosses",
- "advancement": "greymatter:field_guide/ignis",
+ "advancement": "thoughtworks:field_guide/ignis",
  "sortnum": 8,
  "secret": true,
  "pages": [

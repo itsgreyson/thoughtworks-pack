@@ -2,7 +2,7 @@
  "name": "The End",
  "icon": "minecraft:end_stone",
  "category": "patchouli:places",
- "advancement": "greymatter:field_guide/the_end",
+ "advancement": "thoughtworks:field_guide/the_end",
  "sortnum": 38,
  "secret": true,
  "pages": [

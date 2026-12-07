@@ -1,8 +1,8 @@
 {
  "name": "Fever Scrap 3: The Aether",
- "icon": "greymatter:lost_page",
+ "icon": "thoughtworks:lost_page",
  "category": "patchouli:fever_scraps",
- "advancement": "greymatter:lost_pages/fs_3",
+ "advancement": "thoughtworks:lost_pages/fs_3",
  "sortnum": 23,
  "secret": true,
  "pages": [

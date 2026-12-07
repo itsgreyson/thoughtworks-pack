@@ -1,0 +1,17 @@
+{
+  "type": "tipsmod:simple",
+  "title": {
+    "text": "Silas's tip",
+    "color": "#B98AE0"
+  },
+  "text": {
+    "text": "Since the Arcane Cortex, nights bring magical creatures. Claimed land stays safe."
+  },
+  "conditions": {
+    "advancements": {
+      "all_of": [
+        "thoughtworks:chapter/03"
+      ]
+    }
+  }
+}

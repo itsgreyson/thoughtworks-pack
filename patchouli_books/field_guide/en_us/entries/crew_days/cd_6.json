@@ -1,8 +1,8 @@
 {
  "name": "Crew Days 6",
- "icon": "greymatter:lost_page",
+ "icon": "thoughtworks:lost_page",
  "category": "patchouli:crew_days",
- "advancement": "greymatter:lost_pages/cd_6",
+ "advancement": "thoughtworks:lost_pages/cd_6",
  "sortnum": 5,
  "secret": true,
  "pages": [

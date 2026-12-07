@@ -2,7 +2,7 @@
  "name": "Mountains",
  "icon": "minecraft:stone",
  "category": "patchouli:places",
- "advancement": "greymatter:field_guide/mountains",
+ "advancement": "thoughtworks:field_guide/mountains",
  "sortnum": 14,
  "secret": true,
  "pages": [

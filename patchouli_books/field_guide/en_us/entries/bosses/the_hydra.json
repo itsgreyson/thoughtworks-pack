@@ -2,7 +2,7 @@
  "name": "The Hydra",
  "icon": "twilightforest:hydra_trophy",
  "category": "patchouli:bosses",
- "advancement": "greymatter:field_guide/the_hydra",
+ "advancement": "thoughtworks:field_guide/the_hydra",
  "sortnum": 46,
  "secret": true,
  "pages": [

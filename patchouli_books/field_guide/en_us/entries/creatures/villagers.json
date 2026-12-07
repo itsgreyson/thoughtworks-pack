@@ -2,7 +2,7 @@
  "name": "Villagers",
  "icon": "minecraft:emerald",
  "category": "patchouli:creatures",
- "advancement": "greymatter:field_guide/villagers",
+ "advancement": "thoughtworks:field_guide/villagers",
  "sortnum": 1,
  "secret": true,
  "pages": [

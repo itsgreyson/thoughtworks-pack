@@ -1,8 +1,8 @@
 {
  "name": "Exodus Log 3: Mars colony",
- "icon": "greymatter:lost_page",
+ "icon": "thoughtworks:lost_page",
  "category": "patchouli:exodus_logs",
- "advancement": "greymatter:lost_pages/ex_3",
+ "advancement": "thoughtworks:lost_pages/ex_3",
  "sortnum": 8,
  "secret": true,
  "pages": [

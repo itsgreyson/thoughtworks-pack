@@ -1,0 +1,13 @@
+name = "Modular Machinery Reborn"
+filename = "modular_machinery_reborn-1.21.1-3.0.27.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/oPdlqv8D/versions/g9OvCkhk/modular_machinery_reborn-1.21.1-3.0.27.jar"
+hash-format = "sha512"
+hash = "12d2dec5d2b7de2e63e084114ffefb12708947b68662b959787ff820168d138e66cd36b98fe7907c85a9a232f2e247a3636dbfb1493110965bcfd1523c21fb82"
+
+[update]
+[update.modrinth]
+mod-id = "oPdlqv8D"
+version = "g9OvCkhk"

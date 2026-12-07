@@ -1,0 +1,17 @@
+{
+  "type": "tipsmod:simple",
+  "title": {
+    "text": "Cass's tip",
+    "color": "#5FD7D7"
+  },
+  "text": {
+    "text": "After your team reaches the Moon, Earth's air thins. Seal your base with an oxygen distributor or wear air gear."
+  },
+  "conditions": {
+    "advancements": {
+      "all_of": [
+        "thoughtworks:chapter/08"
+      ]
+    }
+  }
+}

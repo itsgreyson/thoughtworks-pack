@@ -1,0 +1,19 @@
+{
+ "parent": "thoughtworks:field_guide/root",
+ "display": {
+  "icon": {
+   "id": "minecraft:black_dye"
+  },
+  "title": "Blight",
+  "description": "Field Guide: Events",
+  "frame": "task",
+  "show_toast": true,
+  "announce_to_chat": false,
+  "hidden": true
+ },
+ "criteria": {
+  "event": {
+   "trigger": "minecraft:impossible"
+  }
+ }
+}

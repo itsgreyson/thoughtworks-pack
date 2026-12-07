@@ -2,7 +2,7 @@
  "name": "Deep Caves",
  "icon": "minecraft:deepslate",
  "category": "patchouli:places",
- "advancement": "greymatter:field_guide/deep_caves",
+ "advancement": "thoughtworks:field_guide/deep_caves",
  "sortnum": 16,
  "secret": true,
  "pages": [

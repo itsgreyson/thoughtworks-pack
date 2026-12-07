@@ -1,0 +1,22 @@
+{
+ "parent": "thoughtworks:field_guide/root",
+ "display": {
+  "icon": {
+   "id": "ad_astra:moon_stone"
+  },
+  "title": "The Moon",
+  "description": "Field Guide: Places",
+  "frame": "task",
+  "show_toast": true,
+  "announce_to_chat": false,
+  "hidden": true
+ },
+ "criteria": {
+  "entered": {
+   "trigger": "minecraft:changed_dimension",
+   "conditions": {
+    "to": "ad_astra:moon"
+   }
+  }
+ }
+}

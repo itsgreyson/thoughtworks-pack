@@ -2,7 +2,7 @@
  "name": "The Ancient Remnant",
  "icon": "cataclysm:ancient_metal_ingot",
  "category": "patchouli:bosses",
- "advancement": "greymatter:field_guide/the_ancient_remnant",
+ "advancement": "thoughtworks:field_guide/the_ancient_remnant",
  "sortnum": 52,
  "secret": true,
  "pages": [

@@ -1,0 +1,43 @@
+{
+  "type": "thoughtworks:forge_stage",
+  "stage": 2,
+  "ring": "thoughtworks:forge_ring_02",
+  "note": "thoughtworks:engineer_note_02",
+  "duration": 8400,
+  "inputs": [
+    {
+      "kind": "item",
+      "ingredient": {
+        "item": "thoughtworks:empty_cortex"
+      },
+      "count": 1,
+      "once": true
+    },
+    {
+      "kind": "item",
+      "ingredient": {
+        "item": "thoughtworks:cortex_create"
+      },
+      "count": 1,
+      "once": true
+    },
+    {
+      "kind": "energy",
+      "per_tick": 100
+    },
+    {
+      "kind": "source",
+      "per_tick": 2
+    }
+  ],
+  "result": {
+    "id": "thoughtworks:cortex_arcane",
+    "count": 1
+  },
+  "grants": [
+    "thoughtworks:gold",
+    "thoughtworks:lapis",
+    "thoughtworks:redstone"
+  ],
+  "chapter": 2
+}

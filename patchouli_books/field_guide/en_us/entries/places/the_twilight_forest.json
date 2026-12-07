@@ -2,7 +2,7 @@
  "name": "The Twilight Forest",
  "icon": "twilightforest:twilight_oak_sapling",
  "category": "patchouli:places",
- "advancement": "greymatter:field_guide/the_twilight_forest",
+ "advancement": "thoughtworks:field_guide/the_twilight_forest",
  "sortnum": 3,
  "secret": true,
  "pages": [

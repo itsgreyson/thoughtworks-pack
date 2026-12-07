@@ -2,7 +2,7 @@
  "name": "The Nether",
  "icon": "minecraft:netherrack",
  "category": "patchouli:places",
- "advancement": "greymatter:field_guide/the_nether",
+ "advancement": "thoughtworks:field_guide/the_nether",
  "sortnum": 2,
  "secret": true,
  "pages": [

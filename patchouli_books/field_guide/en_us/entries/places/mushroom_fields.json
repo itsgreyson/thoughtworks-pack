@@ -2,7 +2,7 @@
  "name": "Mushroom Fields",
  "icon": "minecraft:red_mushroom",
  "category": "patchouli:places",
- "advancement": "greymatter:field_guide/mushroom_fields",
+ "advancement": "thoughtworks:field_guide/mushroom_fields",
  "sortnum": 17,
  "secret": true,
  "pages": [

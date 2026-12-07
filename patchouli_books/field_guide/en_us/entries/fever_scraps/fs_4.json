@@ -1,8 +1,8 @@
 {
  "name": "Fever Scrap 4: The Undergarden",
- "icon": "greymatter:lost_page",
+ "icon": "thoughtworks:lost_page",
  "category": "patchouli:fever_scraps",
- "advancement": "greymatter:lost_pages/fs_4",
+ "advancement": "thoughtworks:lost_pages/fs_4",
  "sortnum": 24,
  "secret": true,
  "pages": [

@@ -2,7 +2,7 @@
  "name": "Slimes",
  "icon": "minecraft:slime_ball",
  "category": "patchouli:creatures",
- "advancement": "greymatter:field_guide/slimes",
+ "advancement": "thoughtworks:field_guide/slimes",
  "sortnum": 25,
  "secret": true,
  "pages": [

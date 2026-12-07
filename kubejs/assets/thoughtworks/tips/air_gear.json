@@ -1,0 +1,17 @@
+{
+  "type": "tipsmod:simple",
+  "title": {
+    "text": "Cass's tip",
+    "color": "#5FD7D7"
+  },
+  "text": {
+    "text": "Air gear stays with you when you die, so you're never stranded without air."
+  },
+  "conditions": {
+    "advancements": {
+      "all_of": [
+        "thoughtworks:chapter/08"
+      ]
+    }
+  }
+}

@@ -2,7 +2,7 @@
  "name": "The Naga",
  "icon": "twilightforest:naga_scale",
  "category": "patchouli:bosses",
- "advancement": "greymatter:field_guide/the_naga",
+ "advancement": "thoughtworks:field_guide/the_naga",
  "sortnum": 44,
  "secret": true,
  "pages": [

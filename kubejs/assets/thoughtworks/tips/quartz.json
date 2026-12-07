@@ -1,0 +1,20 @@
+{
+  "type": "tipsmod:simple",
+  "title": {
+    "text": "Brann's tip",
+    "color": "#C08A5A"
+  },
+  "text": {
+    "text": "Crush diorite for quartz. The Nether stays closed until chapter 3."
+  },
+  "conditions": {
+    "advancements": {
+      "all_of": [
+        "thoughtworks:chapter/01"
+      ],
+      "none_of": [
+        "thoughtworks:chapter/03"
+      ]
+    }
+  }
+}

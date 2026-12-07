@@ -2,7 +2,7 @@
  "name": "Snowy lands",
  "icon": "minecraft:snowball",
  "category": "patchouli:places",
- "advancement": "greymatter:field_guide/snowy_lands",
+ "advancement": "thoughtworks:field_guide/snowy_lands",
  "sortnum": 13,
  "secret": true,
  "pages": [

@@ -2,7 +2,7 @@
  "name": "Delirium",
  "icon": "minecraft:fermented_spider_eye",
  "category": "patchouli:events",
- "advancement": "greymatter:event/fever_delirium_first",
+ "advancement": "thoughtworks:event/fever_delirium_first",
  "sortnum": 58,
  "secret": true,
  "pages": [

@@ -1,8 +1,8 @@
 {
  "name": "Old Stones 1: Desert temple, rubbing",
- "icon": "greymatter:lost_page",
+ "icon": "thoughtworks:lost_page",
  "category": "patchouli:old_stones",
- "advancement": "greymatter:lost_pages/os_1",
+ "advancement": "thoughtworks:lost_pages/os_1",
  "sortnum": 10,
  "secret": true,
  "pages": [

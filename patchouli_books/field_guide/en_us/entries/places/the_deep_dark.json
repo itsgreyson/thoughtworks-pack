@@ -2,7 +2,7 @@
  "name": "The Deep Dark",
  "icon": "minecraft:sculk",
  "category": "patchouli:places",
- "advancement": "greymatter:field_guide/the_deep_dark",
+ "advancement": "thoughtworks:field_guide/the_deep_dark",
  "sortnum": 39,
  "secret": true,
  "pages": [

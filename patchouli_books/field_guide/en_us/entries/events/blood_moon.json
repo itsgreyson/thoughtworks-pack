@@ -2,7 +2,7 @@
  "name": "Blood Moon",
  "icon": "minecraft:redstone",
  "category": "patchouli:events",
- "advancement": "greymatter:event/blood_moon_first",
+ "advancement": "thoughtworks:event/blood_moon_first",
  "sortnum": 5,
  "secret": true,
  "pages": [

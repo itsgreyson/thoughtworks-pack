@@ -2,7 +2,7 @@
  "name": "The Aether",
  "icon": "minecraft:glowstone",
  "category": "patchouli:places",
- "advancement": "greymatter:field_guide/the_aether",
+ "advancement": "thoughtworks:field_guide/the_aether",
  "sortnum": 34,
  "secret": true,
  "pages": [

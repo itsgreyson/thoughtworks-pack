@@ -2,7 +2,7 @@
  "name": "Spiders",
  "icon": "minecraft:spider_eye",
  "category": "patchouli:creatures",
- "advancement": "greymatter:field_guide/spiders",
+ "advancement": "thoughtworks:field_guide/spiders",
  "sortnum": 21,
  "secret": true,
  "pages": [

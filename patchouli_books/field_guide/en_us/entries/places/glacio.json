@@ -2,7 +2,7 @@
  "name": "Glacio",
  "icon": "ad_astra:glacio_stone",
  "category": "patchouli:places",
- "advancement": "greymatter:field_guide/glacio",
+ "advancement": "thoughtworks:field_guide/glacio",
  "sortnum": 43,
  "secret": true,
  "pages": [

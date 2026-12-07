@@ -1,0 +1,22 @@
+{
+ "parent": "thoughtworks:field_guide/root",
+ "display": {
+  "icon": {
+   "id": "minecraft:glowstone"
+  },
+  "title": "The Aether",
+  "description": "Field Guide: Places",
+  "frame": "task",
+  "show_toast": true,
+  "announce_to_chat": false,
+  "hidden": true
+ },
+ "criteria": {
+  "entered": {
+   "trigger": "minecraft:changed_dimension",
+   "conditions": {
+    "to": "aether:the_aether"
+   }
+  }
+ }
+}

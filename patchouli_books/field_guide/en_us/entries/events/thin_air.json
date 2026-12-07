@@ -2,7 +2,7 @@
  "name": "Thin Air",
  "icon": "ad_astra:gas_tank",
  "category": "patchouli:events",
- "advancement": "greymatter:event/thin_air_onset",
+ "advancement": "thoughtworks:event/thin_air_onset",
  "sortnum": 53,
  "secret": true,
  "pages": [

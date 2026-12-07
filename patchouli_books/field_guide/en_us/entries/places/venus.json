@@ -2,7 +2,7 @@
  "name": "Venus",
  "icon": "ad_astra:venus_stone",
  "category": "patchouli:places",
- "advancement": "greymatter:field_guide/venus",
+ "advancement": "thoughtworks:field_guide/venus",
  "sortnum": 41,
  "secret": true,
  "pages": [

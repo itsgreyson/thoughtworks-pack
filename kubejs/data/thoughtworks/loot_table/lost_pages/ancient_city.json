@@ -1,0 +1,84 @@
+{
+ "type": "minecraft:chest",
+ "pools": [
+  {
+   "rolls": 1,
+   "conditions": [
+    {
+     "condition": "minecraft:random_chance",
+     "chance": 0.2
+    }
+   ],
+   "entries": [
+    {
+     "type": "minecraft:item",
+     "name": "thoughtworks:lost_page",
+     "functions": [
+      {
+       "function": "minecraft:set_custom_data",
+       "tag": "{page:\"os_2\",set:\"old_stones\"}"
+      },
+      {
+       "function": "minecraft:set_name",
+       "target": "item_name",
+       "name": {
+        "text": "Old Stones 2: Ancient city, rubbing",
+        "italic": false
+       }
+      },
+      {
+       "function": "minecraft:set_lore",
+       "mode": "append",
+       "lore": [
+        {
+         "text": "Old Stones, Rowan's translation",
+         "color": "gray",
+         "italic": true
+        },
+        {
+         "text": "Use to bind it into the Field Guide.",
+         "color": "dark_gray",
+         "italic": false
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "type": "minecraft:item",
+     "name": "thoughtworks:lost_page",
+     "functions": [
+      {
+       "function": "minecraft:set_custom_data",
+       "tag": "{page:\"fs_5\",set:\"fever_scraps\"}"
+      },
+      {
+       "function": "minecraft:set_name",
+       "target": "item_name",
+       "name": {
+        "text": "Fever Scrap 5: The Deep Dark",
+        "italic": false
+       }
+      },
+      {
+       "function": "minecraft:set_lore",
+       "mode": "append",
+       "lore": [
+        {
+         "text": "Fever Scrap, unsigned",
+         "color": "gray",
+         "italic": true
+        },
+        {
+         "text": "Use to bind it into the Field Guide.",
+         "color": "dark_gray",
+         "italic": false
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

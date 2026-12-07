@@ -1,0 +1,17 @@
+{
+  "type": "tipsmod:simple",
+  "title": {
+    "text": "Brann's tip",
+    "color": "#C08A5A"
+  },
+  "text": {
+    "text": "By hand a log gives 2 planks. A Create saw gives 6, so save your early logs."
+  },
+  "conditions": {
+    "advancements": {
+      "none_of": [
+        "thoughtworks:chapter/03"
+      ]
+    }
+  }
+}

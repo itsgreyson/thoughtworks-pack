@@ -2,7 +2,7 @@
  "name": "Illagers",
  "icon": "minecraft:white_banner",
  "category": "patchouli:creatures",
- "advancement": "greymatter:field_guide/illagers",
+ "advancement": "thoughtworks:field_guide/illagers",
  "sortnum": 30,
  "secret": true,
  "pages": [

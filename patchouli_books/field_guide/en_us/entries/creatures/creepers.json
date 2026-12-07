@@ -2,7 +2,7 @@
  "name": "Creepers",
  "icon": "minecraft:gunpowder",
  "category": "patchouli:creatures",
- "advancement": "greymatter:field_guide/creepers",
+ "advancement": "thoughtworks:field_guide/creepers",
  "sortnum": 20,
  "secret": true,
  "pages": [

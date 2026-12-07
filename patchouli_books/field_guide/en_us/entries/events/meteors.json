@@ -2,7 +2,7 @@
  "name": "Meteors",
  "icon": "ae2:sky_stone_block",
  "category": "patchouli:events",
- "advancement": "greymatter:event/ch5_meteor",
+ "advancement": "thoughtworks:event/ch5_meteor",
  "sortnum": 9,
  "secret": true,
  "pages": [

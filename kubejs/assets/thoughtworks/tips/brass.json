@@ -1,0 +1,20 @@
+{
+  "type": "tipsmod:simple",
+  "title": {
+    "text": "Brann's tip",
+    "color": "#C08A5A"
+  },
+  "text": {
+    "text": "Brass needs no Nether here: copper, zinc and dried sage in a Create mixer."
+  },
+  "conditions": {
+    "advancements": {
+      "all_of": [
+        "thoughtworks:chapter/01"
+      ],
+      "none_of": [
+        "thoughtworks:chapter/03"
+      ]
+    }
+  }
+}

@@ -1,8 +1,8 @@
 {
  "name": "Fever Scrap 5: The Deep Dark",
- "icon": "greymatter:lost_page",
+ "icon": "thoughtworks:lost_page",
  "category": "patchouli:fever_scraps",
- "advancement": "greymatter:lost_pages/fs_5",
+ "advancement": "thoughtworks:lost_pages/fs_5",
  "sortnum": 25,
  "secret": true,
  "pages": [

@@ -2,7 +2,7 @@
  "name": "Wilden",
  "icon": "ars_nouveau:wilden_horn",
  "category": "patchouli:creatures",
- "advancement": "greymatter:field_guide/wilden",
+ "advancement": "thoughtworks:field_guide/wilden",
  "sortnum": 26,
  "secret": true,
  "pages": [

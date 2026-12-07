@@ -1,8 +1,8 @@
 {
  "name": "Old Stones 2: Ancient city, rubbing",
- "icon": "greymatter:lost_page",
+ "icon": "thoughtworks:lost_page",
  "category": "patchouli:old_stones",
- "advancement": "greymatter:lost_pages/os_2",
+ "advancement": "thoughtworks:lost_pages/os_2",
  "sortnum": 11,
  "secret": true,
  "pages": [

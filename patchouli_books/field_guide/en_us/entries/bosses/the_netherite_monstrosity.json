@@ -2,7 +2,7 @@
  "name": "The Netherite Monstrosity",
  "icon": "cataclysm:monstrous_horn",
  "category": "patchouli:bosses",
- "advancement": "greymatter:field_guide/the_netherite_monstrosity",
+ "advancement": "thoughtworks:field_guide/the_netherite_monstrosity",
  "sortnum": 50,
  "secret": true,
  "pages": [
