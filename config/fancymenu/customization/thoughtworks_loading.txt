@@ -1,0 +1,87 @@
+type = fancymenu_layout
+
+layout-meta {
+  identifier = drippy_loading_overlay
+  render_custom_elements_behind_vanilla = false
+  last_edited_time = 1796600000000
+  is_enabled = true
+  randommode = false
+  randomgroup = 1
+  randomonlyfirsttime = false
+  layout_index = 0
+}
+
+menu_background {
+  background_type = image
+  image_path = [source:local]/config/fancymenu/assets/thoughtworks/loading_bg.png
+  slide = false
+  repeat_texture = false
+  parallax = false
+  restart_animated_on_menu_load = false
+}
+
+customization {
+  action = backgroundoptions
+  keepaspectratio = true
+}
+
+customization {
+  action = setscale
+  scale = 2
+}
+
+customization {
+  action = autoscale
+  basewidth = 1920
+  baseheight = 1080
+}
+
+element {
+  element_type = image
+  instance_identifier = tw_loading_logo
+  source = [source:local]/config/fancymenu/assets/thoughtworks/logo.png
+  anchor_point = mid-centered
+  x = -330
+  y = -60
+  width = 660
+  height = 120
+  stay_on_screen = true
+  repeat_texture = false
+  image_tint = #FFFFFF
+}
+
+vanilla_button {
+  element_type = vanilla_button
+  instance_identifier = mojang_logo
+  anchor_point = vanilla
+  x = 0
+  y = 0
+  width = 20
+  height = 20
+  is_hidden = true
+  hidden = true
+}
+
+vanilla_button {
+  element_type = vanilla_button
+  instance_identifier = progress_bar
+  anchor_point = vanilla
+  x = 0
+  y = 0
+  width = 20
+  height = 20
+  is_hidden = true
+  hidden = true
+}
+
+element {
+  element_type = drippy_vanilla_bar
+  instance_identifier = tw_loading_bar
+  anchor_point = mid-centered
+  x = -270
+  y = 178
+  width = 540
+  height = 10
+  stay_on_screen = true
+  color = #E0B860
+}

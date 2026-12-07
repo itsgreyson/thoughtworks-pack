@@ -242,7 +242,7 @@
 			dependencies: ["6D02000000000001"]
 			id: "6D0200000000001A"
 			rewards: [{ count: 2, id: "6F027F0FB10C5D05", item: { count: 1, id: "ars_nouveau:source_gem" }, type: "item" }]
-			tasks: [{ id: "6E02203AFF983759", type: "checkmark" }]
+			tasks: [{ count: 1L, id: "6E02203AFF983759", item: { count: 1, id: "ars_nouveau:starbuncle_charm" }, type: "item" }]
 			x: 2.5d
 			y: 10.0d
 		}
@@ -296,5 +296,9 @@
 			x: 17.5d
 			y: 0.0d
 		}
+	]
+	images: [
+		{ height: 3.0d, id: "6A02000000000001", image: "greymatter:textures/quests/team_notes/ch02_silas_jars.png", rotation: -5.0d, width: 4.0d, x: 18.5d, y: -8.5d, hover: ["The source jars sing while the Forge runs. Not a figure of speech. I measured the pitch. It is the same note the wild things howl at night.", "— S."] }
+		{ height: 3.0d, id: "6A02000000000002", image: "greymatter:textures/quests/team_notes/ch02_silas_villager.png", rotation: 4.0d, width: 4.0d, x: -3.5d, y: 5.0d, hover: ["Asked one its name. It smiled and showed me its wheat. Asked again the next day, same smile, same wheat. I think the world misses us.", "— S."] }
 	]
 }

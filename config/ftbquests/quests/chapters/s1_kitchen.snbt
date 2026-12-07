@@ -132,7 +132,7 @@
 			icon: { count: 1, id: "minecraft:milk_bucket" }
 			id: "6DF100000000000F"
 			rewards: [{ id: "6FF100242B845F1E", type: "xp", xp: 30 }]
-			tasks: [{ id: "6EF1F3E80525F33C", type: "checkmark" }]
+			tasks: [{ count: 1L, id: "6EF1F3E80525F33C", item: { count: 1, id: "brewinandchewin:keg" }, type: "item" }]
 			x: 13.0d
 			y: 2.5d
 		}

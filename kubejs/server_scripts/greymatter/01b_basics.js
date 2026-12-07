@@ -18,6 +18,11 @@ ServerEvents.recipes(event => {
     event.remove({ output: /^(quark|twilightforest):(?!.*trapped)[a-z_]+_chest$/ })
     event.remove({ id: 'ars_nouveau:archwood_chest' })
     event.remove({ output: 'sophisticatedstorage:chest' })
+    // 2026-12-07 playtest: the vanilla-looking 8-plank chest and the 8 logs -> 4 chests recipe were Quark's "mixed"
+    // chest recipes and Modern Industrialization's easy chest (other ids, so removing minecraft:chest missed them).
+    event.remove({ output: 'minecraft:chest' })
+    event.remove({ id: /^quark:building\/crafting\/chests\/mixed_chest/ })
+    event.remove({ id: 'modern_industrialization:vanilla_recipes/easy_chest' })
     event.custom({
       type: 'minecraft:crafting_shaped', category: 'misc',  // oak look; re-skin at the SS decoration table
       key: { L: { tag: 'minecraft:logs' }, P: { tag: 'minecraft:planks' } },
@@ -29,10 +34,34 @@ ServerEvents.recipes(event => {
       result: { count: 1, id: 'sophisticatedstorage:chest', components: { 'sophisticatedstorage:wood_type': 'oak' } }
     }).id(ID('chest/from_vanilla'))
     event.replaceInput({ not: { id: ID('chest/from_vanilla') } }, 'minecraft:chest', '#c:chests/wooden')
+    // Barrels (2026-12-07, same rule as chests): one Sophisticated Storage barrel. Greyson: the vanilla barrel shape
+    // with logs in the corners (LSL / P P / LSL = 4 logs, 2 slabs, 2 planks).
+    // Vanilla, Aether skyroot and every SS wood variant recipe go; a looted vanilla barrel converts 1:1.
+    event.remove({ output: 'minecraft:barrel' })
+    event.remove({ id: 'aether:skyroot_barrel' })
+    event.remove({ id: 'modern_industrialization:vanilla_recipes/assembler/barrel' })
+    event.remove({ output: 'sophisticatedstorage:barrel' })
+    event.custom({
+      type: 'minecraft:crafting_shaped', category: 'misc',
+      key: { L: { tag: 'minecraft:logs' }, P: { tag: 'minecraft:planks' }, S: { tag: 'minecraft:wooden_slabs' } },
+      pattern: ['LSL', 'P P', 'LSL'],
+      result: { count: 1, id: 'sophisticatedstorage:barrel', components: { 'sophisticatedstorage:wood_type': 'oak' } }
+    }).id(ID('barrel/sophisticated'))
+    event.custom({
+      type: 'minecraft:crafting_shapeless', category: 'misc', ingredients: [{ item: 'minecraft:barrel' }],
+      result: { count: 1, id: 'sophisticatedstorage:barrel', components: { 'sophisticatedstorage:wood_type': 'oak' } }
+    }).id(ID('barrel/from_vanilla'))
+    event.replaceInput({ not: { id: ID('barrel/from_vanilla') } }, 'minecraft:barrel', '#c:barrels/wooden')
   } else {
     event.remove({ id: 'minecraft:chest' })
     event.shaped('minecraft:chest', ['LPL', 'P P', 'LPL'], { L: '#minecraft:logs', P: '#minecraft:planks' }).id(ID('chest/minecraft/chest'))
   }
+  // Sticks (2026-12-07): Quark's 2 logs -> 16 sticks becomes 2 logs -> 8, the same as going through planks by hand.
+  event.remove({ id: 'quark:tweaks/crafting/utility/misc/easy_sticks' })
+  event.shaped(Item.of('minecraft:stick', 8), ['L', 'L'], { L: '#minecraft:logs' }).id(ID('sticks_from_logs'))
+  // Drying racks (2026-12-07): Hexerei's herb drying rack is the only one. Twilight Forest's racks can't be placed
+  // before its chapter anyway (placement gate), so their recipes only confused players.
+  event.remove({ output: /^twilightforest:[a-z_]+_drying_rack$/ })
   if (Platform.isLoaded('create')) {
     // 3. Large cogwheel: shaft + log (was shaft + 2 planks); upgrading a small cogwheel takes a log too
     event.remove({ id: 'create:crafting/kinetics/large_cogwheel' })
@@ -70,5 +99,8 @@ ServerEvents.recipes(event => {
 
 // SS chest counts as a wooden chest everywhere a recipe asks for #c:chests/wooden (backpacks, minecarts, Ring I...)
 ServerEvents.tags('item', event => {
-  if (Platform.isLoaded('sophisticatedstorage')) event.add('c:chests/wooden', 'sophisticatedstorage:chest')
+  if (Platform.isLoaded('sophisticatedstorage')) {
+    event.add('c:chests/wooden', 'sophisticatedstorage:chest')
+    event.add('c:barrels/wooden', 'sophisticatedstorage:barrel')
+  }
 })

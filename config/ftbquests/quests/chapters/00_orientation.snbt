@@ -112,7 +112,7 @@
 			icon: { count: 1, id: "minecraft:white_bed" }
 			id: "6D00000000000012"
 			rewards: [{ count: 24, id: "6F0080398FA188E9", item: { count: 1, id: "minecraft:torch" }, type: "item" }]
-			tasks: [{ advancement: "minecraft:adventure/sleep_in_bed", criterion: "", id: "6E007A9AA5851469", type: "advancement" }]
+			tasks: [{ count: 1L, id: "6E007A9AA5851469", item: { count: 1, id: "minecraft:white_bed" }, type: "item" }]
 			x: 0.0d
 			y: -4.5d
 		}
@@ -120,7 +120,7 @@
 			dependencies: ["6D00000000000012"]
 			id: "6D00000000000013"
 			rewards: [{ count: 4, id: "6F009A94CBF3795A", item: { count: 1, id: "minecraft:lantern" }, type: "item" }]
-			tasks: [{ count: 2L, id: "6E00119E3825AA6F", item: { count: 1, id: "sophisticatedstorage:chest" }, match_components: "none", type: "item" }, { count: 1L, id: "6E00EC7B972A800B", item: { count: 1, id: "minecraft:barrel" }, type: "item" }]
+			tasks: [{ count: 2L, id: "6E00119E3825AA6F", item: { count: 1, id: "sophisticatedstorage:chest" }, match_components: "none", type: "item" }, { count: 1L, id: "6E00EC7B972A800B", item: { count: 1, id: "sophisticatedstorage:barrel" }, match_components: "none", type: "item" }]
 			x: 2.0d
 			y: -4.5d
 		}
@@ -189,5 +189,8 @@
 			x: 4.0d
 			y: -2.0d
 		}
+	]
+	images: [
+		{ height: 3.0d, id: "6A00000000000001", image: "greymatter:textures/quests/team_notes/ch00_crew_rota.png", rotation: -4.0d, width: 4.0d, x: 12.0d, y: 5.0d, hover: ["FORGE CREW: SHIFT ROTA", "Elias: core, rings", "Brann: metals", "Silas: spirits, source", "Mira: maps, scouting", "Cass: flight", "Hazel: soil, seeds", "Tobias: sky, shield", "Nobody touches the core alone. (E, that means you.)"] }
 	]
 }

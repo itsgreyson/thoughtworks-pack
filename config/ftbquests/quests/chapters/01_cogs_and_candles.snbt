@@ -268,4 +268,7 @@
 			y: 0.0d
 		}
 	]
+	images: [
+		{ height: 3.0d, id: "6A01000000000001", image: "greymatter:textures/quests/team_notes/ch01_brann_shaft.png", rotation: 5.0d, width: 4.0d, x: 21.0d, y: 6.5d, hover: ["Shaft sheared again at 40 RPM. Told E the core's too heavy for wood. He says spin it gently. GENTLY. It's a world, Elias, not a pie.", "— B."] }
+	]
 }
