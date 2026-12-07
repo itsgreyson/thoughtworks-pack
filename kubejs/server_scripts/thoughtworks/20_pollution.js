@@ -25,7 +25,7 @@ ServerEvents.recipes(event => {
   event.shaped('thoughtworks:filter_bed_lattice', ['DUD', 'KFK', 'DUD'], {
     D: '#c:plates/desh', U: 'mekanism:ultimate_control_circuit', K: 'thoughtworks:cortex_beyond',
     F: 'thoughtworks:filter_bed_reinforced'
-  })
+  }).keepIngredient('thoughtworks:cortex_beyond')
   // Consumable: 1 filter per 50 fever removed, keep it cheap
   event.shapeless('2x thoughtworks:air_filter', ['minecraft:paper', 'minecraft:paper', 'minecraft:charcoal', '#minecraft:wool'])
   // Early readout (ch1-2)

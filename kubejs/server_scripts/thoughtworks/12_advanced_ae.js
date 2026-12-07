@@ -21,5 +21,5 @@ ServerEvents.recipes(event => {
   event.shaped('advanced_ae:quantum_core', ['SES', 'AUT', 'SCS'], {
     S: 'ae2:singularity', E: 'advanced_ae:shattered_singularity', A: 'advanced_ae:quantum_accelerator',
     T: 'advanced_ae:quantum_storage_256', U: 'advanced_ae:quantum_unit', C: 'thoughtworks:cortex_inner'
-  }).id('thoughtworks:advanced_ae/quantum_core')
+  }).keepIngredient('thoughtworks:cortex_inner').id('thoughtworks:advanced_ae/quantum_core')
 })

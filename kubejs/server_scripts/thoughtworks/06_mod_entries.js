@@ -1,7 +1,7 @@
 // Entry recipes for mods that only had a placement gate (review N9, 2026-12-07). A placement gate can be bypassed
 // (a Schematicannon places blocks for you), so each mod's key parts also need its chapter token in the recipe.
 // Token = the cortex made in the chapter BEFORE the one the mod opens in. "keep" = the token is a key held in the
-// grid and returned (parts made in bulk); without keep it is consumed (one-off machines).
+// grid and returned. Since 840e63e every cortex is a key (a team gets one per chapter; only Forge stages consume it).
 ServerEvents.recipes(event => {
   var swap = (out, count, pattern, key, token, keep, chapter) => {
     // aeronautics: shaped only, so its wooden<->andesite propeller swaps (shapeless) stay. Others: every recipe
@@ -41,5 +41,5 @@ ServerEvents.recipes(event => {
   // centrifuges are made from this one. Both vanilla recipes (grindstone + iron, grindstone + cauldron) are replaced.
   event.remove({ id: 'productivebees:centrifuge_cauldron' })
   swap('productivebees:centrifuge', 1, ['IKI', 'IGI', 'III'],
-    { I: '#c:ingots/iron', G: 'minecraft:grindstone' }, 'thoughtworks:cortex_occult', false, 7)
+    { I: '#c:ingots/iron', G: 'minecraft:grindstone' }, 'thoughtworks:cortex_occult', true, 7)
 })

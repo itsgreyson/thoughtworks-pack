@@ -11,4 +11,21 @@ ServerEvents.recipes(event => {
   event.remove({ id: /^immersiveengineering:crafting\/wire_(copper|electrum|aluminum|lead|steel)$/ })
   event.remove({ id: /^immersiveengineering:crafting\/stick_(iron|steel|aluminum|netherite)$/ })
   event.remove({ id: /^modern_industrialization:materials\/[a-z_]+\/craft\/ring$/ })
+  // Early-game review M8 (2026-12-07):
+  // - IF iron/gold gears by hand (4 ingots) fill c:gears/* and skip MI's gear route. IF uses the tags, so MI gears work.
+  //   The IF diamond gear stays: nothing else makes a c:gears/diamond.
+  event.remove({ id: 'industrialforegoing:iron_gear' })
+  event.remove({ id: 'industrialforegoing:gold_gear' })
+  // - Ad Astra rods: 2 plates -> 4 rods by hand. Rods come from the IE metal press / MI; Ad Astra recipes take the tag.
+  event.remove({ id: 'ad_astra:iron_rod' })
+  event.remove({ id: 'ad_astra:steel_rod' })
+  event.replaceInput({ mod: 'ad_astra' }, 'ad_astra:steel_rod', '#c:rods/steel')
+  event.replaceInput({ mod: 'ad_astra' }, 'ad_astra:iron_rod', '#c:rods/iron')
+  // - C&A: steel plate on a blast brick skipped the pack's reinforced blast brick recipe (03_steel_and_sparks.js).
+  event.remove({ id: 'createaddition:compat/immersiveengineering/item_application/reinforced_blast_brick' })
+})
+
+// M8: EnderIO's iron gear (needs grains of infinity) stays for EnderIO's own recipes but no longer counts as c:gears/iron.
+ServerEvents.tags('item', event => {
+  event.remove('c:gears/iron', 'enderio:iron_gear')
 })

@@ -5,7 +5,11 @@
 // removed (no creative items in survival).
 ServerEvents.recipes(event => {
   if (Platform.isLoaded('extended_industrialization')) {
-    event.replaceInput({ id: 'extended_industrialization:machines/processing_array/craft' }, 'modern_industrialization:assembler', 'thoughtworks:cortex_power')
+    event.remove({ id: 'extended_industrialization:machines/processing_array/craft' })
+    event.shaped('extended_industrialization:processing_array', ['ADA', 'CKC', 'ADA'], {
+      A: 'modern_industrialization:robot_arm', D: 'modern_industrialization:digital_circuit',
+      C: 'modern_industrialization:clean_stainless_steel_machine_casing', K: 'thoughtworks:cortex_power'
+    }).keepIngredient('thoughtworks:cortex_power').id('thoughtworks:extended_industrialization/processing_array')
     event.remove({ id: 'extended_industrialization:machines/processing_array/assembler' })
     event.remove({ id: 'modern_industrialization:machines/machine_chainer/assembler' })
     event.custom({
@@ -17,7 +21,7 @@ ServerEvents.recipes(event => {
         { amount: 64, tag: 'modern_industrialization:item_pipes' },
         { amount: 64, tag: 'modern_industrialization:fluid_pipes' },
         { amount: 64, item: 'modern_industrialization:electrum_cable' },
-        { amount: 1, item: 'thoughtworks:cortex_power' }
+        { amount: 1, item: 'thoughtworks:cortex_power', probability: 0 } // probability 0 = MI does not consume it (key)
       ],
       item_outputs: [{ amount: 1, item: 'extended_industrialization:machine_chainer' }]
     }).id('thoughtworks:extended_industrialization/machine_chainer')

@@ -14,8 +14,9 @@ ServerEvents.recipes(event => {
   }
   Object.keys(c).forEach(t => {
     event.remove({ id: 'evolvedmekanism:control_circuit/' + t })
-    event.shaped('evolvedmekanism:' + t + '_control_circuit', ['MAM', 'ACA', 'MAN'], c[t])
-      .id('thoughtworks:evolvedmekanism/' + t + '_control_circuit')
+    var r = event.shaped('evolvedmekanism:' + t + '_control_circuit', ['MAM', 'ACA', 'MAN'], c[t])
+    if (t == 'dense') r.keepIngredient('thoughtworks:cortex_glacio') // cortex is a key
+    r.id('thoughtworks:evolvedmekanism/' + t + '_control_circuit')
   })
   event.remove({ id: 'evolvedmekanism:module_capturing_unit' })
 })
