@@ -25,6 +25,12 @@ ServerEvents.recipes(event => {
   // ch2 bronze for Create: Steam Powered (Mekanism/MI bronze routes are ch4): copper + tin in a Create mixer, no heat
   event.custom({ type: 'create:mixing', ingredients: [{ tag: 'c:ingots/copper' }, { tag: 'c:ingots/copper' }, { tag: 'c:ingots/copper' }, { tag: 'c:ingots/tin' }],
     results: [{ id: 'mekanism:ingot_bronze', count: 4 }] }).id('thoughtworks:ch02/bronze_mixing')
+  // Bronze sheet (review 2026-12-07: Steam Powered 3.2.1 ships no recipe for it, which blocked the Still): Create press.
+  // Tagged #c:plates/bronze below, so it also counts as #steampowered:bronzeplate (burner, boiler, engine).
+  if (Platform.isLoaded('steampowered')) {
+    event.custom({ type: 'create:pressing', ingredients: [{ tag: 'c:ingots/bronze' }], results: [{ id: 'steampowered:bronze_sheet' }] })
+      .id('thoughtworks:ch02/bronze_sheet_pressing')
+  }
 
   // Common ink (the only ink source): ink sac + glass bottle + source gem. Loot and trader ink above common is removed.
   if (Platform.isLoaded('irons_spellbooks')) {
@@ -148,10 +154,10 @@ ServerEvents.recipes(event => {
   if (STILL) {
     event.shaped(Item.of('modular_machinery_reborn:controller', '[modular_machinery_reborn:machine="thoughtworks:source_still"]'),
       ['SRS', 'BKB', 'CJC'],
-      { S: 'ars_nouveau:sourcestone', R: 'ars_nouveau:relay', B: 'steampowered:bronze_sheet', K: 'thoughtworks:sketch_source_still', C: 'create:brass_casing', J: 'ars_nouveau:source_jar' }
+      { S: 'ars_nouveau:sourcestone', R: 'ars_nouveau:relay', B: '#c:plates/bronze', K: 'thoughtworks:sketch_source_still', C: 'create:brass_casing', J: 'ars_nouveau:source_jar' }
     ).keepIngredient('thoughtworks:sketch_source_still').id(ID('source_still_controller'))
     event.shaped('modular_machinery_reborn:fluidinputhatch_normal', [' B ', 'PTP', ' A '],
-      { B: 'steampowered:bronze_sheet', P: 'create:fluid_pipe', T: 'create:fluid_tank', A: 'create:andesite_casing' }).id(ID('still_fluid_hatch'))
+      { B: '#c:plates/bronze', P: 'create:fluid_pipe', T: 'create:fluid_tank', A: 'create:andesite_casing' }).id(ID('still_fluid_hatch'))
     event.shaped('modular_machinery_reborn_ars:sourceinputhatch_big', [' R ', 'SJS', ' C '],
       { R: 'ars_nouveau:relay', S: 'ars_nouveau:sourcestone', J: 'ars_nouveau:source_jar', C: 'create:brass_casing' }).id(ID('still_source_hatch'))
 
@@ -192,6 +198,10 @@ ServerEvents.recipes(event => {
       result: { count: 1, id: RING2 }, sourceCost: 5000
     }).id(ID('forge_ring_02'))
   }
+})
+
+ServerEvents.tags('item', event => {
+  if (Platform.isLoaded('steampowered')) event.add('c:plates/bronze', 'steampowered:bronze_sheet')
 })
 
 ServerEvents.tags('fluid', event => {

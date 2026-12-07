@@ -17,4 +17,6 @@ ServerEvents.recipes(event => {
   })
   ;['botania:petal_apothecary/orechid', 'botania:petal_apothecary/orechid_ignem',
     'botania:floating_orechid', 'botania:floating_orechid_ignem'].forEach(id => event.remove({ id: id }))
+  // No-duplication rule: the Conjuration Catalyst doubles items for mana (redstone, quartz, glowstone, coal, ...). All 18 *_dupe go.
+  event.remove({ id: /^botania:mana_infusion\/.*_dupe$/ })
 })

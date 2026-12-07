@@ -5,6 +5,10 @@
 	"chapter.6C01000000000000.title": "1 · Cogs and Candles"
 	"chapter.6C02000000000000.chapter_subtitle": ["Power and source. Two currents, one glyph."]
 	"chapter.6C02000000000000.title": "2 · Arcane Awakening"
+	"chapter.6C03000000000000.chapter_subtitle": ["Coke, steel and lightning. Brann's chapter."]
+	"chapter.6C03000000000000.title": "3 · Steel and Sparks"
+	"chapter.6C04000000000000.chapter_subtitle": ["Machines that build machines. Gideon's line."]
+	"chapter.6C04000000000000.title": "4 · Industrial Revolution"
 	"chapter.6CF1000000000000.chapter_subtitle": ["Meals that keep you alive and happy."]
 	"chapter.6CF1000000000000.title": "Kitchen"
 	"chapter.6CF2000000000000.chapter_subtitle": ["Gear for the first chapters."]
@@ -124,7 +128,7 @@
 	"quest.6D010000000000FF.title": "Ring Ready"
 	"quest.6D02000000000001.quest_desc": ["Ring II needs FE (100 per tick from a Crafts & Additions alternator) and Ars source (2 per tick from jars within 6 blocks), together for 7 minutes.", "Power: a steam engine spins a Crafts & Additions alternator. Source: Ars Nouveau jars and source links.", "&6Elias's tip:&r shift-use the core for exact rates. Both are checked every tick."]
 	"quest.6D02000000000001.title": "Forge Brief: Ring II"
-	"quest.6D02000000000002.quest_desc": ["Alloy copper and tin into bronze: 3 copper and 1 tin in a Create mixer, no heat, makes 4 bronze ingots. Use this bronze: the steam parts do not take bronze from other mods.", "&7Brann's tip:&r JEI shows the mixer recipe. Plates come from the press."]
+	"quest.6D02000000000002.quest_desc": ["Alloy copper and tin into bronze: 3 copper and 1 tin in a Create mixer, no heat, makes 4 bronze ingots.", "Press bronze ingots into bronze sheets with a Create Mechanical Press. The Source Still controller and its fluid hatch need them; the burner, boiler and engine take bronze or brass sheets.", "&7Brann's tip:&r JEI shows the mixer and press recipes."]
 	"quest.6D02000000000002.title": "Bronze"
 	"quest.6D02000000000003.quest_desc": ["The bronze burner heats the boiler with normal fuel. No Nether items needed.", "Tip: a hopper chute of coal keeps it fed."]
 	"quest.6D02000000000003.title": "Bronze Burner"
@@ -196,6 +200,122 @@
 	"quest.6D02000000000022.title": "Frame and Ports"
 	"quest.6D020000000000FF.quest_desc": ["Install Ring II and give the Forge an Empty Cortex Shell and your Kinetic Cortex (the new mind is written over the old). Run power and source together until the cortex forms.", "Take the Arcane Cortex. Chapter 3 starts here."]
 	"quest.6D020000000000FF.title": "Ring Ready"
+	"quest.6D03000000000001.quest_desc": ["Ring III needs FE (256 per tick) and coal coke (one every 30 s) for 8 minutes, plus an Empty Cortex Shell, your Arcane Cortex and the Wrought Axe of the Ferrous Wroughtnaut, taken once. &cThe Forge uses up the Arcane Cortex: keep a spare if you still need one for other recipes.&r", "The ring itself is tempered in Brann's Quench Forge. Its sketch and Note 03 wait in the Nether, in a fortress.", "&6Elias's tip:&r shift-use the core for exact rates."]
+	"quest.6D03000000000001.title": "Forge Brief: Ring III"
+	"quest.6D03000000000002.quest_desc": ["Build an Immersive Engineering Coke Oven (coke bricks need nether brick; hit the middle with an Engineer's Hammer) and bake coal into coal coke.", "&cBrann's tip:&r coke is fuel for the blast furnace and for the Forge itself. Keep a stockpile."]
+	"quest.6D03000000000002.title": "Coke"
+	"quest.6D03000000000003.quest_desc": ["Build a Blast Furnace (blast bricks) and turn iron and coke into steel. Steel is the metal of this chapter: plates, rods, the Quench Forge and Ring III all need it.", "&cBrann's tip:&r the Improved Blast Furnace (reinforced bricks + bellows) is faster. Build it before the big orders."]
+	"quest.6D03000000000003.title": "Steel"
+	"quest.6D03000000000004.quest_desc": ["The Engineer's Hammer forms multiblocks; the Workbench (with blueprints) makes molds and components."]
+	"quest.6D03000000000004.title": "Engineer's Tools"
+	"quest.6D03000000000005.quest_desc": ["Generate FE and move it with LV wire: connectors, copper wire coils and an LV capacitor as a buffer. A water wheel or a Crafts and Additions alternator both work.", "&3Tobias's tip:&r put a capacitor next to every big consumer. The Quench Forge pulls 256 FE per tick while it works."]
+	"quest.6D03000000000005.title": "LV Power"
+	"quest.6D03000000000006.quest_desc": ["Crush Thought Crystals in the IE Crusher or an EnderIO SAG Mill: 3 Neural Dust each, sometimes a 4th."]
+	"quest.6D03000000000006.title": "Neural Dust"
+	"quest.6D03000000000007.quest_desc": ["EnderIO's Alloy Smelter makes conductive alloy, and the synaptic alloy that comes next."]
+	"quest.6D03000000000007.title": "Alloy Smelter"
+	"quest.6D03000000000008.quest_desc": ["Alloy steel, neural dust and conductive alloy into Synaptic Alloy (Alloy Smelter, or 3 at a time in the IE Arc Furnace)."]
+	"quest.6D03000000000008.title": "Synaptic Alloy"
+	"quest.6D03000000000009.quest_desc": ["Press synaptic alloy into plates (IE Metal Press with a plate mold, or a Create press). Steel Frames, circuits and waystones all use them."]
+	"quest.6D03000000000009.title": "Synaptic Plates"
+	"quest.6D0300000000000A.quest_desc": ["Sequenced assembly on a synaptic plate: deploy an EnderIO basic capacitor, an IE electronic component, neural dust and copper wire, then press.", "Ring III takes 2. Mekanism and Modern Industrialization need them next chapter, so set up a line."]
+	"quest.6D0300000000000A.title": "Basic Neural Circuit"
+	"quest.6D0300000000000B.quest_desc": ["Steel, synaptic alloy and circuits are flowing."]
+	"quest.6D0300000000000B.title": "Steel Line"
+	"quest.6D0300000000000C.quest_desc": ["Light a portal and step through. The Nether opened when your team finished Ring II.", "Go first: coke bricks and blast bricks both need nether bricks, and Brann's camp is out here."]
+	"quest.6D0300000000000C.title": "Into the Nether"
+	"quest.6D0300000000000D.quest_desc": ["Brann made camp by a Nether fortress. Search fortress chests: Note 03 and his Quench Forge sketch are there. In the Nether the compass points to the nearest one.", "Use the note: the Forge won't take Ring III until your team has read it."]
+	"quest.6D0300000000000D.title": "Note 03"
+	"quest.6D0300000000000F.quest_desc": ["Defeat the Ferrous Wroughtnaut in its wrought chamber (overworld, underground). It always drops its axe: the Forge takes it for Ring III.", "&cBrann's tip:&r it is armoured from the front. Make it charge into a wall, then hit its back."]
+	"quest.6D0300000000000F.title": "The Iron Knight"
+	"quest.6D03000000000010.quest_desc": ["Brann's sketch: a steel gantry hammer over a hearth, a lightning coil, a quench pool. It is the only way to make Steel Frames and Ring III.", "The controller recipe keeps the sketch, so hold on to it. Right-click the placed controller and use its Structure Placer tab to build the frame from your inventory; the tab lists every block."]
+	"quest.6D03000000000010.title": "Brann's Quench Forge"
+	"quest.6D03000000000011.quest_desc": ["Craft the Quench Forge controller (steel plates, blast bricks, a heavy engineering block, a steel component, the sketch). Place it facing out on the front row."]
+	"quest.6D03000000000011.title": "Forge Controller"
+	"quest.6D03000000000012.quest_desc": ["Build the frame: treated wood rim, blast brick hearth, steel sheetmetal posts, a scaffold gantry, three LV coils under a lightning rod.", "Ports on the front row: an item input bus, an output bus, a fluid hatch for water and an energy input hatch (LV capacitor in steel).", "&cBrann's tip:&r pipe water in from a pump or an infinite source. Each frame quenches in 250 mB, the ring in 1,000."]
+	"quest.6D03000000000012.title": "Frame and Ports"
+	"quest.6D03000000000013.quest_desc": ["The ch3 tier part: 4 steel plates, 4 steel rods, a steel component and a synaptic plate, quenched (20 s, 128 FE/t, 250 mB water).", "Every ring from here on needs the tier parts before it. Ring III takes 8, and each Industrial Core next chapter takes 2."]
+	"quest.6D03000000000013.title": "Steel Frame"
+	"quest.6D03000000000014.quest_desc": ["In the Quench Forge: 8 Steel Frames, 2 Basic Neural Circuits, a Thought Crystal, 4 arcane crystal dust and 4 manasteel (60 s, 256 FE/t, 1,000 mB water).", "Install it by right-clicking the core. Note 03 must be read first."]
+	"quest.6D03000000000014.title": "Forge Ring III"
+	"quest.6D03000000000015.quest_desc": ["Forbidden and Arcanus: mine arcane crystal ore deep underground."]
+	"quest.6D03000000000015.title": "Arcane Crystal"
+	"quest.6D03000000000016.quest_desc": ["Grind arcane crystals into dust (crusher or SAG mill). Ring III takes 4."]
+	"quest.6D03000000000016.title": "Arcane Crystal Dust"
+	"quest.6D03000000000017.quest_desc": ["Forbidden and Arcanus rituals start at the Hephaestus Forge."]
+	"quest.6D03000000000017.title": "Hephaestus Forge (optional)"
+	"quest.6D03000000000018.quest_desc": ["Botania: plant a Pure Daisy and turn stone into livingrock and logs into livingwood."]
+	"quest.6D03000000000018.title": "Pure Daisy"
+	"quest.6D03000000000019.quest_desc": ["Fill a mana pool from generating flowers."]
+	"quest.6D03000000000019.title": "Mana Pool"
+	"quest.6D0300000000001A.quest_desc": ["Drop iron into the full pool: manasteel. Ring III takes 4."]
+	"quest.6D0300000000001A.title": "Manasteel"
+	"quest.6D0300000000001B.quest_desc": ["Crystal and mana: the magic half of Ring III is ready."]
+	"quest.6D0300000000001B.title": "Old Magic"
+	"quest.6D0300000000001C.quest_desc": ["Mystical Agriculture opens: Inferium essence from inferium crops on Cultivation Soil. Resource seeds need knowledge (study at the Forge or ring grants)."]
+	"quest.6D0300000000001C.title": "Mystical Agriculture"
+	"quest.6D0300000000001D.quest_desc": ["A waystone takes synaptic alloy plates now. Set one at home and one at the Nether portal.", "&dMira's tip:&r long hops cost source (50 + 1 per 8 blocks), double from a held Warp Stone."]
+	"quest.6D0300000000001D.title": "Waystones"
+	"quest.6D0300000000001E.quest_desc": ["Steel opens trains: a station, track and controls. Rails are the cheap way to haul ore from far mines."]
+	"quest.6D0300000000001E.title": "Create Trains (optional)"
+	"quest.6D030000000000FF.quest_desc": ["Install Ring III and give the Forge an Empty Cortex Shell, your Arcane Cortex and the Wrought Axe. Run power and coke together until the cortex forms. The Arcane Cortex is used up, so keep a spare if you still need one.", "Take the Steel Cortex. Chapter 4 starts here."]
+	"quest.6D030000000000FF.title": "Ring Ready"
+	"quest.6D04000000000001.quest_desc": ["Ring IV needs FE (1,024 per tick) and infused alloy (one every 30 s) for 10 minutes, plus an Empty Cortex Shell, your Steel Cortex and a wet sponge from an ocean monument, taken once. &cThe Forge uses up the Steel Cortex: keep a spare if you still need one.&r", "The ring is built on Gideon's Assembly Hall line. Note 04 and his sketch are in an old supply depot: a mineshaft or train ruins."]
+	"quest.6D04000000000001.title": "Forge Brief: Ring IV"
+	"quest.6D04000000000002.quest_desc": ["Mekanism starts here. The infuser takes a Basic Neural Circuit."]
+	"quest.6D04000000000002.title": "Metallurgic Infuser"
+	"quest.6D04000000000003.quest_desc": ["Mine osmium. It is in most Mekanism machines and the steel casing.", "&cBrann's tip:&r an Enrichment Chamber doubles ore. Ore volume grows fast from here, so automate early."]
+	"quest.6D04000000000003.title": "Osmium"
+	"quest.6D04000000000004.quest_desc": ["Infuse iron with redstone. The Forge eats one every 30 s during Ring IV (20 in all), and each Industrial Core takes 4."]
+	"quest.6D04000000000004.title": "Infused Alloy"
+	"quest.6D04000000000005.quest_desc": ["Mekanism's basic and advanced control circuits."]
+	"quest.6D04000000000005.title": "Control Circuits"
+	"quest.6D04000000000006.quest_desc": ["MI's steam age, then LV: its analog circuits go into every Industrial Core."]
+	"quest.6D04000000000006.title": "Modern Industrialization"
+	"quest.6D04000000000007.quest_desc": ["Oritech motors: one per Industrial Core."]
+	"quest.6D04000000000007.title": "Oritech Motor"
+	"quest.6D04000000000008.quest_desc": ["Infused alloy, a Thought Crystal, an advanced control circuit, a Basic Neural Circuit, synaptic plates and an MI analog circuit (crafting grid, or 2 at a time in the MI Assembler)."]
+	"quest.6D04000000000008.title": "Advanced Neural Circuit"
+	"quest.6D04000000000009.quest_desc": ["Mekanism, MI and Oritech are all feeding the line."]
+	"quest.6D04000000000009.title": "Industry Line"
+	"quest.6D0400000000000A.quest_desc": ["Powah Basic and Hardened tiers open: furnators and energy cells."]
+	"quest.6D0400000000000A.title": "Powah"
+	"quest.6D0400000000000B.quest_desc": ["Environmental Tech's Solar Array T1: clean power, no smoke."]
+	"quest.6D0400000000000B.title": "Solar Array"
+	"quest.6D0400000000000C.quest_desc": ["Burning fuel now makes smog around your base (pollution). Gideon's Scrubber pulls it out of the air; its power use grows with the pollution.", "&3Tobias's tip:&r the Ring IV run alone is 1,024 FE per tick for 10 minutes. Check your smoke before you start."]
+	"quest.6D0400000000000C.title": "Scrubber"
+	"quest.6D0400000000000D.quest_desc": ["Early jetpacks open (fuel-limited)."]
+	"quest.6D0400000000000D.title": "Jetpack"
+	"quest.6D0400000000000E.quest_desc": ["The crew's supply depot is lost. Search chests in mineshafts (chest minecarts too) and train ruins: Note 04 and Gideon's Assembly Hall sketch are there. The compass points to the nearest.", "Use the note: the Forge won't take Ring IV until your team has read it."]
+	"quest.6D0400000000000E.title": "Note 04"
+	"quest.6D0400000000000F.quest_desc": ["Defeat an Elder Guardian in an ocean monument and bring back a wet sponge. The Forge takes one for Ring IV.", "&dMira's tip:&r bring water breathing and a pickaxe with haste; mining fatigue is the real fight."]
+	"quest.6D0400000000000F.title": "The Old Guardian"
+	"quest.6D04000000000010.quest_desc": ["Gideon's sketch: a rail line past three robot stations. It is the only way to make Industrial Cores and Ring IV.", "The controller recipe keeps the sketch. Build the hall with the controller's Structure Placer tab; it lists every block."]
+	"quest.6D04000000000010.title": "Gideon's Assembly Hall"
+	"quest.6D04000000000011.quest_desc": ["Craft the controller: Mekanism steel casings, Basic Neural Circuits, a redstone engineering block, a Steel Frame and the sketch."]
+	"quest.6D04000000000011.title": "Hall Controller"
+	"quest.6D04000000000012.quest_desc": ["Build the hall: hazard concrete edges, IE concrete floor, a light engineering track bed with rails, steel casing posts, scaffold roof beams, three robot stations.", "Ports on the front row: 2 item input buses, an output bus, an energy input hatch.", "&3Tobias's tip:&r the hall runs at 512 FE per tick, the full rate of one energy hatch."]
+	"quest.6D04000000000012.title": "Frame and Ports"
+	"quest.6D04000000000013.quest_desc": ["The ch4 tier part: 2 Steel Frames, an Advanced Neural Circuit, 4 infused alloy, an Oritech motor and 2 MI analog circuits (30 s, 512 FE/t). Ring IV takes 8."]
+	"quest.6D04000000000013.title": "Industrial Core"
+	"quest.6D04000000000014.quest_desc": ["On the line: 8 Industrial Cores, 2 Advanced Neural Circuits, 4 synaptic plates, 2 spirit attuned gems and an uncommon ink (120 s, 512 FE/t)."]
+	"quest.6D04000000000014.title": "Forge Ring IV"
+	"quest.6D04000000000015.quest_desc": ["Occultism: the dictionary teaches chalk, bowls and the first rituals."]
+	"quest.6D04000000000015.title": "Dictionary of Spirits"
+	"quest.6D04000000000016.quest_desc": ["Golden bowl in the middle, plain bowls around it, chalk lines."]
+	"quest.6D04000000000016.title": "Sacrificial Bowls"
+	"quest.6D04000000000017.quest_desc": ["Burn diamonds in spirit fire. Ring IV takes 2."]
+	"quest.6D04000000000017.title": "Spirit Attuned Gems"
+	"quest.6D04000000000018.quest_desc": ["Iron's Spells uncommon ink needs an Advanced Neural Circuit in the cauldron brew. Ring IV takes 1."]
+	"quest.6D04000000000018.title": "Uncommon Ink"
+	"quest.6D04000000000019.quest_desc": ["Uncommon ink makes the Recall scroll: a way back to your spawn point from anywhere. Set your spawn near the Forge before the long trips ahead."]
+	"quest.6D04000000000019.title": "The Way Home"
+	"quest.6D0400000000001A.quest_desc": ["Spirits answer: the magic half of Ring IV is ready."]
+	"quest.6D0400000000001A.title": "Spirit Work"
+	"quest.6D0400000000001B.quest_desc": ["Mystical Agriculture's second tier."]
+	"quest.6D0400000000001B.title": "Prudentium"
+	"quest.6D040000000000FF.quest_desc": ["Install Ring IV and give the Forge an Empty Cortex Shell, your Steel Cortex and the wet sponge. Run power and infused alloy together until the cortex forms. The Steel Cortex is used up, so keep a spare if you still need one.", "Take the Industrial Cortex. Chapter 5 starts here."]
+	"quest.6D040000000000FF.title": "Ring Ready"
 	"quest.6DF1000000000001.quest_desc": ["Food is your first defense on Hard. This chapter walks you from a fire to a full pantry.", "Optional, but the Balanced Plate pays off for the whole pack."]
 	"quest.6DF1000000000001.title": "Open the Kitchen"
 	"quest.6DF1000000000002.quest_desc": ["A board and a knife slice, skin and prepare ingredients.", "Tip: iron knives also cut crops fast."]
