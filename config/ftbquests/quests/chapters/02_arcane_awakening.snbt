@@ -10,6 +10,7 @@
 	quests: [
 		{
 			dependencies: ["6D010000000000FF"]
+			hide_until_deps_complete: true
 			icon: { count: 1, id: "greymatter:cortex_forge" }
 			id: "6D02000000000001"
 			rewards: [{ id: "6F02B6D4CD220E5D", type: "xp", xp: 40 }]
@@ -21,6 +22,7 @@
 		}
 		{
 			dependencies: ["6D02000000000001"]
+			hide_until_deps_visible: true
 			id: "6D02000000000002"
 			rewards: [{ count: 8, id: "6F02F74E75C06601", item: { count: 1, id: "minecraft:copper_ingot" }, type: "item" }]
 			tasks: [{ count: 8L, icon: { count: 1, id: "mekanism:ingot_bronze" }, id: "6E02E2EEBAE8768E", item: { components: { "ftbfiltersystem:filter": "item_tag(c:ingots/bronze)" }, count: 1, id: "ftbfiltersystem:smart_filter" }, type: "item" }]
@@ -29,6 +31,7 @@
 		}
 		{
 			dependencies: ["6D02000000000002"]
+			hide_until_deps_visible: true
 			id: "6D02000000000003"
 			rewards: [{ count: 16, id: "6F024C3964E0E100", item: { count: 1, id: "minecraft:coal" }, type: "item" }]
 			tasks: [{ count: 1L, id: "6E0246E679732975", item: { count: 1, id: "steampowered:bronze_burner" }, type: "item" }]
@@ -37,6 +40,7 @@
 		}
 		{
 			dependencies: ["6D02000000000003"]
+			hide_until_deps_visible: true
 			id: "6D02000000000004"
 			rewards: [{ id: "6F028B8A90D25CF0", type: "xp", xp: 30 }]
 			tasks: [{ count: 1L, id: "6E02781F3B127FF7", item: { count: 1, id: "steampowered:bronze_boiler" }, type: "item" }]
@@ -45,6 +49,7 @@
 		}
 		{
 			dependencies: ["6D02000000000004"]
+			hide_until_deps_visible: true
 			icon: { count: 1, id: "steampowered:bronze_steam_engine" }
 			id: "6D02000000000005"
 			rewards: [{ count: 2, id: "6F0273E4CC6A0AC5", item: { count: 1, id: "steampowered:bronze_cogwheel" }, type: "item" }]
@@ -54,6 +59,7 @@
 		}
 		{
 			dependencies: ["6D02000000000005"]
+			hide_until_deps_visible: true
 			id: "6D02000000000006"
 			rewards: [{ count: 2, id: "6F024984E7C9D327", item: { count: 1, id: "createaddition:copper_spool" }, type: "item" }]
 			tasks: [{ count: 1L, id: "6E025FA6AB387F26", item: { count: 1, id: "createaddition:alternator" }, type: "item" }]
@@ -62,6 +68,7 @@
 		}
 		{
 			dependencies: ["6D02000000000006"]
+			hide_until_deps_visible: true
 			id: "6D02000000000007"
 			rewards: [{ count: 16, id: "6F0265206CB894F6", item: { count: 1, id: "createaddition:copper_wire" }, type: "item" }]
 			tasks: [{ count: 1L, id: "6E02E8032C0A7694", item: { count: 1, id: "createaddition:capacitor" }, type: "item" }, { count: 1L, id: "6E029CC1000B7409", item: { count: 1, id: "createaddition:electric_motor" }, type: "item" }]
@@ -70,6 +77,7 @@
 		}
 		{
 			dependencies: ["6D02000000000006"]
+			hide_until_deps_visible: true
 			icon: { count: 1, id: "createaddition:alternator" }
 			id: "6D02000000000008"
 			rewards: [{ id: "6F02DD94AC9B392F", type: "xp", xp: 80 }, { count: 16, id: "6F0293DE4A9217B8", item: { count: 1, id: "minecraft:copper_ingot" }, type: "item" }]
@@ -81,6 +89,7 @@
 		}
 		{
 			dependencies: ["6D02000000000001"]
+			hide_until_deps_visible: true
 			id: "6D02000000000009"
 			rewards: [{ count: 4, id: "6F02D9F4F75EC751", item: { count: 1, id: "ars_nouveau:magebloom" }, type: "item" }]
 			tasks: [{ count: 1L, id: "6E024DD5DE395D42", item: { count: 1, id: "ars_nouveau:novice_spell_book" }, type: "item" }]
@@ -89,6 +98,7 @@
 		}
 		{
 			dependencies: ["6D0200000000001F"]
+			hide_until_deps_visible: true
 			id: "6D0200000000000A"
 			rewards: [{ count: 8, id: "6F025A1D852631B5", item: { count: 1, id: "ars_nouveau:magebloom_fiber" }, type: "item" }]
 			tasks: [{ count: 16L, id: "6E02B03DE88C95FD", item: { count: 1, id: "ars_nouveau:source_gem" }, type: "item" }]
@@ -97,6 +107,7 @@
 		}
 		{
 			dependencies: ["6D0200000000000A"]
+			hide_until_deps_visible: true
 			id: "6D0200000000000B"
 			rewards: [{ count: 8, id: "6F021A0A310FFC4A", item: { count: 1, id: "ars_nouveau:sourcestone" }, type: "item" }]
 			tasks: [{ count: 1L, id: "6E0224977866AC4A", item: { count: 1, id: "ars_nouveau:source_jar" }, type: "item" }]
@@ -105,6 +116,7 @@
 		}
 		{
 			dependencies: ["6D0200000000000B"]
+			hide_until_deps_visible: true
 			id: "6D0200000000000C"
 			rewards: [{ id: "6F02B1CB959A1624", type: "xp", xp: 30 }]
 			tasks: [{ count: 1L, id: "6E02FF40E4D8A944", item: { count: 1, id: "ars_nouveau:agronomic_sourcelink" }, type: "item" }]
@@ -113,6 +125,7 @@
 		}
 		{
 			dependencies: ["6D0200000000000C"]
+			hide_until_deps_visible: true
 			id: "6D0200000000000D"
 			rewards: [{ count: 16, id: "6F026856A33C03AE", item: { count: 1, id: "ars_nouveau:archwood_planks" }, type: "item" }]
 			tasks: [{ count: 2L, id: "6E02E3D548F54071", item: { count: 1, id: "ars_nouveau:relay" }, type: "item" }]
@@ -121,6 +134,7 @@
 		}
 		{
 			dependencies: ["6D0200000000000D"]
+			hide_until_deps_visible: true
 			id: "6D0200000000000E"
 			rewards: [{ count: 8, id: "6F02D7F227D30D04", item: { count: 1, id: "create:shaft" }, type: "item" }]
 			tasks: [{ count: 1L, id: "6E02EFC5487939F6", item: { count: 1, id: "ars_creo:starbuncle_wheel" }, type: "item" }]
@@ -129,6 +143,7 @@
 		}
 		{
 			dependencies: ["6D0200000000000D"]
+			hide_until_deps_visible: true
 			icon: { count: 1, id: "ars_nouveau:source_jar" }
 			id: "6D0200000000000F"
 			rewards: [{ id: "6F029C518A62D1C8", type: "xp", xp: 80 }, { count: 4, id: "6F02CB898127239C", item: { count: 1, id: "ars_nouveau:source_gem" }, type: "item" }]
@@ -140,6 +155,7 @@
 		}
 		{
 			dependencies: ["6D0200000000000A"]
+			hide_until_deps_visible: true
 			icon: { count: 1, id: "ars_nouveau:enchanting_apparatus" }
 			id: "6D02000000000010"
 			rewards: [{ id: "6F02933CB4A05C6D", type: "xp", xp: 40 }]
@@ -149,6 +165,7 @@
 		}
 		{
 			dependencies: ["6D02000000000010"]
+			hide_until_deps_visible: true
 			icon: { count: 1, id: "greymatter:thought_crystal" }
 			id: "6D02000000000011"
 			rewards: [{ id: "6F0294DBADA5FE41", type: "xp", xp: 80 }]
@@ -160,6 +177,7 @@
 		}
 		{
 			dependencies: ["6D02000000000011"]
+			hide_until_deps_visible: true
 			icon: { count: 1, id: "waystones:warp_stone" }
 			id: "6D02000000000012"
 			rewards: [{ id: "6F02C38F0D8015C1", type: "xp", xp: 40 }]
@@ -169,6 +187,7 @@
 		}
 		{
 			dependencies: ["6D02000000000020"]
+			hide_until_deps_visible: true
 			icon: { count: 1, id: "greymatter:forge_ring_02" }
 			id: "6D02000000000013"
 			rewards: [{ id: "6F02E70E0D285500", type: "xp", xp: 100 }]
@@ -180,6 +199,7 @@
 		}
 		{
 			dependencies: ["6D010000000000FF"]
+			hide_until_deps_complete: true
 			icon: { count: 1, id: "greymatter:engineer_note_02" }
 			id: "6D02000000000014"
 			rewards: [{ id: "6F02DA1E45D5C241", type: "xp", xp: 30 }, { command: "/greymatter knowledge grant {p} greymatter:note_02", elevate_perms: true, id: "6F02DC65A09BAFB5", permission_level: 2, silent: true, type: "command" }]
@@ -189,6 +209,7 @@
 		}
 		{
 			dependencies: ["6D02000000000008", "6D0200000000000F", "6D02000000000013", "6D02000000000014"]
+			hide_until_deps_visible: true
 			icon: { count: 1, id: "greymatter:cortex_arcane" }
 			id: "6D020000000000FF"
 			rewards: [{ id: "6F02AB5FA8138479", type: "xp", xp: 250 }, { count: 8, id: "6F027E7B9E67F54F", item: { count: 1, id: "ars_nouveau:source_gem" }, type: "item" }, { count: 4, id: "6F0244F50B9A26F9", item: { count: 1, id: "create:precision_mechanism" }, type: "item" }, { command: "/advancement grant {p} only greymatter:chapter/03", elevate_perms: true, id: "6F02F627A3299A3E", permission_level: 2, silent: true, type: "command" }]
@@ -200,6 +221,7 @@
 		}
 		{
 			dependencies: ["6D02000000000001"]
+			hide_until_deps_visible: true
 			id: "6D02000000000015"
 			rewards: [{ id: "6F02ADBA360FD9C1", type: "xp", xp: 20 }]
 			tasks: [{ count: 1L, id: "6E028B918253CC40", item: { count: 1, id: "irons_spellbooks:scroll_forge" }, type: "item" }]
@@ -208,6 +230,7 @@
 		}
 		{
 			dependencies: ["6D02000000000015"]
+			hide_until_deps_visible: true
 			id: "6D02000000000016"
 			rewards: [{ id: "6F02049175665C62", type: "xp", xp: 25 }]
 			tasks: [{ count: 4L, id: "6E0268D47D73C8BA", item: { count: 1, id: "irons_spellbooks:common_ink" }, type: "item" }]
@@ -216,6 +239,7 @@
 		}
 		{
 			dependencies: ["6D02000000000016"]
+			hide_until_deps_visible: true
 			id: "6D02000000000017"
 			rewards: [{ count: 2, id: "6F0262D606970523", item: { count: 1, id: "irons_spellbooks:common_ink" }, type: "item" }]
 			tasks: [{ count: 1L, id: "6E02BAD9EDEC50A4", item: { count: 1, id: "irons_spellbooks:scroll" }, type: "item" }]
@@ -224,6 +248,7 @@
 		}
 		{
 			dependencies: ["6D02000000000017"]
+			hide_until_deps_visible: true
 			id: "6D02000000000018"
 			rewards: [{ id: "6F02EB5F856B8943", type: "xp", xp: 30 }]
 			tasks: [{ count: 1L, id: "6E022AFF457505C2", item: { count: 1, id: "irons_spellbooks:wandering_magician_chestplate" }, type: "item" }]
@@ -232,6 +257,7 @@
 		}
 		{
 			dependencies: ["6D02000000000018"]
+			hide_until_deps_visible: true
 			id: "6D02000000000019"
 			rewards: [{ id: "6F02B6D90287DC1A", type: "xp", xp: 30 }]
 			tasks: [{ count: 1L, id: "6E0277A2454C27F8", item: { count: 1, id: "ars_nouveau:thread_spellpower" }, type: "item" }]
@@ -240,6 +266,7 @@
 		}
 		{
 			dependencies: ["6D02000000000001"]
+			hide_until_deps_visible: true
 			id: "6D0200000000001A"
 			rewards: [{ count: 2, id: "6F027F0FB10C5D05", item: { count: 1, id: "ars_nouveau:source_gem" }, type: "item" }]
 			tasks: [{ count: 1L, id: "6E02203AFF983759", item: { count: 1, id: "ars_nouveau:starbuncle_charm" }, type: "item" }]
@@ -248,6 +275,7 @@
 		}
 		{
 			dependencies: ["6D02000000000001"]
+			hide_until_deps_visible: true
 			icon: { count: 1, id: "minecraft:cake" }
 			id: "6D0200000000001B"
 			rewards: [{ id: "6F02494A234C49C6", type: "xp", xp: 10 }]
@@ -257,6 +285,7 @@
 		}
 		{
 			dependencies: ["6D0200000000000A"]
+			hide_until_deps_visible: true
 			icon: { count: 1, id: "minecraft:iron_chestplate" }
 			id: "6D0200000000001C"
 			rewards: [{ id: "6F02E721C6D9556A", type: "xp", xp: 10 }]
@@ -266,6 +295,7 @@
 		}
 		{
 			dependencies: ["6D0200000000000A"]
+			hide_until_deps_visible: true
 			icon: { count: 1, id: "minecraft:paper" }
 			id: "6D0200000000001D"
 			tasks: [{ id: "6E02044CB97249F6", type: "checkmark" }]
@@ -274,6 +304,7 @@
 		}
 		{
 			dependencies: ["6D02000000000004"]
+			hide_until_deps_visible: true
 			icon: { count: 1, id: "minecraft:paper" }
 			id: "6D0200000000001E"
 			tasks: [{ id: "6E020A9E9EB59EF7", type: "checkmark" }]
@@ -282,6 +313,7 @@
 		}
 		{
 			dependencies: ["6D02000000000009"]
+			hide_until_deps_visible: true
 			id: "6D0200000000001F"
 			rewards: [{ id: "6F02159FED809C4C", type: "xp", xp: 30 }]
 			tasks: [{ count: 1L, id: "6E02A4E97D48DAE6", item: { count: 1, id: "ars_nouveau:imbuement_chamber" }, type: "item" }]
@@ -290,6 +322,7 @@
 		}
 		{
 			dependencies: ["6D02000000000007", "6D0200000000000D", "6D02000000000016", "6D02000000000011"]
+			hide_until_deps_visible: true
 			id: "6D02000000000020"
 			rewards: [{ id: "6F02F594974A0534", type: "xp", xp: 60 }]
 			tasks: [{ count: 1L, id: "6E0270C306E5EC87", item: { count: 1, id: "ars_elemental:advanced_prism" }, type: "item" }, { count: 1L, id: "6E02E1AF56FE5021", item: { count: 1, id: "ars_additions:handy_haversack" }, type: "item" }, { count: 2L, id: "6E0232EAF2CB6891", item: { count: 1, id: "ars_nouveau:source_gem_block" }, type: "item" }]

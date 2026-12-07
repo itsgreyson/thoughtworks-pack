@@ -84,11 +84,11 @@ hash = "380d81a0805baaa0cea3c96d4aea58efab60f0a5ab52d99b00613692cb9bfc6d"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/01_cogs_and_candles.snbt"
-hash = "7a71f5514f51aea3c2e26ec77ae3ec6245e0098ca45204714ef298580cd06c7e"
+hash = "58a425a9dcd5cc31e680c8ef48eb7660cd383e4ceffac697d45a39444858102d"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/02_arcane_awakening.snbt"
-hash = "f3e05181cd266c5187dc75eed5d502ba72157b858ee1c0cf458282e1978423a1"
+hash = "3eb8395780120a4afac13677cf1502286a845cd04287ae5bc8d932c49cb73c5c"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/s1_kitchen.snbt"
