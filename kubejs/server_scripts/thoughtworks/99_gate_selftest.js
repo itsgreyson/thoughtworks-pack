@@ -1,3 +1,4 @@
+var twGateFailsLast = null
 // Gate self-test (review M7, 2026-12-07). Gates "fail open": if a mod update changes a recipe, replaceInput silently does
 // nothing, or a second recipe for the same item appears, and the item is suddenly ungated. This checks the loaded recipes.
 // For every gated item below, EVERY loaded recipe that outputs it must contain its token. Runs at server start and with
@@ -25,7 +26,6 @@ var TW_GATES = {
 // MI hatch unpackers give back the casing/hull the hatch was built from, so they can't skip the token either.
 var TW_GATE_ALLOW = [/_uncraft$/, /^modern_industrialization:hatches\/.*\/unpacker\//]
 
-var twGateFailsLast = []  // was global.twGateFails: KubeJS 7 forbids assigning global in server scripts
 function twGateSelfTest(server) {
   var want = {}
   Object.keys(TW_GATES).forEach(tok => TW_GATES[tok].forEach(it => { want[it] = tok }))
@@ -67,8 +67,8 @@ ServerEvents.commandRegistry(event => {
     try {
       var res = twGateSelfTest(src.getServer())
       var lines = ['Gate self-test: ' + res.fails.length + ' open, ' + res.unchecked.length + ' unchecked (details in the log)'].concat(res.fails)
-      // sendSuccess works for players, the console and RCON alike
-      lines.forEach(l => src.sendSuccess(() => Text.of(l), false))
+      // sendSystemMessage works for players, the console and RCON alike (sendSuccess needs a Java Supplier)
+      lines.forEach(l => src.sendSystemMessage(Text.of(l)))
     } catch (e) {
       console.error('[thoughtworks] /twgates failed: ' + e)
       src.sendFailure(Text.of('/twgates failed: ' + e))
