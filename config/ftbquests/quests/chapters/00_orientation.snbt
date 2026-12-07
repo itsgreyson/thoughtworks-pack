@@ -191,6 +191,6 @@
 		}
 	]
 	images: [
-		{ height: 3.0d, id: "6A00000000000001", image: "greymatter:textures/quests/team_notes/ch00_crew_rota.png", rotation: -4.0d, width: 4.0d, x: 12.0d, y: 5.0d, hover: ["FORGE CREW: SHIFT ROTA", "Elias: core, rings", "Brann: metals", "Silas: spirits, source", "Mira: maps, scouting", "Cass: flight", "Hazel: soil, seeds", "Tobias: sky, shield", "Nobody touches the core alone. (E, that means you.)"] }
+		{ height: 6.0d, id: "6A00000000000001", image: "greymatter:textures/quests/team_notes/ch00_crew_rota.png", rotation: -4.0d, width: 8.0d, x: 12.5d, y: 5.0d, hover: ["FORGE CREW: SHIFT ROTA", "Elias: core, rings", "Brann: metals", "Silas: spirits, source", "Mira: maps, scouting", "Cass: flight", "Hazel: soil, seeds", "Tobias: sky, shield", "Nobody touches the core alone. (E, that means you.)"] }
 	]
 }

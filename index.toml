@@ -80,7 +80,7 @@ hash = "acc2528bfb834e136640bbdad2937a7503bf7353c9580c0511eced450c4386e2"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/00_orientation.snbt"
-hash = "73bb6ad8f306a8577a85449775bfd223963154243ffb70e171be1116ceb6a6c3"
+hash = "380d81a0805baaa0cea3c96d4aea58efab60f0a5ab52d99b00613692cb9bfc6d"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/01_cogs_and_candles.snbt"
