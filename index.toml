@@ -610,6 +610,10 @@ file = "kubejs/data/apothic_spawners/recipe/spawner_modifiers/youthful.json"
 hash = "ceaeb90c500443c771d6800d934dda86baa32c1eaf65ec4885c89e53763beea2"
 
 [[files]]
+file = "kubejs/data/astralsorcery/recipe/focal_combine/altar_illumination.json"
+hash = "c73a2c0f972fff645b9c2ce05716b9231b5154314e38eece5cc25e0d16e3eb38"
+
+[[files]]
 file = "kubejs/data/draconicevolution/neoforge/biome_modifier/nether_draconium_ore.json"
 hash = "2b925da45ae9ccc37f6f5ae1fd1f62fb64d9155a6df14a5d44e9d3ab6538cf9d"
 
