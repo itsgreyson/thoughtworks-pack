@@ -1,7 +1,9 @@
 // Pack rules (Greyson, 2026-12-07): no progression skipping.
 // 1. Chunk loading only through FTB Chunks (force-load claims). Every other mod's chunk loader is removed.
 // 2. No ore finders or X-ray. Oil finders stay (Immersive Petroleum survey, PneumaticCraft seismic sensor: they find
-//    fluid reservoirs the progression needs, not ores). Occultism's divination rod stays for now (its progression uses it).
+//    fluid reservoirs the progression needs, not ores). Occultism's divination rod is removed too
+//    (Greyson: only keep it if progression needs it; it does not, Demon's Dream / Otherworld Goggles show Otherworld blocks).
+//    Its one use, the True Sight Staff ritual, takes a spyglass instead.
 ServerEvents.recipes(event => {
   var gone = [
     // chunk loaders
@@ -15,7 +17,9 @@ ServerEvents.recipes(event => {
     // ore finders / X-ray
     'mekanism:seismic_vibrator', 'mekanism:seismic_reader',
     'advancedperipherals:geo_scanner',
-    'justdirethings:upgrade_orescanner', 'justdirethings:upgrade_orexray'
+    'justdirethings:upgrade_orescanner', 'justdirethings:upgrade_orexray',
+    'occultism:divination_rod'
   ]
   gone.forEach(id => event.remove({ output: id }))
+  event.replaceInput({ id: 'occultism:ritual/craft_true_sight_staff' }, 'occultism:divination_rod', 'minecraft:spyglass')
 })

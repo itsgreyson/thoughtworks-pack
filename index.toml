@@ -515,7 +515,7 @@ hash = "5da9c937b32ed6940c3282ac086fb37939124a68c81402e163e501bce7dc2251"
 
 [[files]]
 file = "kubejs/client_scripts/greymatter_jei.js"
-hash = "0c620060b7fbdbe6f06e65969ce0276082ff42e0ca2cdbc6336efc12e4e6a73d"
+hash = "8a25ee0e255449ff9b974cbd62815de1128b003ded63ea8f081ce336f4b20030"
 
 [[files]]
 file = "kubejs/data/ae2/tags/worldgen/biome/has_meteorites.json"
@@ -719,11 +719,11 @@ hash = "50d37e047a0053c08e4c817b5914ad74cfe1642985488a741e4a5245141573b3"
 
 [[files]]
 file = "kubejs/server_scripts/greymatter/01d_no_duplication.js"
-hash = "dd75b481bafb5df470dfe95ae63ccbfa81470ffe9ffaf18441fdc0940bd4dc28"
+hash = "ac9f6bca0fbc43b23f1d974d22f7f4691b7977c6470b24767a8bb69c0b9a190d"
 
 [[files]]
 file = "kubejs/server_scripts/greymatter/01e_no_shortcuts.js"
-hash = "347da15191b71fcb48223380ed79f50f2dcf1a387a69058af3b094ee81c7c14c"
+hash = "5c45e13461532cae608c138b2a80c2b37b14234ae820017190acc85bdf46d482"
 
 [[files]]
 file = "kubejs/server_scripts/greymatter/02_arcane_awakening.js"

@@ -19,9 +19,16 @@ ServerEvents.recipes(event => {
     'oritech:spawner_cage_block',
     'pneumaticcraft:pressurized_spawner',     // PNC: spawner copied from a real spawner's core
     'pneumaticcraft:spawner_extractor',
-    'pneumaticcraft:spawner_core'
+    'pneumaticcraft:spawner_core',
+    'ars_additions:source_spawner',           // Ars Additions: source-fuelled spawner for any jarred mob (Greyson: remove)
+    'reliquary:alkahestry_tome',              // Reliquary Alkahestry: redstone charge -> more diamonds/nether stars (Greyson: remove)
+    'reliquary:alkahestry_altar'
   ]
   gone.forEach(id => event.remove({ output: id }))
   // Reliquary: mob charm fragments + egg -> spawn egg (a spawn egg retypes any spawner)
   event.remove({ type: 'reliquary:fragment_to_spawn_egg' })
+  event.remove({ type: 'ars_additions:source_spawner' })
+  event.remove({ id: /^reliquary:alkahestry\// })
+  // Kept on purpose (Greyson): Ars Drygmy (early-game mob-drop alternative); Cataclysm Boss Respawner (no recipe, found
+  // in boss arenas; the practical way to refight a boss for boss data models).
 })
