@@ -7,7 +7,7 @@ ServerEvents.recipes(event => {
   event.remove({ id: 'mysticalagriculture:infusion_pedestal' })
   event.shaped('mysticalagriculture:infusion_altar', ['GXG', ' S ', 'SSS'], {
     G: '#c:ingots/gold', X: 'thoughtworks:cortex_arcane', S: 'minecraft:stone'
-  }).id(ID('infusion_altar'))
+  }).keepIngredient('thoughtworks:cortex_arcane').id(ID('infusion_altar')) // key, kept: the team's only Arcane Cortex also feeds Forge stage 3
   event.shaped('mysticalagriculture:infusion_pedestal', ['BGB', ' S ', ' S '], {
     B: 'create:brass_ingot', G: 'ars_nouveau:source_gem', S: 'minecraft:stone'
   }).id(ID('infusion_pedestal'))

@@ -543,7 +543,7 @@ hash = "c138c3f4f9ee7450632f7b43784e6480918b3e94c86d8b6dc9307ef871b1a2cc"
 
 [[files]]
 file = "kubejs/client_scripts/thoughtworks_jei.js"
-hash = "9569c274078878586329f43c8e74a1da29207bcc39e5b1fe60a93c3eb05e60a4"
+hash = "8817d76efa0fc33a01718d9de79db5d48906c0d7b9e1ae0161e0eb8fb92a6b5a"
 
 [[files]]
 file = "kubejs/data/ae2/tags/worldgen/biome/has_meteorites.json"
@@ -1551,7 +1551,7 @@ hash = "ac9f6bca0fbc43b23f1d974d22f7f4691b7977c6470b24767a8bb69c0b9a190d"
 
 [[files]]
 file = "kubejs/server_scripts/thoughtworks/01e_no_shortcuts.js"
-hash = "c5863c6a046fa9bdbba973155d1622893006e9f966cdcfac5ba68044b69c127c"
+hash = "11172210a5505207d4a4363aa34c591a9c8444193508e548c003e6cc7add7fef"
 
 [[files]]
 file = "kubejs/server_scripts/thoughtworks/02_arcane_awakening.js"
@@ -1559,7 +1559,7 @@ hash = "de7686b75bb9d4749e4d86ed4dac115bb2af9ff558b2a9e6abb96bf5e820c3ee"
 
 [[files]]
 file = "kubejs/server_scripts/thoughtworks/03_mystical_agriculture.js"
-hash = "6f770892ad6d0b8697017f9258bcaedc2555eef8b8322db3594d357392f34080"
+hash = "953b13b60964da19ca14326f687052f03c1e914096fd7155bf8dcbec599f360f"
 
 [[files]]
 file = "kubejs/server_scripts/thoughtworks/03_steel_and_sparks.js"
@@ -1567,7 +1567,7 @@ hash = "6d195abb9416aceeb8e4378d7079978d41f292df6fd842dc4b6017620eb57971"
 
 [[files]]
 file = "kubejs/server_scripts/thoughtworks/03b_botania.js"
-hash = "df2156e38ac5ed2b30c7e3624cdf17040dfa09b225069321efa9e2e2499c01b5"
+hash = "ba5e9f94056cd40c7af3dca66bdff2699722ba694c3bdef3a50178357216b434"
 
 [[files]]
 file = "kubejs/server_scripts/thoughtworks/04_industrial_revolution.js"

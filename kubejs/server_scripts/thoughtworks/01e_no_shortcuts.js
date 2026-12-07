@@ -7,8 +7,6 @@
 ServerEvents.recipes(event => {
   var gone = [
     // chunk loaders
-    'create_power_loader:empty_andesite_chunk_loader', 'create_power_loader:andesite_chunk_loader',
-    'create_power_loader:empty_brass_chunk_loader', 'create_power_loader:brass_chunk_loader',
     'immersiveengineering:chunk_loader',
     'ars_additions:ritual_chunk_loading',
     'pneumaticcraft:chunkloader_upgrade',
