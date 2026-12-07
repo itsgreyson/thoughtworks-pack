@@ -15,6 +15,9 @@ ServerEvents.recipes(event => {
 
   // MI's bronze boiler would also give #c:steam in ch2: gate it so MI stays ch4
   if (Platform.isLoaded('modern_industrialization')) {
+    // MI's assembler copies of the two gated recipes skip the token (gate self-test, 2026-12-07): remove them.
+    event.remove({ id: 'modern_industrialization:assembler_generated/steam_age/bronze/machine_casing' })
+    event.remove({ id: 'modern_industrialization:assembler_generated/electric_age/hull/lv_machine_hull' })
     event.replaceInput({ id: 'modern_industrialization:steam_age/bronze/boiler_asbl' }, 'minecraft:furnace', 'thoughtworks:neural_circuit_basic')
     event.remove({ id: 'modern_industrialization:assembler_generated/steam_age/bronze/boiler' })
   }
@@ -144,9 +147,9 @@ ServerEvents.recipes(event => {
   var STEAM = n => ({ type: 'modular_machinery_reborn:fluid', mode: 'input', fluid: { tag: 'c:steam', amount: n } })
   if (STILL) {
     event.shaped(Item.of('modular_machinery_reborn:controller', '[modular_machinery_reborn:machine="thoughtworks:source_still"]'),
-      ['SRS', 'BCB', 'SJS'],
-      { S: 'ars_nouveau:sourcestone', R: 'ars_nouveau:relay', B: 'steampowered:bronze_sheet', C: 'create:brass_casing', J: 'ars_nouveau:source_jar' }
-    ).id(ID('source_still_controller'))
+      ['SRS', 'BKB', 'CJC'],
+      { S: 'ars_nouveau:sourcestone', R: 'ars_nouveau:relay', B: 'steampowered:bronze_sheet', K: 'thoughtworks:sketch_source_still', C: 'create:brass_casing', J: 'ars_nouveau:source_jar' }
+    ).keepIngredient('thoughtworks:sketch_source_still').id(ID('source_still_controller'))
     event.shaped('modular_machinery_reborn:fluidinputhatch_normal', [' B ', 'PTP', ' A '],
       { B: 'steampowered:bronze_sheet', P: 'create:fluid_pipe', T: 'create:fluid_tank', A: 'create:andesite_casing' }).id(ID('still_fluid_hatch'))
     event.shaped('modular_machinery_reborn_ars:sourceinputhatch_big', [' R ', 'SJS', ' C '],

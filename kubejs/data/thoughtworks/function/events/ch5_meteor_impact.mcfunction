@@ -1,5 +1,5 @@
 # Field Guide "Meteors" entry (lore book thread)
-advancement grant @a[distance=..128] only thoughtworks:event/ch5_meteor
+execute at @e[type=minecraft:marker,tag=tw_meteor,limit=1] run advancement grant @a[distance=..256] only thoughtworks:event/ch5_meteor
 execute at @e[type=minecraft:marker,tag=tw_site] run place structure ae2:meteorite
 execute at @e[type=minecraft:marker,tag=tw_site] run particle minecraft:explosion_emitter ~ ~ ~ 3 2 3 0 5 force @a
 execute at @e[type=minecraft:marker,tag=tw_site] run particle minecraft:campfire_signal_smoke ~ ~2 ~ 3 1 3 0.01 80 force @a

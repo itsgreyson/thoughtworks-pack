@@ -143,11 +143,11 @@ ServerEvents.recipes(event => {
   var SPIN = su => ({ type: 'modular_machinery_reborn:kinetic', mode: 'input', rmp: 16, stress: su })
 
   if (CRADLE) {
-    // Controller: a brass frame with the Create parts the player already makes for ring 1.
+    // Controller: a brass frame with the Create parts the player already makes for ring 1, plus Elias's sketch (stays in the grid).
     event.shaped(Item.of('modular_machinery_reborn:controller', '[modular_machinery_reborn:machine="thoughtworks:ring_cradle"]'),
-      ['BTB', 'PCP', 'AAA'],
-      { B: 'create:brass_sheet', T: 'create:electron_tube', P: 'create:precision_mechanism', C: 'create:brass_casing', A: 'create:andesite_casing' }
-    ).id(ID('ring_cradle_controller'))
+      ['BKB', 'PCP', 'ATA'],
+      { B: 'create:brass_sheet', K: 'thoughtworks:sketch_ring_cradle', T: 'create:electron_tube', P: 'create:precision_mechanism', C: 'create:brass_casing', A: 'create:andesite_casing' }
+    ).keepIngredient('thoughtworks:sketch_ring_cradle').id(ID('ring_cradle_controller'))
     // Ports without MMR's modularium (it needs glowstone, and the Nether opens in ch3).
     event.shaped('modular_machinery_reborn:inputbus_normal', [' H ', 'BXB', ' A '],
       { H: 'minecraft:hopper', B: 'create:brass_sheet', X: '#c:chests/wooden', A: 'create:andesite_casing' }).id(ID('cradle_input_bus'))

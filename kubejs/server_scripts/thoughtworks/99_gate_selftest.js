@@ -22,8 +22,10 @@ var TW_GATES = {
 }
 
 // Recipes that can't skip a gate: they unpack a later product (MA block/tier uncrafting).
-var TW_GATE_ALLOW = [/_uncraft$/]
+// MI hatch unpackers give back the casing/hull the hatch was built from, so they can't skip the token either.
+var TW_GATE_ALLOW = [/_uncraft$/, /^modern_industrialization:hatches\/.*\/unpacker\//]
 
+var twGateFailsLast = []  // was global.twGateFails: KubeJS 7 forbids assigning global in server scripts
 function twGateSelfTest(server) {
   var want = {}
   Object.keys(TW_GATES).forEach(tok => TW_GATES[tok].forEach(it => { want[it] = tok }))
@@ -46,14 +48,14 @@ function twGateSelfTest(server) {
   fails.forEach(f => console.error('[thoughtworks] GATE OPEN: ' + f))
   unchecked.forEach(u => console.warn('[thoughtworks] gate unchecked: ' + u))
   console.info('[thoughtworks] gate self-test: ' + fails.length + ' open, ' + unchecked.length + ' unchecked')
-  global.twGateFails = fails
+  twGateFailsLast = fails
   return { fails: fails, unchecked: unchecked }
 }
 
 ServerEvents.loaded(event => { twGateSelfTest(event.server) })
 
 PlayerEvents.loggedIn(event => {
-  var f = global.twGateFails
+  var f = twGateFailsLast
   if (f && f.length > 0 && event.player.hasPermissions(2))
     event.player.tell(Text.red('[Thoughtworks] ' + f.length + ' recipe gate(s) are OPEN. Run /twgates for the list.'))
 })
@@ -61,10 +63,16 @@ PlayerEvents.loggedIn(event => {
 ServerEvents.commandRegistry(event => {
   var C = event.commands
   event.register(C.literal('twgates').requires(s => s.hasPermission(2)).executes(ctx => {
-    var res = twGateSelfTest(ctx.source.server)
-    var src = ctx.source
-    src.sendSystemMessage(Text.of('Gate self-test: ' + res.fails.length + ' open, ' + res.unchecked.length + ' unchecked (see log)'))
-    res.fails.forEach(f => src.sendSystemMessage(Text.red(f)))
+    var src = ctx.getSource()
+    try {
+      var res = twGateSelfTest(src.getServer())
+      var lines = ['Gate self-test: ' + res.fails.length + ' open, ' + res.unchecked.length + ' unchecked (details in the log)'].concat(res.fails)
+      // sendSuccess works for players, the console and RCON alike
+      lines.forEach(l => src.sendSuccess(() => Text.of(l), false))
+    } catch (e) {
+      console.error('[thoughtworks] /twgates failed: ' + e)
+      src.sendFailure(Text.of('/twgates failed: ' + e))
+    }
     return 1
   }))
 })

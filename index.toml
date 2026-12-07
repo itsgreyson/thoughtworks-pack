@@ -88,11 +88,11 @@ hash = "ca7c1d3fbdbdbaddca28ebef76db42c0bd2fdfab8976648f347d6ff219ac6731"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/01_cogs_and_candles.snbt"
-hash = "172642ec21b2999b245638915b93d2196cb4cb4963d2304521a0c4da0b5a77cf"
+hash = "387ddb59a9277dcc6c18d300900fd881af7151c194e9bdd8b8882d464da1e5b6"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/02_arcane_awakening.snbt"
-hash = "5a8f0a12863d5a2fa615e9e1147ede11bca58dd6696430cb71450a081e5bd727"
+hash = "085923a76294c16aff79b381b60bc1382e524f84a3fdac95c28def8ca9becf5e"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/s1_kitchen.snbt"
@@ -108,7 +108,7 @@ hash = "4c79be07014b3b3d3384822724bcd1cc6b79cb8fb824a99271187845064101cb"
 
 [[files]]
 file = "config/ftbquests/quests/lang/en_us.snbt"
-hash = "81dc3a9cafe0e32161eb3987ba73affef7351ecf285f0a32ffdef9b7a06df3a8"
+hash = "8ac6d607624f6317ab42fcb2dcffec5fc2a4722d91f87d98ecdb78f0c5b8c605"
 
 [[files]]
 file = "config/iceandfire/iaf-client.json"
@@ -134,7 +134,7 @@ hash = "0aea4c02572dc65d140072559de741c4816b964fa54904f462eb1c9a24942c15"
 
 [[files]]
 file = "config/quark-common.toml"
-hash = "9f03ade966f41db4836df91782030a5ce1aa213b96d69fa7e9ecd7151cb5ac4e"
+hash = "96df99ab20661dcba820f6a5bcb7d7625eed7180877527c00d0ddd970f3456fc"
 
 [[files]]
 file = "config/supplementaries-client.toml"
@@ -220,6 +220,10 @@ hash = "7a3d0f304d07261f5ebf906d798c4623ab2d32930797ae2b15fa24ecc38559f2"
 [[files]]
 file = "kubejs/assets/thoughtworks/textures/item/cortex_power.png"
 hash = "c28195986cbb19969b52f35603bfe979a0642ff85b45b971039604e6e845599c"
+
+[[files]]
+file = "kubejs/assets/thoughtworks/textures/item/cortex_steel.png"
+hash = "e827be9e9e6a8846d5e27e83075836be539665aad28087e4957aa0b6a437efd0"
 
 [[files]]
 file = "kubejs/assets/thoughtworks/textures/item/empty_cortex.png"
@@ -1099,7 +1103,7 @@ hash = "ae0a40b7f8909c4eeec05de82e2167e1076360f3906f632d65bed2ab260a6971"
 
 [[files]]
 file = "kubejs/data/thoughtworks/function/events/ch5_meteor_impact.mcfunction"
-hash = "95d79f64da76d0ccb99e7b5f26bc17a8f7e0aeb8c1748110540665b919e66352"
+hash = "7d41618cbd335607771d7d4b4e2b5b6a17b395f450ffa2fb7f68510f5e6a51ed"
 
 [[files]]
 file = "kubejs/data/thoughtworks/function/events/ch5_meteor_shower.mcfunction"
@@ -1350,6 +1354,10 @@ file = "kubejs/data/thoughtworks/tags/item/gate/ch15.json"
 hash = "79e5e0236b92d1d15a2ac92d2659b2030386bff8d45d00155b282791d5ca724c"
 
 [[files]]
+file = "kubejs/data/thoughtworks/team_cache/engineer_cache.json"
+hash = "14088300c715ffbfca05cee8e35804f1c3db660b1881f3029dc1a8e6902aa0ad"
+
+[[files]]
 file = "kubejs/data/twilightforest/loot_table/hill_1.json"
 hash = "70976c0dbc6026de8bb0ded57e82cefe86f68d63acac02290d467faed06d909b"
 
@@ -1367,7 +1375,7 @@ hash = "4a7a8fdfa6271a3a563f34106a79c2cfe093c30bb40bc8a1887c72572d1e41af"
 
 [[files]]
 file = "kubejs/server_scripts/thoughtworks/01_cogs_and_candles.js"
-hash = "2f63ac2b8b3b79283c172ee6b41d3c07bc2cf47cab4cfd6cb4cf07f4773328ac"
+hash = "55bcbd0dd1f73705445d5e5c5ecaf9cad810316c7397013c985187d3852f8c11"
 
 [[files]]
 file = "kubejs/server_scripts/thoughtworks/01b_basics.js"
@@ -1387,7 +1395,7 @@ hash = "9bf635fa5bd4d7e3e5d2664c18697d47153365ebdbe1f03717453c36f668b868"
 
 [[files]]
 file = "kubejs/server_scripts/thoughtworks/02_arcane_awakening.js"
-hash = "d04c3c811f8435d831ecd60f4abf72f4eb1552d5059c3f261d715c4adce2c847"
+hash = "2a8d52734404aa922939457d5b86384bb5d3271ac4105d0106eb761700142ee0"
 
 [[files]]
 file = "kubejs/server_scripts/thoughtworks/03_mystical_agriculture.js"
@@ -1419,7 +1427,7 @@ hash = "9749ab11b2096eb3813959196a2c9ef131c033aeb1ef761b1a9af5c0218b3ac7"
 
 [[files]]
 file = "kubejs/server_scripts/thoughtworks/99_gate_selftest.js"
-hash = "01167453f50c583e23b87c7d87ecf903e311deb20f8c6bafb7a8c62053213e61"
+hash = "a5a751a192c6540cac0793c639f5bec3df7b636c3c63e04e0ed15cecd0c240d1"
 
 [[files]]
 file = "kubejs/server_scripts/zz_dev_export.js"
@@ -1427,7 +1435,7 @@ hash = "70fb06ced6c60eb537848b4dc45e6ad80b0b0306990da642744cffa909df19d1"
 
 [[files]]
 file = "kubejs/startup_scripts/thoughtworks_items.js"
-hash = "7b8bce4e2e73cac3082ebdd17b1575dfbb5b2701af572ebdc51c263d900a85c1"
+hash = "566fdc4011f1f5bca77a335774a05747e9d96e7c6392fafee627c0f3fe42d0dc"
 
 [[files]]
 file = "mods/aces-spell-utils.pw.toml"
@@ -2057,11 +2065,6 @@ metafile = true
 [[files]]
 file = "mods/glodium.pw.toml"
 hash = "8b30d03470cc27030f42b6719cdb8975f163ed336fc8592f0277a4291bb08aec"
-metafile = true
-
-[[files]]
-file = "mods/gravestone-mod.pw.toml"
-hash = "d18f1ea4c6c1c2f99f18a8725d11e14c93abd29988df24c967794fc52e9c969c"
 metafile = true
 
 [[files]]
@@ -2720,8 +2723,8 @@ hash = "cf08653612ce37b29ebabf07c5dfce80c493927d4cb7760d68a361738fb54d1d"
 metafile = true
 
 [[files]]
-file = "mods/thoughtworks-0.1.37.jar"
-hash = "bf9f1f0d1501ab6a14afd792aa5613e5773f41575c02c9423bdeb778f6737f73"
+file = "mods/thoughtworks-0.1.43.jar"
+hash = "0073576f309937f94bf8eaee5ae31c3b78784afb4b583481c0c014ab717fe883"
 
 [[files]]
 file = "mods/tips.pw.toml"
