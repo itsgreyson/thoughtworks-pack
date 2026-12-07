@@ -1074,6 +1074,10 @@ file = "kubejs/data/greymatter/placement_gate/audit_ch02.json"
 hash = "f33e5dd3c025c7c5184d2590b8d25a077617db09eee344153d600c67d5fb2d8a"
 
 [[files]]
+file = "kubejs/data/greymatter/placement_gate/envirotech_legacy.json"
+hash = "e625c7a9ebacbb8abacaf748fe7d2f280a4c30faa41701d867906e69e919d802"
+
+[[files]]
 file = "kubejs/data/greymatter/placement_gate/magic_ch7_ch12.json"
 hash = "1ef855f3b34a2d8d9c43b134715919a1850ec22f4057a28a4fad583c29fc8caf"
 
@@ -1236,6 +1240,10 @@ hash = "7ac8e5605bf0f070f9040fc10594181b3c51c9f43bdd87891ecd64f6827c3a6b"
 [[files]]
 file = "kubejs/server_scripts/greymatter/07_12_magic_entry.js"
 hash = "e33f2f1a8d070bbcf6affd21fbf0ed37a3398419e49b1bc1b18b9888f187de51"
+
+[[files]]
+file = "kubejs/server_scripts/greymatter/09_envirotech.js"
+hash = "62f6298a0a52f5234912c38b3862789c6e4dc300228c897c00a15037b65e2c77"
 
 [[files]]
 file = "kubejs/server_scripts/greymatter/20_pollution.js"
@@ -1744,6 +1752,11 @@ metafile = true
 [[files]]
 file = "mods/entityculling.pw.toml"
 hash = "2245e143a7f25789d22a1807aeb0b240aba3bf542fe280d5759de9c49c48c564"
+metafile = true
+
+[[files]]
+file = "mods/environmental-tech-legacy.pw.toml"
+hash = "b56821c4183a7a575a068ccd67f051bc716d6ac3a039a64dfc6a1309800c3906"
 metafile = true
 
 [[files]]
@@ -2578,6 +2591,11 @@ metafile = true
 [[files]]
 file = "mods/valhelsia-core.pw.toml"
 hash = "f05197caaa06d6cf3807ae2d81928c4f5eff1336597b863207c6320ab7f2e4b0"
+metafile = true
+
+[[files]]
+file = "mods/valkyrielib.pw.toml"
+hash = "87c5e260c7385712f00bb380380b4c5fae8a7b67fbbba8901225030477ee24fa"
 metafile = true
 
 [[files]]

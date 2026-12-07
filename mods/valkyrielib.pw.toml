@@ -1,0 +1,13 @@
+name = "ValkyrieLib"
+filename = "valkyrielib-neoforge-1.21.1-3.2.2.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/58d5Rm2F/versions/SKrow8G1/valkyrielib-neoforge-1.21.1-3.2.2.jar"
+hash-format = "sha512"
+hash = "9f7ff12b74669af34b163e5acf1dd4bcfedaf1211e380dd3daf9d454d4d450daab7e6c375e356267599f041b84b93f16fa00e7022811b4009d37bf8c7a486663"
+
+[update]
+[update.modrinth]
+mod-id = "58d5Rm2F"
+version = "SKrow8G1"

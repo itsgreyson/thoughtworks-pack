@@ -1,0 +1,13 @@
+name = "Environmental Tech Legacy"
+filename = "envirotech_legacy-neoforge-1.21.1-2.2.2.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/jcRh8FVk/versions/cUdIX5c5/envirotech_legacy-neoforge-1.21.1-2.2.2.jar"
+hash-format = "sha512"
+hash = "18fe9fa3fb0d76fab706ba3eed40319e786d0570f16e1e644f86421e516e38fb1d7cab63f53bf38b9ef1aa20988fdb222622610b880f9023f0a5341ccdae0f55"
+
+[update]
+[update.modrinth]
+mod-id = "jcRh8FVk"
+version = "cUdIX5c5"

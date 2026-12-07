@@ -1,0 +1,4 @@
+{
+  "_comment": "Environmental Tech Legacy opens at ch9 (solar arrays, lightning rods); void miners ch10+ gated by the balance lane recipes. Value = chapter minus 1.",
+  "gate": { "envirotech_legacy": 8 }
+}
