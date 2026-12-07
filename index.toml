@@ -1526,6 +1526,10 @@ file = "kubejs/server_scripts/thoughtworks/03_mystical_agriculture.js"
 hash = "6f770892ad6d0b8697017f9258bcaedc2555eef8b8322db3594d357392f34080"
 
 [[files]]
+file = "kubejs/server_scripts/thoughtworks/06_mod_entries.js"
+hash = "47631823caeaf3ac8645ac510e866014f924cc8d03eb02a0e1e96b69a189e4ea"
+
+[[files]]
 file = "kubejs/server_scripts/thoughtworks/07_12_magic_entry.js"
 hash = "1dd52c662f095b55522e6723734c873d8b36765b7d13599604d8178955bf2532"
 
@@ -1551,7 +1555,7 @@ hash = "9749ab11b2096eb3813959196a2c9ef131c033aeb1ef761b1a9af5c0218b3ac7"
 
 [[files]]
 file = "kubejs/server_scripts/thoughtworks/99_gate_selftest.js"
-hash = "5bbf1e6526ae9800f7380a26d0bb041fe9031ae56684f5df88c486b5444396f1"
+hash = "c6285f90a0db92ad2d6bd82259c46e97929cffe2f68fd83c3ea9c1a01801f142"
 
 [[files]]
 file = "kubejs/startup_scripts/thoughtworks_items.js"

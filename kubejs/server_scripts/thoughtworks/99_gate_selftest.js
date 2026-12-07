@@ -6,14 +6,15 @@ var twGateFailsLast = null
 // Recipes whose type hides its ingredients (rituals, MI assemblers) are listed as "unchecked", not as passes.
 // When you add a gate, add its item here.
 var TW_GATES = {
+  'thoughtworks:cortex_industrial': ['aeronautics:adjustable_burner', 'aeronautics:propeller_bearing', 'aeronautics:gyroscopic_propeller_bearing', 'aeronautics:smart_propeller', 'aeronautics:andesite_propeller', 'aeronautics:steam_vent'],
   'thoughtworks:neural_circuit_basic': ['mekanism:metallurgic_infuser', 'simplyjetpacks:leather_strap', 'ironjetpacks:strap',
     'modern_industrialization:bronze_machine_casing', 'modern_industrialization:basic_machine_hull', 'modern_industrialization:bronze_boiler',
     'envirotech_legacy:solar_cont_1', 'thoughtworks:scrubber_controller', 'mysticalagriculture:prudentium_essence'],
   'thoughtworks:cortex_arcane': ['mysticalagriculture:infusion_altar'],
   'thoughtworks:cortex_network': ['mysticalagriculture:tertium_essence'],
-  'thoughtworks:cortex_occult': ['envirotech_legacy:solar_cont_2', 'neovitae:ara_vitae'],
+  'thoughtworks:cortex_occult': ['productivebees:centrifuge', 'envirotech_legacy:solar_cont_2', 'neovitae:ara_vitae'],
   'thoughtworks:cortex_beyond': ['mysticalagriculture:imperium_essence'],
-  'thoughtworks:cortex_lunar': ['envirotech_legacy:lightning_cont_1'],
+  'thoughtworks:cortex_lunar': ['solarflux:sp_1', 'envirotech_legacy:lightning_cont_1'],
   'thoughtworks:cortex_power': ['mysticalagriculture:supremium_essence', 'envirotech_legacy:void_ore_miner_cont_1',
     'envirotech_legacy:void_res_miner_cont_1', 'envirotech_legacy:void_botanic_miner_cont_1'],
   'thoughtworks:cortex_martian': ['mysticalagradditions:insanium_essence'],
@@ -24,7 +25,8 @@ var TW_GATES = {
 
 // Recipes that can't skip a gate: they unpack a later product (MA block/tier uncrafting).
 // MI hatch unpackers give back the casing/hull the hatch was built from, so they can't skip the token either.
-var TW_GATE_ALLOW = [/_uncraft$/, /^modern_industrialization:hatches\/.*\/unpacker\//]
+// aeronautics wooden <-> andesite propeller swaps need a gated propeller to start with.
+var TW_GATE_ALLOW = [/_uncraft$/, /^aeronautics:.*_propeller_from_andesite$/, /^modern_industrialization:hatches\/.*\/unpacker\//]
 
 function twGateSelfTest(server) {
   var want = {}
