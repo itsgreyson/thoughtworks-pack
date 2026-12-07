@@ -702,6 +702,10 @@ file = "kubejs/data/nova_structures/enchantment/shulker_miniboss.json"
 hash = "1f6c2e164fc0e857580312fbf2bb496d7a6a12425d52698a3a2e6646b1a944c6"
 
 [[files]]
+file = "kubejs/data/occultism/recipe/ritual/craft_true_sight_staff.json"
+hash = "fcfb66bbf92c15d3b0a24125e789adf8c9ea5ab07baa216370c302f0f968e004"
+
+[[files]]
 file = "kubejs/server_scripts/greymatter/00_orientation.js"
 hash = "15e22702cb2ac7acdc196c97a0263e6e9f5e76b2b787176fc1058839b6cf0b8e"
 
@@ -723,7 +727,7 @@ hash = "ac9f6bca0fbc43b23f1d974d22f7f4691b7977c6470b24767a8bb69c0b9a190d"
 
 [[files]]
 file = "kubejs/server_scripts/greymatter/01e_no_shortcuts.js"
-hash = "5c45e13461532cae608c138b2a80c2b37b14234ae820017190acc85bdf46d482"
+hash = "5692d04ec237e09959973b7b599ccdd47eb15280a89e9349215f9d8831479f36"
 
 [[files]]
 file = "kubejs/server_scripts/greymatter/02_arcane_awakening.js"

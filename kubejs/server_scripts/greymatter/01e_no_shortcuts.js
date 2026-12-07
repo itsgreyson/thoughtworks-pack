@@ -21,5 +21,6 @@ ServerEvents.recipes(event => {
     'occultism:divination_rod'
   ]
   gone.forEach(id => event.remove({ output: id }))
-  event.replaceInput({ id: 'occultism:ritual/craft_true_sight_staff' }, 'occultism:divination_rod', 'minecraft:spyglass')
+  // True Sight Staff ritual: the divination rod slot is a spyglass via a datapack override
+  // (kubejs/data/occultism/recipe/ritual/craft_true_sight_staff.json); replaceInput doesn't reach occultism:ritual.
 })
