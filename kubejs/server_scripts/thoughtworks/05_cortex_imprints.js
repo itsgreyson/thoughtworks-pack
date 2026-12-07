@@ -5,7 +5,7 @@
 // Items come from startup_scripts/thoughtworks_items.js (needs a restart), so this file is skipped until they exist.
 ServerEvents.recipes(event => {
   var ok = false
-  try { ok = !Item.of('thoughtworks:imprint_network').isEmpty() } catch (e) { ok = false }
+  try { ok = Item.exists('thoughtworks:imprint_network') } catch (e) { ok = false }
   if (!ok) return
   ;['create', 'arcane', 'steel', 'industrial', 'network', 'occult', 'beyond', 'power', 'lunar', 'martian', 'inner',
     'glacio', 'life', 'draconic'].forEach(c => {

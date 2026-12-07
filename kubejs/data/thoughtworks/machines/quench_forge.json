@@ -1,0 +1,87 @@
+{
+ "registry_name": "thoughtworks:quench_forge",
+ "name": "Brann's Quench Forge",
+ "color": "#FFB4552D",
+ "structure": {
+  "pattern": [
+   [
+    "TTTTTTTTT",
+    "TBBBBBBBT",
+    "TBBRRRBBT",
+    "TBBRRRBBT",
+    "TBBRRRBBT",
+    "TBBBBBBBT",
+    "TTTTTTTTT"
+   ],
+   [
+    "SWI m EOS",
+    " BB      ",
+    "   B     ",
+    "   B     ",
+    "   B     ",
+    " BB    C ",
+    "S       S"
+   ],
+   [
+    "S       S",
+    "         ",
+    "         ",
+    "         ",
+    "         ",
+    "       C ",
+    "S       S"
+   ],
+   [
+    "S       S",
+    "         ",
+    "         ",
+    "         ",
+    "         ",
+    "       C ",
+    "S       S"
+   ],
+   [
+    "S       S",
+    "         ",
+    "         ",
+    "    H    ",
+    "         ",
+    "       L ",
+    "S       S"
+   ],
+   [
+    "S       S",
+    "         ",
+    "         ",
+    "    F    ",
+    "         ",
+    "         ",
+    "S       S"
+   ],
+   [
+    "GGGGGGGGG",
+    "G   G   G",
+    "G   G   G",
+    "G   G   G",
+    "G   G   G",
+    "G   G   G",
+    "GGGGGGGGG"
+   ]
+  ],
+  "keys": {
+   "T": "immersiveengineering:treated_wood_horizontal",
+   "B": "immersiveengineering:blastbrick",
+   "R": "immersiveengineering:blastbrick_reinforced",
+   "S": "immersiveengineering:sheetmetal_steel",
+   "G": "immersiveengineering:steel_scaffolding_standard",
+   "H": "immersiveengineering:heavy_engineering",
+   "F": "immersiveengineering:steel_fence",
+   "C": "immersiveengineering:coil_lv",
+   "L": "minecraft:lightning_rod",
+   "I": "#modular_machinery_reborn:inputbus",
+   "O": "#modular_machinery_reborn:outputbus",
+   "W": "#modular_machinery_reborn:fluidinputhatch",
+   "E": "#modular_machinery_reborn:energyinputhatch"
+  }
+ }
+}

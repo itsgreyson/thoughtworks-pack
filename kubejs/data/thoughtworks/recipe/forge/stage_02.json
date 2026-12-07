@@ -39,5 +39,6 @@
     "thoughtworks:lapis",
     "thoughtworks:redstone"
   ],
-  "chapter": 2
+  "chapter": 2,
+  "next_note": false
 }

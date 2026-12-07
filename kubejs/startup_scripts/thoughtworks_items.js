@@ -28,17 +28,28 @@ const CORTEXES = [
 StartupEvents.registry('item', e => {
   CIRCUITS.forEach(([id, name, rarity]) => e.create(`thoughtworks:${id}`).displayName(name).rarity(rarity))
   CORTEXES.forEach(([id, name, tip]) => e.create(`thoughtworks:${id}`).displayName(name).rarity('rare').maxStackSize(16).tooltip(Text.gray(tip)))
+  // Cortex imprints (review M7, 2026-12-07): a cortex is a key and only Forge stages consume it. Altars and in-world
+  // recipes that cannot hand an ingredient back take an imprint instead: Empty Cortex Shell + cortex (kept) in a grid.
+  CORTEXES.forEach(([id, name]) => e.create(`thoughtworks:imprint_${id.substring(7)}`).displayName(`${name} Imprint`).rarity('uncommon')
+    .tooltip(Text.gray('A shell pressed against a finished cortex. Altars use this up; the cortex stays with you.')))
   e.create('thoughtworks:synaptic_alloy_ingot').displayName('Synaptic Alloy Ingot').tag('c:ingots/synaptic_alloy').tag('c:ingots')
   e.create('thoughtworks:synaptic_alloy_nugget').displayName('Synaptic Alloy Nugget').tag('c:nuggets/synaptic_alloy').tag('c:nuggets')
   e.create('thoughtworks:synaptic_alloy_plate').displayName('Synaptic Alloy Plate').tag('c:plates/synaptic_alloy').tag('c:plates')
   e.create('thoughtworks:neural_dust').displayName('Neural Dust').tag('c:dusts/neural').tag('c:dusts')
   e.create('thoughtworks:grey_matter_fragment').displayName('Grey Matter Fragment').rarity('uncommon')
   e.create('thoughtworks:thought_crystal').displayName('Thought Crystal').rarity('uncommon').tag('c:gems/thought').tag('c:gems')
+  // Spine tier parts (DESIGN_DEPTH.md): made only in that chapter's multiblock; each ring from 3 on needs them
+  e.create('thoughtworks:steel_frame').displayName('Steel Frame').rarity('common').tooltip(Text.gray('Tier part, ch3. Tempered in the Quench Forge.'))
+  // Boss trophy (review M2): only the Elder Guardian drops it (loot modifier elder_scale); Forge stage 04 takes one
+  e.create('thoughtworks:elder_scale').displayName('Elder Scale').rarity('rare').maxStackSize(16).tooltip(Text.gray('Torn from an Elder Guardian. The Forge wants proof.'))
+  e.create('thoughtworks:industrial_core').displayName('Industrial Core').rarity('uncommon').tooltip(Text.gray('Tier part, ch4. Built on the Assembly Hall line.'))
   e.create('thoughtworks:empty_cortex').displayName('Empty Cortex Shell').maxStackSize(16)
   // Multiblock sketches (Greyson 2026-12-07): found while exploring; each controller recipe needs its sketch, which stays
-  // in the grid (keepIngredient on the controller recipe; a self containerItem resolves to air). Text: lore/OUTPOSTS.md. ch1 in the lab cache, ch2 at Cass's glider shed (fallback: lab cache).
+  // in the grid (keepIngredient on the controller recipe; a self containerItem resolves to air). Text: lore/OUTPOSTS.md. ch1-2 in the lab cache (ch2 moves to Cass's glider shed after release), ch3+ in outpost chests (loot table thoughtworks:outposts/chNN).
   ;[['ring_cradle', 'Sketch: Ring Cradle', ['RING CRADLE, rev. 4. Holds a ring still while the Forge decides whether it likes it.', "Brass frame, shaft in from below, nothing magic near it until it's turning. \u2014 E."]],
-    ['source_still', 'Sketch: Source Still', ["SOURCE STILL. Rowan's maths, my plumbing. Steam in the bottom, source out the top,", "and do NOT let Brann 'improve' the valve. \u2014 Cass.", 'In the margin: "Footnote: the valve is fine." \u2014 R.']]
+    ['source_still', 'Sketch: Source Still', ["SOURCE STILL. Rowan's maths, my plumbing. Steam in the bottom, source out the top,", "and do NOT let Brann 'improve' the valve. \u2014 Cass.", 'In the margin: "Footnote: the valve is fine." \u2014 R.']],
+    ['quench_forge', 'Sketch: Quench Forge', ["QUENCH FORGE. Coke in, steel out, lightning through it while it's hot.", 'Keep the pool cold. Keep your hands out of the pool. \u2014 Brann.', '(Scorched at one corner.)']],
+    ['assembly_hall', 'Sketch: Assembly Hall', ['ASSEMBLY HALL, final plan. Five stations, one line, nobody waits.', 'Build it bigger than you think. You will want it bigger. \u2014 G. (foreman)']]
   ].forEach(s => {
     var b = e.create('thoughtworks:sketch_' + s[0]).displayName(s[1]).rarity('uncommon').maxStackSize(1)
       .texture('minecraft:item/paper').tag('thoughtworks:sketches')

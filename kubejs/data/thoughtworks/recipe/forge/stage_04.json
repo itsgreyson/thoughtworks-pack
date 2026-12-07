@@ -1,0 +1,53 @@
+{
+  "type": "thoughtworks:forge_stage",
+  "stage": 4,
+  "ring": "thoughtworks:forge_ring_04",
+  "note": "thoughtworks:engineer_note_04",
+  "duration": 12000,
+  "inputs": [
+    {
+      "kind": "item",
+      "ingredient": {
+        "item": "thoughtworks:empty_cortex"
+      },
+      "count": 1,
+      "once": true
+    },
+    {
+      "kind": "item",
+      "ingredient": {
+        "item": "thoughtworks:cortex_steel"
+      },
+      "count": 1,
+      "once": true
+    },
+    {
+      "kind": "item",
+      "ingredient": {
+        "item": "thoughtworks:elder_scale"
+      },
+      "count": 1,
+      "once": true
+    },
+    {
+      "kind": "energy",
+      "per_tick": 1024
+    },
+    {
+      "kind": "item",
+      "ingredient": {
+        "item": "mekanism:alloy_infused"
+      },
+      "every": 600
+    }
+  ],
+  "result": {
+    "id": "thoughtworks:cortex_industrial",
+    "count": 1
+  },
+  "grants": [
+    "thoughtworks:osmium",
+    "thoughtworks:tin"
+  ],
+  "chapter": 4
+}

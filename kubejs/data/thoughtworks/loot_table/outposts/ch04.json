@@ -9,6 +9,15 @@
      "name": "thoughtworks:engineer_note_04"
     }
    ]
+  },
+  {
+   "rolls": 1,
+   "entries": [
+    {
+     "type": "minecraft:item",
+     "name": "thoughtworks:sketch_assembly_hall"
+    }
+   ]
   }
  ]
 }

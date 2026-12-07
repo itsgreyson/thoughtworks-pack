@@ -1,0 +1,77 @@
+{
+ "registry_name": "thoughtworks:assembly_hall",
+ "name": "Gideon's Assembly Hall",
+ "color": "#FF5A6E78",
+ "structure": {
+  "pattern": [
+   [
+    "ZZZZZZZZZZZZZ",
+    "KKKKKKKKKKKKK",
+    "KKKKKKKKKKKKK",
+    "LLLLLLLLLLLLL",
+    "KKKKKKKKKKKKK",
+    "KKKKKKKKKKKKK",
+    "ZZZZZZZZZZZZZ"
+   ],
+   [
+    "P IIE m O   P",
+    "   H  H  H   ",
+    "             ",
+    "rrrrrrrrrrrrr",
+    "             ",
+    "   H  H  H   ",
+    "P     P     P"
+   ],
+   [
+    "P           P",
+    "   Q  Q  Q   ",
+    "             ",
+    "             ",
+    "             ",
+    "   Q  Q  Q   ",
+    "P     P     P"
+   ],
+   [
+    "P           P",
+    "   F  F  F   ",
+    "             ",
+    "             ",
+    "             ",
+    "   F  F  F   ",
+    "P     P     P"
+   ],
+   [
+    "P           P",
+    "             ",
+    "             ",
+    "             ",
+    "             ",
+    "             ",
+    "P     P     P"
+   ],
+   [
+    "SSSSSSSSSSSSS",
+    "S     S     S",
+    "S     S     S",
+    "S     S     S",
+    "S     S     S",
+    "S     S     S",
+    "SSSSSSSSSSSSS"
+   ]
+  ],
+  "keys": {
+   "Z": "chipped:hazard_yellow_concrete",
+   "K": "immersiveengineering:concrete",
+   "L": "immersiveengineering:light_engineering",
+   "P": "mekanism:steel_casing",
+   "S": "immersiveengineering:steel_scaffolding_standard",
+   "H": "immersiveengineering:heavy_engineering",
+   "Q": "immersiveengineering:rs_engineering",
+   "F": "immersiveengineering:steel_fence",
+   "r": "minecraft:rail",
+   "I": "#modular_machinery_reborn:inputbus",
+   "O": "#modular_machinery_reborn:outputbus",
+   "E": "#modular_machinery_reborn:energyinputhatch"
+  }
+ }
+}

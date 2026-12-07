@@ -295,7 +295,7 @@
 			hide_until_deps_visible: true
 			id: "6D0100000000001F"
 			rewards: [{ id: "6F013475F1843E81", type: "xp", xp: 40 }]
-			tasks: [{ count: 1L, id: "6E015A92D91458DD", item: { count: 1, id: "modular_machinery_reborn:controller" }, type: "item" }]
+			tasks: [{ count: 1L, id: "6E015A92D91458DD", item: { components: { "modular_machinery_reborn:machine": "thoughtworks:ring_cradle" }, count: 1, id: "modular_machinery_reborn:controller" }, match_components: "fuzzy", type: "item" }]
 			x: 15.0d
 			y: -2.0d
 		}

@@ -1,0 +1,55 @@
+{
+  "type": "thoughtworks:forge_stage",
+  "stage": 3,
+  "ring": "thoughtworks:forge_ring_03",
+  "note": "thoughtworks:engineer_note_03",
+  "duration": 9600,
+  "inputs": [
+    {
+      "kind": "item",
+      "ingredient": {
+        "item": "thoughtworks:empty_cortex"
+      },
+      "count": 1,
+      "once": true
+    },
+    {
+      "kind": "item",
+      "ingredient": {
+        "item": "thoughtworks:cortex_arcane"
+      },
+      "count": 1,
+      "once": true
+    },
+    {
+      "kind": "item",
+      "ingredient": {
+        "item": "mowziesmobs:wrought_axe"
+      },
+      "count": 1,
+      "once": true
+    },
+    {
+      "kind": "energy",
+      "per_tick": 256
+    },
+    {
+      "kind": "item",
+      "ingredient": {
+        "item": "immersiveengineering:coal_coke"
+      },
+      "every": 600
+    }
+  ],
+  "result": {
+    "id": "thoughtworks:cortex_steel",
+    "count": 1
+  },
+  "grants": [
+    "thoughtworks:nether_quartz",
+    "thoughtworks:aluminum",
+    "thoughtworks:silver"
+  ],
+  "chapter": 3,
+  "next_note": false
+}
