@@ -137,6 +137,10 @@ file = "config/quark-common.toml"
 hash = "96df99ab20661dcba820f6a5bcb7d7625eed7180877527c00d0ddd970f3456fc"
 
 [[files]]
+file = "config/solarflux/recipes.cfg"
+hash = "b5d70c166f296ead66566b495808fb89b11a8a66921102974a8df6d729cc320e"
+
+[[files]]
 file = "config/supplementaries-client.toml"
 hash = "749f139a5e6654b7ff13aea9bc4d13c61694b3bfdc9cf05e4acd872205f3536d"
 preserve = true
@@ -1527,7 +1531,7 @@ hash = "6f770892ad6d0b8697017f9258bcaedc2555eef8b8322db3594d357392f34080"
 
 [[files]]
 file = "kubejs/server_scripts/thoughtworks/06_mod_entries.js"
-hash = "47631823caeaf3ac8645ac510e866014f924cc8d03eb02a0e1e96b69a189e4ea"
+hash = "6a5740d39ec7bce7e9702bcc636d915702628f7cef5a26993de3f7a6ecfd0d9d"
 
 [[files]]
 file = "kubejs/server_scripts/thoughtworks/07_12_magic_entry.js"

@@ -17,7 +17,7 @@ ServerEvents.recipes(event => {
   // propeller on a bearing; levitite needs End stone (ch12). Envelopes alone don't lift, so they stay ungated.
   var IND = 'thoughtworks:cortex_industrial'
   swap('aeronautics:adjustable_burner', 1, ['SKS', 'SCS', 'ARA'],
-    { S: '#c:plates/iron', C: 'aeronautics:burner_fire', A: 'create:andesite_alloy', R: '#c:dusts/redstone' }, IND, true, 5)
+    { S: '#c:plates/iron', C: 'create:blaze_burner', A: 'create:andesite_alloy', R: '#c:dusts/redstone' }, IND, true, 5)
   swap('aeronautics:propeller_bearing', 1, [' A ', 'KS ', ' B '],
     { A: '#minecraft:wooden_slabs', S: '#c:plates/iron', B: 'create:brass_casing' }, IND, true, 5)
   swap('aeronautics:gyroscopic_propeller_bearing', 1, [' A ', 'KG ', ' B '],
@@ -31,6 +31,9 @@ ServerEvents.recipes(event => {
 
   // Solar Flux: ch9 -> Lunar Cortex. Tier 1 panel; every higher tier is made from the tier below.
   // Output nerf stays a ch9 job (DESIGN.md: passive power stays modest).
+  // Solar Flux registers its recipes in code: remove-by-output misses them, remove by id instead.
+  event.remove({ id: 'solarflux:solar_panel_1' })
+  event.remove({ id: 'solarflux:sp_1' })
   swap('solarflux:sp_1', 1, ['MMM', 'RKR', 'III'],
     { M: 'solarflux:mirror', R: '#c:dusts/redstone', I: '#c:ingots/iron' }, 'thoughtworks:cortex_lunar', true, 9)
 
