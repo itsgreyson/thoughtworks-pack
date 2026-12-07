@@ -76,7 +76,7 @@ hash = "11c8bebd06d4910cd9617e0585ad8b67132af26a4b936a3d75c5d637cf93322e"
 
 [[files]]
 file = "config/ftbchunks-world.snbt"
-hash = "5e4672b7728994a569477f3d4edc853de755dc9ea091e09c4754ca40c97ffc3a"
+hash = "2bc6b6c1f1165955610cb952527b91e1715589c7018eb156b0fecbeb22bd7ce2"
 
 [[files]]
 file = "config/ftbquests/quests/chapter_groups.snbt"
@@ -134,7 +134,7 @@ hash = "0aea4c02572dc65d140072559de741c4816b964fa54904f462eb1c9a24942c15"
 
 [[files]]
 file = "config/quark-common.toml"
-hash = "96df99ab20661dcba820f6a5bcb7d7625eed7180877527c00d0ddd970f3456fc"
+hash = "f40832b7ad1f69f4e5d1f34fecf3e37639dd6b2900f6923276f64c084682e613"
 
 [[files]]
 file = "config/solarflux/recipes.cfg"
@@ -363,7 +363,7 @@ hash = "c8b35294097a61ce2b3982bb000adc10fb41b64608358eba84ed2ef9391677b9"
 
 [[files]]
 file = "kubejs/assets/thoughtworks/tips/bosses.json"
-hash = "a93e9f19ae203362e1fbc7056b19b40de236675dbf081c3d90908c5969f85752"
+hash = "444c154c316f11d64f54cdb49abc2469e35c4ee4295ff2e23ca47565a14f6632"
 
 [[files]]
 file = "kubejs/assets/thoughtworks/tips/brass.json"
@@ -1931,11 +1931,6 @@ hash = "39499039e11a6e0f50542d80af94c172342fdb686f3a59d5ee4457d978a54e75"
 metafile = true
 
 [[files]]
-file = "mods/create-power-loader.pw.toml"
-hash = "d1a7402cc94a8a857d380f68bb9a19d8981a2b3223068a53d9054e97232f4167"
-metafile = true
-
-[[files]]
 file = "mods/create-steam-powered.pw.toml"
 hash = "9a399bb05a12c74edd0014d09178b71bc0ffdb5152f3b457a0f294bf21751745"
 metafile = true
@@ -2851,8 +2846,8 @@ hash = "cf08653612ce37b29ebabf07c5dfce80c493927d4cb7760d68a361738fb54d1d"
 metafile = true
 
 [[files]]
-file = "mods/thoughtworks-0.1.43.jar"
-hash = "0073576f309937f94bf8eaee5ae31c3b78784afb4b583481c0c014ab717fe883"
+file = "mods/thoughtworks-0.1.46.jar"
+hash = "dcbcbe54c3cfdff34ab315441c8dafe5a37f3086e5b232ac1bfe98e68018a03c"
 
 [[files]]
 file = "mods/tips.pw.toml"

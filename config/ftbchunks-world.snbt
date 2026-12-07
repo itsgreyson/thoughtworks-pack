@@ -111,7 +111,7 @@
 		# AVERAGE: use the average of all members' limits.
 		# Default: "largest"
 		# Valid values: "largest", "owner", "sum", "average"
-		party_limit_mode: "largest"
+		party_limit_mode: "sum"
 	}
 	dev: {
 		# Enable dev commands
