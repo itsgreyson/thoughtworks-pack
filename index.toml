@@ -1559,7 +1559,7 @@ hash = "9749ab11b2096eb3813959196a2c9ef131c033aeb1ef761b1a9af5c0218b3ac7"
 
 [[files]]
 file = "kubejs/server_scripts/thoughtworks/99_gate_selftest.js"
-hash = "c6285f90a0db92ad2d6bd82259c46e97929cffe2f68fd83c3ea9c1a01801f142"
+hash = "0bffd54e3488a30402fae8f9db3b96208cf7df9444c50c8fdc189e0989d09e09"
 
 [[files]]
 file = "kubejs/startup_scripts/thoughtworks_items.js"

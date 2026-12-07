@@ -42,8 +42,9 @@ function twGateSelfTest(server) {
     if (TW_GATE_ALLOW.some(re => re.test(String(h.id())))) return
     var ings = r.getIngredients()
     if (ings.isEmpty()) { unchecked.push(h.id() + ' -> ' + out); return }
-    var tokStack = Item.of(tok), ok = false
-    ings.forEach(i => { if (i.test(tokStack)) ok = true })
+    var tokStack = Item.of(tok), outStack = Item.of(out), ok = false
+    // a recipe that takes the gated item itself (reset/copy recipes, e.g. Solar Flux sp_1 -> sp_1) can't skip the gate
+    ings.forEach(i => { if (i.test(tokStack) || i.test(outStack)) ok = true })
     if (!ok) fails.push(h.id() + ' makes ' + out + ' without ' + tok)
   })
   Object.keys(want).forEach(it => { if (!seen[it]) unchecked.push('no readable recipe for ' + it) })
