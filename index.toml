@@ -79,6 +79,10 @@ file = "config/fancymenu/options.txt"
 hash = "11c8bebd06d4910cd9617e0585ad8b67132af26a4b936a3d75c5d637cf93322e"
 
 [[files]]
+file = "config/fml.toml"
+hash = "78551cce9b7cf94dfd68af49513d84d5bc959b2f2e6cafd808ea911d8a62bb1c"
+
+[[files]]
 file = "config/ftbchunks-world.snbt"
 hash = "2bc6b6c1f1165955610cb952527b91e1715589c7018eb156b0fecbeb22bd7ce2"
 
@@ -1475,7 +1479,7 @@ hash = "29cec004c4e9b9218e647579c1bc337f28b84ef884f145e5ef44b1ae41069685"
 
 [[files]]
 file = "kubejs/data/thoughtworks/tags/worldgen/structure/outpost/ch03.json"
-hash = "d4a5e1ed99534d8fac348e90956eb515cd0e9ea4772eb30aab07dfe756727ef3"
+hash = "f604dd51e23de58713728fdaa27f91b7062f9c658e115586c6496be1b62b020d"
 
 [[files]]
 file = "kubejs/data/thoughtworks/tags/worldgen/structure/outpost/ch04.json"
