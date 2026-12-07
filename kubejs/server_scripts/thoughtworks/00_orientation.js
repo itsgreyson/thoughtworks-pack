@@ -18,7 +18,7 @@ ServerEvents.recipes(event => {
   if (Platform.isLoaded('createbigcannons')) event.remove({ id: 'createbigcannons:mixing/alloy_steel' })
   if (Platform.isLoaded('ad_astra')) event.remove({ id: 'ad_astra:alloying/steel_ingot_from_alloying_iron_ingot_and_barrier' })
 
-  // Jetpacks are chapter 4: both strap recipes need an Advanced Neural Circuit
+  // Jetpacks are chapter 4: both strap recipes need a Basic Neural Circuit
   if (Platform.isLoaded('simplyjetpacks')) {
     event.remove({ id: 'simplyjetpacks:leather_strap' })
     event.shaped('simplyjetpacks:leather_strap', ['LIL', 'LNL'], { L: '#c:leathers', I: '#c:ingots/iron', N: 'thoughtworks:neural_circuit_basic' }).id(ID('leather_strap'))
@@ -28,7 +28,7 @@ ServerEvents.recipes(event => {
     event.shaped('ironjetpacks:strap', [' I ', 'LNL', ' I '], { L: '#c:leathers', I: '#c:nuggets/iron', N: 'thoughtworks:neural_circuit_basic' }).id(ID('strap'))
   }
 
-  // Mekanism is chapter 4: its entry machine needs an Advanced Neural Circuit (in place, keeps the recipe id)
+  // Mekanism is chapter 4: its entry machine needs a Basic Neural Circuit (in place, keeps the recipe id)
   if (Platform.isLoaded('mekanism')) {
     event.replaceInput({ id: 'mekanism:metallurgic_infuser' }, 'minecraft:furnace', 'thoughtworks:neural_circuit_basic')
   }

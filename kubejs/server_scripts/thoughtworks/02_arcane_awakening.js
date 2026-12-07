@@ -6,8 +6,8 @@ ServerEvents.recipes(event => {
   var RING2 = 'thoughtworks:' + 'forge_ring_02'
 
   // Steam (ch2): Create: Steam Powered bronze boiler + burner -> steampowered:steam (tagged #c:steam below).
-  // Modern Industrialization (incl. its steam age) is ch4: its bronze machine casing needs an Advanced Neural Circuit.
-  // Its ELECTRIC age entry (LV machine hull) needs an Advanced Neural Circuit (ch4).
+  // Modern Industrialization (incl. its steam age) is ch4: its bronze machine casing needs a Basic Neural Circuit.
+  // Its ELECTRIC age entry (LV machine hull) needs a Basic Neural Circuit (ch4).
   if (Platform.isLoaded('modern_industrialization')) {
     event.replaceInput({ id: 'modern_industrialization:steam_age/bronze/machine_casing_asbl' }, '#c:gears/bronze', 'thoughtworks:neural_circuit_basic')
     event.replaceInput({ id: 'modern_industrialization:electric_age/hull/lv_machine_hull_asbl' }, 'modern_industrialization:analog_circuit', 'thoughtworks:neural_circuit_basic')

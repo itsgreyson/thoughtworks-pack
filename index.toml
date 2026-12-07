@@ -655,15 +655,15 @@ hash = "fcfb66bbf92c15d3b0a24125e789adf8c9ea5ab07baa216370c302f0f968e004"
 
 [[files]]
 file = "kubejs/data/spectrum/recipe/crafting_table/pedestal_basic_amethyst.json"
-hash = "b8a976efd6f87f4d6b11fc45ac932fffbfd5e2c3f01f92611092a313ab09c970"
+hash = "b0ad30018d65502bfcbb0d6490d0d7b041a78f391e5eecd5ad2a13f0b191f1b7"
 
 [[files]]
 file = "kubejs/data/spectrum/recipe/crafting_table/pedestal_basic_citrine.json"
-hash = "fb50bf898ea66f4829b3f7e1359a50e3df30154bfc35e51955e696762b9b66db"
+hash = "8831decce58cdf4902c8ac69fef105344a97f7b55a774d3c514b84d27fffe23b"
 
 [[files]]
 file = "kubejs/data/spectrum/recipe/crafting_table/pedestal_basic_topaz.json"
-hash = "8941e7f6bd32259b677a39156f549d8d8955470fe41342160eb2abdbc999968d"
+hash = "3e11a37bd4f92a8f57aa183f5f8b36f3f711e83c3757f9289c564d7f7c78023e"
 
 [[files]]
 file = "kubejs/data/thoughtworks/advancement/chapter/01.json"
@@ -1214,16 +1214,16 @@ file = "kubejs/data/thoughtworks/placement_gate/audit_ch02.json"
 hash = "f33e5dd3c025c7c5184d2590b8d25a077617db09eee344153d600c67d5fb2d8a"
 
 [[files]]
-file = "kubejs/data/thoughtworks/placement_gate/default.json"
-hash = "1b66d26cd4706ec85131495afa6b8a48a9de151450effb0662efa5f20303be66"
-
-[[files]]
 file = "kubejs/data/thoughtworks/placement_gate/envirotech_legacy.json"
 hash = "27e7a50f00769b1576b3f1d575aba723cc26a61d4d14ace7b7235a864bafbee4"
 
 [[files]]
 file = "kubejs/data/thoughtworks/placement_gate/magic_ch7_ch12.json"
 hash = "1ef855f3b34a2d8d9c43b134715919a1850ec22f4057a28a4fad583c29fc8caf"
+
+[[files]]
+file = "kubejs/data/thoughtworks/placement_gate/pack_overrides.json"
+hash = "2ee0cd54b9fb9124f681f4b92c5e5fd44bda041e22cdfebea9bf6e4f95195c9c"
 
 [[files]]
 file = "kubejs/data/thoughtworks/recipe/forge/stage_01.json"
@@ -1371,7 +1371,7 @@ hash = "08bbe562f47a391174a319941b532278dd0eae7d8f813b8b24762be610c1147a"
 
 [[files]]
 file = "kubejs/server_scripts/thoughtworks/00_orientation.js"
-hash = "4a7a8fdfa6271a3a563f34106a79c2cfe093c30bb40bc8a1887c72572d1e41af"
+hash = "920f44fa956b3ff9a06b4f1b5a236a09995b3ab2cb5a1d72d634ecd9f3a2f42c"
 
 [[files]]
 file = "kubejs/server_scripts/thoughtworks/01_cogs_and_candles.js"
@@ -1391,11 +1391,11 @@ hash = "ac9f6bca0fbc43b23f1d974d22f7f4691b7977c6470b24767a8bb69c0b9a190d"
 
 [[files]]
 file = "kubejs/server_scripts/thoughtworks/01e_no_shortcuts.js"
-hash = "9bf635fa5bd4d7e3e5d2664c18697d47153365ebdbe1f03717453c36f668b868"
+hash = "c5863c6a046fa9bdbba973155d1622893006e9f966cdcfac5ba68044b69c127c"
 
 [[files]]
 file = "kubejs/server_scripts/thoughtworks/02_arcane_awakening.js"
-hash = "2a8d52734404aa922939457d5b86384bb5d3271ac4105d0106eb761700142ee0"
+hash = "de7686b75bb9d4749e4d86ed4dac115bb2af9ff558b2a9e6abb96bf5e820c3ee"
 
 [[files]]
 file = "kubejs/server_scripts/thoughtworks/03_mystical_agriculture.js"
@@ -1407,7 +1407,7 @@ hash = "1dd52c662f095b55522e6723734c873d8b36765b7d13599604d8178955bf2532"
 
 [[files]]
 file = "kubejs/server_scripts/thoughtworks/09_envirotech.js"
-hash = "a1f34919152cce1a4f1f9cb005103f6624d3fb5ad74fb0b5cbd10c2a36c6d545"
+hash = "05274c4fb03dd51e3547edcfc87751a8ff2de57e2bb8038e08863559fb32e8fa"
 
 [[files]]
 file = "kubejs/server_scripts/thoughtworks/20_pollution.js"
@@ -1428,10 +1428,6 @@ hash = "9749ab11b2096eb3813959196a2c9ef131c033aeb1ef761b1a9af5c0218b3ac7"
 [[files]]
 file = "kubejs/server_scripts/thoughtworks/99_gate_selftest.js"
 hash = "5bbf1e6526ae9800f7380a26d0bb041fe9031ae56684f5df88c486b5444396f1"
-
-[[files]]
-file = "kubejs/server_scripts/zz_dev_export.js"
-hash = "70fb06ced6c60eb537848b4dc45e6ad80b0b0306990da642744cffa909df19d1"
 
 [[files]]
 file = "kubejs/startup_scripts/thoughtworks_items.js"

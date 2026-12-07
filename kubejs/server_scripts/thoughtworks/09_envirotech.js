@@ -1,6 +1,6 @@
 // Environmental Tech Legacy gating (MOD_CANDIDATES.md "Environmental Tech: which build", Greyson approved 2026-12-07).
 // Controllers take the previous chapter's cortex (one repeated slot swapped for it):
-//   Solar Array T1 = ch4 (Advanced Neural Circuit, Greyson 2026-12-07: a clean option when Mekanism and pollution
+//   Solar Array T1 = ch4 (Basic Neural Circuit, Greyson 2026-12-07: a clean option when Mekanism and pollution
 //   start); Lightning Rod T1 = ch9 (Lunar Cortex). Solar T2 = ch7 (see below). Solar/Lightning T2+ otherwise need void-miner crystals, so they
 //   follow the miner gates with no token: T2-3 ch10 (erodium T1+, kyronite T2+), T4-5 ch12 (pladium T3+, ionite T4+), T6 ch14 (aethium T5+); void ore/resource/botanic miners T1-2 = ch10 (Power Cortex),
 //   T3-4 = ch12 (Living Cortex), T5-6 = ch14 (Draconic Cortex); Nanobot Beacons (personal + ranged, so reach/haste/
