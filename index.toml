@@ -1307,7 +1307,7 @@ hash = "1ef855f3b34a2d8d9c43b134715919a1850ec22f4057a28a4fad583c29fc8caf"
 
 [[files]]
 file = "kubejs/data/thoughtworks/placement_gate/pack_overrides.json"
-hash = "2ee0cd54b9fb9124f681f4b92c5e5fd44bda041e22cdfebea9bf6e4f95195c9c"
+hash = "1b884d1691a8f7476b9d2a52cc217305ff3ae7bf7929d9778beee476075bde1c"
 
 [[files]]
 file = "kubejs/data/thoughtworks/recipe/forge/stage_01.json"
@@ -1562,6 +1562,10 @@ file = "kubejs/server_scripts/thoughtworks/99_gate_selftest.js"
 hash = "0bffd54e3488a30402fae8f9db3b96208cf7df9444c50c8fdc189e0989d09e09"
 
 [[files]]
+file = "kubejs/server_scripts/thoughtworks/astralsorcery_bees.js"
+hash = "0f4e38a1255080cf3447ec1162dc9ed6e3cda52bc081225362029ab6ee1fccef"
+
+[[files]]
 file = "kubejs/startup_scripts/thoughtworks_items.js"
 hash = "566fdc4011f1f5bca77a335774a05747e9d96e7c6392fafee627c0f3fe42d0dc"
 
@@ -1703,6 +1707,11 @@ metafile = true
 [[files]]
 file = "mods/artifacts.pw.toml"
 hash = "416b7f130791397fb2ceb9e89ce3fd0e870f207c8e40b759c069cb58b7544314"
+metafile = true
+
+[[files]]
+file = "mods/astral-sorcery.pw.toml"
+hash = "88329d424bbabb5f39558c2cd33b7ccf5c6027de148d433cd4904ce08e88660c"
 metafile = true
 
 [[files]]
@@ -2588,6 +2597,11 @@ metafile = true
 [[files]]
 file = "mods/nutritional.pw.toml"
 hash = "26d4e6138873fc58b3a06ade66220fd884ce739de05490a520e665aec4dc1844"
+metafile = true
+
+[[files]]
+file = "mods/observerlib.pw.toml"
+hash = "ff407a1e06ce5a70fd10e60a9c822a69d2722d8d1b5751918ff65145a976036e"
 metafile = true
 
 [[files]]

@@ -1,4 +1,9 @@
 {
-  "_doc": "Pack changes to core's placement gate (core 0.1.41+ merges gate files by the HIGHER value, so this only lists entries that differ from core's default.json). productivebees 6 until its niche is scripted (review H1); solarflux 8, opens ch9 (review H2); aeronautics 4, airships open ch5 (Greyson 2026-12-07; simulated/offroad ground parts stay open).",
-  "gate": { "productivebees": 6, "solarflux": 8, "aeronautics": 4 }
+  "_doc": "Pack changes to core's placement gate (core 0.1.41+ merges gate files by the HIGHER value, so this only lists entries that differ from core's default.json). productivebees 6 until its niche is scripted (review H1); solarflux 8, opens ch9 (review H2); aeronautics 4, airships open ch5 (Greyson 2026-12-07; simulated/offroad ground parts stay open). astralsorcery 5 (Greyson 2026-12-07: Astral Sorcery opens ch6).",
+  "gate": {
+    "productivebees": 6,
+    "solarflux": 8,
+    "aeronautics": 4,
+    "astralsorcery": 5
+  }
 }
