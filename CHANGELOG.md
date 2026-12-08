@@ -3,6 +3,10 @@
 Newest first. One entry per server deploy (restart or reload). "Restart" entries need a client relaunch to pick up the
 pack update; "reload" entries are live without one unless they say so. Times are UTC.
 
+## 2026-12-08 02:00 · reload
+- Outpost chests: each player finds each Engineer's Note only once (not one per chest), and a multiblock sketch only
+  appears if you're not already carrying it.
+
 ## 2026-12-08 01:30 · reload
 - Chest loot: metal (ingots, nuggets, raw ores, metal blocks) in structure-mod chests cut to about a third, across 554
   loot tables. Chests someone already opened keep what they had.

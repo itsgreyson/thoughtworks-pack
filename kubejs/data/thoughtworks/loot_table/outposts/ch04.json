@@ -8,6 +8,20 @@
      "type": "minecraft:item",
      "name": "thoughtworks:engineer_note_04"
     }
+   ],
+   "conditions": [
+    {
+     "condition": "minecraft:entity_properties",
+     "entity": "this",
+     "predicate": {
+      "type_specific": {
+       "type": "minecraft:player",
+       "advancements": {
+        "thoughtworks:notes/found_04": false
+       }
+      }
+     }
+    }
    ]
   },
   {
@@ -16,6 +30,22 @@
     {
      "type": "minecraft:item",
      "name": "thoughtworks:sketch_assembly_hall"
+    }
+   ],
+   "conditions": [
+    {
+     "condition": "minecraft:inverted",
+     "term": {
+      "condition": "minecraft:entity_properties",
+      "entity": "this",
+      "predicate": {
+       "slots": {
+        "container.*": {
+         "items": "thoughtworks:sketch_assembly_hall"
+        }
+       }
+      }
+     }
     }
    ]
   }

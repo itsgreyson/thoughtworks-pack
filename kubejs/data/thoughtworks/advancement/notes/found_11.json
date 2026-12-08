@@ -1,0 +1,14 @@
+{
+ "criteria": {
+  "has_note": {
+   "trigger": "minecraft:inventory_changed",
+   "conditions": {
+    "items": [
+     {
+      "items": "thoughtworks:engineer_note_11"
+     }
+    ]
+   }
+  }
+ }
+}

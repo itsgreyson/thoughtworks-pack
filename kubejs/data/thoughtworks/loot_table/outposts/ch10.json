@@ -8,6 +8,20 @@
      "type": "minecraft:item",
      "name": "thoughtworks:engineer_note_10"
     }
+   ],
+   "conditions": [
+    {
+     "condition": "minecraft:entity_properties",
+     "entity": "this",
+     "predicate": {
+      "type_specific": {
+       "type": "minecraft:player",
+       "advancements": {
+        "thoughtworks:notes/found_10": false
+       }
+      }
+     }
+    }
    ]
   }
  ]
