@@ -41,7 +41,7 @@ ServerEvents.recipes(event => {
   event.remove({ id: 'starbunclemania:fluid/lava_to_source' })
   event.remove({ id: 'starbunclemania:fluid/pnc_ethanol_to_source' })
   event.remove({ id: 'starbunclemania:fluid/create_honey_to_source' })
-  // F2: Botania Mana Fluxfield was free clean FE from ch3. It now opens with Solar Flux and Lightning (ch9): Lunar Cortex key.
+  // F2: Botania Mana Fluxfield was free clean FE from ch3. It now opens with Env Tech Lightning (ch9): Lunar Cortex key.
   event.remove({ id: 'botania:mana_fluxfield' })
   event.shaped('botania:mana_fluxfield', ['SRS', 'RMR', 'SRK'], {
     M: '#botania:manasteel_ingots', R: 'minecraft:redstone_block', S: 'botania:livingrock', K: 'thoughtworks:cortex_lunar'

@@ -3,6 +3,11 @@
 Newest first. One entry per server deploy (restart or reload). "Restart" entries need a client relaunch to pick up the
 pack update; "reload" entries are live without one unless they say so. Times are UTC.
 
+## 2026-12-08 12:20 · restart
+Clients need the pack update and a relaunch (two mods added, one removed).
+- **New:** wear a lantern! A new Curios "Lantern" slot holds a vanilla lantern; it hangs at your hip and lights the area around you (dynamic lights; the lantern doesn't take the offhand).
+- **Removed mod:** Solar Flux Reborn is gone (Environmental Tech solar arrays are the solar power route). Placed Solar Flux panels disappear. Its entry recipe and gate went with it.
+
 ## 2026-12-08 12:00 · restart · core 0.1.67
 Clients need the pack update and a relaunch (new core jar).
 - **Trading:** villagers and wandering traders no longer sell goods from chapters you haven't reached (the offer is locked until your team gets there). Ars Elemental opens in chapter 2, its rituals and shards in chapter 3; Nether materials from the wandering trader wait for the Nether.

@@ -29,13 +29,7 @@ ServerEvents.recipes(event => {
   swap('aeronautics:steam_vent', 1, ['GK', 'C '],
     { G: '#c:plates/gold', C: 'minecraft:copper_block' }, IND, true, 5)
 
-  // Solar Flux: ch9 -> Lunar Cortex. Tier 1 panel; every higher tier is made from the tier below.
-  // Output nerf stays a ch9 job (DESIGN.md: passive power stays modest).
-  // Solar Flux registers its recipes in code: remove-by-output misses them, remove by id instead.
-  event.remove({ id: 'solarflux:solar_panel_1' })
-  event.remove({ id: 'solarflux:sp_1' })
-  swap('solarflux:sp_1', 1, ['MMM', 'RKR', 'III'],
-    { M: 'solarflux:mirror', R: '#c:dusts/redstone', I: '#c:ingots/iron' }, 'thoughtworks:cortex_lunar', true, 9)
+  // Solar Flux Reborn was removed from the pack (Greyson 2026-12-08: Environmental Tech solar arrays are the late-game solar).
 
   // Productive Bees: ch7 -> Occult Cortex. Combs only become resources in a centrifuge; the powered and heated
   // centrifuges are made from this one. Both vanilla recipes (grindstone + iron, grindstone + cauldron) are replaced.

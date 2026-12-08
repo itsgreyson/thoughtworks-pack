@@ -161,10 +161,6 @@ file = "config/quark-common.toml"
 hash = "fa8c9272bee5c1cb80ecb698bb2d25a07107017f506966b08b635ce1563736db"
 
 [[files]]
-file = "config/solarflux/recipes.cfg"
-hash = "b5d70c166f296ead66566b495808fb89b11a8a66921102974a8df6d729cc320e"
-
-[[files]]
 file = "config/supplementaries-client.toml"
 hash = "749f139a5e6654b7ff13aea9bc4d13c61694b3bfdc9cf05e4acd872205f3536d"
 preserve = true
@@ -4047,7 +4043,7 @@ hash = "1ef855f3b34a2d8d9c43b134715919a1850ec22f4057a28a4fad583c29fc8caf"
 
 [[files]]
 file = "kubejs/data/thoughtworks/placement_gate/pack_overrides.json"
-hash = "1b884d1691a8f7476b9d2a52cc217305ff3ae7bf7929d9778beee476075bde1c"
+hash = "3ffe3aa541c9cf846b6ec17f13c57e18d8ccc750fe3bc7acb9f2b78b66c2af2a"
 
 [[files]]
 file = "kubejs/data/thoughtworks/placement_gate/powah_tiers.json"
@@ -4407,7 +4403,7 @@ hash = "fdd6b2f5a1ab863b96ebdbc46b9e4769f367fb9adc45b5d8f2f6cdc681d23a2d"
 
 [[files]]
 file = "kubejs/server_scripts/thoughtworks/06_mod_entries.js"
-hash = "7970c2c9c011ccd16fcaeb43821d14d804525f300176a77e6ebfa7a4d95be1d0"
+hash = "a5ef6a8081cc42fc9fc574a0415fe596b42c908c1c1be09c53f2697cf4fa3b22"
 
 [[files]]
 file = "kubejs/server_scripts/thoughtworks/06b_astral.js"
@@ -4447,7 +4443,7 @@ hash = "5dbb82a540d5394dcc8d708e20b33a4c88b63dcec9c230282daa61383fb3435e"
 
 [[files]]
 file = "kubejs/server_scripts/thoughtworks/20_pollution.js"
-hash = "d8338802681af6ae200bba71040a1a2bf81f8e7b30b109f736db610c3a434822"
+hash = "86ce444eb7d814718d956d8bb16e2fa9f06a207287afa3d97e4d49738fcb5aad"
 
 [[files]]
 file = "kubejs/server_scripts/thoughtworks/80_field_guide.js"
@@ -4463,7 +4459,7 @@ hash = "a0dc2df46dbfdc36d4821ff8715db92a1f3ff493bbe974ec15faaf3535ae7eeb"
 
 [[files]]
 file = "kubejs/server_scripts/thoughtworks/99_gate_selftest.js"
-hash = "cc8e0216c0c3ab3db022d00d2b38e43adbefcea0f8421ee2bf912cf4d903a937"
+hash = "d73449d566be4698d58a9020e53390478b4fc808581c1820bb822292814930c7"
 
 [[files]]
 file = "kubejs/server_scripts/thoughtworks/astralsorcery_bees.js"
@@ -5309,6 +5305,16 @@ hash = "f262b49b1038ef9f67704e0629da6aafa84cf4f760273589f5d73530ca5d74b5"
 metafile = true
 
 [[files]]
+file = "mods/lamb-lanterns.pw.toml"
+hash = "5633c9f1d347b6b90c7ece3b31a8783cf58e9e3b7df3cf6835286d6fc440aadf"
+metafile = true
+
+[[files]]
+file = "mods/lambdynamiclights.pw.toml"
+hash = "c7d45f1a6d26b76545e535c639b9b20981715c0a0a6275063353c9d25e12ef9f"
+metafile = true
+
+[[files]]
 file = "mods/laserio.pw.toml"
 hash = "0d7ce37fd00f170025118f0e3fbeef7f4e7147c332b1a5a4e924950eb5e36bc0"
 metafile = true
@@ -5731,11 +5737,6 @@ metafile = true
 [[files]]
 file = "mods/sodium.pw.toml"
 hash = "2a001cdb3d5ac4970d422914083c27380eba8ebd40dfd435754fe6566ba78beb"
-metafile = true
-
-[[files]]
-file = "mods/solar-flux-reborn.pw.toml"
-hash = "6e22a8b883d01b32bfde11ea4cfbcf5d1343dad493f2eac95af98f5cf6295a37"
 metafile = true
 
 [[files]]
