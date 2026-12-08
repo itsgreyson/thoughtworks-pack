@@ -48,7 +48,7 @@
 	"quest.6D00000000000016.title": "A Bucket and a Furnace Row"
 	"quest.6D00000000000017.quest_desc": ["Craft the Book of Shadows. It explains every Hexerei block and brew.", "&5Silas's tip:&r Hexerei is utility magic. Herbs and candles are the start of Ring I."]
 	"quest.6D00000000000017.title": "Book of Shadows"
-	"quest.6D00000000000018.quest_desc": ["Mugwort, yellow dock and mandrake grow wild only in swamps. Sage is not a wild plant: break grass for sage seeds and plant them.", "Tip: you will plant them all in the next steps, so keep a few seeds of each.", "&9Mira's tip:&r a Nature's Compass lists every biome and points you to it. Saplings, logs and a plain compass make one. Craft it before you wander."]
+	"quest.6D00000000000018.quest_desc": ["Mugwort, yellow dock and mandrake grow wild only in swamps. Sage is not a wild plant: break grass for sage seeds and plant them.", "&5Silas's tip:&r these herbs have no seeds. Break the bush, carry it home and plant it on grass or dirt. Right-click to harvest and it keeps growing. Never leave a swamp without a bush.", "&9Mira's tip:&r a Nature's Compass lists every biome and points you to it. Saplings, logs and a plain compass make one."]
 	"quest.6D00000000000018.title": "Gather Herbs"
 	"quest.6D00000000000019.quest_desc": ["Hang herbs on the rack and wait for them to dry.", "Tip: bunches dry in real time, so fill the rack and move on."]
 	"quest.6D00000000000019.title": "A Drying Rack"

@@ -149,6 +149,20 @@ ServerEvents.recipes(event => {
   var SIN = (id, n) => ({ type: 'modular_machinery_reborn:item', mode: 'input', sized_ingredient: { ingredient: { item: id }, count: n } })
   var STAG = (tag, n) => ({ type: 'modular_machinery_reborn:item', mode: 'input', sized_ingredient: { ingredient: { tag: tag }, count: n } })
   var SOUT = (id, n) => ({ type: 'modular_machinery_reborn:item', mode: 'output', sized_ingredient: { ingredient: { item: id }, count: n } })
+  // JEI layout: MMR draws every requirement at (0,0) unless it has a "position", so give items and fluids their own slots.
+  var mmrCustom = function (ev, o) {
+    var n = 0, f = 0, rows = 0, rs = o.requirements
+    for (var i = 0; i < rs.length; i++) {
+      var r = rs[i]
+      if (r.type == 'modular_machinery_reborn:item' && r.mode == 'input') { r.position = { x: (n % 4) * 18, y: Math.floor(n / 4) * 18 }; n++ }
+      else if (r.type == 'modular_machinery_reborn:item' && r.mode == 'output') { r.position = { x: 110, y: 8 } }
+    }
+    rows = Math.ceil(n / 4)
+    for (var j = 0; j < rs.length; j++) {
+      if (rs[j].type == 'modular_machinery_reborn:fluid') { rs[j].position = { x: f * 18, y: rows * 18 + 4 }; f++ }
+    }
+    return ev.custom(o)
+  }
   var SOURCE = n => ({ type: 'modular_machinery_reborn:source', mode: 'input', source: n })
   var STEAM = n => ({ type: 'modular_machinery_reborn:fluid', mode: 'input', fluid: { tag: 'c:steam', amount: n } })
   if (STILL) {
@@ -162,7 +176,7 @@ ServerEvents.recipes(event => {
       { R: 'ars_nouveau:relay', S: 'ars_nouveau:sourcestone', J: 'ars_nouveau:source_jar', C: 'create:brass_casing' }).id(ID('still_source_hatch'))
 
     // Thought Crystal: 4,000 source + 500 steam, 20 s.
-    event.custom({
+    mmrCustom(event, {
       type: 'modular_machinery_reborn:machine_recipe', machine: 'thoughtworks:source_still', time: 400,
       requirements: [STAG('c:gems/source', 2), SIN('create:electron_tube', 1), SIN('create:polished_rose_quartz', 1),
         SOURCE(4000), STEAM(500), SOUT('thoughtworks:thought_crystal', 1)]
@@ -170,7 +184,7 @@ ServerEvents.recipes(event => {
 
     // Forge Ring II: the old Apparatus parts, 4,500 source (was 5,000; the big hatch holds 4,500) + 1,000 steam, 60 s.
     // No cortex inside (F4, 2026-12-05): the stage consumes an empty cortex and a Kinetic Cortex.
-    event.custom({
+    mmrCustom(event, {
       type: 'modular_machinery_reborn:machine_recipe', machine: 'thoughtworks:source_still', time: 1200,
       requirements: [SIN('create:precision_mechanism', 1), SIN('createaddition:electric_motor', 1), SIN('ars_nouveau:relay', 1),
         SIN('ars_elemental:advanced_prism', 1), SIN('ars_additions:handy_haversack', 1), SIN('irons_spellbooks:common_ink', 1),

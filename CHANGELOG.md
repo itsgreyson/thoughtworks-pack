@@ -3,6 +3,14 @@
 Newest first. One entry per server deploy (restart or reload). "Restart" entries need a client relaunch to pick up the
 pack update; "reload" entries are live without one unless they say so. Times are UTC.
 
+## 2026-12-08 14:45 · restart
+Clients need the pack update and a relaunch (config and recipe-viewer changes).
+- **Nature's Compass** now shows the biome's coordinates and the distance to it.
+- **Nutrition drains faster:** decay is now 1.8x the mod default (it was 1.25x), so a varied diet matters. Bars no longer sit full all the time.
+- **More livestock:** farm animals now spawn in six biomes that had none, and Forbidden Arcanus lost souls are far rarer, so they no longer crowd out the animals. This only affects newly generated chunks.
+- **Herb quest:** the text now says to dig up a wild bush and replant it (mugwort, mandrake, belladonna and yellow dock have no seeds); sage comes from seeds dropped by breaking grass.
+- **Recipe viewer (JEI):** the Ring Cradle, Source Still, Quench Forge and Assembly Hall recipes now show proper slot layouts and machine titles.
+
 ## 2026-12-08 13:30 · restart
 Clients need the pack update and a relaunch (one mod added).
 - **New:** Nature's Compass. Craft it (4 saplings, 4 logs, a compass), pick a biome, and it searches for the nearest one and points the way. It shows direction and distance only, no coordinates, and never teleports.

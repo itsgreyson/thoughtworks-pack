@@ -28,5 +28,9 @@
   "thoughtworks.compass.where.12": "Note 12 lies on Mercury.",
   "thoughtworks.compass.where.13": "Note 13 lies under a fire dragon's roost.",
   "thoughtworks.compass.where.14": "Note 14 lies on Glacio.",
-  "thoughtworks.compass.where.02": "Note 2 is not hidden in a structure. The Forge hands it over once Ring I is installed (it is also the Chapter 1 quest reward)."
+  "thoughtworks.compass.where.02": "Note 2 is not hidden in a structure. The Forge hands it over once Ring I is installed (it is also the Chapter 1 quest reward).",
+  "thoughtworks.ring_cradle": "Elias's Ring Cradle",
+  "thoughtworks.source_still": "Cass's Source Still",
+  "thoughtworks.quench_forge": "Brann's Quench Forge",
+  "thoughtworks.assembly_hall": "Gideon's Assembly Hall"
 }

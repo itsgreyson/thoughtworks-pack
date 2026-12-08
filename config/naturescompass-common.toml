@@ -3,8 +3,8 @@
 	allowTeleport = false
 	#Next-instance searches per located biome.
 	maxNextSearches = 5
-	#Direction arrow and HUD without exact coordinates, so the player still walks it.
-	displayCoordinates = false
+	#Shows biome X/Z and distance on the HUD (one switch in the mod; Greyson chose it 2026-12-08).
+	displayCoordinates = true
 	#Server-thread work per search: the search is spread over ticks, 25000 biome samples is about 0.5 s of work.
 	maxSamples = 25000
 	compassDurability = 0

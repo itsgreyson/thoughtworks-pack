@@ -9,5 +9,5 @@
 	starting_default = 65.0
 [decay]
 	enabled = true
-	# 25% faster than the mod default (2026-12-07).
-	multiplier = 1.25
+	# 2026-12-08 (Greyson, live run: bars were all full): 1.8x the mod default. Decay is per hunger point spent (0.075 x this, per nutrient).
+	multiplier = 1.8

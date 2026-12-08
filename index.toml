@@ -132,7 +132,7 @@ hash = "4c79be07014b3b3d3384822724bcd1cc6b79cb8fb824a99271187845064101cb"
 
 [[files]]
 file = "config/ftbquests/quests/lang/en_us.snbt"
-hash = "41bc8e2c85f40e5288658591c29e377d2551033d8f42bd6f21053ccd00903f0d"
+hash = "bb83f8b7d89b201d442fa50e78c1bbf88f7ddfb9f0d49bcc795706e8dc89528a"
 
 [[files]]
 file = "config/iceandfire/iaf-client.json"
@@ -154,7 +154,7 @@ hash = "d6823c4656c1a997b8c4aa3c4437c5ddd46d08c45b82654803ea504e5a9cbd83"
 
 [[files]]
 file = "config/naturescompass-common.toml"
-hash = "a0b9d063b52c74eedfed2dc3e29ed12c9a3844bb23d83b108d91d57a4a1779b4"
+hash = "c1b7574c5f5162e2937d392cf17b3b35a71829bc9987656c8ab32623197a175f"
 
 [[files]]
 file = "config/nuclear_radiation-radiation.toml"
@@ -179,11 +179,11 @@ hash = "a0092582c92b559286f07cbf7edea8a5d9d5aca8e30b19ebd5ec442a58cd415f"
 
 [[files]]
 file = "defaultconfigs/nutritional-server.toml"
-hash = "13c5671706a52cb88eed832a437c68ae12c8633c0bc5eec14a2fef40d7cadb1a"
+hash = "a4780f3377dee881bcc3e27fd1b9f1c2d5e750ede3c8e69b0f2961b4424507cc"
 
 [[files]]
 file = "kubejs/assets/thoughtworks/lang/en_us.json"
-hash = "1c6395cdfa367aff2eb59e016953009cdf282cb12044ac22d60d8f76a84bb46b"
+hash = "2f911f59f09a71a0c2932420a714ac90ca82b5095da9c56472b7bf11b45311d2"
 
 [[files]]
 file = "kubejs/assets/thoughtworks/models/item/engineer_compass.json"
@@ -1396,6 +1396,10 @@ hash = "e7d63a952f86a56b1120f41aa244a2745c8d10bf35ce09d044e8836d80d4a28a"
 [[files]]
 file = "kubejs/data/enderio/loot_table/chests/common_loot.json"
 hash = "c365ff1a089dea3826ea3ea54824e1babca07c019969bb40b1ca48a30c9e381b"
+
+[[files]]
+file = "kubejs/data/forbidden_arcanus/neoforge/biome_modifier/add_lost_soul_overworld.json"
+hash = "eaeed0609f16617ed40cc512ae7fb4347104cd02e14bda75bd74515e93b166f7"
 
 [[files]]
 file = "kubejs/data/friendsandfoes/loot_table/barrels/citadel.json"
@@ -4030,6 +4034,10 @@ file = "kubejs/data/thoughtworks/machines/source_still.json"
 hash = "f74d9ecf10db32648eb1e1492c417c9c2de1722167231070575e4825af1b8e2a"
 
 [[files]]
+file = "kubejs/data/thoughtworks/neoforge/biome_modifier/add_livestock_gaps.json"
+hash = "dc17b5d53a776dce515e7ec39da8eaa91b519162db5e70b904882d949d0ac231"
+
+[[files]]
 file = "kubejs/data/thoughtworks/placement_gate/audit_ch02.json"
 hash = "f33e5dd3c025c7c5184d2590b8d25a077617db09eee344153d600c67d5fb2d8a"
 
@@ -4347,7 +4355,7 @@ hash = "920f44fa956b3ff9a06b4f1b5a236a09995b3ab2cb5a1d72d634ecd9f3a2f42c"
 
 [[files]]
 file = "kubejs/server_scripts/thoughtworks/01_cogs_and_candles.js"
-hash = "e31e3e974ad646be842354f78f9ff42c33d202f00dd3d0d0ef11af9782a3a72c"
+hash = "da09f97bc4229c97eb0897c3cf35525eefafb114da0071210efaab97bed744b4"
 
 [[files]]
 file = "kubejs/server_scripts/thoughtworks/01b_basics.js"
@@ -4375,7 +4383,7 @@ hash = "71e3f3d3a5b43705835211cb30d3f95d1a4161fbee3658c5a0bb76350183b811"
 
 [[files]]
 file = "kubejs/server_scripts/thoughtworks/02_arcane_awakening.js"
-hash = "3e1b0e848cee83c10fdc9f4ba54dc79f5d2b0b09f81d4b52cc3a332899dea6b0"
+hash = "e0c6ff05112b02f9c42fe30707e66617bbc1b037b181377df630c15fbc7bbe55"
 
 [[files]]
 file = "kubejs/server_scripts/thoughtworks/03_mystical_agriculture.js"
@@ -4391,7 +4399,7 @@ hash = "764747fc4ada5eed467a5ed9047e3df215737df50f487cfae8c34e94f43ae3a0"
 
 [[files]]
 file = "kubejs/server_scripts/thoughtworks/03m_quench_forge.js"
-hash = "429979e85b0151ffbb7211400365465aac23b072f73d9d5080a15e44ec3e4fc7"
+hash = "31f6e80ca0fca7600f7535f9413910096961e07ec071741e538e6367fabacf6a"
 
 [[files]]
 file = "kubejs/server_scripts/thoughtworks/04_industrial_revolution.js"
@@ -4403,7 +4411,7 @@ hash = "febd07ceb00ca89a3588cf044712e2105b732dad7dabe24b0a14796b0079807f"
 
 [[files]]
 file = "kubejs/server_scripts/thoughtworks/04m_assembly_hall.js"
-hash = "919a610fc043bf433b4f86c4c0437cfe88711eaca21289ed0208727f0b617c53"
+hash = "470c6b9bd68f81595924ef06c68fb6de84667ee64751f540e7076dc61ccc349e"
 
 [[files]]
 file = "kubejs/server_scripts/thoughtworks/05_cortex_imprints.js"

@@ -7,6 +7,20 @@ ServerEvents.recipes(event => {
   if (!Platform.isLoaded('modular_machinery_reborn')) return
   var SIN = (id, n) => ({ type: 'modular_machinery_reborn:item', mode: 'input', sized_ingredient: { ingredient: { item: id }, count: n } })
   var SOUT = (id, n) => ({ type: 'modular_machinery_reborn:item', mode: 'output', sized_ingredient: { ingredient: { item: id }, count: n } })
+  // JEI layout: MMR draws every requirement at (0,0) unless it has a "position", so give items and fluids their own slots.
+  var mmrCustom = function (ev, o) {
+    var n = 0, f = 0, rows = 0, rs = o.requirements
+    for (var i = 0; i < rs.length; i++) {
+      var r = rs[i]
+      if (r.type == 'modular_machinery_reborn:item' && r.mode == 'input') { r.position = { x: (n % 4) * 18, y: Math.floor(n / 4) * 18 }; n++ }
+      else if (r.type == 'modular_machinery_reborn:item' && r.mode == 'output') { r.position = { x: 110, y: 8 } }
+    }
+    rows = Math.ceil(n / 4)
+    for (var j = 0; j < rs.length; j++) {
+      if (rs[j].type == 'modular_machinery_reborn:fluid') { rs[j].position = { x: f * 18, y: rows * 18 + 4 }; f++ }
+    }
+    return ev.custom(o)
+  }
   var FE = n => ({ type: 'modular_machinery_reborn:energy_per_tick', mode: 'input', amount: n })
 
   // Controller: plain parts + a Steel Frame, no sketch in the recipe (Greyson 2026-12-08) (each machine is built from
@@ -18,7 +32,7 @@ ServerEvents.recipes(event => {
 
   // Industrial Core: 2 Steel Frames + an Advanced Neural Circuit + infused alloy + an Oritech motor + MI analog circuits.
   // 30 s, 512 FE/t (a normal energy hatch's full rate).
-  event.custom({
+  mmrCustom(event, {
     type: 'modular_machinery_reborn:machine_recipe', machine: 'thoughtworks:assembly_hall', time: 600,
     requirements: [SIN('thoughtworks:steel_frame', 2), SIN('thoughtworks:neural_circuit_advanced', 1), SIN('mekanism:alloy_infused', 4),
       SIN('oritech:motor', 1), SIN('modern_industrialization:analog_circuit', 2), FE(512), SOUT('thoughtworks:industrial_core', 1)]
@@ -26,7 +40,7 @@ ServerEvents.recipes(event => {
 
   // Forge Ring IV: 8 Industrial Cores (spine, 16 frames; balance 2026-12-07), 2 Advanced Neural Circuits, 4 synaptic alloy plates (ch3, older method),
   // Occultism spirit attuned gems + Iron's uncommon ink (ch4 magic). 120 s, 512 FE/t.
-  event.custom({
+  mmrCustom(event, {
     type: 'modular_machinery_reborn:machine_recipe', machine: 'thoughtworks:assembly_hall', time: 2400,
     requirements: [SIN('thoughtworks:industrial_core', 8), SIN('thoughtworks:neural_circuit_advanced', 2), SIN('thoughtworks:synaptic_alloy_plate', 4),
       SIN('occultism:spirit_attuned_gem', 2), SIN('irons_spellbooks:uncommon_ink', 1), FE(512), SOUT('thoughtworks:forge_ring_04', 1)]
