@@ -132,7 +132,7 @@ hash = "4c79be07014b3b3d3384822724bcd1cc6b79cb8fb824a99271187845064101cb"
 
 [[files]]
 file = "config/ftbquests/quests/lang/en_us.snbt"
-hash = "15cb44e2ccef5761ba1764b564f4e5576c714e9b20e2f420aa411f4a835dbcf2"
+hash = "fe6d0ce9adf27e66e11f7866a76254679ab9c4474059de1c2dbd1fafef0fcfaa"
 
 [[files]]
 file = "config/iceandfire/iaf-client.json"
@@ -376,6 +376,22 @@ hash = "c7383435c226611326674ec495c1604d273e60556ed13d61835e1736d5d9f072"
 [[files]]
 file = "kubejs/assets/thoughtworks/textures/item/thought_crystal.png"
 hash = "2c8f3311adf5b2b3cf84409bc564532128cacdfa40f3ed6d24952ac76e9a9141"
+
+[[files]]
+file = "kubejs/assets/thoughtworks/textures/quests/multiblocks/assembly_hall.png"
+hash = "55dc58bf697d16f36bd10cf57acd682de37598c33772588ea19c1b01e29482cf"
+
+[[files]]
+file = "kubejs/assets/thoughtworks/textures/quests/multiblocks/quench_forge.png"
+hash = "40473241a1e7caf1c5a54815370816593c929d9c528fbe3bd066ef92d9bed8ac"
+
+[[files]]
+file = "kubejs/assets/thoughtworks/textures/quests/multiblocks/ring_cradle.png"
+hash = "faa5bfe02519dcb7b08b4747b5da37e4ae92f11b6f003399b87880267ccbc59a"
+
+[[files]]
+file = "kubejs/assets/thoughtworks/textures/quests/multiblocks/source_still.png"
+hash = "56cfc0b74d76cd16f7c5f1cf73a3edd7cad33be3e6627067815238b734028423"
 
 [[files]]
 file = "kubejs/assets/thoughtworks/textures/quests/team_notes/ch00_crew_rota.png"
