@@ -132,7 +132,7 @@ hash = "4c79be07014b3b3d3384822724bcd1cc6b79cb8fb824a99271187845064101cb"
 
 [[files]]
 file = "config/ftbquests/quests/lang/en_us.snbt"
-hash = "bb83f8b7d89b201d442fa50e78c1bbf88f7ddfb9f0d49bcc795706e8dc89528a"
+hash = "c65723a7c5e0e107eaa153e82395cea076f9ba8fe81b92db1462e8c64a0dea2c"
 
 [[files]]
 file = "config/iceandfire/iaf-client.json"
@@ -4355,7 +4355,7 @@ hash = "920f44fa956b3ff9a06b4f1b5a236a09995b3ab2cb5a1d72d634ecd9f3a2f42c"
 
 [[files]]
 file = "kubejs/server_scripts/thoughtworks/01_cogs_and_candles.js"
-hash = "da09f97bc4229c97eb0897c3cf35525eefafb114da0071210efaab97bed744b4"
+hash = "8cc2b6b1332ac1c48b95ea236070b8bfa0ec5f2b7e0eb991a9979c12bc2967f9"
 
 [[files]]
 file = "kubejs/server_scripts/thoughtworks/01b_basics.js"

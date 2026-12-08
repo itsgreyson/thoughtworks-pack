@@ -3,6 +3,10 @@
 Newest first. One entry per server deploy (restart or reload). "Restart" entries need a client relaunch to pick up the
 pack update; "reload" entries are live without one unless they say so. Times are UTC.
 
+## 2026-12-08 16:29 · reload
+Live, no relaunch needed.
+- **Quartz bootstrap fixed:** a Create millstone now grinds diorite into quartz (50% per diorite), so you no longer need quartz to build the crushing wheel that makes quartz. Crushing wheels still do it faster later. The quartz quest text now says where ore really is (single blocks below y 32) and points at the millstone.
+
 ## 2026-12-08 14:45 · restart
 Clients need the pack update and a relaunch (config and recipe-viewer changes).
 - **Nature's Compass** now shows the biome's coordinates and the distance to it.

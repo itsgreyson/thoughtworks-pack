@@ -106,6 +106,17 @@ ServerEvents.recipes(event => {
     }).id(ID('iron_backpack_from_copper'))
   }
 
+  // Bootstrap: crushing wheels need mechanical crafters, which need electron tubes, which need quartz. The millstone
+  // (cogwheel + andesite casing + stone, no quartz) mills diorite into quartz so the first quartz needs no ore hunt.
+  if (Platform.isLoaded('create')) {
+    event.custom({
+      type: 'create:milling',
+      ingredients: [{ item: 'minecraft:diorite' }],
+      processing_time: 150,
+      results: [{ id: 'minecraft:quartz', chance: 0.5 }]
+    }).id(ID('milling_diorite_quartz'))
+  }
+
   // Overworld quartz without the Nether: crushing diorite gives quartz (replaces Create's 25 % recipe)
   if (Platform.isLoaded('create')) {
     event.remove({ id: 'create:crushing/diorite' })
