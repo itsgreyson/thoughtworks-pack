@@ -309,6 +309,24 @@
 			x: 12.5d
 			y: 0.0d
 		}
+		{
+			dependencies: ["6D01000000000015"]
+			hide_until_deps_visible: true
+			id: "6D01000000000030"
+			rewards: [{ id: "6F01230D4011A654", type: "xp", xp: 40 }]
+			tasks: [{ count: 1L, id: "6E019B4DF5E93B9E", item: { count: 1, id: "toms_storage:storage_terminal" }, type: "item" }]
+			x: 10.0d
+			y: -9.0d
+		}
+		{
+			dependencies: ["6D01000000000030"]
+			hide_until_deps_visible: true
+			id: "6D01000000000031"
+			rewards: [{ id: "6F01AD005ACC085C", type: "xp", xp: 40 }]
+			tasks: [{ count: 1L, id: "6E01A8D99BC78BC2", item: { count: 1, id: "toms_storage:crafting_terminal" }, type: "item" }]
+			x: 12.5d
+			y: -9.0d
+		}
 	]
 	images: [
 		{ height: 2.4d, id: "6A010000000000B1", image: "thoughtworks:textures/quests/multiblocks/ring_cradle.png", rotation: 0.0d, width: 3.6d, x: 20.0d, y: -6.0d, hover: ["Elias's Ring Cradle"] }

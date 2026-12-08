@@ -72,6 +72,9 @@ ServerEvents.recipes(event => {
     // 4. Water wheel: 4 logs + 4 planks + shaft
     event.remove({ id: 'create:crafting/kinetics/water_wheel' })
     event.shaped('create:water_wheel', ['LPL', 'PSP', 'LPL'], { L: '#minecraft:logs', P: '#minecraft:planks', S: 'create:shaft' }).id(ID('water_wheel'))
+    // Large water wheel: 8 logs around the water wheel (was 8 planks). Greyson 2026-12-08.
+    event.remove({ id: 'create:crafting/kinetics/large_water_wheel' })
+    event.shaped('create:large_water_wheel', ['LLL', 'LWL', 'LLL'], { L: '#minecraft:logs', W: 'create:water_wheel' }).id(ID('large_water_wheel'))
     // 6. Piston: andesite alloy instead of the iron ingot
     event.replaceInput({ output: 'minecraft:piston' }, 'minecraft:iron_ingot', 'create:andesite_alloy')  // vanilla, Terralith alt, Aether skyroot
     // 7. Andesite casing: by hand 4 alloy + stripped log -> 2 (2 alloy each); a deployer keeps 1 alloy per casing

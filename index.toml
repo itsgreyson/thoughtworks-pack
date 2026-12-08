@@ -104,7 +104,7 @@ hash = "ca7c1d3fbdbdbaddca28ebef76db42c0bd2fdfab8976648f347d6ff219ac6731"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/01_cogs_and_candles.snbt"
-hash = "3a0d3a9df9949dff3382173cafeddb75a9d91a8a6a2f126718d2e41adc8e5f80"
+hash = "6bfd0e4b09ef9bb92fc721bae326a895a0d2c4fccd96defa737917b1f9232f75"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/02_arcane_awakening.snbt"
@@ -132,7 +132,7 @@ hash = "4c79be07014b3b3d3384822724bcd1cc6b79cb8fb824a99271187845064101cb"
 
 [[files]]
 file = "config/ftbquests/quests/lang/en_us.snbt"
-hash = "c65723a7c5e0e107eaa153e82395cea076f9ba8fe81b92db1462e8c64a0dea2c"
+hash = "c0c22a2013ed3912f49d50c582a1a823f00bb34df5194eb9e2e768ff6e94d5f5"
 
 [[files]]
 file = "config/iceandfire/iaf-client.json"
@@ -2092,6 +2092,30 @@ hash = "6d2a9977bf9926bbb9bb0ec550a8211d01a3e862f9eb5295180dfa655e9223c3"
 [[files]]
 file = "kubejs/data/minecraft/loot_table/loot.json"
 hash = "e4b4b94ec7bd406f028d9980a8eb028f39f61a4c15bdfbd0c5a6a3418edcc08c"
+
+[[files]]
+file = "kubejs/data/minecraft/worldgen/placed_feature/ore_andesite_lower.json"
+hash = "480e9f8f1a0a50a5d07e806fe15e5b797abbcd9b21c4764c4c7d50d7f6324e53"
+
+[[files]]
+file = "kubejs/data/minecraft/worldgen/placed_feature/ore_andesite_upper.json"
+hash = "4f96d48f9bb7f372376671ca26a2311cc65622d3f05e960fb9059fa88711dbea"
+
+[[files]]
+file = "kubejs/data/minecraft/worldgen/placed_feature/ore_diorite_lower.json"
+hash = "a2e65c139d4f5a9491db25881dd35bf8e0c6b32006b6015cdcffac346de80938"
+
+[[files]]
+file = "kubejs/data/minecraft/worldgen/placed_feature/ore_diorite_upper.json"
+hash = "b4f2150b4c8642486763655c4d554f536591ec565773a3a3ed9b0a38e1d909d4"
+
+[[files]]
+file = "kubejs/data/minecraft/worldgen/placed_feature/ore_granite_lower.json"
+hash = "46b94d6748d4c0ad7968a6dc6ca5bd5af29fd257a40889148b57e78113782863"
+
+[[files]]
+file = "kubejs/data/minecraft/worldgen/placed_feature/ore_granite_upper.json"
+hash = "ef9c6a57016952b413c7561afaf1168f8c83442707d3351639b1deadd87d1dac"
 
 [[files]]
 file = "kubejs/data/neoforge/loot_modifiers/global_loot_modifiers.json"
@@ -4359,7 +4383,7 @@ hash = "8cc2b6b1332ac1c48b95ea236070b8bfa0ec5f2b7e0eb991a9979c12bc2967f9"
 
 [[files]]
 file = "kubejs/server_scripts/thoughtworks/01b_basics.js"
-hash = "42f84c331ad79f510d37f92b3cf05d9183c03ab5eda6392bdd16713e75e65436"
+hash = "c73b4aad5ef012aba1d64bcc6b22944a961c5609b3aac818d83006bfbfa0cde4"
 
 [[files]]
 file = "kubejs/server_scripts/thoughtworks/01c_no_hand_tools.js"
@@ -4380,6 +4404,10 @@ hash = "a495981716caed09902ff2d929b309d0b4a92fd9a57d285e399074a1ba070032"
 [[files]]
 file = "kubejs/server_scripts/thoughtworks/01g_sticks.js"
 hash = "71e3f3d3a5b43705835211cb30d3f95d1a4161fbee3658c5a0bb76350183b811"
+
+[[files]]
+file = "kubejs/server_scripts/thoughtworks/01g_toms_early.js"
+hash = "646073d9d52e2b21e4e02f48b1de0387d012b067007f23da37c0930858306b82"
 
 [[files]]
 file = "kubejs/server_scripts/thoughtworks/02_arcane_awakening.js"
@@ -5841,8 +5869,8 @@ hash = "cf08653612ce37b29ebabf07c5dfce80c493927d4cb7760d68a361738fb54d1d"
 metafile = true
 
 [[files]]
-file = "mods/thoughtworks-0.1.67.jar"
-hash = "6a543200b8b55bad73b64d93f58e72e0647c00c4d88869cb032e5961faa34ba4"
+file = "mods/thoughtworks-0.1.68.jar"
+hash = "00cd5839e18744bd10dfdb2f65636097c6c9cdefa12dace84fa431bdbc76c2b9"
 
 [[files]]
 file = "mods/tips.pw.toml"

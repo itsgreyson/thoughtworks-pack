@@ -122,6 +122,10 @@
 	"quest.6D01000000000020.quest_desc": ["Build the frame. The ports are your own recipes here, no modularium needed: buses from a hopper, a chest, brass sheets and andesite casing; the kinetic hatch from shafts and cogwheels.", "The Cradle wants a gentle spin for shells and a stronger one for rings, and a bigger hatch gives more. Check with your goggles.", "&9Mira's tip:&r mahogany grows only in jungles. A Nature's Compass finds one, and one trip with an axe and some saplings saves the next."]
 	"quest.6D01000000000020.quest_subtitle": "Forty casings and a shaft"
 	"quest.6D01000000000020.title": "Frame and Ports"
+	"quest.6D01000000000030.quest_desc": ["&3Tobias's tip:&r Chests everywhere and no idea which one holds the brass. Cables, a connector on one chest, a terminal on the wall, and it all shows in one window. No power, no channels."]
+	"quest.6D01000000000030.title": "Tom's Simple Storage"
+	"quest.6D01000000000031.quest_desc": ["&dMira's tip:&r Craft straight from the whole network. My back thanks you."]
+	"quest.6D01000000000031.title": "Crafting Terminal (optional)"
 	"quest.6D010000000000FF.quest_desc": ["Install the ring and put an Empty Cortex Shell in the Forge. Run rotation and the fabric line together until the cortex pops out.", "After the first run, the Forge runs again by itself every time an Empty Cortex Shell arrives, and makes another cortex in half the time. Unhook the shell hopper if you don't want that. Leftover inputs drop on top of the Forge when a run ends.", "Take the Kinetic Cortex and Engineer's Note 02. They are the key to Chapter 2."]
 	"quest.6D010000000000FF.title": "Ring Ready"
 	"quest.6D02000000000001.quest_desc": ["Ring II needs FE from a Crafts & Additions alternator and Ars source from jars nearby, together for a good while.", "Power: a steam engine spins an alternator. Source: Ars Nouveau jars and source links.", "&6Elias's tip:&r shift-use the core for exact rates. Both are checked every tick."]

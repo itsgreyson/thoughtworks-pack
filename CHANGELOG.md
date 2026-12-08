@@ -3,6 +3,13 @@
 Newest first. One entry per server deploy (restart or reload). "Restart" entries need a client relaunch to pick up the
 pack update; "reload" entries are live without one unless they say so. Times are UTC.
 
+## 2026-12-08 16:46 · restart · core 0.1.68
+Clients need the pack update and a relaunch (new core jar).
+- **Tom's Simple Storage opens in chapter 1:** its quests moved to chapter 1 and the storage terminal and inventory connector are craftable from redstone and a Create brass sheet (no Nether or ender pearl needed).
+- **Stone is back underground:** andesite, diorite and granite generate in the overworld again (a worldgen mod had switched them off). Only new areas are affected; explored chunks stay as they are.
+- **Large Water Wheel** costs 8 logs around a water wheel instead of 8 planks.
+- Core 0.1.68 keeps the Ars Imbuement Chamber free-source cut and removes Tom's Storage from the chapter placement gate.
+
 ## 2026-12-08 16:29 · reload
 Live, no relaunch needed.
 - **Quartz bootstrap fixed:** a Create millstone now grinds diorite into quartz (50% per diorite), so you no longer need quartz to build the crushing wheel that makes quartz. Crushing wheels still do it faster later. The quartz quest text now says where ore really is (single blocks below y 32) and points at the millstone.
