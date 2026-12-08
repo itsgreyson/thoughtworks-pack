@@ -351,6 +351,7 @@
 		}
 	]
 	images: [
+		{ height: 2.4d, id: "6A020000000000B1", image: "thoughtworks:textures/quests/multiblocks/source_still.png", rotation: 0.0d, width: 3.6d, x: 15.0d, y: 4.0d, hover: ["Cass's Source Still"] }
 		{ height: 3.0d, id: "6A02000000000001", image: "thoughtworks:textures/quests/team_notes/ch02_silas_jars.png", rotation: -5.0d, width: 4.0d, x: 18.5d, y: -8.5d, hover: ["The source jars sing while the Forge runs. Not a figure of speech. I measured the pitch. It is the same note the wild things howl at night.", "— S."] }
 		{ height: 3.0d, id: "6A02000000000002", image: "thoughtworks:textures/quests/team_notes/ch02_silas_villager.png", rotation: 4.0d, width: 4.0d, x: -3.5d, y: 5.0d, hover: ["Asked one its name. It smiled and showed me its wheat. Asked again the next day, same smile, same wheat. I think the world misses us.", "— S."] }
 	]

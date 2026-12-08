@@ -304,4 +304,7 @@
 			y: 0.0d
 		}
 	]
+	images: [
+		{ height: 2.4d, id: "6A030000000000B1", image: "thoughtworks:textures/quests/multiblocks/quench_forge.png", rotation: 0.0d, width: 3.6d, x: 17.5d, y: 0.0d, hover: ["Brann's Quench Forge"] }
+	]
 }
