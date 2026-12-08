@@ -6,6 +6,8 @@ pack update; "reload" entries are live without one unless they say so. Times are
 ## 2026-12-08 01:20 · reload
 - The Ring Cradle (ch1) and Source Still (ch2) controllers no longer need a sketch, and the lab's Engineer Cache no
   longer hands out sketches. Their quests are now a checkmark. Chapter 3-4 sketches still come from outposts.
+- The lab's Engineer Cache now gives every player their own Engineer's Note 1 and compass (once each, again if lost).
+  The Forge core stays one per team.
 - Admin: the party "Thoughtworks" was reset to the start (quests, chapter, knowledge, lab cache claim).
 
 ## 2026-12-08 00:48 · restart · core 0.1.53

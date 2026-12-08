@@ -1,3 +1,6 @@
 {
-  "items": []
+  "items": [
+    { "id": "thoughtworks:engineer_note_01", "count": 1 },
+    { "id": "thoughtworks:engineer_compass", "count": 1 }
+  ]
 }
