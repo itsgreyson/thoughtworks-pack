@@ -1,0 +1,14 @@
+{
+ "name": "The Forge, Ring 2",
+ "icon": "thoughtworks:cortex_forge",
+ "category": "patchouli:events",
+ "advancement": "thoughtworks:event/ring_02_installed",
+ "sortnum": 66,
+ "secret": true,
+ "pages": [
+  {
+   "type": "patchouli:text",
+   "text": "$(o)The Forge, when ring 2 locked in:$()$(br2)Source. Energy, and Source, drawn in the same breath. The nights are loud, and I cannot quiet them yet. You will hear them too now."
+  }
+ ]
+}

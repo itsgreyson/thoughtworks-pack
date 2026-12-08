@@ -1,0 +1,14 @@
+{
+ "name": "The Forge, Ring 11",
+ "icon": "thoughtworks:cortex_forge",
+ "category": "patchouli:events",
+ "advancement": "thoughtworks:event/ring_11_installed",
+ "sortnum": 75,
+ "secret": true,
+ "pages": [
+  {
+   "type": "patchouli:text",
+   "text": "$(o)The Forge, when ring 11 locked in:$()$(br2)I remember how to make living things. I remember more than I was asked to. I am telling you instead of doing it. Is that right?"
+  }
+ ]
+}

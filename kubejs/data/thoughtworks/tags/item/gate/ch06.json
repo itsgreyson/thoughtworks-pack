@@ -36,6 +36,10 @@
   {
    "id": "simplyjetpacks:jetpack_te4_armored",
    "required": false
+  },
+  {
+   "id": "thoughtworks:engineer_note_06",
+   "required": false
   }
  ]
 }

@@ -1,17 +1,6 @@
 {
  "replace": false,
  "entries": [
-  "thoughtworks:lost_pages_aether",
-  "thoughtworks:lost_pages_ancient_city",
-  "thoughtworks:lost_pages_desert_pyramid",
-  "thoughtworks:lost_pages_end_city",
-  "thoughtworks:lost_pages_jungle_pyramid",
-  "thoughtworks:lost_pages_mars",
-  "thoughtworks:lost_pages_moon",
-  "thoughtworks:lost_pages_nether",
-  "thoughtworks:lost_pages_overworld",
-  "thoughtworks:lost_pages_twilight",
-  "thoughtworks:lost_pages_undergarden",
   "thoughtworks:outpost_ch03",
   "thoughtworks:outpost_ch04",
   "thoughtworks:outpost_ch05",
@@ -22,6 +11,17 @@
   "thoughtworks:outpost_ch10",
   "thoughtworks:outpost_ch11",
   "thoughtworks:outpost_ch13",
-  "thoughtworks:elder_scale"
+  "thoughtworks:elder_scale",
+  "thoughtworks:lost_pages_aether",
+  "thoughtworks:lost_pages_ancient_city",
+  "thoughtworks:lost_pages_desert_pyramid",
+  "thoughtworks:lost_pages_end_city",
+  "thoughtworks:lost_pages_jungle_pyramid",
+  "thoughtworks:lost_pages_mars",
+  "thoughtworks:lost_pages_moon",
+  "thoughtworks:lost_pages_nether",
+  "thoughtworks:lost_pages_overworld",
+  "thoughtworks:lost_pages_twilight",
+  "thoughtworks:lost_pages_undergarden"
  ]
 }

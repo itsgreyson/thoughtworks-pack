@@ -1,0 +1,14 @@
+{
+ "name": "The Forge, Ring 8",
+ "icon": "thoughtworks:cortex_forge",
+ "category": "patchouli:events",
+ "advancement": "thoughtworks:event/ring_08_installed",
+ "sortnum": 72,
+ "secret": true,
+ "pages": [
+  {
+   "type": "patchouli:text",
+   "text": "$(o)The Forge, when ring 8 locked in:$()$(br2)The Moon's air is gone. I held it once. Wear your suit. Someone made him promise to say that."
+  }
+ ]
+}

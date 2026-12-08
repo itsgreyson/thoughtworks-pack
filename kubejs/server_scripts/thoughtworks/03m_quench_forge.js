@@ -11,11 +11,11 @@ ServerEvents.recipes(event => {
   var FE = n => ({ type: 'modular_machinery_reborn:energy_per_tick', mode: 'input', amount: n })
   var WATER = n => ({ type: 'modular_machinery_reborn:fluid', mode: 'input', fluid: { tag: 'minecraft:water', amount: n } })
 
-  // Controller: needs Brann's sketch (found at the ch3 outpost: Nether fortress / skeleton camp), kept in the grid.
+  // Controller: plain parts only, no sketch in the recipe (Greyson 2026-12-08: players throw sketches away).
   event.shaped(Item.of('modular_machinery_reborn:controller', '[modular_machinery_reborn:machine="thoughtworks:quench_forge"]'),
     ['PKP', 'BHB', 'PCP'],
-    { P: '#c:plates/steel', K: 'thoughtworks:sketch_quench_forge', B: 'immersiveengineering:blastbrick', H: 'immersiveengineering:heavy_engineering', C: 'immersiveengineering:component_steel' }
-  ).keepIngredient('thoughtworks:sketch_quench_forge').id(ID('quench_forge_controller'))
+    { P: '#c:plates/steel', K: '#c:plates/steel', B: 'immersiveengineering:blastbrick', H: 'immersiveengineering:heavy_engineering', C: 'immersiveengineering:component_steel' }
+  ).id(ID('quench_forge_controller'))
   // Energy input hatch without modularium (it needs glowstone): an IE LV capacitor in steel. 8,192 FE buffer, 512 FE/t.
   event.shaped('modular_machinery_reborn:energyinputhatch_normal', [' W ', 'PCP', ' S '],
     { W: 'immersiveengineering:coil_lv', P: '#c:plates/steel', C: 'immersiveengineering:capacitor_lv', S: 'immersiveengineering:sheetmetal_steel' }).id(ID('energy_hatch'))

@@ -1,0 +1,14 @@
+{
+ "name": "The Forge, Ring 12",
+ "icon": "thoughtworks:cortex_forge",
+ "category": "patchouli:events",
+ "advancement": "thoughtworks:event/ring_12_installed",
+ "sortnum": 76,
+ "secret": true,
+ "pages": [
+  {
+   "type": "patchouli:text",
+   "text": "$(o)The Forge, when ring 12 locked in:$()$(br2)The shield. Forty percent and falling. Someone stayed outside to measure it. I would have told him to go inside."
+  }
+ ]
+}

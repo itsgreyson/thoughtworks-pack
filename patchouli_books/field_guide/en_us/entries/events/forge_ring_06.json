@@ -1,0 +1,14 @@
+{
+ "name": "The Forge, Ring 6",
+ "icon": "thoughtworks:cortex_forge",
+ "category": "patchouli:events",
+ "advancement": "thoughtworks:event/ring_06_installed",
+ "sortnum": 70,
+ "secret": true,
+ "pages": [
+  {
+   "type": "patchouli:text",
+   "text": "$(o)The Forge, when ring 6 locked in:$()$(br2)Night. They are close. One of them held a circle until morning. I remember the morning."
+  }
+ ]
+}

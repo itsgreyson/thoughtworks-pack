@@ -68,6 +68,10 @@
   {
    "id": "simplyjetpacks:jetpack_te2_armored",
    "required": false
+  },
+  {
+   "id": "thoughtworks:engineer_note_05",
+   "required": false
   }
  ]
 }

@@ -16,12 +16,12 @@ var TW_GATES = {
   'thoughtworks:cortex_occult': ['productivebees:centrifuge', 'envirotech_legacy:solar_cont_2', 'neovitae:ara_vitae'],
   'thoughtworks:cortex_beyond': ['mysticalagriculture:imperium_essence', 'thaumaturge:thaumonomicon'],
   'thoughtworks:cortex_inner': ['advanced_ae:quantum_core'],
-  'thoughtworks:cortex_lunar': ['solarflux:sp_1', 'envirotech_legacy:lightning_cont_1'],
+  'thoughtworks:cortex_lunar': ['solarflux:sp_1', 'envirotech_legacy:lightning_cont_1', 'thoughtworks:spire_controller'],
   'thoughtworks:cortex_power': ['mysticalagriculture:supremium_essence', 'extended_industrialization:processing_array', 'envirotech_legacy:void_ore_miner_cont_1',
-    'envirotech_legacy:void_res_miner_cont_1', 'envirotech_legacy:void_botanic_miner_cont_1'],
+    'envirotech_legacy:void_res_miner_cont_1', 'envirotech_legacy:void_botanic_miner_cont_1', 'thoughtworks:spire_cap_2'],
   'thoughtworks:cortex_martian': ['mysticalagradditions:insanium_essence'],
   'thoughtworks:cortex_life': ['spectrum:pedestal_basic_amethyst', 'spectrum:pedestal_basic_citrine', 'spectrum:pedestal_basic_topaz',
-    'envirotech_legacy:nano_cont_personal_1', 'envirotech_legacy:nano_cont_ranged_1'],
+    'envirotech_legacy:nano_cont_personal_1', 'envirotech_legacy:nano_cont_ranged_1', 'thoughtworks:spire_cap_3'],
   'thoughtworks:cortex_glacio': ['evolvedmekanism:dense_control_circuit'],
   'thoughtworks:cortex_draconic': ['envirotech_legacy:modifier_creative_flight']
 }

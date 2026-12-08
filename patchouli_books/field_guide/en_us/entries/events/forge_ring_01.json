@@ -1,0 +1,14 @@
+{
+ "name": "The Forge, Ring 1",
+ "icon": "thoughtworks:cortex_forge",
+ "category": "patchouli:events",
+ "advancement": "thoughtworks:event/ring_01_installed",
+ "sortnum": 65,
+ "secret": true,
+ "pages": [
+  {
+   "type": "patchouli:text",
+   "text": "$(o)The Forge, when ring 1 locked in:$()$(br2)Turning. Something is turning. I had forgotten turning."
+  }
+ ]
+}

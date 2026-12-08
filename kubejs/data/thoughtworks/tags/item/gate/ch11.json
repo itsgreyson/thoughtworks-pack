@@ -12,6 +12,10 @@
   {
    "id": "reliquary:rending_gale",
    "required": false
+  },
+  {
+   "id": "thoughtworks:engineer_note_11",
+   "required": false
   }
  ]
 }

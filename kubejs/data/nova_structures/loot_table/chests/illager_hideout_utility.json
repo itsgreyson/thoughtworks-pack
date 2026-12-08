@@ -84,7 +84,7 @@
        "conditions": [
         {
          "condition": "minecraft:random_chance",
-         "chance": 0.25
+         "chance": 0.308
         }
        ]
       }
@@ -109,7 +109,7 @@
        "conditions": [
         {
          "condition": "minecraft:random_chance",
-         "chance": 0.125
+         "chance": 0.192
         }
        ]
       }

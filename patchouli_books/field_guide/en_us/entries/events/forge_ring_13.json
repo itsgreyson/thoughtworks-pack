@@ -1,0 +1,14 @@
+{
+ "name": "The Forge, Ring 13",
+ "icon": "thoughtworks:cortex_forge",
+ "category": "patchouli:events",
+ "advancement": "thoughtworks:event/ring_13_installed",
+ "sortnum": 77,
+ "secret": true,
+ "pages": [
+  {
+   "type": "patchouli:text",
+   "text": "$(o)The Forge, when ring 13 locked in:$()$(br2)Dragons. My oldest thoughts, flying without me. She wanted one. Is yours warm?"
+  }
+ ]
+}

@@ -89,9 +89,19 @@
       {
        "function": "minecraft:set_count",
        "count": {
-        "min": 3,
-        "max": 12
+        "min": 2,
+        "max": 6
        }
+      },
+      {
+       "function": "minecraft:set_count",
+       "count": 0,
+       "conditions": [
+        {
+         "condition": "minecraft:random_chance",
+         "chance": 0.062
+        }
+       ]
       }
      ]
     },
@@ -103,8 +113,8 @@
       {
        "function": "minecraft:set_count",
        "count": {
-        "min": 4,
-        "max": 16
+        "min": 2,
+        "max": 8
        }
       }
      ]

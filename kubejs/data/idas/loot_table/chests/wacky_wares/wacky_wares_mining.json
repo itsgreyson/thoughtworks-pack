@@ -48,7 +48,7 @@
        "count": {
         "type": "minecraft:uniform",
         "min": 1,
-        "max": 2
+        "max": 1
        }
       },
       {
@@ -57,7 +57,7 @@
        "conditions": [
         {
          "condition": "minecraft:random_chance",
-         "chance": 0.167
+         "chance": 0.293
         }
        ]
       }
@@ -73,7 +73,7 @@
        "count": {
         "type": "minecraft:uniform",
         "min": 1,
-        "max": 2
+        "max": 1
        }
       },
       {
@@ -82,7 +82,7 @@
        "conditions": [
         {
          "condition": "minecraft:random_chance",
-         "chance": 0.333
+         "chance": 0.434
         }
        ]
       }
@@ -98,7 +98,7 @@
        "count": {
         "type": "minecraft:uniform",
         "min": 1,
-        "max": 2
+        "max": 1
        }
       },
       {
@@ -107,7 +107,7 @@
        "conditions": [
         {
          "condition": "minecraft:random_chance",
-         "chance": 0.333
+         "chance": 0.434
         }
        ]
       }

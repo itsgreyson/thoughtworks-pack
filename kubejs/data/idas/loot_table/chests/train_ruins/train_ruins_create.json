@@ -246,8 +246,8 @@
        "function": "minecraft:set_count",
        "count": {
         "type": "minecraft:uniform",
-        "min": 4,
-        "max": 5
+        "min": 2,
+        "max": 2
        },
        "add": false
       }
@@ -262,8 +262,8 @@
        "function": "minecraft:set_count",
        "count": {
         "type": "minecraft:uniform",
-        "min": 3,
-        "max": 5
+        "min": 2,
+        "max": 2
        },
        "add": false
       }
@@ -278,8 +278,8 @@
        "function": "minecraft:set_count",
        "count": {
         "type": "minecraft:uniform",
-        "min": 3,
-        "max": 5
+        "min": 2,
+        "max": 2
        },
        "add": false
       }
@@ -294,8 +294,8 @@
        "function": "minecraft:set_count",
        "count": {
         "type": "minecraft:uniform",
-        "min": 3,
-        "max": 5
+        "min": 2,
+        "max": 2
        },
        "add": false
       }

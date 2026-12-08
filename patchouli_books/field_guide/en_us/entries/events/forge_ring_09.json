@@ -1,0 +1,14 @@
+{
+ "name": "The Forge, Ring 9",
+ "icon": "thoughtworks:cortex_forge",
+ "category": "patchouli:events",
+ "advancement": "thoughtworks:event/ring_09_installed",
+ "sortnum": 73,
+ "secret": true,
+ "pages": [
+  {
+   "type": "patchouli:text",
+   "text": "$(o)The Forge, when ring 9 locked in:$()$(br2)So much power. It is not enough. A furnace is not a mind."
+  }
+ ]
+}

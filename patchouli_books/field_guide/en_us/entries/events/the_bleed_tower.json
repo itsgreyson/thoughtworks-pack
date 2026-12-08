@@ -1,0 +1,14 @@
+{
+ "name": "The Bleed Tower",
+ "icon": "thoughtworks:sketch_radiation_scrubber",
+ "category": "patchouli:events",
+ "advancement": "thoughtworks:event/spire_first",
+ "sortnum": 64,
+ "secret": true,
+ "pages": [
+  {
+   "type": "patchouli:text",
+   "text": "$(o)Tobias:$() Air in at the bottom, the poison stays in the tower, and the air goes back out clean. My drawing, Hazel's filters, your power bill. It costs more the dirtier the air already is, so build it before you need it, not after. I didn't.$(br2)$(o)[margin, E] He drew it twice and never built it.$()"
+  }
+ ]
+}

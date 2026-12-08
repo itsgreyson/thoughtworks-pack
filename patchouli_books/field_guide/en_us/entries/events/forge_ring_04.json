@@ -1,0 +1,14 @@
+{
+ "name": "The Forge, Ring 4",
+ "icon": "thoughtworks:cortex_forge",
+ "category": "patchouli:events",
+ "advancement": "thoughtworks:event/ring_04_installed",
+ "sortnum": 68,
+ "secret": true,
+ "pages": [
+  {
+   "type": "patchouli:text",
+   "text": "$(o)The Forge, when ring 4 locked in:$()$(br2)Factories. You want me to run them. They all wanted me to run them. Not this time."
+  }
+ ]
+}

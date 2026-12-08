@@ -40,6 +40,10 @@
   {
    "id": "simplyjetpacks:flux_chestplate",
    "required": false
+  },
+  {
+   "id": "thoughtworks:engineer_note_07",
+   "required": false
   }
  ]
 }

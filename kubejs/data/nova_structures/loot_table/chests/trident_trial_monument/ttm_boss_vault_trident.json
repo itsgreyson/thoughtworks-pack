@@ -11,10 +11,20 @@
        "add": false,
        "count": {
         "type": "minecraft:uniform",
-        "max": 8.0,
-        "min": 5.0
+        "max": 1,
+        "min": 1
        },
        "function": "minecraft:set_count"
+      },
+      {
+       "function": "minecraft:set_count",
+       "count": 0,
+       "conditions": [
+        {
+         "condition": "minecraft:random_chance",
+         "chance": 0.415
+        }
+       ]
       }
      ],
      "name": "minecraft:copper_block",
@@ -43,7 +53,7 @@
        "conditions": [
         {
          "condition": "minecraft:random_chance",
-         "chance": 0.404
+         "chance": 0.865
         }
        ]
       }
@@ -69,7 +79,7 @@
        "conditions": [
         {
          "condition": "minecraft:random_chance",
-         "chance": 0.006
+         "chance": 0.775
         }
        ]
       }

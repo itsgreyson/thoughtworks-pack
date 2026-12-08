@@ -1,0 +1,14 @@
+{
+ "name": "Crew Days 12",
+ "icon": "thoughtworks:lost_page",
+ "category": "patchouli:crew_days",
+ "advancement": "thoughtworks:lost_pages/cd_12",
+ "sortnum": 29,
+ "secret": true,
+ "pages": [
+  {
+   "type": "patchouli:text",
+   "text": "$(o)Hazel:$() Tobias has taped his tower drawing to the greenhouse glass. I told him the soil will tell us what the reactor did. He said the soil has no instruments. I said that's what makes it honest. We left the drawing up."
+  }
+ ]
+}

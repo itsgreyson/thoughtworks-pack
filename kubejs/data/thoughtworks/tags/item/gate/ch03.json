@@ -8,6 +8,14 @@
   {
    "id": "enderio:glider",
    "required": false
+  },
+  {
+   "id": "thoughtworks:engineer_note_03",
+   "required": false
+  },
+  {
+   "id": "thoughtworks:sketch_quench_forge",
+   "required": false
   }
  ]
 }

@@ -93,8 +93,18 @@
        "count": {
         "type": "minecraft:uniform",
         "min": 1,
-        "max": 2
+        "max": 1
        }
+      },
+      {
+       "function": "minecraft:set_count",
+       "count": 0,
+       "conditions": [
+        {
+         "condition": "minecraft:random_chance",
+         "chance": 0.565
+        }
+       ]
       }
      ]
     },
@@ -177,8 +187,18 @@
        "count": {
         "type": "minecraft:uniform",
         "min": 1,
-        "max": 3
+        "max": 2
        }
+      },
+      {
+       "function": "minecraft:set_count",
+       "count": 0,
+       "conditions": [
+        {
+         "condition": "minecraft:random_chance",
+         "chance": 0.226
+        }
+       ]
       }
      ]
     },
@@ -191,8 +211,8 @@
        "function": "minecraft:set_count",
        "count": {
         "type": "minecraft:uniform",
-        "min": 2,
-        "max": 5
+        "min": 1,
+        "max": 3
        }
       },
       {
@@ -201,7 +221,7 @@
        "conditions": [
         {
          "condition": "minecraft:random_chance",
-         "chance": 0.071
+         "chance": 0.057
         }
        ]
       }
@@ -216,8 +236,8 @@
        "function": "minecraft:set_count",
        "count": {
         "type": "minecraft:uniform",
-        "min": 2,
-        "max": 5
+        "min": 1,
+        "max": 3
        }
       },
       {
@@ -226,7 +246,7 @@
        "conditions": [
         {
          "condition": "minecraft:random_chance",
-         "chance": 0.071
+         "chance": 0.057
         }
        ]
       }

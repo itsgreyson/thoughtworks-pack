@@ -1,0 +1,14 @@
+{
+ "name": "The Forge, Ring 5",
+ "icon": "thoughtworks:cortex_forge",
+ "category": "patchouli:events",
+ "advancement": "thoughtworks:event/ring_05_installed",
+ "sortnum": 69,
+ "secret": true,
+ "pages": [
+  {
+   "type": "patchouli:text",
+   "text": "$(o)The Forge, when ring 5 locked in:$()$(br2)There is a network in me now. I am reading it. Only reading. I am learning not to answer."
+  }
+ ]
+}

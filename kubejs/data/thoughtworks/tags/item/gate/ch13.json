@@ -4,6 +4,18 @@
   {
    "id": "draconicevolution:item_wyvern_flight",
    "required": false
+  },
+  {
+   "id": "thoughtworks:engineer_note_13",
+   "required": false
+  },
+  {
+   "id": "artifacts:cloud_in_a_bottle",
+   "required": false
+  },
+  {
+   "id": "artifacts:warp_drive",
+   "required": false
   }
  ]
 }

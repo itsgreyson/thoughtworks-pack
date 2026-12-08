@@ -23,6 +23,31 @@
      }
     }
    ]
+  },
+  {
+   "rolls": 1,
+   "entries": [
+    {
+     "type": "minecraft:item",
+     "name": "thoughtworks:sketch_radiation_scrubber"
+    }
+   ],
+   "conditions": [
+    {
+     "condition": "minecraft:inverted",
+     "term": {
+      "condition": "minecraft:entity_properties",
+      "entity": "this",
+      "predicate": {
+       "slots": {
+        "container.*": {
+         "items": "thoughtworks:sketch_radiation_scrubber"
+        }
+       }
+      }
+     }
+    }
+   ]
   }
  ]
 }

@@ -417,6 +417,74 @@
        ]
       }
      ]
+    },
+    {
+     "type": "minecraft:item",
+     "name": "thoughtworks:lost_page",
+     "functions": [
+      {
+       "function": "minecraft:set_custom_data",
+       "tag": "{page:\"cd_12\",set:\"crew_days\"}"
+      },
+      {
+       "function": "minecraft:set_name",
+       "target": "item_name",
+       "name": {
+        "text": "Crew Days 12",
+        "italic": false
+       }
+      },
+      {
+       "function": "minecraft:set_lore",
+       "mode": "append",
+       "lore": [
+        {
+         "text": "Crew Days, Hazel",
+         "color": "gray",
+         "italic": true
+        },
+        {
+         "text": "Use to bind it into the Field Guide.",
+         "color": "dark_gray",
+         "italic": false
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "type": "minecraft:item",
+     "name": "thoughtworks:lost_page",
+     "functions": [
+      {
+       "function": "minecraft:set_custom_data",
+       "tag": "{page:\"ex_9\",set:\"exodus_logs\"}"
+      },
+      {
+       "function": "minecraft:set_name",
+       "target": "item_name",
+       "name": {
+        "text": "Exodus Log 9: Reactor ruin, Overworld",
+        "italic": false
+       }
+      },
+      {
+       "function": "minecraft:set_lore",
+       "mode": "append",
+       "lore": [
+        {
+         "text": "Exodus Log, Tobias",
+         "color": "gray",
+         "italic": true
+        },
+        {
+         "text": "Use to bind it into the Field Guide.",
+         "color": "dark_gray",
+         "italic": false
+        }
+       ]
+      }
+     ]
     }
    ]
   }

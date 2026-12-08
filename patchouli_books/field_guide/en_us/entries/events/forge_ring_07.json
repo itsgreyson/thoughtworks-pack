@@ -1,0 +1,14 @@
+{
+ "name": "The Forge, Ring 7",
+ "icon": "thoughtworks:cortex_forge",
+ "category": "patchouli:events",
+ "advancement": "thoughtworks:event/ring_07_installed",
+ "sortnum": 71,
+ "secret": true,
+ "pages": [
+  {
+   "type": "patchouli:text",
+   "text": "$(o)The Forge, when ring 7 locked in:$()$(br2)Past the veil are my dreams. Someone walked into them and did not walk out. I dream of her walking."
+  }
+ ]
+}

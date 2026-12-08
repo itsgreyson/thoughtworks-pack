@@ -105,3 +105,26 @@ ServerEvents.tags('item', event => {
     event.add('c:barrels/wooden', 'sophisticatedstorage:barrel')
   }
 })
+
+// JEI quick-craft (Greyson 2026-12-08): JEI tells Sophisticated Storage chests/barrels apart by wood type, and the
+// #c:chests/wooden tag only shows a chest with no wood type, so the "+" button never found the player's oak/spruce/...
+// chest. Every recipe that takes the tag now also lists the SS chest (and barrel) in each wood, so JEI matches any of
+// them. Crafting by hand was never affected (the tag still matches). Checked on a test server: 26 recipes rewritten.
+// The backpack's own recipe is a custom type that replaceInput can't reach, so it is re-added in full.
+ServerEvents.recipes(event => {
+  if (!Platform.isLoaded('sophisticatedstorage')) return
+  var woods = ['oak', 'spruce', 'birch', 'jungle', 'acacia', 'dark_oak', 'mangrove', 'cherry', 'bamboo', 'crimson', 'warped']
+  var anyWood = (tag, item) => Ingredient.of(['#' + tag].concat(woods.map(w => item + '[sophisticatedstorage:wood_type="' + w + '"]')))
+  event.replaceInput({}, '#c:chests/wooden', anyWood('c:chests/wooden', 'sophisticatedstorage:chest'))
+  event.replaceInput({}, '#c:barrels/wooden', anyWood('c:barrels/wooden', 'sophisticatedstorage:barrel'))
+  if (Platform.isLoaded('sophisticatedbackpacks')) {
+    var chest = [{ tag: 'c:chests/wooden' }]
+    woods.forEach(w => chest.push({ type: 'neoforge:components', items: 'sophisticatedstorage:chest', strict: false, components: { 'sophisticatedstorage:wood_type': w } }))
+    event.remove({ id: 'sophisticatedbackpacks:backpack' })
+    event.custom({
+      type: 'sophisticatedbackpacks:basic_backpack', category: 'misc',
+      key: { C: chest, L: { tag: 'c:leathers' }, S: { tag: 'c:strings' } },
+      pattern: ['SLS', 'SCS', 'LLL'], result: { count: 1, id: 'sophisticatedbackpacks:backpack' }
+    }).id('thoughtworks:basics/backpack')
+  }
+})

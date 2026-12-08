@@ -32,12 +32,36 @@
     {
      "type": "minecraft:item",
      "name": "minecraft:copper_ore",
-     "weight": 1
+     "weight": 1,
+     "functions": [
+      {
+       "function": "minecraft:set_count",
+       "count": 0,
+       "conditions": [
+        {
+         "condition": "minecraft:random_chance",
+         "chance": 0.5
+        }
+       ]
+      }
+     ]
     },
     {
      "type": "minecraft:item",
      "name": "minecraft:gold_ore",
-     "weight": 1
+     "weight": 1,
+     "functions": [
+      {
+       "function": "minecraft:set_count",
+       "count": 0,
+       "conditions": [
+        {
+         "condition": "minecraft:random_chance",
+         "chance": 0.5
+        }
+       ]
+      }
+     ]
     },
     {
      "type": "minecraft:item",
@@ -45,10 +69,20 @@
       {
        "count": {
         "type": "minecraft:uniform",
-        "max": 3,
+        "max": 2,
         "min": 1
        },
        "function": "minecraft:set_count"
+      },
+      {
+       "function": "minecraft:set_count",
+       "count": 0,
+       "conditions": [
+        {
+         "condition": "minecraft:random_chance",
+         "chance": 0.333
+        }
+       ]
       }
      ],
      "name": "minecraft:iron_ore",

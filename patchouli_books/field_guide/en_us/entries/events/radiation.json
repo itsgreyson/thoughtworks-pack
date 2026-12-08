@@ -1,0 +1,14 @@
+{
+ "name": "Radiation",
+ "icon": "minecraft:glow_ink_sac",
+ "category": "patchouli:events",
+ "advancement": "thoughtworks:event/radiation_first",
+ "sortnum": 63,
+ "secret": true,
+ "pages": [
+  {
+   "type": "patchouli:text",
+   "text": "$(o)Hazel:$() Soil, water, air: they all remember. A reactor that leaks leaves a memory that takes years to fade, and the memory spreads. I can tell you how the ground feels about it. It doesn't feel better.$(br2)$(o)[margin, E] She wrote \"worth it\" about a lot of things. Not this.$()"
+  }
+ ]
+}

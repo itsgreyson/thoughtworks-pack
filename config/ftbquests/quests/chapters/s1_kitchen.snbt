@@ -171,4 +171,7 @@
 			y: 0.0d
 		}
 	]
+	images: [
+		{ height: 3.0d, id: "6DF1000000000A01", image: "thoughtworks:textures/quests/team_notes/s1_hazel_kitchen.png", rotation: -4.0d, width: 4.0d, x: 9.0d, y: -4.5d, hover: ["KITCHEN RULES. Average of the five bars: 90+ with none under 75 is Gourmand (+4 max HP, meals count for more, slower drain). 70+ with none under 50 is Nourished (+2 max HP, slower drain; a full week here earns +4 more). 40+ Surviving. 40 or less Malnourished (-2 max HP). 25 or less Starving (-4 HP, slower). Any one bar at 25 or less counts as Malnourished too. Protein 85+ gives Strength, under 15 Weakness.", "— H."] }
+	]
 }

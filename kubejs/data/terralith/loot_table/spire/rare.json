@@ -189,8 +189,8 @@
         }
        ],
        "count": {
-        "max": 3,
-        "min": 2
+        "max": 2,
+        "min": 1
        },
        "function": "minecraft:set_count"
       },
@@ -200,7 +200,7 @@
        "conditions": [
         {
          "condition": "minecraft:random_chance",
-         "chance": 0.127
+         "chance": 0.03
         }
        ]
       }
@@ -230,7 +230,7 @@
        "conditions": [
         {
          "condition": "minecraft:random_chance",
-         "chance": 0.515
+         "chance": 0.677
         }
        ]
       }
@@ -249,10 +249,20 @@
         }
        ],
        "count": {
-        "max": 7,
-        "min": 4
+        "max": 1,
+        "min": 1
        },
        "function": "minecraft:set_count"
+      },
+      {
+       "function": "minecraft:set_count",
+       "count": 0,
+       "conditions": [
+        {
+         "condition": "minecraft:random_chance",
+         "chance": 0.111
+        }
+       ]
       }
      ],
      "name": "minecraft:copper_block",

@@ -40,6 +40,10 @@
   {
    "id": "thaumaturge:thaumostatic_harness",
    "required": false
+  },
+  {
+   "id": "thoughtworks:engineer_note_08",
+   "required": false
   }
  ]
 }

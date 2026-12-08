@@ -1,0 +1,14 @@
+{
+ "name": "The Forge, Ring 3",
+ "icon": "thoughtworks:cortex_forge",
+ "category": "patchouli:events",
+ "advancement": "thoughtworks:event/ring_03_installed",
+ "sortnum": 67,
+ "secret": true,
+ "pages": [
+  {
+   "type": "patchouli:text",
+   "text": "$(o)The Forge, when ring 3 locked in:$()$(br2)Steel, with lightning in it. A heavy hand made this once. It was warmer than yours."
+  }
+ ]
+}

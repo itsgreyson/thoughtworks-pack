@@ -3,6 +3,19 @@
 Newest first. One entry per server deploy (restart or reload). "Restart" entries need a client relaunch to pick up the
 pack update; "reload" entries are live without one unless they say so. Times are UTC.
 
+## 2026-12-08 05:30 · restart · core 0.1.60
+Big early-game batch. Clients need the pack update and a relaunch (new core jar, new textures).
+- **Forge:** the real Cortex Forge now draws its orrery (rings light up as you install them). Right-click the Forge with an empty hand to take the finished cortex. Installing a ring only prints the one gold line; the Forge's voice lines moved to the Field Guide (15 new entries, 80 total).
+- **Chapter 3-4:** sketches are optional now (side quests), the Quench Forge and Assembly Hall controllers no longer need them. The Old Magic quest no longer depends on the Hephaestus Forge. The Recall scroll quest in chapter 4 is live. Chapter 2 is "The Source Awakens". Chapter 1-4 quests use item stockpiles and short crew quips instead of checkmarks.
+- **Radiation Scrubber (the Bleed Tower)** and reactor radiation leaks arrive with the ch9 content, plus the Containment Vault waste list.
+- **Nutrition:** you can eat when full, new players start at 65, Nourished needs avg 70 / min 50, Gourmand avg 90 / min 75, Malnourished is avg 40 or lower, and mixed meals (2 food groups x1.3, 3+ x1.6) now fill more than single-group food.
+- **Shortcuts closed:** five duplication loops (Occultism crystallize, Apothic XP bottles, Mekanism sawing, Create dragon breath tag) are gone; Artifacts' Cloud in a Bottle and Warp Drive unlock in chapter 13.
+- **Join lag fixed:** joining no longer freezes the server for ~7 seconds (Quark's auto recipe unlock is off and the old unlocks were cleaned out of player files).
+- **World gen / Quark:** 13 Quark world-gen modules, Backpack, Pipes, Crate, Ancient Tomes, Pistons Move Tile Entities and Diamond Repair are off. Existing Quark blocks stay.
+- **Loot:** metal in structure chests cut to about a third (635 tables). Outpost chests give each Engineer's Note once per player.
+- **Telemetry:** the server now writes playtime reports (world/thoughtworks_telemetry/reports) for the pacing study.
+- **Kitchen:** Hazel's nutrition chart shows the new thresholds. JEI quick-craft accepts any Sophisticated Storage chest/barrel for the backpack.
+
 ## 2026-12-08 02:00 · reload
 - Outpost chests: each player finds each Engineer's Note only once (not one per chest), and a multiblock sketch only
   appears if you're not already carrying it.

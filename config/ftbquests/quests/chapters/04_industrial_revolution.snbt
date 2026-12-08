@@ -70,7 +70,7 @@
 			hide_until_deps_visible: true
 			id: "6D04000000000007"
 			rewards: [{ id: "6F0404C91B4CC794", type: "xp", xp: 40 }]
-			tasks: [{ count: 4L, id: "6E046BDFC8BC3CA1", item: { count: 1, id: "oritech:motor" }, type: "item" }]
+			tasks: [{ count: 8L, id: "6E046BDFC8BC3CA1", item: { count: 1, id: "oritech:motor" }, type: "item" }]
 			x: 15.0d
 			y: -6.0d
 		}
@@ -80,7 +80,7 @@
 			icon: { count: 1, id: "thoughtworks:neural_circuit_advanced" }
 			id: "6D04000000000008"
 			rewards: [{ id: "6F045C12B1B9EDE6", type: "xp", xp: 40 }]
-			tasks: [{ count: 4L, id: "6E0413047825F47D", item: { count: 1, id: "thoughtworks:neural_circuit_advanced" }, type: "item" }]
+			tasks: [{ count: 10L, id: "6E0413047825F47D", item: { count: 1, id: "thoughtworks:neural_circuit_advanced" }, type: "item" }]
 			x: 17.5d
 			y: -6.0d
 		}
@@ -91,7 +91,7 @@
 			rewards: [{ id: "6F04E2D95336C844", type: "xp", xp: 40 }]
 			shape: "diamond"
 			size: 1.5d
-			tasks: [{ id: "6E04128E99D9AB87", type: "checkmark" }]
+			tasks: [{ count: 20L, id: "6E04128E99D9AB87", item: { count: 1, id: "mekanism:alloy_infused" }, type: "item" }, { count: 1L, id: "6E047DCE95DDD8B7", item: { count: 1, id: "thoughtworks:empty_cortex" }, type: "item" }, { count: 1L, id: "6E04A1C36816546B", item: { count: 1, id: "thoughtworks:cortex_steel" }, type: "item" }]
 			x: 25.0d
 			y: -6.0d
 		}
@@ -162,10 +162,10 @@
 			shape: "diamond"
 			tasks: [{ count: 1L, id: "6E041456479932FD", item: { count: 1, id: "thoughtworks:sketch_assembly_hall" }, type: "item" }]
 			x: 5.0d
-			y: 2.0d
+			y: 4.5d
 		}
 		{
-			dependencies: ["6D04000000000010"]
+			dependencies: ["6D0400000000000E"]
 			hide_until_deps_visible: true
 			id: "6D04000000000011"
 			rewards: [{ id: "6F04239FA21788AE", type: "xp", xp: 40 }]
@@ -248,7 +248,7 @@
 			hide_until_deps_visible: true
 			id: "6D04000000000019"
 			rewards: [{ id: "6F048CEC76E1FEEB", type: "xp", xp: 40 }]
-			tasks: [{ id: "6E0418A8D8697848", type: "checkmark" }]
+			tasks: [{ advancement: "thoughtworks:quest/recall_scroll", criterion: "reached", id: "6E0418A8D8697848", type: "advancement" }]
 			x: 10.0d
 			y: 8.0d
 		}
@@ -259,7 +259,7 @@
 			rewards: [{ id: "6F04001DE54EDBF9", type: "xp", xp: 40 }]
 			shape: "diamond"
 			size: 1.5d
-			tasks: [{ id: "6E04EC9E891EC654", type: "checkmark" }]
+			tasks: [{ count: 2L, id: "6E04EC9E891EC654", item: { count: 1, id: "occultism:spirit_attuned_gem" }, type: "item" }, { count: 1L, id: "6E045A58C830A345", item: { count: 1, id: "irons_spellbooks:uncommon_ink" }, type: "item" }, { count: 4L, id: "6E048C6F780F6BBD", item: { count: 1, id: "thoughtworks:synaptic_alloy_plate" }, type: "item" }, { count: 2L, id: "6E0403BBE6F5E44C", item: { count: 1, id: "thoughtworks:neural_circuit_advanced" }, type: "item" }]
 			x: 22.5d
 			y: 6.0d
 		}

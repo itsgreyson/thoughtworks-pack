@@ -1,0 +1,14 @@
+{
+ "name": "The Forge, Ring 15",
+ "icon": "thoughtworks:cortex_forge",
+ "category": "patchouli:events",
+ "advancement": "thoughtworks:event/ring_15_installed",
+ "sortnum": 79,
+ "secret": true,
+ "pages": [
+  {
+   "type": "patchouli:text",
+   "text": "$(o)The Forge, when ring 15 locked in:$()$(br2)Every ring. I remember everything now. I remember why he broke me. He was right. Ask me, this time."
+  }
+ ]
+}

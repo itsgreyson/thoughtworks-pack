@@ -1,0 +1,14 @@
+{
+ "name": "The Forge, Ring 14",
+ "icon": "thoughtworks:cortex_forge",
+ "category": "patchouli:events",
+ "advancement": "thoughtworks:event/ring_14_installed",
+ "sortnum": 78,
+ "secret": true,
+ "pages": [
+  {
+   "type": "patchouli:text",
+   "text": "$(o)The Forge, when ring 14 locked in:$()$(br2)Cold. The fourth thing I held. He walked into it alone. He could hear me, and I did not know how to say anything kind."
+  }
+ ]
+}

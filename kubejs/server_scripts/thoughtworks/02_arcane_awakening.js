@@ -1,4 +1,4 @@
-// Thoughtworks ch2 Arcane Awakening: Create Crafts & Additions, Ars Nouveau/Creo/Elemental/Additions,
+// Thoughtworks ch2 The Source Awakens: Create Crafts & Additions, Ars Nouveau/Creo/Elemental/Additions,
 // Iron's Spells (common ink only). Owns thoughtworks:thought_crystal and thoughtworks:forge_ring_02.
 // No hellshelf here (moves to ch3). No Nether-only inputs.
 ServerEvents.recipes(event => {

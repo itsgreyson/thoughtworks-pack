@@ -1,0 +1,14 @@
+{
+ "name": "The Forge, Ring 10",
+ "icon": "thoughtworks:cortex_forge",
+ "category": "patchouli:events",
+ "advancement": "thoughtworks:event/ring_10_installed",
+ "sortnum": 74,
+ "secret": true,
+ "pages": [
+  {
+   "type": "patchouli:text",
+   "text": "$(o)The Forge, when ring 10 locked in:$()$(br2)Red stone. Fire titans. A list with one line left unchecked. I remember lists now."
+  }
+ ]
+}

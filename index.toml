@@ -104,23 +104,23 @@ hash = "ca7c1d3fbdbdbaddca28ebef76db42c0bd2fdfab8976648f347d6ff219ac6731"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/01_cogs_and_candles.snbt"
-hash = "2f64c932302c92847abd6e30b66380b082ed1c2ccf79174753c0507c72520b39"
+hash = "d40d7648d954c70ed84b12edf229a6c871ed7f2aee8d6250b3048e20a33dc863"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/02_arcane_awakening.snbt"
-hash = "29c415ee25c082f4ac951f40bacaf13a524207ba6ca171c636e34af083203a61"
+hash = "780c40a86b9aa5215ee1d48d9301e6838b6eae6c6caaf5ade1dd9988a8c34f06"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/03_steel_and_sparks.snbt"
-hash = "48be6bcbc562e7320f95a48caa29a206256c59ff64d961d4bc8dbfcbed0664ac"
+hash = "ab58d5bc85590ef6dd54bf5aab8ec1a09d12acbc78f2fe83dede8c5886c54e9f"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/04_industrial_revolution.snbt"
-hash = "606494650c6157d78e173e59ea0d01ca5f436ededa2296a62a22e00743f8c5b6"
+hash = "7915f34f696c254e1517b5ff3f96b6e57c673791ca0854c3ebb950a419ceffa3"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/s1_kitchen.snbt"
-hash = "3dcd0dc38181bb88ad2da8a3d4cd132453b78273f2d10121e2239f37c0bc2f66"
+hash = "c1a077afa96b8170d7258edc3c6610c638c97dc7a6d98dd674ab008585126eca"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/s2_armory.snbt"
@@ -132,7 +132,7 @@ hash = "4c79be07014b3b3d3384822724bcd1cc6b79cb8fb824a99271187845064101cb"
 
 [[files]]
 file = "config/ftbquests/quests/lang/en_us.snbt"
-hash = "7848d6c1c76dd97e0da326d07e86be62ad6b9887593e8bd481166d5f2c962aa6"
+hash = "982d2b825bf0dbae118713d79df383451d6fa3fa6c7eedde16baa73c3f6d9f0c"
 
 [[files]]
 file = "config/iceandfire/iaf-client.json"
@@ -158,7 +158,7 @@ hash = "0aea4c02572dc65d140072559de741c4816b964fa54904f462eb1c9a24942c15"
 
 [[files]]
 file = "config/quark-common.toml"
-hash = "f40832b7ad1f69f4e5d1f34fecf3e37639dd6b2900f6923276f64c084682e613"
+hash = "fa8c9272bee5c1cb80ecb698bb2d25a07107017f506966b08b635ce1563736db"
 
 [[files]]
 file = "config/solarflux/recipes.cfg"
@@ -179,11 +179,11 @@ hash = "a0092582c92b559286f07cbf7edea8a5d9d5aca8e30b19ebd5ec442a58cd415f"
 
 [[files]]
 file = "defaultconfigs/nutritional-server.toml"
-hash = "3c29851444e7c8ceb1110705588b51c6451e997b9f751af20428717efb43ee1f"
+hash = "13c5671706a52cb88eed832a437c68ae12c8633c0bc5eec14a2fef40d7cadb1a"
 
 [[files]]
 file = "kubejs/assets/thoughtworks/lang/en_us.json"
-hash = "1fd6c963a3613c2f1d78a457c75fc09dab01cd380649f3dc8e45ca553b9ebd86"
+hash = "1c6395cdfa367aff2eb59e016953009cdf282cb12044ac22d60d8f76a84bb46b"
 
 [[files]]
 file = "kubejs/assets/thoughtworks/models/item/engineer_compass.json"
@@ -462,6 +462,10 @@ file = "kubejs/assets/thoughtworks/textures/quests/team_notes/ch14_hazel_sketch.
 hash = "57a6e31a1ff52f561fd7e4e3b4af84ef781870511afbac3db204747e2797a96d"
 
 [[files]]
+file = "kubejs/assets/thoughtworks/textures/quests/team_notes/s1_hazel_kitchen.png"
+hash = "5fb3c6993f2e1879e1db01ce81beb7a77ff4da140e65ef4ecfff329f08fd5b22"
+
+[[files]]
 file = "kubejs/assets/thoughtworks/tips/air_gear.json"
 hash = "f22c5c62bc281364e127b3dc0b67129a050ca12bb4a15eb656267112f43365a2"
 
@@ -643,7 +647,7 @@ hash = "c138c3f4f9ee7450632f7b43784e6480918b3e94c86d8b6dc9307ef871b1a2cc"
 
 [[files]]
 file = "kubejs/client_scripts/thoughtworks_jei.js"
-hash = "8817d76efa0fc33a01718d9de79db5d48906c0d7b9e1ae0161e0eb8fb92a6b5a"
+hash = "64ced5ccf6c4cc32da8ebc6ad8002048c3fdca387a1644268781527597dee4c5"
 
 [[files]]
 file = "kubejs/data/ad_astra/loot_table/chests/dungeon/moon/dungeon_chest.json"
@@ -739,11 +743,11 @@ hash = "ceaeb90c500443c771d6800d934dda86baa32c1eaf65ec4885c89e53763beea2"
 
 [[files]]
 file = "kubejs/data/artifacts/loot_table/chests/campsite_barrel/ingots.json"
-hash = "52fb7e1fa29d61019bfb54512cea7a94e4000a69e6ca10679388d12e33cd19fb"
+hash = "245c34e85e661bcc25387a04b2541229c80957fef6c2055e6e3e1e4421019b72"
 
 [[files]]
 file = "kubejs/data/artifacts/loot_table/chests/campsite_barrel/ores.json"
-hash = "fad2ac73cd0ddc33b2fd22c751e58a917e7ad7fa82a46d752f18430dd9385ee5"
+hash = "f783cecf1e0a0b28b8f77d1fc562faacc3ef6d1391471278d7336c2833655224"
 
 [[files]]
 file = "kubejs/data/artifacts/loot_table/chests/campsite_chest.json"
@@ -836,6 +840,10 @@ hash = "339689e5ead9cb851ba95f6aaec24ffc3763f8efc774f677c3ffece63cfb15b7"
 [[files]]
 file = "kubejs/data/betterstrongholds/loot_table/chests/treasure.json"
 hash = "4298d2604373458a49085ed298c56d7c152e790f3a29570bb0301db2713c60b7"
+
+[[files]]
+file = "kubejs/data/botania/loot_table/gaia_guardian/materials.json"
+hash = "c4c8aa5a9fd1b3542380af092c34c3517cb897a18f70dc806af304887386e6dd"
 
 [[files]]
 file = "kubejs/data/cataclysm/loot_table/chests/abandoned.json"
@@ -955,15 +963,27 @@ hash = "a2825fc918969b9caec222cff5ffef0b4abc93773672eb0de6d80474bea69ab4"
 
 [[files]]
 file = "kubejs/data/dungeons_arise/loot_table/chests/foundry/foundry_chains.json"
-hash = "b4f088c9a05bf627972a4e09e55dfc3a778b897b37a13f9486282865f9a04c05"
+hash = "d1ee4627c073ef301f94b2c6ec1131601e222af7011ca5bad8198eac8982cbef"
+
+[[files]]
+file = "kubejs/data/dungeons_arise/loot_table/chests/foundry/foundry_lava_pit.json"
+hash = "1d454c89caab5d2464ecf46720acf1dfcb7a2803200f905f9005637212ca5b4e"
+
+[[files]]
+file = "kubejs/data/dungeons_arise/loot_table/chests/foundry/foundry_normal.json"
+hash = "6b818c3cc25af9ad10bb3f9c6d74351caf33ab968bd8b284dcbcfd5d6d3dfd57"
 
 [[files]]
 file = "kubejs/data/dungeons_arise/loot_table/chests/foundry/foundry_passage_exterior.json"
 hash = "7ad2bb9414c3258f14445e9c17b6651b7be27dfcba37e1176cc8ce237c549feb"
 
 [[files]]
+file = "kubejs/data/dungeons_arise/loot_table/chests/foundry/foundry_passage_normal.json"
+hash = "d3d4bd347fdde624bfd74d54ce89e53b3697a6bee1dacb6183e33ac88186c756"
+
+[[files]]
 file = "kubejs/data/dungeons_arise/loot_table/chests/foundry/foundry_treasure.json"
-hash = "20b86db95a33c819255381ae61c58742bf7cd42925202e894aa31ad460aead9d"
+hash = "878bff64e74b56c895e4747441734fd469744a22791868086ca73a91584fa543"
 
 [[files]]
 file = "kubejs/data/dungeons_arise/loot_table/chests/greenwood_pub/greenwood_pub_barrels_hallways.json"
@@ -1039,7 +1059,7 @@ hash = "4761ab1c1faa20a388b6331b46719ab8c07ce8467482a8e144ddf433d99193aa"
 
 [[files]]
 file = "kubejs/data/dungeons_arise/loot_table/chests/infested_temple/infested_temple_room_normal.json"
-hash = "76f684be3df1e5f1c1ace985c3e25a5e90d6fa0922b127bb66216d7b82e2d172"
+hash = "a237f9d85bb394b28a2e684a63705664ea0b8d9a8bb4d1d417ae035b596cc4df"
 
 [[files]]
 file = "kubejs/data/dungeons_arise/loot_table/chests/infested_temple/infested_temple_room_supply.json"
@@ -1059,11 +1079,11 @@ hash = "212109de9926b2075776296c5386909963e239ea9b155c69b51c76f40c408dd4"
 
 [[files]]
 file = "kubejs/data/dungeons_arise/loot_table/chests/jungle_tree_house/jungle_tree_house_barrels.json"
-hash = "5e145e8eea0ce15ba1306eecdaee133dbb74026f4be4259ceed8ec7ce3a9aade"
+hash = "71ad37c1e39c9f304098917e8f794f397e2b6403dd1360076e14dae64b6f7439"
 
 [[files]]
 file = "kubejs/data/dungeons_arise/loot_table/chests/jungle_tree_house/jungle_tree_house_normal.json"
-hash = "5e145e8eea0ce15ba1306eecdaee133dbb74026f4be4259ceed8ec7ce3a9aade"
+hash = "71ad37c1e39c9f304098917e8f794f397e2b6403dd1360076e14dae64b6f7439"
 
 [[files]]
 file = "kubejs/data/dungeons_arise/loot_table/chests/jungle_tree_house/jungle_tree_house_treasure.json"
@@ -1163,7 +1183,7 @@ hash = "5d34b51a3d57905c2d3ab24277d81a1cfb23181aea565f06049d4842fbae04c9"
 
 [[files]]
 file = "kubejs/data/dungeons_arise/loot_table/chests/mines_treasure_small.json"
-hash = "0542ab550ccfa4f2951a9dad6ca43ce0df5548b4e17f2d3082e9a12c88994256"
+hash = "0e1d4f9f5d4612c44ebc1830bfbc69ceae3756df716d595ea32cacd0cb4633e1"
 
 [[files]]
 file = "kubejs/data/dungeons_arise/loot_table/chests/mining_complex/mining_complex_barrel.json"
@@ -1187,7 +1207,7 @@ hash = "b7f8eedc5733d4e808e5f3ee385df4a47852e075d63da78da1191bf0d2891388"
 
 [[files]]
 file = "kubejs/data/dungeons_arise/loot_table/chests/mining_system/mining_system_barrels.json"
-hash = "6b5e1e01ae7b80675da77af5cc5c246ead70bc35110dd21099d39bc7bb5e5ce9"
+hash = "6aac053088560aaa81c5cdcd7c430bb3d269618e8f4b53d2e4f039286cfc76a6"
 
 [[files]]
 file = "kubejs/data/dungeons_arise/loot_table/chests/mining_system/mining_system_treasure.json"
@@ -1215,11 +1235,11 @@ hash = "5d34b51a3d57905c2d3ab24277d81a1cfb23181aea565f06049d4842fbae04c9"
 
 [[files]]
 file = "kubejs/data/dungeons_arise/loot_table/chests/mushroom_mines/mushroom_mines_ores.json"
-hash = "0542ab550ccfa4f2951a9dad6ca43ce0df5548b4e17f2d3082e9a12c88994256"
+hash = "0e1d4f9f5d4612c44ebc1830bfbc69ceae3756df716d595ea32cacd0cb4633e1"
 
 [[files]]
 file = "kubejs/data/dungeons_arise/loot_table/chests/mushroom_mines/mushroom_mines_tools.json"
-hash = "0542ab550ccfa4f2951a9dad6ca43ce0df5548b4e17f2d3082e9a12c88994256"
+hash = "0e1d4f9f5d4612c44ebc1830bfbc69ceae3756df716d595ea32cacd0cb4633e1"
 
 [[files]]
 file = "kubejs/data/dungeons_arise/loot_table/chests/mushroom_mines/mushroom_mines_treasure.json"
@@ -1227,7 +1247,7 @@ hash = "2d730191151b1c5666ad153d354445145fab3e1709c3ed42abefd43d17b52ace"
 
 [[files]]
 file = "kubejs/data/dungeons_arise/loot_table/chests/mushroom_village/mushroom_village_barrels.json"
-hash = "02a55734d8832ed5f18e19e1f32f9d90d379027d64bf39819be45d31a3c41dba"
+hash = "198b8f4d141a49148a5887bdea4425374a7d768af783545ccbbe12d8276e109a"
 
 [[files]]
 file = "kubejs/data/dungeons_arise/loot_table/chests/mushroom_village/mushroom_village_treasure.json"
@@ -1334,6 +1354,10 @@ file = "kubejs/data/dungeons_arise/loot_table/chests/undead_pirate_ship/undead_p
 hash = "be55c2425fb009d926a01d7fc3f7ce9d0b225fffafc3545d795d66951c0d6297"
 
 [[files]]
+file = "kubejs/data/dungeons_arise/loot_table/entities/gladiator_loot.json"
+hash = "5a3d2c3fb9857b18491085babaa184f6575089d98fedd465fe320220d1e879f9"
+
+[[files]]
 file = "kubejs/data/dungeons_arise/loot_table/pots/infested_temple/infested_temple_pots.json"
 hash = "5f34a6f1fc401603038e48ce4fa7d5d96d684aaaff344917dee9c0c4e4cc34ff"
 
@@ -1394,12 +1418,28 @@ file = "kubejs/data/hexerei/loot_table/chests/nature_coven_crow.json"
 hash = "c3c82eba788e58c734e85f5020407a6b7ebad47de945760d0a9dc389caec3ecf"
 
 [[files]]
+file = "kubejs/data/iceandfire/loot_table/chest/fire_dragon_male_cave.json"
+hash = "a634a7ae326a0c6f124bb33f2b8b2af96bea11b864aae5bc89c9f43f56451210"
+
+[[files]]
+file = "kubejs/data/iceandfire/loot_table/chest/hydra_cave.json"
+hash = "393c14b5bfeb2e95f216f50fccd667b191cc70a1ad2cbd830bbd1c1bdffc789c"
+
+[[files]]
+file = "kubejs/data/iceandfire/loot_table/chest/ice_dragon_male_cave.json"
+hash = "16311b20660710fe1ab6e5249e9e879a826513e8411b489b776bb21e3130a441"
+
+[[files]]
+file = "kubejs/data/iceandfire/loot_table/chest/lightning_dragon_male_cave.json"
+hash = "1d16361896a7cc8dbf444911af39b749980158bf5ac6f3ef009e2bfc07939685"
+
+[[files]]
 file = "kubejs/data/idas/loot_table/chests/abandonedhouse/abandonedhouse.json"
 hash = "d3ab6b20cc9b990a6b5a7693f9a4ebeefd580de01c0ef3a19c9c87caa7395450"
 
 [[files]]
 file = "kubejs/data/idas/loot_table/chests/abandonedhouse/abandonedhouse_create.json"
-hash = "a98aff4eb8089f6819fba4d9ad63cc98ecfc2ad5847e236a7b11a46a2b71569e"
+hash = "b220b00131b7f2e3b46654793fbb236478f384cddf7eab09cf8361b64a3a8503"
 
 [[files]]
 file = "kubejs/data/idas/loot_table/chests/ancient_mines/minesbasic.json"
@@ -1407,11 +1447,11 @@ hash = "3cf354d3fc4b0b4b4361b64d4005bbbb6684a3076bf01642c92509193ea4a2a4"
 
 [[files]]
 file = "kubejs/data/idas/loot_table/chests/ancient_mines/minescreate.json"
-hash = "a98aff4eb8089f6819fba4d9ad63cc98ecfc2ad5847e236a7b11a46a2b71569e"
+hash = "b220b00131b7f2e3b46654793fbb236478f384cddf7eab09cf8361b64a3a8503"
 
 [[files]]
 file = "kubejs/data/idas/loot_table/chests/ancient_mines/mineshall.json"
-hash = "fa8da32a39e8f8604dca36241d459d7f653a546d4f3f1e799051edb3bf08beec"
+hash = "33359f1e81fdd037bb8af9558af84bff7020fddd96b2d055d44d02cf42e0c9a5"
 
 [[files]]
 file = "kubejs/data/idas/loot_table/chests/ancient_portal/ancient_portal_nether.json"
@@ -1439,7 +1479,7 @@ hash = "aff6067bc451ad57745194ffdc35b027ff7fd8a7c552186c570609e4cc10e864"
 
 [[files]]
 file = "kubejs/data/idas/loot_table/chests/apothecary_abode/apothecary_abode.json"
-hash = "4557dcbeaca85d655457b6d289e4f0251529c1d72de0a400758784883e6a3da9"
+hash = "1301c89fa2d5c28770e9510d5682ec249548428dc4a0f581138ebd3699acaf40"
 
 [[files]]
 file = "kubejs/data/idas/loot_table/chests/archmages_tower/archmages_tower.json"
@@ -1539,7 +1579,7 @@ hash = "ff3aee21625ad1e9a179c17a131a72e61ace8d9def79fb23002a23788f0c1755"
 
 [[files]]
 file = "kubejs/data/idas/loot_table/chests/dread_citadel/dread_citadel_throne.json"
-hash = "b0054cf3039237e263bb4103602f16e210c6cc588164f8d8821312f1ca8d83df"
+hash = "86ed7d03f47d1becb4c7bf9ec48e360d1584012ade26da3999a3558a9f8eb008"
 
 [[files]]
 file = "kubejs/data/idas/loot_table/chests/enchantingtower/enchantingtower_basic.json"
@@ -1659,7 +1699,7 @@ hash = "0e0913c08c57aa7e1c88a53c92c97fbc9df16eab3ac49b22e72ff22f6c931f38"
 
 [[files]]
 file = "kubejs/data/idas/loot_table/chests/ruins_of_the_deep/ruins_create.json"
-hash = "bd9a9fb7c99f0fe2d0fb17e153ff6a4b66c6c148fae169efc8f28336e2e08409"
+hash = "425ff8f997e0c4bb8b85a71b7066d7cdd74826757330589293fe863fe58fd5b8"
 
 [[files]]
 file = "kubejs/data/idas/loot_table/chests/ruins_of_the_deep/ruins_ocean.json"
@@ -1691,7 +1731,7 @@ hash = "0e0913c08c57aa7e1c88a53c92c97fbc9df16eab3ac49b22e72ff22f6c931f38"
 
 [[files]]
 file = "kubejs/data/idas/loot_table/chests/tinkers_citadel/tinkers_citadel_create.json"
-hash = "bd9a9fb7c99f0fe2d0fb17e153ff6a4b66c6c148fae169efc8f28336e2e08409"
+hash = "425ff8f997e0c4bb8b85a71b7066d7cdd74826757330589293fe863fe58fd5b8"
 
 [[files]]
 file = "kubejs/data/idas/loot_table/chests/tinkers_citadel/tinkers_citadel_vault.json"
@@ -1699,7 +1739,7 @@ hash = "2124091522367625eb6a3d69e2ce1524c9ec4bbed2ebf234e49bc22ad531ef37"
 
 [[files]]
 file = "kubejs/data/idas/loot_table/chests/tinkers_workshop/tinkers_workshop.json"
-hash = "bd9a9fb7c99f0fe2d0fb17e153ff6a4b66c6c148fae169efc8f28336e2e08409"
+hash = "425ff8f997e0c4bb8b85a71b7066d7cdd74826757330589293fe863fe58fd5b8"
 
 [[files]]
 file = "kubejs/data/idas/loot_table/chests/tinkers_workshop/tinkers_workshop_basic.json"
@@ -1723,7 +1763,7 @@ hash = "468e0f4ad610be892d2768a258b0425bcf37822317c6a3670259a200111ed108"
 
 [[files]]
 file = "kubejs/data/idas/loot_table/chests/train_ruins/train_ruins_create.json"
-hash = "13794eacd6632f9a3dc45d97861f85fbedb9faa05167c2fd4b9d0abb01ebafa8"
+hash = "8daf716c0bc3ad5329cbecf7a48315017c547a906e483cb07233dd3146375db4"
 
 [[files]]
 file = "kubejs/data/idas/loot_table/chests/treetop_tavern/treetop_tavern_bedroom.json"
@@ -1739,7 +1779,7 @@ hash = "a36d689a34a2e73f4c66eb5397a72090e6bd0441341463162d6b228d056f1864"
 
 [[files]]
 file = "kubejs/data/idas/loot_table/chests/wacky_wares/wacky_wares_mining.json"
-hash = "f6311aa35d370881615aaa0e76c260a15bf04723d25fbe4f3707b9a89bcdb90c"
+hash = "3b77d7c0d6170386716e04a5aa3d5d15b607c8d710527ed47129f0f5db3bdad3"
 
 [[files]]
 file = "kubejs/data/idas/loot_table/chests/windswept_shrine/windswept_shrine.json"
@@ -1767,7 +1807,7 @@ hash = "dc0004262d5c8436c337424f2471ad27fb8909a320d98feb64758e4ee1fa862c"
 
 [[files]]
 file = "kubejs/data/incendium/loot_table/castle/barrel/barracks.json"
-hash = "35b1093cbfa5e622e9b1513bb8ee5fcda0ff75ac91b384d07605703aec276d3f"
+hash = "dab41cd7620eacad6af4ff67d52ac4803184e36c6f088d5eb882c45652c48367"
 
 [[files]]
 file = "kubejs/data/incendium/loot_table/castle/barrel/blacksmith.json"
@@ -1775,7 +1815,7 @@ hash = "40e54135997d5108eb32d3a60bea4e7eda6f72df9628288356d860a7b40454ef"
 
 [[files]]
 file = "kubejs/data/incendium/loot_table/castle/barrel/generic.json"
-hash = "3d356faf2c321c96444511c62d00d9054e53d05aedc8e8e870993adbd71c22ee"
+hash = "130d1bd96df2a1f6ac3e7bd9bdcd9452720038ffd88b90e636c037ab820f1428"
 
 [[files]]
 file = "kubejs/data/incendium/loot_table/castle/barrel/ice.json"
@@ -1786,8 +1826,36 @@ file = "kubejs/data/incendium/loot_table/castle/barrel/monument.json"
 hash = "a59ba27174766d0b5975125e2e61161e96c1cf9f1f477b3af2f0c07063745e0c"
 
 [[files]]
+file = "kubejs/data/incendium/loot_table/castle/barrel/nuggets.json"
+hash = "7b8cf3f6df83e60a87a72e16492a6f3d3360f42164d9b047a1673a28d9cc8837"
+
+[[files]]
+file = "kubejs/data/incendium/loot_table/castle/base/gold_big.json"
+hash = "94f7163c43ff321c669009982df644959df098166aff6ab7a5fdb30968d0f3e4"
+
+[[files]]
 file = "kubejs/data/incendium/loot_table/castle/king_statue.json"
 hash = "3d356faf2c321c96444511c62d00d9054e53d05aedc8e8e870993adbd71c22ee"
+
+[[files]]
+file = "kubejs/data/incendium/loot_table/cvill/blacksmith.json"
+hash = "44ea13ba63dd77503779842f4c598b5d0f8759dba490a6174de2840248af3838"
+
+[[files]]
+file = "kubejs/data/incendium/loot_table/pipeline/base/rare.json"
+hash = "78187c4f46c287be1386328fe0fb2f07b6859fd37e069fbad8a001781cca54e4"
+
+[[files]]
+file = "kubejs/data/incendium/loot_table/pipeline/base/treasure.json"
+hash = "6988958ff907e370aa6aa30e906925743ade82ec467a7eb53257aac1646df951"
+
+[[files]]
+file = "kubejs/data/incendium/loot_table/pipeline/base/uncommon.json"
+hash = "2b4c2ca50025428d9c3c60ab8b396048ff38c73dcefe1116bdd8db4260819bd2"
+
+[[files]]
+file = "kubejs/data/incendium/loot_table/pipeline/treasure.json"
+hash = "dcfa6eb48fe6f46a734c2da9bfde547544fb3f79e4ad292183ebe6eb4e99e5a5"
 
 [[files]]
 file = "kubejs/data/incendium/loot_table/quartz_flats/kitchen_basic.json"
@@ -1800,6 +1868,10 @@ hash = "e8ca03d14e3f403af34483fbd9ebd313e81be42e2fa809d4c0b78a5df2c96d88"
 [[files]]
 file = "kubejs/data/incendium/loot_table/quartz_flats/kitchen_treasure.json"
 hash = "2cd2152fd3482ed1a8c123b289296bb1d73d45022dc5cc03670a253a4fa39840"
+
+[[files]]
+file = "kubejs/data/incendium/loot_table/reactor/treasure.json"
+hash = "b0ea6e5b98eb2f636c8488ffa2244d18522ddcc0c7385e46007734d77df49367"
 
 [[files]]
 file = "kubejs/data/irons_jewelry/loot_table/chests/village/village_jeweler.json"
@@ -1878,6 +1950,42 @@ file = "kubejs/data/minecraft/loot_table/blocks/deepslate_copper_ore.json"
 hash = "55a7bf281bfc211bb3033fbb11d47e7f37771c101602046b7425401963840c20"
 
 [[files]]
+file = "kubejs/data/minecraft/loot_table/chests/abandoned_mineshaft.json"
+hash = "84c939ce309a5f1ffad001078b17b8a86ce8af1c8d84a90a0c724967b5557906"
+
+[[files]]
+file = "kubejs/data/minecraft/loot_table/chests/bastion_bridge.json"
+hash = "97a77c597dac26bfdf941a35d79b5e0fa7404100ebd725f78dde2646c26d64bc"
+
+[[files]]
+file = "kubejs/data/minecraft/loot_table/chests/bastion_hoglin_stable.json"
+hash = "5e5087588c7d27d70bab9c19cefc4328e44b7829578cbffc8981bebd64a140f8"
+
+[[files]]
+file = "kubejs/data/minecraft/loot_table/chests/bastion_other.json"
+hash = "90d9b71ae341983c72956617f7f3457a4302cd734d0c4187bf799312459684b2"
+
+[[files]]
+file = "kubejs/data/minecraft/loot_table/chests/bastion_treasure.json"
+hash = "9aa060746ef92ab733391cb4fea24cfbcbab6e7cb85a4cf12ac71a4a7fa2e05b"
+
+[[files]]
+file = "kubejs/data/minecraft/loot_table/chests/buried_treasure.json"
+hash = "72577434a517e334b315144cdeacf8058926330ab41042cc3de5024b964f7005"
+
+[[files]]
+file = "kubejs/data/minecraft/loot_table/chests/desert_pyramid.json"
+hash = "2ec9b4838fce68b91143f268bae55455ed902f9a59fe11263826c999b4415be0"
+
+[[files]]
+file = "kubejs/data/minecraft/loot_table/chests/end_city_treasure.json"
+hash = "caaa60871fb8377849f1b4b9d9c008cf7c607ef4578f1619fc718434385ba151"
+
+[[files]]
+file = "kubejs/data/minecraft/loot_table/chests/igloo_chest.json"
+hash = "2b7181a65a7e5db21d4a94251a5e84571bf0aea60687bfc88fb6051253fa88e5"
+
+[[files]]
 file = "kubejs/data/minecraft/loot_table/chests/illager_mansion/ancient_city_raid_chest.json"
 hash = "a902f88918c763c13ee7379d11724d9fb5949b271e193ad05f3860098f9f74ea"
 
@@ -1902,6 +2010,14 @@ file = "kubejs/data/minecraft/loot_table/chests/illager_mansion/vindicator_chest
 hash = "40c966cecd435aab3e4429aeb4c9f960201009e2f731e7b5f6add2da240e2229"
 
 [[files]]
+file = "kubejs/data/minecraft/loot_table/chests/jungle_temple.json"
+hash = "8df702cfc2bc29e3d5fe56ccce064de0daa1293fc849058ea50e3fa002ba2dce"
+
+[[files]]
+file = "kubejs/data/minecraft/loot_table/chests/nether_bridge.json"
+hash = "74e743b39c03eebccb42263c93dad79b6106fd03ae2e3f7bb2dc853bcde9abd2"
+
+[[files]]
 file = "kubejs/data/minecraft/loot_table/chests/nether_fortress/fort_inside.json"
 hash = "8864afb45be94ddc20769a8f22cb05e7e0445a7ac38ca00ec1075ed3738441de"
 
@@ -1910,12 +2026,120 @@ file = "kubejs/data/minecraft/loot_table/chests/nether_fortress/fort_inside_gene
 hash = "c02e75e2728e0a512e82a97b799224ae8b72ecae24d6ac8df98f4892f27bc2cf"
 
 [[files]]
+file = "kubejs/data/minecraft/loot_table/chests/pillager_outpost.json"
+hash = "da6bbea6190bbf5bd57588fb11d4d4eb502cbb8b00ee9f8ec5e4b4587e92b5e1"
+
+[[files]]
+file = "kubejs/data/minecraft/loot_table/chests/ruined_portal.json"
+hash = "72b3e4e3a583c0639a2999433c984a96a913e51c7a0c5e4d91bb2e6ebe4bcaf0"
+
+[[files]]
+file = "kubejs/data/minecraft/loot_table/chests/shipwreck_treasure.json"
+hash = "7fd7bb40d8ed97ede2f2a0e4b61051bf1b19f109a10ee376ff5a5040a9cc0ee5"
+
+[[files]]
+file = "kubejs/data/minecraft/loot_table/chests/simple_dungeon.json"
+hash = "6297d70be66995300ba9d4efc79b8cb936014886be774ea64e308c0a4d9d95c0"
+
+[[files]]
+file = "kubejs/data/minecraft/loot_table/chests/stronghold_corridor.json"
+hash = "87761ae0d5ace22de24587bbe7abe818eb9b489cf5905944732c6061c9efb2eb"
+
+[[files]]
+file = "kubejs/data/minecraft/loot_table/chests/stronghold_crossing.json"
+hash = "1dc5e181b60e015d0ec6f32cc7d1b9b2e38b3ed65d54e1b1c3dbe74583c00f23"
+
+[[files]]
+file = "kubejs/data/minecraft/loot_table/chests/trial_chambers/intersection.json"
+hash = "425ea970cf5e3a465866d125ba83e795b68a9228fe0908baba87d20efe687d08"
+
+[[files]]
+file = "kubejs/data/minecraft/loot_table/chests/trial_chambers/reward_common.json"
+hash = "b1cbd5c055b68f54f8b099d48f9b598592e1f54b97ee7441a99fd349a0dec450"
+
+[[files]]
+file = "kubejs/data/minecraft/loot_table/chests/trial_chambers/reward_ominous_rare.json"
+hash = "104c2a48881e98ecb48c11b089211d07c4daae49fd9f7f3ba93846b1682e31aa"
+
+[[files]]
+file = "kubejs/data/minecraft/loot_table/chests/underwater_ruin_big.json"
+hash = "f40a32f0869d9ed854c89a570520809fe36cc6ae74dfd327721dbe3ee53b4a88"
+
+[[files]]
+file = "kubejs/data/minecraft/loot_table/chests/village/village_armorer.json"
+hash = "48358e5375215336dda28261896e143d68d324717788a843cc2a8f427f041f09"
+
+[[files]]
+file = "kubejs/data/minecraft/loot_table/chests/village/village_temple.json"
+hash = "a1a344178b9c710e35b0c98b395fc32d75311a08e76b30ccf302579a2efcac17"
+
+[[files]]
+file = "kubejs/data/minecraft/loot_table/chests/village/village_toolsmith.json"
+hash = "4ed239750619d9fdc5a1eedfd3a766b7761ce338503dc0b67b8b991c45dfab00"
+
+[[files]]
+file = "kubejs/data/minecraft/loot_table/chests/village/village_weaponsmith.json"
+hash = "dbfeae62e7bb15609badc812b6c97265e4039739345ad3ed06157da3f8150d2f"
+
+[[files]]
+file = "kubejs/data/minecraft/loot_table/chests/woodland_mansion.json"
+hash = "6d2a9977bf9926bbb9bb0ec550a8211d01a3e862f9eb5295180dfa655e9223c3"
+
+[[files]]
 file = "kubejs/data/minecraft/loot_table/loot.json"
 hash = "e4b4b94ec7bd406f028d9980a8eb028f39f61a4c15bdfbd0c5a6a3418edcc08c"
 
 [[files]]
 file = "kubejs/data/neoforge/loot_modifiers/global_loot_modifiers.json"
-hash = "016c921e98e44ec8497d4f43bbefd73833bde6db613916a1b787b4565db9846e"
+hash = "f935bbe8401df68817df61405b091f45a60c36d9cf458af991e726b23e839303"
+
+[[files]]
+file = "kubejs/data/neovitae/loot_table/chests/mines/decent_loot.json"
+hash = "f5afc355d4ae1742733adcd0e19cfa123dfcf9d005aafdc765409ddd34192ad1"
+
+[[files]]
+file = "kubejs/data/neovitae/loot_table/chests/mines/food_loot.json"
+hash = "9f9a6fb6fd3869545037e707bf67cc745840da28975f19c3c53f9f929816d6f4"
+
+[[files]]
+file = "kubejs/data/neovitae/loot_table/chests/mines/mine_key_loot.json"
+hash = "1d07cc0f9966c63b6c830a70221f1652910df8bc87d21f6890b0ec8edd1241d7"
+
+[[files]]
+file = "kubejs/data/neovitae/loot_table/chests/mines/ore_loot.json"
+hash = "ab1cdf2d38deaac8f8f0b82917debfec26114cb9f9668847f0f2442f1eed94a9"
+
+[[files]]
+file = "kubejs/data/neovitae/loot_table/chests/mines/smithy_loot.json"
+hash = "081c02981eaa065c7fb47e5214015ee943cdace1d8a6e458bb66cafbfa8ea87e"
+
+[[files]]
+file = "kubejs/data/neovitae/loot_table/chests/simple_dungeon/nether.json"
+hash = "3cb36ea7944e12868111399e06f0385ff7f32a85e07527c70ad49f0b4e00c0b7"
+
+[[files]]
+file = "kubejs/data/neovitae/loot_table/chests/simple_dungeon/simple_armoury.json"
+hash = "fa230a647a90b4685bd1068aed40d559f9e200ce0b5e798d4ec47f2166f4f464"
+
+[[files]]
+file = "kubejs/data/neovitae/loot_table/chests/simple_dungeon/simple_blacksmith.json"
+hash = "dd9123342443b66198b6f43c3d9ee9d257c410632ee64afb291d2d3f7fa3f11f"
+
+[[files]]
+file = "kubejs/data/neovitae/loot_table/chests/standard_dungeon/decent_loot.json"
+hash = "5023ee10d85f747ea0e7d3911b3e64f353e14c57dc89bcf72a2f1bcc6d9c24f8"
+
+[[files]]
+file = "kubejs/data/neovitae/loot_table/chests/standard_dungeon/decent_smithy.json"
+hash = "888d46ac26f7217112b76308b43c252ea1e2331d6ff373c67eb56a70e3561b4f"
+
+[[files]]
+file = "kubejs/data/neovitae/loot_table/chests/standard_dungeon/mines_key.json"
+hash = "ef38b38b4dcaf075990758ce38be0f41dc15b0160c1a3e115a0b9605cf43c44b"
+
+[[files]]
+file = "kubejs/data/neovitae/loot_table/chests/standard_dungeon/poor_loot.json"
+hash = "3c0723ee97cb616ce096288ac4401e285a5f8078d0fd1f5dd24e2d1efc74796c"
 
 [[files]]
 file = "kubejs/data/nova_structures/enchantment/shulker_miniboss.json"
@@ -2011,19 +2235,19 @@ hash = "a0407ff425bf14dc02efca5f0123f9589d06d9e87e7530997a3ad2389e1c96af"
 
 [[files]]
 file = "kubejs/data/nova_structures/loot_table/chests/illager_hideout_lesser_tresure.json"
-hash = "ce92d787284f55ead97dc2ebfb3ffcdffe27f0d0f56f8a2f47fe9e850c6d1586"
+hash = "8db9eb57b8fb3ef62a32627703eb8c00434529c749224983020f8a4cebcfb31b"
 
 [[files]]
 file = "kubejs/data/nova_structures/loot_table/chests/illager_hideout_raw_ores.json"
-hash = "d661e2e433c09f4f7edd40cd6d55112541b773e8bbd526391dbd2546bed96b99"
+hash = "54a56205d9ed7ebc893ab9a7b6a262cbfa3030f9e970708e9f33f4d1f08eda49"
 
 [[files]]
 file = "kubejs/data/nova_structures/loot_table/chests/illager_hideout_tresure.json"
-hash = "968689db78c293d7b0e1f7660bd8619e56993fab62460e0f94386a0de6218409"
+hash = "c83115d093687f2407b27e58929a173f0668ad78fb133aee41dad98608abc48e"
 
 [[files]]
 file = "kubejs/data/nova_structures/loot_table/chests/illager_hideout_utility.json"
-hash = "936b3c3e33ac2eade28372257d146bc40a31a6969b15ec07ad293c0271b2ed35"
+hash = "a1b24341999f20df445134f1908286035252a03b9535c3fa00407007bc90f554"
 
 [[files]]
 file = "kubejs/data/nova_structures/loot_table/chests/illager_hideout_weaponry.json"
@@ -2183,15 +2407,15 @@ hash = "978670fbfd5593bea3e65a79672eeaeba0ab0439acbccc33d6ee1978da9a8fe7"
 
 [[files]]
 file = "kubejs/data/nova_structures/loot_table/chests/trident_trial_monument/ttm_boss_vault_heart.json"
-hash = "4b4c34f181e27997dccedbf856fed8c11d952d366a1f103a2ec01292f5654908"
+hash = "6f7995add4692bca57c7a83e5ad486a19d0b0afbd39117d6a52598735c83a0bd"
 
 [[files]]
 file = "kubejs/data/nova_structures/loot_table/chests/trident_trial_monument/ttm_boss_vault_trident.json"
-hash = "131260e008237e05d1940deb540c4fd10b5daa362121612f989766784c69884f"
+hash = "2409ab23c530c6b503609bedd9c48b962b13b0edfdc9036333c9df1ac30a4896"
 
 [[files]]
 file = "kubejs/data/nova_structures/loot_table/chests/trident_trial_monument/ttm_common_vault.json"
-hash = "894b0f1ac75ce42ac29ed59cc2119a3a06873ced659cb664ab18acbccadc02e6"
+hash = "11805e715b00667efddfc81df89c08c98abe78b7793d926a8e5c371550debb59"
 
 [[files]]
 file = "kubejs/data/nova_structures/loot_table/chests/witch_villa/general_storage.json"
@@ -2319,11 +2543,15 @@ hash = "6d181ed97525ed390993cec2e22db436deada2414908c8824541e9bca411a160"
 
 [[files]]
 file = "kubejs/data/nova_structures/loot_table/spawners/trident_trial_monument/ttm_elder_guardian_ominous.json"
-hash = "0747a3d56878f5708b7437dd1a7f02649286f30e65815904ffd8b23ddb091e87"
+hash = "aea2129f70e8f4365571d2e6a0bdbaac0a1b376bf22d897e83eb28be0e3b4c20"
 
 [[files]]
 file = "kubejs/data/nova_structures/loot_table/spawners/trident_trial_monument/ttm_generic.json"
 hash = "f74ba7169afcec4f86efd3aea0921bb6eaebf0426301a8389d10f4fea548a6d1"
+
+[[files]]
+file = "kubejs/data/nova_structures/loot_table/spawners/trident_trial_monument/ttm_generic_ominous.json"
+hash = "68693fdb91c5b60101b6466ac6d14881bc9813b65f8a80da6e6aab2d7e3f70d8"
 
 [[files]]
 file = "kubejs/data/nuclearcraft/loot_table/chests/boss_liar.json"
@@ -2340,6 +2568,30 @@ hash = "1aeebb0da2db1c67c76384bb6e863b49a2e1bd998e1160e85784769f1ffc09ef"
 [[files]]
 file = "kubejs/data/nuclearcraft/loot_table/chests/village/village_scientist.json"
 hash = "914924ed1329f767da32bc2a5e2a6a9e4b3020133f11ed25260d4c0f67925594"
+
+[[files]]
+file = "kubejs/data/nutritional/data_maps/item/nutrient_scales.json"
+hash = "6f1b1b9f6e1c89633eeb9e4c99046d351eb7bbd9f74b5158a32bdc9ec9bccbc9"
+
+[[files]]
+file = "kubejs/data/nutritional/nutritional/diet_tier/gourmand.json"
+hash = "9d023baf94a7da7edde8a34bd6b396a80f89eaee630d935d3eead4ef4ff4e86c"
+
+[[files]]
+file = "kubejs/data/nutritional/nutritional/diet_tier/malnourished.json"
+hash = "031700c993c44e207f09439d77a34073ede268c3695c675b817ab911f7bfeabe"
+
+[[files]]
+file = "kubejs/data/nutritional/nutritional/diet_tier/nourished.json"
+hash = "46be39020923077c52926003a6e644911829713cdda4b28af23eb6cec25afa2e"
+
+[[files]]
+file = "kubejs/data/nutritional/nutritional/diet_tier/starving.json"
+hash = "2ca43b73f8e65d6e06ea455dfe7a623e319fc24c8abfb0ea4c3e94b635866536"
+
+[[files]]
+file = "kubejs/data/nutritional/nutritional/diet_tier/surviving.json"
+hash = "d2a067cf4ec53c91c076fd720b1c0ddac14decdddfddfdfa202fe3f2833e95f6"
 
 [[files]]
 file = "kubejs/data/occultism/recipe/ritual/craft_true_sight_staff.json"
@@ -2367,11 +2619,11 @@ hash = "75772b8d4227d2864144c7d0a8a54cf28ad07972882c253adf4ad4bd2655bfe3"
 
 [[files]]
 file = "kubejs/data/repurposed_structures/loot_table/chests/bastions/underground/skeleton_horse_stable.json"
-hash = "faa86d9b05dfbe5a1be3a531b68b4a0cd9928eb2883c64da7db6c09aeaa4644d"
+hash = "87ea602c505c8daab83e0939be18b872adaf593e2150b1e134e76971cc6a3878"
 
 [[files]]
 file = "kubejs/data/repurposed_structures/loot_table/chests/bastions/underground/treasure.json"
-hash = "14a6362749b74ee59d9668f16b8bd03717949be13143347f48cda6419d51d2dd"
+hash = "7f78556c438bbb2208e23e7447af3e0f04dd23bb2b8b23a0bf7308e4a4059986"
 
 [[files]]
 file = "kubejs/data/repurposed_structures/loot_table/chests/cities/nether.json"
@@ -2559,7 +2811,7 @@ hash = "73867aa7b12e93a6b58c6478169aa251b011ed264f55c587208d2a3ce9db4787"
 
 [[files]]
 file = "kubejs/data/repurposed_structures/loot_table/chests/outposts/badlands.json"
-hash = "b529aec9eec446f4ce745788069c62d3cc92694ee2ffaec05ee932e6bdcb16cb"
+hash = "bbe96880999e7d99c872b63a05cfe0e51c340ad74b64477ba21fffb35cf17527"
 
 [[files]]
 file = "kubejs/data/repurposed_structures/loot_table/chests/outposts/basalt.json"
@@ -2751,7 +3003,7 @@ hash = "5ac9ee2ddaadff3fcd5544e4b9f40fc48de827260871caad964f72a2a8fd27f6"
 
 [[files]]
 file = "kubejs/data/repurposed_structures/loot_table/chests/villages/crimson_house.json"
-hash = "9ec41bf77a4108251ad69c8b438ffbed044affd98232870a03afb98d5af44566"
+hash = "de33362dc3e02bcd02e11664b2597a2124414fb025e26963fbb2f83ccbca9d3f"
 
 [[files]]
 file = "kubejs/data/repurposed_structures/loot_table/chests/villages/crimson_tannery.json"
@@ -2767,7 +3019,7 @@ hash = "5ac9ee2ddaadff3fcd5544e4b9f40fc48de827260871caad964f72a2a8fd27f6"
 
 [[files]]
 file = "kubejs/data/repurposed_structures/loot_table/chests/villages/warped_house.json"
-hash = "c67128f065f5f4f000ae0efa1141b6ff0de65104992404163722437bd80d2558"
+hash = "b30b4e45e6a430ff61facc9559869ec40737fb4286bace290d3b3384dbc29e48"
 
 [[files]]
 file = "kubejs/data/repurposed_structures/loot_table/chests/villages/warped_tannery.json"
@@ -2810,8 +3062,64 @@ file = "kubejs/data/repurposed_structures/loot_table/trapped_chests/temples/warp
 hash = "9e560d714e61c34c4415fef0432e1738abfd47e22ba0670122abe8303a1f7119"
 
 [[files]]
+file = "kubejs/data/spectrum/loot_table/chests/ancient_ruins_entry.json"
+hash = "e9c4115328d0345f6dcdf35f79ae08570b5d33cdc64c2d77a9b5b678be28c29b"
+
+[[files]]
+file = "kubejs/data/spectrum/loot_table/chests/ancient_ruins_powders.json"
+hash = "dd00a2aa3b5b5c34c8fdeca39203e831b949a423582273fb3692a2d99b0e105d"
+
+[[files]]
+file = "kubejs/data/spectrum/loot_table/chests/excavation_site/roundel_upper.json"
+hash = "a007563d8469bf60686214f6c6f4d5be6414e4d5bf8b3cbffb2a19b5a3c95c28"
+
+[[files]]
+file = "kubejs/data/spectrum/loot_table/chests/excavation_site/small.json"
+hash = "596b89e89dae7adb14cbcd3f0143c1fe8e56f6f103b005389b0f02d11d3ff485"
+
+[[files]]
+file = "kubejs/data/spectrum/loot_table/chests/ruined_pedestal_deepslate.json"
+hash = "8190be49d55ec6e55e22a347b97ca4b78850f762686a1e38036c1b252cda088a"
+
+[[files]]
+file = "kubejs/data/spectrum/loot_table/chests/ruined_pedestal_stone.json"
+hash = "26c3b71f035e7d04ad44318dce629c94ddf6ac583261db78a9ece4781e58d182"
+
+[[files]]
+file = "kubejs/data/spectrum/loot_table/chests/undergrowth_manor/basement_ignoble_waterways.json"
+hash = "870cc613c1432561c3f31cee7ad12e478a8b7aa3fd20859d8e202081c69fa301"
+
+[[files]]
+file = "kubejs/data/spectrum/loot_table/chests/undergrowth_manor/basement_storeroom_barrel.json"
+hash = "2de271e8bc2353e965ecc73e9232c4de468bc69134083f42bf24605081ddcb35"
+
+[[files]]
+file = "kubejs/data/spectrum/loot_table/chests/undergrowth_manor/basement_storeroom_rare.json"
+hash = "f8484598a3ba6be6edef31734aafd1ce960f1662b27428090bb09dd5521ab4e8"
+
+[[files]]
+file = "kubejs/data/spectrum/loot_table/chests/undergrowth_manor/basement_styx.json"
+hash = "b622ed6f59d9d32ded50dcbc6e2cde5324e2aa093ffcf92a9ad1934fdaa6c3a0"
+
+[[files]]
+file = "kubejs/data/spectrum/loot_table/chests/undergrowth_manor/floor1_glove_room.json"
+hash = "50dd810a49a45f984591833c479e70c384f1b7115fc9153903816a98f610fef8"
+
+[[files]]
+file = "kubejs/data/spectrum/loot_table/chests/undergrowth_manor/floor2_dormitory_amphora.json"
+hash = "096e3cb8e1192cd4a62d670ca6a44ad1b675cfb431e783e05ce5aa4e32c0e790"
+
+[[files]]
 file = "kubejs/data/supplementaries/loot_table/loot/galleon/chest.json"
 hash = "d13078dec314d538f8f1306cf99a6e6661220edc1b46f4e9049e732c321a06da"
+
+[[files]]
+file = "kubejs/data/supplementaries/loot_table/loot/galleon/safe.json"
+hash = "845c303ab26136f8ce5810f3222fb83e644de218d7641d39b90fe08b5d143a0b"
+
+[[files]]
+file = "kubejs/data/supplementaries/loot_table/loot/urn_loot/rare.json"
+hash = "6752a04c9f79ced43438d1bd8f8eb6d5ea1226e2ad13ad54308cc8b70a05967d"
 
 [[files]]
 file = "kubejs/data/terralith/loot_table/desert_outpost.json"
@@ -2819,15 +3127,15 @@ hash = "c125bc099169e99202c14d72a257af7480ba0988a2d3d085be6735f841790365"
 
 [[files]]
 file = "kubejs/data/terralith/loot_table/spire/common.json"
-hash = "54539679a90b078aa744984b2815a8108d17abcf2eb04ef52947d36c69efe249"
+hash = "937b2f42cae469fb7aa03239d2226b7c9f67597c9a4e56cf9374f386fadfcadd"
 
 [[files]]
 file = "kubejs/data/terralith/loot_table/spire/rare.json"
-hash = "c62e64ef5ccad68338a6565f98c1f63e6fc8334d8c3644399678ac05e544f92d"
+hash = "da2b5001fe4b9b291906bddc9ea2d76a730ed58a5438e53e9db191adf5a057e7"
 
 [[files]]
 file = "kubejs/data/terralith/loot_table/underground/chest.json"
-hash = "bc77095abb6cf51c8f092c171332b6e56e40c6d98278e3ea92f81348365c3c23"
+hash = "55fef4bbfbf470356783ae8c92d067e18a8ae73341b6e6f284f54ef5633bd861"
 
 [[files]]
 file = "kubejs/data/terralith/loot_table/village/desert/archer.json"
@@ -2835,11 +3143,11 @@ hash = "8676cc5c781253f6ebf93dcdd9d13897f0ad68f0e7f25bf2149c0854bf2246f1"
 
 [[files]]
 file = "kubejs/data/terralith/loot_table/village/desert/smith/expert.json"
-hash = "320d3c16d45948efbaf3092141091e178cc94fb2fd6b1cac645097f0aba7c5f2"
+hash = "8948e218823dcdf1e7f14a5e44cafea09ae3175a0d8093104b274ef118b8601e"
 
 [[files]]
 file = "kubejs/data/terralith/loot_table/village/desert/smith/novice.json"
-hash = "f94b03537fe14f1f11e4d14bb6b5391235466ec13b52232b7be767b09f2ff4b4"
+hash = "4c15a4ed7899bb64b4a956720fe05a9afd1bacd6c51463c3ae518b6a48015fbb"
 
 [[files]]
 file = "kubejs/data/terralith/loot_table/village/desert/treasure.json"
@@ -2851,15 +3159,55 @@ hash = "a7c29484c5504d6c43b19bc6e255d8518ed4b019e4a201d76305f9206fc27907"
 
 [[files]]
 file = "kubejs/data/terralith/loot_table/village/fortified/smith/expert.json"
-hash = "acbf44850446afd7c197e0b4974a10607b6877035d86103e0c0aefb8fa9a18b2"
+hash = "3ec25e5a1617b60e54390ad7fe27a753745fc10bb3a9d7cac2ed2d7765c8c20b"
 
 [[files]]
 file = "kubejs/data/terralith/loot_table/village/fortified/smith/novice.json"
-hash = "8599913caabad67b05c15f6f1de9b0af727c636c8c9531e7946a8143aa03d926"
+hash = "70858c48d7955416e410ae926a2027c89bd443afc4c92a2c272fa20d452bbde2"
 
 [[files]]
 file = "kubejs/data/terralith/loot_table/village/treasure/golem.json"
-hash = "2c6034825731fb3a2fd29c54a0a4c0646ef2b7bde0a7fb55ee9b7ba14125d964"
+hash = "91508e65ff8998a6096a5a6c7195606d552ce8023e6c40998bcbb62bf9ccb713"
+
+[[files]]
+file = "kubejs/data/thaumaturge/loot_table/chests/treasure_common.json"
+hash = "119b4515de660444d74a1400b9aebd1a7250973fc0a4e46d160c974e12e29eb2"
+
+[[files]]
+file = "kubejs/data/thaumaturge/loot_table/gameplay/loot_bag_common.json"
+hash = "eaabfd64d4d4eb4479f38e5ea1c51f20ccb9ed3b69b6b6f78d7f953b31d82ca9"
+
+[[files]]
+file = "kubejs/data/thaumaturge/loot_table/gameplay/loot_bag_rare.json"
+hash = "708e75030cc77cc12cd6ad9e068fada23752fcb5668f6edb4d926e630101972e"
+
+[[files]]
+file = "kubejs/data/thaumaturge/loot_table/gameplay/loot_bag_uncommon.json"
+hash = "21e549a433c494e1c5130b26fb7f995368a72289f1ba7f03e84c03faf4930afe"
+
+[[files]]
+file = "kubejs/data/thaumaturge/loot_table/labyrinth/reward/crimson_portal.json"
+hash = "67672a552e5ac593c36d37e9feee47cdc0993e1e93da2464d8ef89e1b2f9eca9"
+
+[[files]]
+file = "kubejs/data/thaumaturge/loot_table/labyrinth/reward/golem.json"
+hash = "4f44cada29a7c44e412121b220bad92ba5e9bcbefa1d0e7b84d9f56280da755e"
+
+[[files]]
+file = "kubejs/data/thaumaturge/loot_table/labyrinth/reward/hierophant.json"
+hash = "fc1b237454c5c1e23874d13b04f55a58feb6918c98e274386e37506cc8833483"
+
+[[files]]
+file = "kubejs/data/thaumaturge/loot_table/labyrinth/reward/key_room.json"
+hash = "e0aecd0e6a7eedd33016e23332fc8d7ffec76afe14ef509cb47e7eb56a9c667e"
+
+[[files]]
+file = "kubejs/data/thaumaturge/loot_table/labyrinth/reward/taint_swarm.json"
+hash = "71a23cc02ab12d0f53c0fb1db40455c89ab44abaa6749c116ae99a20b8223ce1"
+
+[[files]]
+file = "kubejs/data/thaumaturge/loot_table/labyrinth/reward/warden.json"
+hash = "2c93879554b8f19039ba35383cfc5649d38f32a7735b5fca8cb5cc06b664adcc"
 
 [[files]]
 file = "kubejs/data/the_bumblezone/loot_table/structures/ancient_hoops.json"
@@ -3002,8 +3350,72 @@ file = "kubejs/data/thoughtworks/advancement/event/knowledge_learned.json"
 hash = "19bce2e5917344effcf6613b5c5bc557d3d7835f47bf01d0d7eb81d5d9a30dd3"
 
 [[files]]
+file = "kubejs/data/thoughtworks/advancement/event/radiation_first.json"
+hash = "f33c96806fe03ef5fb5b40a3234e5de9b293e1a8f2db348985cc624f96ff46ae"
+
+[[files]]
 file = "kubejs/data/thoughtworks/advancement/event/restless_night_first.json"
 hash = "3782322d95cc20d8884685135838b90a52cf699937252511d2264761d6378519"
+
+[[files]]
+file = "kubejs/data/thoughtworks/advancement/event/ring_01_installed.json"
+hash = "96c91a600db185c582df5426fd671c191963aba2940dc52dd57f08a802ec3cd7"
+
+[[files]]
+file = "kubejs/data/thoughtworks/advancement/event/ring_02_installed.json"
+hash = "277fdf3a9a6ce69b966feb95ad83cb59f592fc1caa6cbda7ac3fd9ecedabe792"
+
+[[files]]
+file = "kubejs/data/thoughtworks/advancement/event/ring_03_installed.json"
+hash = "f546cbed51cf4c65ad07c675153db89eeede271af3a8ea2775c596ea2532c9ac"
+
+[[files]]
+file = "kubejs/data/thoughtworks/advancement/event/ring_04_installed.json"
+hash = "3e24005e21fb382b05cde46d43de85d2eade102acf57b883c6a7bf9f7569952c"
+
+[[files]]
+file = "kubejs/data/thoughtworks/advancement/event/ring_05_installed.json"
+hash = "00667f03f7dc824bf601a668db514b96045801145121d62898cb518b53556096"
+
+[[files]]
+file = "kubejs/data/thoughtworks/advancement/event/ring_06_installed.json"
+hash = "6d0afe0e89d521eeb76c752d3ec93f356d63c8925e80a2ef8af868906083db45"
+
+[[files]]
+file = "kubejs/data/thoughtworks/advancement/event/ring_07_installed.json"
+hash = "50eddf6531a8b511e54aacdc89dd002603471dcc77a3312dc247bfc861c87b48"
+
+[[files]]
+file = "kubejs/data/thoughtworks/advancement/event/ring_08_installed.json"
+hash = "831cb06d4e97d6697622b92d0391856c5e6b538db84881b536a6236be09337db"
+
+[[files]]
+file = "kubejs/data/thoughtworks/advancement/event/ring_09_installed.json"
+hash = "fe8800c9ef8c585681111984e4d7b911ea7af865c5a59e58010f2d243de76948"
+
+[[files]]
+file = "kubejs/data/thoughtworks/advancement/event/ring_10_installed.json"
+hash = "6c18741c0ed2edba581a0436db790e109dddc629cd51a2fc9cf92aaa364e8935"
+
+[[files]]
+file = "kubejs/data/thoughtworks/advancement/event/ring_11_installed.json"
+hash = "9596fd7f441b6f6f491a3d2c5714a91d413acbf0d14b2b95b749f88a33e643d6"
+
+[[files]]
+file = "kubejs/data/thoughtworks/advancement/event/ring_12_installed.json"
+hash = "beec742b0bb2bb3fc39ffd75b82211d55f4c38fa6e90bab85fd4b795cd3713b3"
+
+[[files]]
+file = "kubejs/data/thoughtworks/advancement/event/ring_13_installed.json"
+hash = "d68f310642da539f0d0bdf1ec1961981c22ce3544893b4266bbff4758bd611b4"
+
+[[files]]
+file = "kubejs/data/thoughtworks/advancement/event/ring_14_installed.json"
+hash = "a2a5b4932d2d08e666f2885c442efcbf9049c13d8b6c26eb1388cc3ac64f8f7c"
+
+[[files]]
+file = "kubejs/data/thoughtworks/advancement/event/ring_15_installed.json"
+hash = "8e91367a09f99c37199357a5f54230e06d0020f6c76d580e28f34ea815d7edac"
 
 [[files]]
 file = "kubejs/data/thoughtworks/advancement/event/ring_installed.json"
@@ -3016,6 +3428,10 @@ hash = "d7baf588a14ed3b5fccc2069e310b0c21cc60df715606a6f46a4232d3c58ff86"
 [[files]]
 file = "kubejs/data/thoughtworks/advancement/event/solar_flare_first.json"
 hash = "91806fc3f2fe8a6f4ab2333362ede6325c109f887d2ba5b2dc39ccbcac29503f"
+
+[[files]]
+file = "kubejs/data/thoughtworks/advancement/event/spire_first.json"
+hash = "eb4725f58c8cd3eac9f38e6f69fa3459e79b3f6b3a09df740f6f3c05fe30d539"
 
 [[files]]
 file = "kubejs/data/thoughtworks/advancement/event/thin_air_onset.json"
@@ -3230,6 +3646,10 @@ file = "kubejs/data/thoughtworks/advancement/lost_pages/cd_11.json"
 hash = "b2f98e5805f69db1528fe49fcd981a374719af7c5b2ce9512d670290b0778464"
 
 [[files]]
+file = "kubejs/data/thoughtworks/advancement/lost_pages/cd_12.json"
+hash = "5ffa1991e869831d5551e408d84f0c81bce0ee74b2479ea8058b8a450dd89e0b"
+
+[[files]]
 file = "kubejs/data/thoughtworks/advancement/lost_pages/cd_2.json"
 hash = "cbbfaa871ff6808f6bc16706383511d8c0f233689951dc3a5f060bd9ff7070b6"
 
@@ -3292,6 +3712,10 @@ hash = "46e01f5e5bbbc2f9bd8c7bf2f328dbbe623c531902f6f951d61f8e2334abf933"
 [[files]]
 file = "kubejs/data/thoughtworks/advancement/lost_pages/ex_8.json"
 hash = "1195dd433d1cb23a0393cb513f7379ab592eeed78682c084031db3f2c7d2ea46"
+
+[[files]]
+file = "kubejs/data/thoughtworks/advancement/lost_pages/ex_9.json"
+hash = "a97238939f1805f1a5f79a50e80ab720e64eb9b2f36fcc7bbc59ab43fbb41d38"
 
 [[files]]
 file = "kubejs/data/thoughtworks/advancement/lost_pages/fs_1.json"
@@ -3372,6 +3796,10 @@ hash = "46bebd710256f7b509553f3c1abd9d9a3acd16c4484fdf090fe11e438e3b1bbb"
 [[files]]
 file = "kubejs/data/thoughtworks/advancement/notes/found_13.json"
 hash = "e0d8b84ffd43b7d1eda5f37fd63389ddeaa6a3e793fa9ae75341971623f5f4d9"
+
+[[files]]
+file = "kubejs/data/thoughtworks/advancement/quest/recall_scroll.json"
+hash = "1c7099447dde3897c351d59ff8ead806d715fe84a0db45250bf5e06f52e16dc7"
 
 [[files]]
 file = "kubejs/data/thoughtworks/boss_scaling/default.json"
@@ -3531,7 +3959,7 @@ hash = "7313572ea80fd1d255f059a7caf8762fe9c726c038034853edf461b04276e715"
 
 [[files]]
 file = "kubejs/data/thoughtworks/loot_table/lost_pages/overworld.json"
-hash = "5e10f8b4da4fbd50ef4f6af0cc2b5584dfadd259772cf54ad26f93f872f2d981"
+hash = "fe2cef7e0189aaacefb72af8f8dc0c028181019fb4466fafa66a9fe7ab7bc2b8"
 
 [[files]]
 file = "kubejs/data/thoughtworks/loot_table/lost_pages/twilight.json"
@@ -3567,7 +3995,7 @@ hash = "e763f1d7305839aa8da4f54d44a96e5c5d368765c8df7389d27d8140e5899394"
 
 [[files]]
 file = "kubejs/data/thoughtworks/loot_table/outposts/ch09.json"
-hash = "88bd4b6b75b09e03cfeb2ed330d09e90b884d87109ed63d1c52244335c2f654e"
+hash = "fc73a16818e0afb8e32a03d00d13442230cf62a769584632d52e9f21fb967df9"
 
 [[files]]
 file = "kubejs/data/thoughtworks/loot_table/outposts/ch10.json"
@@ -3715,51 +4143,55 @@ hash = "5b7f03b967c50f7556a560c7203bda8fe371a369b76bf613c289dc970df64a3c"
 
 [[files]]
 file = "kubejs/data/thoughtworks/tags/item/gate/ch03.json"
-hash = "ef1c07a2e278c76719091f39e76f56031d5bf76aead276c9913e7ca5654fae21"
+hash = "64bad11fc5ebbe015fef2a18874864dfe984f913868e7ebcca7f7a5cb21be835"
 
 [[files]]
 file = "kubejs/data/thoughtworks/tags/item/gate/ch04.json"
-hash = "898a7ef50938e895c40a3a5349191e09195d1c37619150689d14482c2ac34b04"
+hash = "6e8da4df8301d707b00ae1a4f016ba0656f0caf5a8abb03881471afd1aa29b7c"
 
 [[files]]
 file = "kubejs/data/thoughtworks/tags/item/gate/ch05.json"
-hash = "75a708381c45dc9d15365dc076ccf0b89c3fcacd9727cd7c42355d8065c42aa6"
+hash = "3c8b8286e7fa2bf2f889da3514eb0c35f48699e62a2ba2e5364b51b593df228f"
 
 [[files]]
 file = "kubejs/data/thoughtworks/tags/item/gate/ch06.json"
-hash = "927b2711ed5e3dacebccd25f8f4703ffeaf3b34220a5e2c49c720c826dc8e76d"
+hash = "5df5022c85815cd772d54280fcd296aabb50ec795db133701fec998caa40aacb"
 
 [[files]]
 file = "kubejs/data/thoughtworks/tags/item/gate/ch07.json"
-hash = "4f6d46030c01a46fe55812b36afa9e2c225f81a20f6494b1397eef7f3d4e4563"
+hash = "86ce03340a590896663db79e063e0861e834f4c70a43473d354756f64ef47ce5"
 
 [[files]]
 file = "kubejs/data/thoughtworks/tags/item/gate/ch08.json"
-hash = "1f1af3273d94ba8605bf690bd44c1c648dbc944d7e71d0a14a69756b43a34dfa"
+hash = "3ebc9f85fba0c78d6c143116b49351e230b565e553eaa9f26c981124fe3499e3"
 
 [[files]]
 file = "kubejs/data/thoughtworks/tags/item/gate/ch09.json"
-hash = "1eb2c571c7dcac5a1a5c310f47ff563f2674a3c572c882d4bf827b1b4a187c13"
+hash = "8b28118295fda9c9649afc5282795ed382711adb91fe3dcfa67b8e066bf376df"
+
+[[files]]
+file = "kubejs/data/thoughtworks/tags/item/gate/ch10.json"
+hash = "8b18425c09f2c38b3f5015cb8ac2028405ee52dc85fdc487c820e3141a55b803"
 
 [[files]]
 file = "kubejs/data/thoughtworks/tags/item/gate/ch11.json"
-hash = "c75a57847e6f4616cfdab85366af1786192bb1c3fd5457bdc125f20a49f3691f"
+hash = "686bee0725e3dbde5a4b24b2ef59bb39cdc6ad4eb81cd2203c7d1611dd8d3c49"
 
 [[files]]
 file = "kubejs/data/thoughtworks/tags/item/gate/ch12.json"
-hash = "340bc26b197fc3ebb54f087b0e61cdc9f9e61547af4b3a17fcd1168ef77a717b"
+hash = "8e60e0003aae9f469b041d8af65741c65c938173cc18148aa1411d597c1afce5"
 
 [[files]]
 file = "kubejs/data/thoughtworks/tags/item/gate/ch13.json"
-hash = "a07bd75ad2848650842e13d414a0183580661a9bbfd4449f35c252a449dab2ac"
+hash = "59b90092287c1979e910c98ba8e80ef74ffdfa8bc0ce84d78ddf360eff540aef"
 
 [[files]]
 file = "kubejs/data/thoughtworks/tags/item/gate/ch14.json"
-hash = "0f0108721ce569e2d290f65b6c67b5429c0c75896c4a816ff3cf5a8a292686f7"
+hash = "dae45913d7dfce00cb71e37c81b194909a4a88673faa415888ebbd41f3483f53"
 
 [[files]]
 file = "kubejs/data/thoughtworks/tags/item/gate/ch15.json"
-hash = "79e5e0236b92d1d15a2ac92d2659b2030386bff8d45d00155b282791d5ca724c"
+hash = "9576c047ae7ca83a14d1ee8539b38a3181bf27151a6f13bbc50d53a716e44e10"
 
 [[files]]
 file = "kubejs/data/thoughtworks/tags/worldgen/structure/outpost.json"
@@ -3830,6 +4262,10 @@ file = "kubejs/data/twilightforest/loot_table/darktower_key.json"
 hash = "967c4746d44cf03b0e474c39f1358a7f74652839755f4bb309aa6ffa3eaa1586"
 
 [[files]]
+file = "kubejs/data/twilightforest/loot_table/entities/questing_ram_reward_blocks.json"
+hash = "04ffc950be1e3cfcc387c03cea6c9ed70b7f2fc6a6753abffa7d1eefa49f200d"
+
+[[files]]
 file = "kubejs/data/twilightforest/loot_table/fancy_well.json"
 hash = "067b7a97179efb57f40e414d38f04cfe1554b2f599c80bd6e04dba4af0047bc1"
 
@@ -3859,7 +4295,7 @@ hash = "df97a44c4eb1030037065c665c17a58c4855b735eaaa95e0438121afda32b878"
 
 [[files]]
 file = "kubejs/data/twilightforest/loot_table/labyrinth_vault.json"
-hash = "0affdaf364a1f1755fc9932c4c38ebdde66b44459623e4d38e734d9700f3422e"
+hash = "02e2b78028238f2d20aced9dbfd555c56cd3064ccb5aa037a7183771f672fd04"
 
 [[files]]
 file = "kubejs/data/twilightforest/loot_table/stronghold_cache.json"
@@ -3903,7 +4339,7 @@ hash = "e31e3e974ad646be842354f78f9ff42c33d202f00dd3d0d0ef11af9782a3a72c"
 
 [[files]]
 file = "kubejs/server_scripts/thoughtworks/01b_basics.js"
-hash = "cf6ab2bc000ff8773ca12ca96d0d151db96bb8c1ae2ffdb3169715935549dcf9"
+hash = "63c8399904eb9565240e669b9ed2fdb72d228a397f0b7224bcb56636862d31b8"
 
 [[files]]
 file = "kubejs/server_scripts/thoughtworks/01c_no_hand_tools.js"
@@ -3918,8 +4354,12 @@ file = "kubejs/server_scripts/thoughtworks/01e_no_shortcuts.js"
 hash = "11172210a5505207d4a4363aa34c591a9c8444193508e548c003e6cc7add7fef"
 
 [[files]]
+file = "kubejs/server_scripts/thoughtworks/01f_shortcut_fixes.js"
+hash = "15bb807baf3a47f7328333684f50a5ba906769b224df14f12b1f79bf7dd5f732"
+
+[[files]]
 file = "kubejs/server_scripts/thoughtworks/02_arcane_awakening.js"
-hash = "3720153754a83d20f221e3d1cce85822f9dd3f2c5725ee0348fadd5b04f00044"
+hash = "3e1b0e848cee83c10fdc9f4ba54dc79f5d2b0b09f81d4b52cc3a332899dea6b0"
 
 [[files]]
 file = "kubejs/server_scripts/thoughtworks/03_mystical_agriculture.js"
@@ -3935,15 +4375,19 @@ hash = "764747fc4ada5eed467a5ed9047e3df215737df50f487cfae8c34e94f43ae3a0"
 
 [[files]]
 file = "kubejs/server_scripts/thoughtworks/03m_quench_forge.js"
-hash = "b68c32171b9db0e7a91b5d244bbd63943f02882fa4f3d913390bf974971195c9"
+hash = "429979e85b0151ffbb7211400365465aac23b072f73d9d5080a15e44ec3e4fc7"
 
 [[files]]
 file = "kubejs/server_scripts/thoughtworks/04_industrial_revolution.js"
 hash = "62a32f575a05b65f588b4c33baf8ac672b9e2594df4fd6bcfad2f381ee779695"
 
 [[files]]
+file = "kubejs/server_scripts/thoughtworks/04b_recall_scroll.js"
+hash = "febd07ceb00ca89a3588cf044712e2105b732dad7dabe24b0a14796b0079807f"
+
+[[files]]
 file = "kubejs/server_scripts/thoughtworks/04m_assembly_hall.js"
-hash = "2ec580452bf2bca3560c3f6e8e9419df800c201b5f31e0582d15160d253ee633"
+hash = "919a610fc043bf433b4f86c4c0437cfe88711eaca21289ed0208727f0b617c53"
 
 [[files]]
 file = "kubejs/server_scripts/thoughtworks/05_cortex_imprints.js"
@@ -3974,6 +4418,14 @@ file = "kubejs/server_scripts/thoughtworks/09_envirotech.js"
 hash = "c82dfa15be9699e2570e5c44d92863c96b3db402ac4d1ffb28c1234c8c2176da"
 
 [[files]]
+file = "kubejs/server_scripts/thoughtworks/09_radiation.js"
+hash = "5bcaf4f4ffa0bdc251cc70e112f219675e1d7040d4d3a27eb8df35679e99207c"
+
+[[files]]
+file = "kubejs/server_scripts/thoughtworks/09_vault_waste.js"
+hash = "f58b65a742294eac807539e0cde10ec7bfe0189ecf76a3acf38ef699beaf5226"
+
+[[files]]
 file = "kubejs/server_scripts/thoughtworks/10_evolved_mekanism.js"
 hash = "689417709cf4e29b2456ce6e382177b6074603e796e1a6ac58b16027a19ff7e0"
 
@@ -3999,7 +4451,7 @@ hash = "a0dc2df46dbfdc36d4821ff8715db92a1f3ff493bbe974ec15faaf3535ae7eeb"
 
 [[files]]
 file = "kubejs/server_scripts/thoughtworks/99_gate_selftest.js"
-hash = "2735f065ef72a325afd0cb69b7baef89dcd0b3ed3e3271e02e528dd69678031c"
+hash = "2e68f857f953da45fdcf193f8df986d4e94ca328310891819376a2a0e8428c7d"
 
 [[files]]
 file = "kubejs/server_scripts/thoughtworks/astralsorcery_bees.js"
@@ -4007,7 +4459,7 @@ hash = "0f4e38a1255080cf3447ec1162dc9ed6e3cda52bc081225362029ab6ee1fccef"
 
 [[files]]
 file = "kubejs/startup_scripts/thoughtworks_items.js"
-hash = "95ce20949f100cd96352c354193685761021a3c6d4dfc64bc84ec082ad7cc868"
+hash = "48e5ea7e63eb36aebad306010c42142ca58ecbb96fa140b57ec9bbca3ea90598"
 
 [[files]]
 file = "mods/aces-spell-utils.pw.toml"
@@ -5355,8 +5807,8 @@ hash = "cf08653612ce37b29ebabf07c5dfce80c493927d4cb7760d68a361738fb54d1d"
 metafile = true
 
 [[files]]
-file = "mods/thoughtworks-0.1.53.jar"
-hash = "9f2d7b1c59191dfece4fbdbdee4d2438ad8381cbeb5de8b4123fced860166ae5"
+file = "mods/thoughtworks-0.1.60.jar"
+hash = "d7c8e71e4795b07577f8c97254e8ac1adeb443a27a980b9687f5e7de2546b12c"
 
 [[files]]
 file = "mods/tips.pw.toml"
@@ -5665,6 +6117,10 @@ file = "patchouli_books/field_guide/en_us/entries/crew_days/cd_11.json"
 hash = "6c630e780a91949cd3df434ecd7671d7f9e022af9907f7bce62a418cf094f152"
 
 [[files]]
+file = "patchouli_books/field_guide/en_us/entries/crew_days/cd_12.json"
+hash = "2d84f6aab2059919b91251d6ed831cf770fc891f8c34223d13e16a52a36662a1"
+
+[[files]]
 file = "patchouli_books/field_guide/en_us/entries/crew_days/cd_2.json"
 hash = "a4e7b7a481c53ddbc3140bacac706a549d4a33b08a6ea46e4b79ad0446722a1c"
 
@@ -5713,6 +6169,66 @@ file = "patchouli_books/field_guide/en_us/entries/events/delirium.json"
 hash = "68f390561be2528be9735de0e92d9745f17e542ad42d4d57c35b6d1b132a0ee5"
 
 [[files]]
+file = "patchouli_books/field_guide/en_us/entries/events/forge_ring_01.json"
+hash = "306b5e49b58a4788319b28f3d71603e0668d44135dcab7157a708676a519d3e3"
+
+[[files]]
+file = "patchouli_books/field_guide/en_us/entries/events/forge_ring_02.json"
+hash = "fa6d99a1befa90b8bd5b968bb3a116ba86424107264263062e4963770bc4dafc"
+
+[[files]]
+file = "patchouli_books/field_guide/en_us/entries/events/forge_ring_03.json"
+hash = "3a79c37637af00896a1c697d6a4143ccda71ff9b6070d9989b91e53fd0f454df"
+
+[[files]]
+file = "patchouli_books/field_guide/en_us/entries/events/forge_ring_04.json"
+hash = "4f0b0ca701bf9a643149861d22239ca2dd18782ef9f9664c52c46a686e109980"
+
+[[files]]
+file = "patchouli_books/field_guide/en_us/entries/events/forge_ring_05.json"
+hash = "d10e0a9202d742526bb19681b59e883d5abfacdabe296f0443a82b7e7a10ecb7"
+
+[[files]]
+file = "patchouli_books/field_guide/en_us/entries/events/forge_ring_06.json"
+hash = "08341df5abf206ed3cc67c73012666ee81d29e6f4cbafc51eea3752ca7429d12"
+
+[[files]]
+file = "patchouli_books/field_guide/en_us/entries/events/forge_ring_07.json"
+hash = "ddc81fdf6d4bf4dda14400069185a8ca78e3083719718967341b06bb77893f21"
+
+[[files]]
+file = "patchouli_books/field_guide/en_us/entries/events/forge_ring_08.json"
+hash = "cc27a2fec1d7938ff3d55482490d1f3009b446369ad6b66629a8e5c0474020c4"
+
+[[files]]
+file = "patchouli_books/field_guide/en_us/entries/events/forge_ring_09.json"
+hash = "57526720782dc1a5a00e188ba142a16abcee89902f042869cd78f8d3cfaf067c"
+
+[[files]]
+file = "patchouli_books/field_guide/en_us/entries/events/forge_ring_10.json"
+hash = "c586e584fb1368063b6cbced7850ab256f02f6bb5ec4603b65e62bfce09a0ea8"
+
+[[files]]
+file = "patchouli_books/field_guide/en_us/entries/events/forge_ring_11.json"
+hash = "1b4d077de787ceebd7edc5882b7a0a6d765624f1d2663cb89bf2d3273f3e8301"
+
+[[files]]
+file = "patchouli_books/field_guide/en_us/entries/events/forge_ring_12.json"
+hash = "bdad20caf681c1ecb9c4b6367bb425e9af79b88873257bb03624a4679295c02c"
+
+[[files]]
+file = "patchouli_books/field_guide/en_us/entries/events/forge_ring_13.json"
+hash = "04dc1c5663d7334c6c64159def755795726525b8e2d73882ee8edacdff302df9"
+
+[[files]]
+file = "patchouli_books/field_guide/en_us/entries/events/forge_ring_14.json"
+hash = "b08e75ffa4b6096f9d46cd4370815741c43873bbb0c833be990dddbe69838a52"
+
+[[files]]
+file = "patchouli_books/field_guide/en_us/entries/events/forge_ring_15.json"
+hash = "6503f8ae7799b373f341167a6348d0b490b38e501c524457c241d1b1b14a1bdd"
+
+[[files]]
 file = "patchouli_books/field_guide/en_us/entries/events/haze.json"
 hash = "1bdd27ba32892247f8d4eda2f1d26dfbfcb381b2b8d23f29b758b70d988587c7"
 
@@ -5725,6 +6241,10 @@ file = "patchouli_books/field_guide/en_us/entries/events/meteors.json"
 hash = "5dab2e665a3bbf36b675016646f03f8638071df433ab58f40b1d0476bb88aad6"
 
 [[files]]
+file = "patchouli_books/field_guide/en_us/entries/events/radiation.json"
+hash = "b4d6c1bfe94f570ed12de451421e131a9f883ce4e2f9241495de035f630f5da0"
+
+[[files]]
 file = "patchouli_books/field_guide/en_us/entries/events/restless_night.json"
 hash = "14333cc054000bbd436e2a1b1cee990ef3583bab3067f525e06d255610332460"
 
@@ -5735,6 +6255,10 @@ hash = "24c8e10b098ab400a2ebfada16155968a63ccf3efd2b1ede8888c513a418cac8"
 [[files]]
 file = "patchouli_books/field_guide/en_us/entries/events/solar_flare.json"
 hash = "19416f21ddfbc35fcac465e3dd7af7b54d1ea1c4fe9de34347c94b179a87d99c"
+
+[[files]]
+file = "patchouli_books/field_guide/en_us/entries/events/the_bleed_tower.json"
+hash = "b9d701b5136da8daf1ca28a4abcfdaa70794b8ccc3182c83306692df0d427c40"
 
 [[files]]
 file = "patchouli_books/field_guide/en_us/entries/events/the_forge_s_hum.json"
@@ -5779,6 +6303,10 @@ hash = "26b78a5ceaf9f24a9f907ae6914f0b450ba868bb2254130af996cd1500d922c7"
 [[files]]
 file = "patchouli_books/field_guide/en_us/entries/exodus_logs/ex_8.json"
 hash = "05993c157c0d7e9e435eb3416ff82a41185637ad63e418358b93424ee0babc24"
+
+[[files]]
+file = "patchouli_books/field_guide/en_us/entries/exodus_logs/ex_9.json"
+hash = "1e3c6a7b86e721e9e23b9baa156583b075454d95b8e7947dc4ff66c232ac93b3"
 
 [[files]]
 file = "patchouli_books/field_guide/en_us/entries/fever_scraps/fs_1.json"

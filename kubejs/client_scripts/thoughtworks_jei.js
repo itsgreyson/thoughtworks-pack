@@ -55,3 +55,8 @@ RecipeViewerEvents.removeEntries('item', function (event) {
 RecipeViewerEvents.removeEntries('item', function (event) {
   ;['evolvedmekanism:module_capturing_unit', 'appliedcreate:creative_stress_cell'].forEach(function (id) { event.remove(id) })
 })
+
+// Greyson (2026-12-08): the Radiation Scrubber multiblock is the only radiation cleanup; NuclearCraft's Gas Scrubber is gone.
+RecipeViewerEvents.removeEntries('item', function (event) {
+  event.remove('nuclearcraft:gas_scrubber')
+})

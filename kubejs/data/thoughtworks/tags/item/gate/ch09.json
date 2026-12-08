@@ -28,6 +28,10 @@
   {
    "id": "pneumaticcraft:jet_boots_upgrade_5",
    "required": false
+  },
+  {
+   "id": "thoughtworks:engineer_note_09",
+   "required": false
   }
  ]
 }

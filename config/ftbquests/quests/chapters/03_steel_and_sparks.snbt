@@ -109,7 +109,7 @@
 			rewards: [{ id: "6F0374B442680999", type: "xp", xp: 40 }]
 			shape: "diamond"
 			size: 1.5d
-			tasks: [{ id: "6E03EDE2005D4728", type: "checkmark" }]
+			tasks: [{ count: 16L, id: "6E03EDE2005D4728", item: { count: 1, id: "immersiveengineering:coal_coke" }, type: "item" }, { count: 1L, id: "6E037FDF2F007277", item: { count: 1, id: "thoughtworks:empty_cortex" }, type: "item" }, { count: 1L, id: "6E03AC8C3B7DDA6D", item: { count: 1, id: "thoughtworks:cortex_arcane" }, type: "item" }]
 			x: 25.0d
 			y: -6.0d
 		}
@@ -172,10 +172,10 @@
 			shape: "diamond"
 			tasks: [{ count: 1L, id: "6E03BB17149FF02D", item: { count: 1, id: "thoughtworks:sketch_quench_forge" }, type: "item" }]
 			x: 12.5d
-			y: 2.0d
+			y: 4.0d
 		}
 		{
-			dependencies: ["6D03000000000010"]
+			dependencies: ["6D0300000000000D"]
 			hide_until_deps_visible: true
 			id: "6D03000000000011"
 			rewards: [{ id: "6F037202FF85FBD9", type: "xp", xp: 40 }]
@@ -240,9 +240,9 @@
 			hide_until_deps_visible: true
 			id: "6D03000000000017"
 			rewards: [{ id: "6F03C7B9591E7E12", type: "xp", xp: 40 }]
-			tasks: [{ count: 1L, id: "6E030BAF5797D34E", item: { count: 1, id: "forbidden_arcanus:hephaestus_forge_tier_1" }, type: "item" }]
+			tasks: [{ count: 1L, id: "6E030BAF5797D34E", item: { count: 1, id: "forbidden_arcanus:darkstone_pedestal" }, type: "item" }]
 			x: 7.5d
-			y: 6.0d
+			y: 8.0d
 		}
 		{
 			dependencies: ["6D03000000000001"]
@@ -272,13 +272,13 @@
 			y: 10.0d
 		}
 		{
-			dependencies: ["6D03000000000017", "6D0300000000001A"]
+			dependencies: ["6D0300000000001A", "6D03000000000016"]
 			hide_until_deps_visible: true
 			id: "6D0300000000001B"
 			rewards: [{ id: "6F03560EC65E3FAB", type: "xp", xp: 40 }]
 			shape: "diamond"
 			size: 1.5d
-			tasks: [{ id: "6E0371D96A323CB9", type: "checkmark" }]
+			tasks: [{ count: 1L, id: "6E0371D96A323CB9", item: { count: 1, id: "thoughtworks:thought_crystal" }, type: "item" }, { count: 4L, id: "6E03B46C98F9C7EF", item: { count: 1, id: "forbidden_arcanus:arcane_crystal_dust" }, type: "item" }, { count: 4L, id: "6E030CC8C65573BF", item: { count: 1, id: "botania:manasteel_ingot" }, type: "item" }, { count: 2L, id: "6E03F77ACFDE7E49", item: { count: 1, id: "thoughtworks:neural_circuit_basic" }, type: "item" }]
 			x: 22.5d
 			y: 6.0d
 		}

@@ -36,6 +36,10 @@
   {
    "id": "modern_industrialization:gravichestplate",
    "required": false
+  },
+  {
+   "id": "thoughtworks:engineer_note_12",
+   "required": false
   }
  ]
 }

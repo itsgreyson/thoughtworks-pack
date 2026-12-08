@@ -1,5 +1,13 @@
-# Thoughtworks (Greyson, 2026-12-07): food groups deplete 25% faster than Nutritional's default.
-# defaultconfigs only seeds NEW worlds; on the live world edit world/serverconfig/nutritional-server.toml the same way.
+# Thoughtworks (Greyson, 2026-12-07/08). defaultconfigs only seeds NEW worlds; on the live world edit
+# world/serverconfig/nutritional-server.toml the same way (server thread).
+[nutrition]
+	# 2026-12-08: eat any food at any time, even with a full hunger bar (a steak's saturation was blocking other groups).
+	allow_overeating = true
+	# 2026-12-08: no penalty for foods with several groups; mixed meals get a bonus from the data map override instead.
+	loss_per_extra_nutrient = 0.0
+	# 2026-12-08: a little higher than the mod's 50, still below the new Nourished bar (avg 70) so new players must eat.
+	starting_default = 65.0
 [decay]
 	enabled = true
+	# 25% faster than the mod default (2026-12-07).
 	multiplier = 1.25
