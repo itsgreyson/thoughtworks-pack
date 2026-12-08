@@ -104,11 +104,11 @@ hash = "ca7c1d3fbdbdbaddca28ebef76db42c0bd2fdfab8976648f347d6ff219ac6731"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/01_cogs_and_candles.snbt"
-hash = "e8f0204c499094641c4e188e90c36f93bca18a0dbee0b21651b7a232bc80835e"
+hash = "2f64c932302c92847abd6e30b66380b082ed1c2ccf79174753c0507c72520b39"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/02_arcane_awakening.snbt"
-hash = "c7fbe5d6f8ceb5884fff9dd629821a1762ca5e4b3c5cd37204530599a4c2f123"
+hash = "29c415ee25c082f4ac951f40bacaf13a524207ba6ca171c636e34af083203a61"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/03_steel_and_sparks.snbt"
@@ -132,7 +132,7 @@ hash = "4c79be07014b3b3d3384822724bcd1cc6b79cb8fb824a99271187845064101cb"
 
 [[files]]
 file = "config/ftbquests/quests/lang/en_us.snbt"
-hash = "fe6d0ce9adf27e66e11f7866a76254679ab9c4474059de1c2dbd1fafef0fcfaa"
+hash = "7848d6c1c76dd97e0da326d07e86be62ad6b9887593e8bd481166d5f2c962aa6"
 
 [[files]]
 file = "config/iceandfire/iaf-client.json"
@@ -1635,7 +1635,7 @@ hash = "a587466d5f38954a1d17c93474baab63efe49a606d5ad02c9cd496aa6b272ad2"
 
 [[files]]
 file = "kubejs/data/thoughtworks/team_cache/engineer_cache.json"
-hash = "14088300c715ffbfca05cee8e35804f1c3db660b1881f3029dc1a8e6902aa0ad"
+hash = "0343639fac1511a32a4c9a92c7655a6e9f9ad3a600fc6f30b5bdad6806160a97"
 
 [[files]]
 file = "kubejs/data/twilightforest/loot_table/hill_1.json"
@@ -1655,7 +1655,7 @@ hash = "920f44fa956b3ff9a06b4f1b5a236a09995b3ab2cb5a1d72d634ecd9f3a2f42c"
 
 [[files]]
 file = "kubejs/server_scripts/thoughtworks/01_cogs_and_candles.js"
-hash = "55bcbd0dd1f73705445d5e5c5ecaf9cad810316c7397013c985187d3852f8c11"
+hash = "e31e3e974ad646be842354f78f9ff42c33d202f00dd3d0d0ef11af9782a3a72c"
 
 [[files]]
 file = "kubejs/server_scripts/thoughtworks/01b_basics.js"
@@ -1675,7 +1675,7 @@ hash = "11172210a5505207d4a4363aa34c591a9c8444193508e548c003e6cc7add7fef"
 
 [[files]]
 file = "kubejs/server_scripts/thoughtworks/02_arcane_awakening.js"
-hash = "b3741ec2c07a5de20d25f273b9fd861203aedc318fffa640cb532ac3a1185cce"
+hash = "3720153754a83d20f221e3d1cce85822f9dd3f2c5725ee0348fadd5b04f00044"
 
 [[files]]
 file = "kubejs/server_scripts/thoughtworks/03_mystical_agriculture.js"

@@ -3,6 +3,11 @@
 Newest first. One entry per server deploy (restart or reload). "Restart" entries need a client relaunch to pick up the
 pack update; "reload" entries are live without one unless they say so. Times are UTC.
 
+## 2026-12-08 01:20 · reload
+- The Ring Cradle (ch1) and Source Still (ch2) controllers no longer need a sketch, and the lab's Engineer Cache no
+  longer hands out sketches. Their quests are now a checkmark. Chapter 3-4 sketches still come from outposts.
+- Admin: the party "Thoughtworks" was reset to the start (quests, chapter, knowledge, lab cache claim).
+
 ## 2026-12-08 00:48 · restart · core 0.1.53
 - **Fixed:** server crash when a bee looked for a flower. Botania and Productive Bees both changed the same bee code and
   clashed; the core now makes their two flower checks work together (both mods keep working).

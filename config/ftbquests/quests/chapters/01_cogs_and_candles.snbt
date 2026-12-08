@@ -282,11 +282,11 @@
 		{
 			dependencies: ["6D01000000000006"]
 			hide_until_deps_visible: true
-			icon: { count: 1, id: "thoughtworks:sketch_ring_cradle" }
+			icon: { count: 1, id: "modular_machinery_reborn:controller" }
 			id: "6D0100000000001D"
 			rewards: [{ id: "6F01F8CB4F993A6E", type: "xp", xp: 20 }]
 			shape: "diamond"
-			tasks: [{ count: 1L, id: "6E01BE13C9A0A208", item: { count: 1, id: "thoughtworks:sketch_ring_cradle" }, type: "item" }]
+			tasks: [{ id: "6E01BE13C9A0A208", type: "checkmark" }]
 			x: 12.5d
 			y: -2.0d
 		}

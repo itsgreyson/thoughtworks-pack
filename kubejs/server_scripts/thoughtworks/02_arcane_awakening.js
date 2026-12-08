@@ -153,9 +153,9 @@ ServerEvents.recipes(event => {
   var STEAM = n => ({ type: 'modular_machinery_reborn:fluid', mode: 'input', fluid: { tag: 'c:steam', amount: n } })
   if (STILL) {
     event.shaped(Item.of('modular_machinery_reborn:controller', '[modular_machinery_reborn:machine="thoughtworks:source_still"]'),
-      ['SRS', 'BKB', 'CJC'],
-      { S: 'ars_nouveau:sourcestone', R: 'ars_nouveau:relay', B: '#c:plates/bronze', K: 'thoughtworks:sketch_source_still', C: 'create:brass_casing', J: 'ars_nouveau:source_jar' }
-    ).keepIngredient('thoughtworks:sketch_source_still').id(ID('source_still_controller'))
+      ['SRS', 'BBB', 'CJC'],
+      { S: 'ars_nouveau:sourcestone', R: 'ars_nouveau:relay', B: '#c:plates/bronze', C: 'create:brass_casing', J: 'ars_nouveau:source_jar' }
+    ).id(ID('source_still_controller'))
     event.shaped('modular_machinery_reborn:fluidinputhatch_normal', [' B ', 'PTP', ' A '],
       { B: '#c:plates/bronze', P: 'create:fluid_pipe', T: 'create:fluid_tank', A: 'create:andesite_casing' }).id(ID('still_fluid_hatch'))
     event.shaped('modular_machinery_reborn_ars:sourceinputhatch_big', [' R ', 'SJS', ' C '],
