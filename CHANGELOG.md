@@ -3,6 +3,15 @@
 Newest first. One entry per server deploy (restart or reload). "Restart" entries need a client relaunch to pick up the
 pack update; "reload" entries are live without one unless they say so. Times are UTC.
 
+## 2026-12-08 19:17 · reload
+Live, no relaunch needed.
+- **Fixed:** putting a log on a Create saw no longer gives random Big Cannons cast moulds (those recipes are removed until Big Cannons opens).
+- **Fixed:** Create sandpaper now accepts the Biomes O' Plenty sands (orange, white and black) like normal sand.
+
+## 2026-12-08 18:00 · quest reload
+Live, no relaunch needed (reopen the quest book).
+- The quartz quest now says ore is rare and deep, and puts the millstone route first (Mill diorite), with crushing wheels as the faster option later.
+
 ## 2026-12-08 17:57 · restart
 Clients need the pack update and a relaunch (one mod removed).
 - **Removed mod:** LaserIO is gone. Pipez, Modular Routers and Integrated Tunnels cover its job. Placed LaserIO blocks disappear.

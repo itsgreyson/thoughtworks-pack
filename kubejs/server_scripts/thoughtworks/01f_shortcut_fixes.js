@@ -19,6 +19,14 @@ ServerEvents.recipes(event => {
   event.remove({ id: 'ironfurnaces:upgrades/upgrade_allthemodium' })
   event.remove({ id: 'ironfurnaces:upgrades/upgrade_vibranium' })
   event.remove({ id: 'ironfurnaces:upgrades/upgrade_unobtainium' })
+  // Live report 2026-12-08: a log thrown on a Create saw gave random Big Cannons cast moulds (CBC cutting recipes take #minecraft:logs).
+  // Removed until CBC gets its chapter; re-add then with a non-log input.
+  event.remove({ type: 'create:cutting', id: /^createbigcannons:cutting\/[a-z_]*cast_mould$/ })
+})
+ServerEvents.tags('item', event => {
+  // Live report 2026-12-08: Create sandpaper takes #c:sands/colorless, red sandpaper #c:sands/red; BOP sands were in neither.
+  event.add('c:sands/colorless', ['biomesoplenty:white_sand', 'biomesoplenty:black_sand'])
+  event.add('c:sands/red', 'biomesoplenty:orange_sand')
 })
 ServerEvents.tags('fluid', event => {
   // Create filling turns the infused fluid back into dragon breath because it is in the same tag.

@@ -4411,7 +4411,7 @@ hash = "11172210a5505207d4a4363aa34c591a9c8444193508e548c003e6cc7add7fef"
 
 [[files]]
 file = "kubejs/server_scripts/thoughtworks/01f_shortcut_fixes.js"
-hash = "a495981716caed09902ff2d929b309d0b4a92fd9a57d285e399074a1ba070032"
+hash = "264510a7d2418f3f6beb02fd42e58a1d0a08c63413626c4739037def340e0dd7"
 
 [[files]]
 file = "kubejs/server_scripts/thoughtworks/01g_sticks.js"
