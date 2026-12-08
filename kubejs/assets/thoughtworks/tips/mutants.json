@@ -1,0 +1,17 @@
+{
+  "type": "tipsmod:simple",
+  "title": {
+    "text": "Silas's tip",
+    "color": "#B98AE0"
+  },
+  "text": {
+    "text": "Stronger variants of what you have been killing are walking now. Don't ask me why they look so familiar. Light, shields, and patience."
+  },
+  "conditions": {
+    "advancements": {
+      "all_of": [
+        "thoughtworks:chapter/06"
+      ]
+    }
+  }
+}

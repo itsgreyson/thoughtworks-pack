@@ -1,0 +1,14 @@
+{
+ "name": "Mutants",
+ "icon": "minecraft:zombie_head",
+ "category": "patchouli:creatures",
+ "advancement": "thoughtworks:field_guide/mutants",
+ "sortnum": 80,
+ "secret": true,
+ "pages": [
+  {
+   "type": "patchouli:text",
+   "text": "$(o)Hazel:$() The same zombie you knew, only the fever got to it first. Bigger, angrier, and it won't stay down for the first hit. I think the world is remembering them too hard. Bring a plan, and bring friends. Don't tell Brann they have our faces.$(br2)$(o)[margin, E] They started after Silas.$()"
+  }
+ ]
+}

@@ -5,7 +5,7 @@
     "color": "#C08A5A"
   },
   "text": {
-    "text": "Your first quartz is ore: look for quartz ore underground. Crushing diorite takes over once you have crushing wheels. The Nether stays closed until chapter 3."
+    "text": "Quartz ore is single blocks deep underground (below y 32), easy to miss. A millstone grinds diorite into quartz, and crushing wheels do it faster later. The Nether stays closed until chapter 3."
   },
   "conditions": {
     "advancements": {

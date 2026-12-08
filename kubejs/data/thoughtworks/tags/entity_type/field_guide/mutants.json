@@ -1,0 +1,20 @@
+{
+ "values": [
+  {
+   "id": "mutantmonsters:mutant_zombie",
+   "required": false
+  },
+  {
+   "id": "mutantmonsters:mutant_skeleton",
+   "required": false
+  },
+  {
+   "id": "mutantmonsters:mutant_creeper",
+   "required": false
+  },
+  {
+   "id": "mutantmonsters:mutant_enderman",
+   "required": false
+  }
+ ]
+}

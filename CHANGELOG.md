@@ -3,6 +3,13 @@
 Newest first. One entry per server deploy (restart or reload). "Restart" entries need a client relaunch to pick up the
 pack update; "reload" entries are live without one unless they say so. Times are UTC.
 
+## 2026-12-08 17:57 · restart
+Clients need the pack update and a relaunch (one mod removed).
+- **Removed mod:** LaserIO is gone. Pipez, Modular Routers and Integrated Tunnels cover its job. Placed LaserIO blocks disappear.
+- **Field Guide:** a new Mutants entry in the Creatures section (it unlocks later in the run).
+- **Tips:** Brann's quartz tip now points at the millstone route, and Silas has a tip for when stronger mutants start walking at chapter 6.
+- **Engineer's Note 6** has a new paragraph about what the fever does to the things you've been killing.
+
 ## 2026-12-08 16:46 · restart · core 0.1.68
 Clients need the pack update and a relaunch (new core jar).
 - **Tom's Simple Storage opens in chapter 1:** its quests moved to chapter 1 and the storage terminal and inventory connector are craftable from redstone and a Create brass sheet (no Nether or ender pearl needed).

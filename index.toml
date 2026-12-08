@@ -183,7 +183,7 @@ hash = "a4780f3377dee881bcc3e27fd1b9f1c2d5e750ede3c8e69b0f2961b4424507cc"
 
 [[files]]
 file = "kubejs/assets/thoughtworks/lang/en_us.json"
-hash = "2f911f59f09a71a0c2932420a714ac90ca82b5095da9c56472b7bf11b45311d2"
+hash = "67688be454719ba35318b689a7946f7b1a8b07ad87dcf53ba859c2eea064b661"
 
 [[files]]
 file = "kubejs/assets/thoughtworks/models/item/engineer_compass.json"
@@ -562,6 +562,10 @@ file = "kubejs/assets/thoughtworks/tips/machines.json"
 hash = "2db9e88d5228199b65df389474bf9e2bf68f8b0ddc95ed1bb059b7b4f11c1d07"
 
 [[files]]
+file = "kubejs/assets/thoughtworks/tips/mutants.json"
+hash = "19e73dfe892638cd8d77c03e50437ce91d35b49b229206f67e13f6f157655b70"
+
+[[files]]
 file = "kubejs/assets/thoughtworks/tips/no_obsolete.json"
 hash = "c0186fc9ddfc9ac013d51ed331ef518565239a4f1689fcd68b39861080061093"
 
@@ -579,7 +583,7 @@ hash = "2926063a8f87a47b5d19fa9ce845361525c79f93ba12b2162b79ab77bdf66151"
 
 [[files]]
 file = "kubejs/assets/thoughtworks/tips/quartz.json"
-hash = "1328201ba3323911f116725a493cff91874586bb790137258788f260c52e509d"
+hash = "d288c0c48695099959503e71a18f6de59a5125894b4017e39ce08aa0172987b6"
 
 [[files]]
 file = "kubejs/assets/thoughtworks/tips/recall.json"
@@ -3526,6 +3530,10 @@ file = "kubejs/data/thoughtworks/advancement/field_guide/mushroom_fields.json"
 hash = "6f02a9bdad0a920abed79fe0f4f1b5af1120897692e7eb985fa9de9c258b7906"
 
 [[files]]
+file = "kubejs/data/thoughtworks/advancement/field_guide/mutants.json"
+hash = "702bfda1f8bef55f1943c3bf25e29cc47ae08618906c9945b3ab2e662ea0e6a9"
+
+[[files]]
 file = "kubejs/data/thoughtworks/advancement/field_guide/oceans.json"
 hash = "62123cbe283dae1aaadf5ae0facb80c585bd3b1278418430366dbb6348e6d222"
 
@@ -4176,6 +4184,10 @@ hash = "25cc4f163206b7352870b902ea7a472def710527c8a9af739e003a9f2b5db66b"
 [[files]]
 file = "kubejs/data/thoughtworks/tags/entity_type/field_guide/illagers.json"
 hash = "01416853379d69ee1a950d39b3474e074294d719163dc292fd5a303a6019f107"
+
+[[files]]
+file = "kubejs/data/thoughtworks/tags/entity_type/field_guide/mutants.json"
+hash = "c81adcadce30f9320f59b1af9326fdc5d7a3f8762ddc19c078dd3fa8e209265d"
 
 [[files]]
 file = "kubejs/data/thoughtworks/tags/entity_type/field_guide/wilden.json"
@@ -5359,11 +5371,6 @@ hash = "c7d45f1a6d26b76545e535c639b9b20981715c0a0a6275063353c9d25e12ef9f"
 metafile = true
 
 [[files]]
-file = "mods/laserio.pw.toml"
-hash = "0d7ce37fd00f170025118f0e3fbeef7f4e7147c332b1a5a4e924950eb5e36bc0"
-metafile = true
-
-[[files]]
 file = "mods/libx.pw.toml"
 hash = "c89eb8fc2deafc4350c3de459473e44d718fa0afdf9e39341cdd9c91da7dff5d"
 metafile = true
@@ -6133,6 +6140,10 @@ hash = "e59bd17dac73f896ba2f3d4cb17d73f97f526b182eeb372940d6ae286401f9eb"
 [[files]]
 file = "patchouli_books/field_guide/en_us/entries/creatures/iron_golems.json"
 hash = "a57bc7601a43115f10d573a0e066fac22778c0fdfa627c67c58fcce5f26d4b55"
+
+[[files]]
+file = "patchouli_books/field_guide/en_us/entries/creatures/mutants.json"
+hash = "638578a9b61981708ea52b1c47cd76e23795c693825057e6e3ee9d358fd67291"
 
 [[files]]
 file = "patchouli_books/field_guide/en_us/entries/creatures/phantoms.json"
