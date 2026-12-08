@@ -3,6 +3,10 @@
 Newest first. One entry per server deploy (restart or reload). "Restart" entries need a client relaunch to pick up the
 pack update; "reload" entries are live without one unless they say so. Times are UTC.
 
+## 2026-12-08 01:30 · reload
+- Chest loot: metal (ingots, nuggets, raw ores, metal blocks) in structure-mod chests cut to about a third, across 554
+  loot tables. Chests someone already opened keep what they had.
+
 ## 2026-12-08 01:20 · reload
 - The Ring Cradle (ch1) and Source Still (ch2) controllers no longer need a sketch, and the lab's Engineer Cache no
   longer hands out sketches. Their quests are now a checkmark. Chapter 3-4 sketches still come from outposts.

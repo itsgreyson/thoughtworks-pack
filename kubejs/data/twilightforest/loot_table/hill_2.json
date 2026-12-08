@@ -16,10 +16,20 @@
        "add": false,
        "count": {
         "type": "minecraft:uniform",
-        "max": 4.0,
-        "min": 1.0
+        "max": 2,
+        "min": 1
        },
        "function": "minecraft:set_count"
+      },
+      {
+       "function": "minecraft:set_count",
+       "count": 0,
+       "conditions": [
+        {
+         "condition": "minecraft:random_chance",
+         "chance": 0.167
+        }
+       ]
       }
      ],
      "name": "minecraft:iron_ingot",
@@ -120,10 +130,20 @@
        "add": false,
        "count": {
         "type": "minecraft:uniform",
-        "max": 4.0,
-        "min": 1.0
+        "max": 2,
+        "min": 1
        },
        "function": "minecraft:set_count"
+      },
+      {
+       "function": "minecraft:set_count",
+       "count": 0,
+       "conditions": [
+        {
+         "condition": "minecraft:random_chance",
+         "chance": 0.167
+        }
+       ]
       }
      ],
      "name": "twilightforest:ironwood_ingot"

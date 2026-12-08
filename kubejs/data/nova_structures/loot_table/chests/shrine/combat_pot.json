@@ -1,0 +1,133 @@
+{
+ "type": "minecraft:chest",
+ "pools": [
+  {
+   "bonus_rolls": 0.0,
+   "entries": [
+    {
+     "type": "minecraft:item",
+     "functions": [
+      {
+       "function": "minecraft:set_potion",
+       "id": "minecraft:healing"
+      }
+     ],
+     "name": "minecraft:potion",
+     "weight": 5
+    },
+    {
+     "type": "minecraft:item",
+     "functions": [
+      {
+       "add": false,
+       "count": {
+        "type": "minecraft:uniform",
+        "max": 10.0,
+        "min": 1.0
+       },
+       "function": "minecraft:set_count"
+      }
+     ],
+     "name": "minecraft:arrow",
+     "weight": 5
+    },
+    {
+     "type": "minecraft:item",
+     "name": "minecraft:emerald",
+     "functions": [
+      {
+       "add": false,
+       "count": {
+        "type": "minecraft:uniform",
+        "max": 5.0,
+        "min": 1.0
+       },
+       "function": "minecraft:set_count"
+      }
+     ],
+     "weight": 3
+    },
+    {
+     "type": "minecraft:item",
+     "name": "minecraft:diamond",
+     "weight": 3
+    },
+    {
+     "type": "minecraft:item",
+     "functions": [
+      {
+       "add": false,
+       "count": {
+        "type": "minecraft:uniform",
+        "max": 1,
+        "min": 1
+       },
+       "function": "minecraft:set_count"
+      },
+      {
+       "function": "minecraft:set_count",
+       "count": 0,
+       "conditions": [
+        {
+         "condition": "minecraft:random_chance",
+         "chance": 0.25
+        }
+       ]
+      }
+     ],
+     "name": "minecraft:gold_ingot",
+     "weight": 5
+    },
+    {
+     "type": "minecraft:item",
+     "functions": [
+      {
+       "add": false,
+       "count": {
+        "type": "minecraft:uniform",
+        "max": 2,
+        "min": 1
+       },
+       "function": "minecraft:set_count"
+      },
+      {
+       "function": "minecraft:set_count",
+       "count": 0,
+       "conditions": [
+        {
+         "condition": "minecraft:random_chance",
+         "chance": 0.333
+        }
+       ]
+      }
+     ],
+     "name": "minecraft:iron_ingot",
+     "weight": 5
+    },
+    {
+     "type": "minecraft:item",
+     "functions": [
+      {
+       "add": false,
+       "count": {
+        "type": "minecraft:uniform",
+        "max": 5.0,
+        "min": 1.0
+       },
+       "function": "minecraft:set_count"
+      }
+     ],
+     "name": "minecraft:lapis_lazuli",
+     "weight": 5
+    }
+   ],
+   "rolls": 1.0
+  }
+ ],
+ "functions": [
+  {
+   "function": "minecraft:reference",
+   "name": "nova_structures:loot_modifier"
+  }
+ ]
+}
