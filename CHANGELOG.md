@@ -3,6 +3,9 @@
 Newest first. One entry per server deploy (restart or reload). "Restart" entries need a client relaunch to pick up the
 pack update; "reload" entries are live without one unless they say so. Times are UTC.
 
+## 2026-12-08 06:30 · restart · core 0.1.61
+- Playtime telemetry report now records the chapter you start in. No gameplay changes; clients update the core jar.
+
 ## 2026-12-08 05:30 · restart · core 0.1.60
 Big early-game batch. Clients need the pack update and a relaunch (new core jar, new textures).
 - **Forge:** the real Cortex Forge now draws its orrery (rings light up as you install them). Right-click the Forge with an empty hand to take the finished cortex. Installing a ring only prints the one gold line; the Forge's voice lines moved to the Field Guide (15 new entries, 80 total).
