@@ -314,5 +314,6 @@
 	]
 	images: [
 		{ height: 2.4d, id: "6A040000000000B1", image: "thoughtworks:textures/quests/multiblocks/assembly_hall.png", rotation: 0.0d, width: 3.6d, x: 11.5d, y: 0.0d, hover: ["Gideon's Assembly Hall"] }
+		{ height: 3.0d, id: "6A04000000000001", image: "thoughtworks:textures/quests/team_notes/ch04_cass_preflight.png", rotation: -4.0d, width: 4.0d, x: 14.5d, y: -8.5d, hover: ["PRE-FLIGHT (no rocket yet, details). [ ] fuel [ ] air [ ] convince E [x] jetpack works (mostly) [x] eyebrows (regrown) [ ] dragon (E says no)", "— C."] }
 	]
 }

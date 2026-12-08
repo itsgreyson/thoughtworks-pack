@@ -306,5 +306,6 @@
 	]
 	images: [
 		{ height: 2.4d, id: "6A030000000000B1", image: "thoughtworks:textures/quests/multiblocks/quench_forge.png", rotation: 0.0d, width: 3.6d, x: 17.5d, y: 0.0d, hover: ["Brann's Quench Forge"] }
+		{ height: 3.0d, id: "6A03000000000001", image: "thoughtworks:textures/quests/team_notes/ch03_brann_last.png", rotation: 4.0d, width: 4.0d, x: 6.5d, y: 3.5d, hover: ["Steel's nearly right. The heat down here doesn't burn, it drinks. If I don't come back up, the ratio's in my head and nowhere else, sorry. Tell Hazel she owes me a pie.", "— B."] }
 	]
 }

@@ -6,38 +6,6 @@
    "required": false
   },
   {
-   "id": "simplyjetpacks:jetpack_ie3",
-   "required": false
-  },
-  {
-   "id": "simplyjetpacks:jetpack_ie3_armored",
-   "required": false
-  },
-  {
-   "id": "simplyjetpacks:jetpack_mek3",
-   "required": false
-  },
-  {
-   "id": "simplyjetpacks:jetpack_mek3_armored",
-   "required": false
-  },
-  {
-   "id": "simplyjetpacks:jetpack_te3",
-   "required": false
-  },
-  {
-   "id": "simplyjetpacks:jetpack_te3_armored",
-   "required": false
-  },
-  {
-   "id": "simplyjetpacks:jetpack_te4",
-   "required": false
-  },
-  {
-   "id": "simplyjetpacks:jetpack_te4_armored",
-   "required": false
-  },
-  {
    "id": "thoughtworks:engineer_note_06",
    "required": false
   }

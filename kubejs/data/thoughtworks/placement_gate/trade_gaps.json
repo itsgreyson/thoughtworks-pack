@@ -1,0 +1,19 @@
+{
+ "_doc": "Trade-gate data gaps (shortcut hunter R2, 2026-12-08). Ars Elemental opens ch2 (DESIGN.md:178), so its namespace is 1; the shady wizard's rituals and shards are ring 3 stock (2). BoP Nether materials from the wandering trader wait for the Nether (ch3 -> 2). Namespace + exact ids, so needs core 0.1.65.",
+ "gate": {
+  "ars_elemental": 1,
+  "biomesoplenty:burning_blossom": 2,
+  "biomesoplenty:brimstone": 2,
+  "ars_elemental:ritual_archwood_forest": 2,
+  "ars_elemental:ritual_archwood_forestation": 2,
+  "ars_elemental:ritual_attraction": 2,
+  "ars_elemental:ritual_detection": 2,
+  "ars_elemental:ritual_pollination": 2,
+  "ars_elemental:ritual_tesla_coil": 2,
+  "ars_elemental:ritual_repulsion": 2,
+  "ars_elemental:ritual_squirrels": 2,
+  "ars_elemental:flashjack_shards": 2,
+  "ars_elemental:siren_shards": 2,
+  "ars_elemental:wraith_shards": 2
+ }
+}

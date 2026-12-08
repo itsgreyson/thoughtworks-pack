@@ -3,6 +3,16 @@
 Newest first. One entry per server deploy (restart or reload). "Restart" entries need a client relaunch to pick up the
 pack update; "reload" entries are live without one unless they say so. Times are UTC.
 
+## 2026-12-08 12:00 · restart · core 0.1.67
+Clients need the pack update and a relaunch (new core jar).
+- **Trading:** villagers and wandering traders no longer sell goods from chapters you haven't reached (the offer is locked until your team gets there). Ars Elemental opens in chapter 2, its rituals and shards in chapter 3; Nether materials from the wandering trader wait for the Nether.
+- **Powah:** reactor tiers are gated by chapter (Blazing 5, Niotic 6, Spirited 7, Nitro 8).
+- **Power and pollution:** more generators (Powah magmators, Oritech lava generator, Industrial Foregoing, Just Dire Things, Draconic, Integrated Dynamics) now add pollution. Starbunclemania lava/ethanol/honey source links are gone; the Botania Mana Fluxfield needs the Lunar Cortex (chapter 9). The Ars Imbuement Chamber's free source is cut from 10 to 1 per second.
+- **Jetpacks:** the Simply Jetpacks tiers use neural circuits and the top tier is removed. Door, modded trapdoor and fence-gate sawing loops and three Iron Furnaces upgrades are gone.
+- **Notes and quests:** if you lose a Note 3 or later you already found, the lab cache gives it back. Chapter 0-4 quest text was tightened; the Cradle and Source Still quests are now controller tasks; Brann's and Cass's notes appear on their chapters. Create Connected fan catalysts that rendered purple-black are hidden in JEI.
+- **Playtime telemetry** can be turned off: any player can use `/telemetry optout` (deletes your stored data) or `/telemetry status`. It no longer stores what you search for in JEI, only counts. The server can disable it entirely with `enabled = false` in `config/thoughtworks-telemetry.toml`.
+- **Admin:** `/thoughtworks team reset_forge <player>` clears a team's Forge progress for fresh-start tests.
+
 ## 2026-12-08 06:50 · restart · core 0.1.62
 - Admin command `/thoughtworks team reset_forge <player>` clears a team's saved Forge progress for fresh-start tests. No gameplay changes.
 

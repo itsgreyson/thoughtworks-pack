@@ -60,3 +60,10 @@ RecipeViewerEvents.removeEntries('item', function (event) {
 RecipeViewerEvents.removeEntries('item', function (event) {
   event.remove('nuclearcraft:gas_scrubber')
 })
+
+// Client check (2026-12-08): these Create Connected fan catalysts use textures from absent mods (createnuclear, create_shimmer,
+// createnetherindustry) and render purple-black, so keep them out of JEI until the textures exist.
+RecipeViewerEvents.removeEntries('item', function (event) {
+  ;['create_connected:fan_enriched_catalyst', 'create_connected:fan_transmutation_catalyst',
+    'create_connected:fan_glooming_catalyst', 'create_connected:fan_soul_stripping_catalyst'].forEach(function (id) { event.remove(id) })
+})

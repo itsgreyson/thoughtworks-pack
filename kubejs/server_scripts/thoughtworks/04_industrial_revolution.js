@@ -349,11 +349,13 @@ ServerEvents.recipes(event => {
     }).id(pid + 'ij_advanced_coil')
   }
   if (Platform.isLoaded('simplyjetpacks')) {
+    // Review N1 (2026-12-08): te4 needs enderium (no such tag in the pack, so the empty slot made it a strap + 2 redstone): removed.
+    event.remove({ id: 'simplyjetpacks:jetpack/te4' })
     // Simply Jetpacks 2: the redstone "ignition" of each jetpack becomes a neural circuit
-    ;['vanilla1', 'vanilla2', 'ie1', 'ie2', 'mek1', 'mek2'].forEach(t => {
+    ;['vanilla1', 'vanilla2', 'ie1', 'ie2', 'mek1', 'mek2', 'te1', 'te2'].forEach(t => {
       event.replaceInput({ id: 'simplyjetpacks:jetpack/' + t }, 'minecraft:redstone', 'thoughtworks:neural_circuit_basic')
     })
-    ;['vanilla3', 'vanilla4', 'ie3', 'mek3', 'mek4'].forEach(t => {
+    ;['vanilla3', 'vanilla4', 'ie3', 'mek3', 'mek4', 'te3'].forEach(t => {
       event.replaceInput({ id: 'simplyjetpacks:jetpack/' + t }, 'minecraft:redstone', 'thoughtworks:neural_circuit_advanced')
     })
   }

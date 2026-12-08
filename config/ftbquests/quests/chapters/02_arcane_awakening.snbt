@@ -160,21 +160,12 @@
 			id: "6D02000000000010"
 			rewards: [{ id: "6F02933CB4A05C6D", type: "xp", xp: 20 }]
 			shape: "diamond"
-			tasks: [{ id: "6E0220C433CE04CA", type: "checkmark" }]
+			tasks: [{ count: 1L, id: "6E0220C433CE04CA", item: { components: { "modular_machinery_reborn:machine": "thoughtworks:source_still" }, count: 1, id: "modular_machinery_reborn:controller" }, match_components: "fuzzy", type: "item" }]
 			x: 10.0d
 			y: 2.0d
 		}
 		{
 			dependencies: ["6D02000000000010"]
-			hide_until_deps_visible: true
-			id: "6D02000000000021"
-			rewards: [{ id: "6F02D61AE1F4BB00", type: "xp", xp: 40 }]
-			tasks: [{ count: 1L, id: "6E02EB01FAC5E1D8", item: { components: { "modular_machinery_reborn:machine": "thoughtworks:source_still" }, count: 1, id: "modular_machinery_reborn:controller" }, match_components: "fuzzy", type: "item" }]
-			x: 12.5d
-			y: 2.0d
-		}
-		{
-			dependencies: ["6D02000000000021"]
 			hide_until_deps_visible: true
 			icon: { count: 1, id: "steampowered:bronze_boiler" }
 			id: "6D02000000000022"
@@ -289,7 +280,7 @@
 			hide_until_deps_visible: true
 			id: "6D0200000000001A"
 			rewards: [{ count: 2, id: "6F027F0FB10C5D05", item: { count: 1, id: "ars_nouveau:source_gem" }, type: "item" }]
-			tasks: [{ count: 1L, id: "6E02203AFF983759", item: { count: 1, id: "ars_nouveau:starbuncle_charm" }, type: "item" }]
+			tasks: [{ count: 1L, id: "6E02203AFF983759", item: { count: 1, id: "ars_nouveau:starbuncle_shards" }, type: "item" }]
 			x: 2.5d
 			y: 10.0d
 		}

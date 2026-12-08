@@ -1,0 +1,121 @@
+{
+ "_doc": "Power audit (2026-12-08, POWER_AUDIT.md section 5): Powah magmators burn lava like furnators burn fuel, so they pollute at the same rate per FE/t. Probe names are the same as the furnator entries (MagmatorTile has isBurning; getGeneration is inherited from the energy provider base), not run-tested: check with /thoughtworks fever sources.",
+ "sources": [
+  {
+   "block": "powah:magmator_starter",
+   "fpm": 0,
+   "kind": "burn",
+   "active": "isBurning",
+   "scale": "getGeneration",
+   "per_unit": 0.001
+  },
+  {
+   "block": "powah:magmator_basic",
+   "fpm": 0,
+   "kind": "burn",
+   "active": "isBurning",
+   "scale": "getGeneration",
+   "per_unit": 0.001
+  },
+  {
+   "block": "powah:magmator_hardened",
+   "fpm": 0,
+   "kind": "burn",
+   "active": "isBurning",
+   "scale": "getGeneration",
+   "per_unit": 0.001
+  },
+  {
+   "block": "powah:magmator_blazing",
+   "fpm": 0,
+   "kind": "burn",
+   "active": "isBurning",
+   "scale": "getGeneration",
+   "per_unit": 0.001
+  },
+  {
+   "block": "powah:magmator_niotic",
+   "fpm": 0,
+   "kind": "burn",
+   "active": "isBurning",
+   "scale": "getGeneration",
+   "per_unit": 0.001
+  },
+  {
+   "block": "powah:magmator_spirited",
+   "fpm": 0,
+   "kind": "burn",
+   "active": "isBurning",
+   "scale": "getGeneration",
+   "per_unit": 0.001
+  },
+  {
+   "block": "powah:magmator_nitro",
+   "fpm": 0,
+   "kind": "burn",
+   "active": "isBurning",
+   "scale": "getGeneration",
+   "per_unit": 0.001
+  },
+  {
+   "block": "oritech:lava_generator_block",
+   "fpm": 0.5,
+   "kind": "burn",
+   "active": "progress",
+   "_note": "same probe and rate as oritech:fuel_generator_block (same generator base class)"
+  },
+  {
+   "block": "industrialforegoing:pitiful_generator",
+   "fpm": 0,
+   "kind": "burn",
+   "active": "consumeFuel",
+   "scale": "getEnergyProducedEveryTick",
+   "per_unit": 0.001,
+   "_note": "verified: consumeFuel 0 -> 1600 while burning, 5 repeated reads unchanged; getEnergyProducedEveryTick = 30 FE/t"
+  },
+  {
+   "block": "industrialforegoing:biofuel_generator",
+   "fpm": 0,
+   "kind": "burn",
+   "active": "consumeFuel",
+   "scale": "getEnergyProducedEveryTick",
+   "per_unit": 0.001,
+   "_note": "verified: 0 -> 4 while burning; 160 FE/t"
+  },
+  {
+   "block": "justdirethings:generatort1",
+   "fpm": 0.06,
+   "kind": "burn",
+   "active": "burnRemaining",
+   "_note": "verified: burnRemaining 0 -> 81 with coal; measured 60 FE/t"
+  },
+  {
+   "block": "integrateddynamics:coal_generator",
+   "fpm": 0.05,
+   "kind": "burn",
+   "active": "isBurning",
+   "_note": "method exists and reads false idle; never saw it burn in the sandbox (no energy accepted). Verify with a player"
+  },
+  {
+   "block": "draconicevolution:generator",
+   "fpm": 0.04,
+   "kind": "burn",
+   "active": "active.get",
+   "_note": "verified: active.get false idle, true burning; measured 40 FE/t"
+  },
+  {
+   "block": "oritech:bio_generator_block",
+   "fpm": 0.05,
+   "kind": "burn",
+   "active": "isActivelyWorking",
+   "_note": "already listed in core with probe 'progress'; isActivelyWorking is safer"
+  },
+  {
+   "block": "oritech:fuel_generator_block",
+   "fpm": 0.5,
+   "kind": "burn",
+   "active": "isActivelyWorking",
+   "_note": "already listed in core with probe 'progress'; isActivelyWorking is safer"
+  }
+ ]
+}

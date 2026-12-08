@@ -33,3 +33,18 @@ ServerEvents.recipes(event => {
     S: '#c:plates/iron', G: '#c:glass_panes', T: 'create:electron_tube', R: 'minecraft:comparator'
   })
 })
+
+// Power audit (2026-12-08, Greyson: "do all of your proposed changes"). POWER_AUDIT.md section 8.
+ServerEvents.recipes(event => {
+  // F1: Starbunclemania's Fluid Sourcelink turned 1 mB of lava (or ethanol, honey) into 1.6 / 1.6 / 0.3 source: free source
+  // from a lava lake from ch2. Remove those three; milk and chocolate stay as toys, the reverse recipe stays.
+  event.remove({ id: 'starbunclemania:fluid/lava_to_source' })
+  event.remove({ id: 'starbunclemania:fluid/pnc_ethanol_to_source' })
+  event.remove({ id: 'starbunclemania:fluid/create_honey_to_source' })
+  // F2: Botania Mana Fluxfield was free clean FE from ch3. It now opens with Solar Flux and Lightning (ch9): Lunar Cortex key.
+  event.remove({ id: 'botania:mana_fluxfield' })
+  event.shaped('botania:mana_fluxfield', ['SRS', 'RMR', 'SRK'], {
+    M: '#botania:manasteel_ingots', R: 'minecraft:redstone_block', S: 'botania:livingrock', K: 'thoughtworks:cortex_lunar'
+  }).keepIngredient('thoughtworks:cortex_lunar').id('thoughtworks:ch09/entry/botania/mana_fluxfield')
+})
+

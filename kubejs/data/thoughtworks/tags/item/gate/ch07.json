@@ -22,26 +22,6 @@
    "required": false
   },
   {
-   "id": "simplyjetpacks:jetpack_mek4",
-   "required": false
-  },
-  {
-   "id": "simplyjetpacks:jetpack_mek4_armored",
-   "required": false
-  },
-  {
-   "id": "simplyjetpacks:jetpack_te5",
-   "required": false
-  },
-  {
-   "id": "simplyjetpacks:jetpack_te5_enderium",
-   "required": false
-  },
-  {
-   "id": "simplyjetpacks:flux_chestplate",
-   "required": false
-  },
-  {
    "id": "thoughtworks:engineer_note_07",
    "required": false
   }

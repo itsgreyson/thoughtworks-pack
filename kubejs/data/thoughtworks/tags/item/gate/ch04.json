@@ -30,39 +30,15 @@
    "required": false
   },
   {
-   "id": "simplyjetpacks:jetpack_vanilla1",
-   "required": false
-  },
-  {
-   "id": "simplyjetpacks:jetpack_vanilla1_armored",
-   "required": false
-  },
-  {
-   "id": "simplyjetpacks:jetpack_vanilla2",
-   "required": false
-  },
-  {
-   "id": "simplyjetpacks:jetpack_vanilla2_armored",
-   "required": false
-  },
-  {
-   "id": "simplyjetpacks:jetpack_ie1",
-   "required": false
-  },
-  {
-   "id": "simplyjetpacks:jetpack_ie1_armored",
-   "required": false
-  },
-  {
-   "id": "simplyjetpacks:jetpack_potato",
-   "required": false
-  },
-  {
    "id": "thoughtworks:engineer_note_04",
    "required": false
   },
   {
    "id": "thoughtworks:sketch_assembly_hall",
+   "required": false
+  },
+  {
+   "id": "simplyjetpacks:jetpack",
    "required": false
   }
  ]

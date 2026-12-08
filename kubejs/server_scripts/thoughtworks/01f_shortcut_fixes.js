@@ -11,6 +11,14 @@ ServerEvents.recipes(event => {
   // 5: Create cutting plank -> trapdoor/gate (1:1) + Mekanism sawing trapdoor -> 3 planks, gate -> 2 planks + 4 sticks.
   event.remove({ id: /^mekanism:sawing\/trapdoor\// })
   event.remove({ id: /^mekanism:sawing\/fence_gate\// })
+  // Review N6 (2026-12-08): the same loops for doors and modded woods (BOP, Deeper Darker). The group keeps log/boat/bed/plate sawing.
+  event.remove({ id: /^mekanism:sawing\/door\// })
+  event.remove({ id: /^mekanism:compat\/[a-z_]+\/sawing\/(door|trapdoor|fence_gate)\// })
+  event.remove({ id: /^deeperdarker:compatibility\/mekanism\/sawing\/(door|trapdoor|fence_gate)\// })
+  // Review N7: Iron Furnaces upgrades for metals that are not in the pack (their condition key is wrong, so they load anyway).
+  event.remove({ id: 'ironfurnaces:upgrades/upgrade_allthemodium' })
+  event.remove({ id: 'ironfurnaces:upgrades/upgrade_vibranium' })
+  event.remove({ id: 'ironfurnaces:upgrades/upgrade_unobtainium' })
 })
 ServerEvents.tags('fluid', event => {
   // Create filling turns the infused fluid back into dragon breath because it is in the same tag.
