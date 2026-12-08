@@ -3,7 +3,7 @@
 	default_quest_shape: ""
 	filename: "03_steel_and_sparks"
 	group: "6B00000000000010"
-	icon: { count: 1, id: "thoughtworks:cortex_steel" }
+	icon: { count: 1, id: "thoughtworks:steel_frame" }
 	id: "6C03000000000000"
 	order_index: 3
 	quest_links: [ ]

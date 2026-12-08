@@ -112,11 +112,11 @@ hash = "eb514bd3d31e0cb9b25b77e7370831903d278c779495a71adb20cffcfc1d188c"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/03_steel_and_sparks.snbt"
-hash = "cd0f2e6b2931c191356735fd7f5a74e587147fb4a9e2b7852366c91399edc5d0"
+hash = "e93d572e60059aeaba2ce1f1c233e72e24edcd7a73a47edfbd33b9d35dc2a96b"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/04_industrial_revolution.snbt"
-hash = "8f9479e11d1b94414a0a49558d24c5880bd1691feb22c86f91337f25fa020b10"
+hash = "cf0bd0c99803bf01465941be1ec151b23972812582be92a6dcbec2f810f4b111"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/s1_kitchen.snbt"

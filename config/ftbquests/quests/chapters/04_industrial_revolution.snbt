@@ -3,7 +3,7 @@
 	default_quest_shape: ""
 	filename: "04_industrial_revolution"
 	group: "6B00000000000010"
-	icon: { count: 1, id: "thoughtworks:cortex_industrial" }
+	icon: { count: 1, id: "thoughtworks:industrial_core" }
 	id: "6C04000000000000"
 	order_index: 4
 	quest_links: [ ]
