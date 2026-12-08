@@ -3,6 +3,11 @@
 Newest first. One entry per server deploy (restart or reload). "Restart" entries need a client relaunch to pick up the
 pack update; "reload" entries are live without one unless they say so. Times are UTC.
 
+## 2026-12-08 13:30 · restart
+Clients need the pack update and a relaunch (one mod added).
+- **New:** Nature's Compass. Craft it (4 saplings, 4 logs, a compass), pick a biome, and it searches for the nearest one and points the way. It shows direction and distance only, no coordinates, and never teleports.
+- **Sticks are rarer:** 2 planks make 2 sticks, 2 logs make 4. Sawing recipes in Mekanism give half as many too.
+
 ## 2026-12-08 12:20 · restart
 Clients need the pack update and a relaunch (two mods added, one removed).
 - **New:** wear a lantern! A new Curios "Lantern" slot holds a vanilla lantern; it hangs at your hip and lights the area around you (dynamic lights; the lantern doesn't take the offhand).

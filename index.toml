@@ -132,7 +132,7 @@ hash = "4c79be07014b3b3d3384822724bcd1cc6b79cb8fb824a99271187845064101cb"
 
 [[files]]
 file = "config/ftbquests/quests/lang/en_us.snbt"
-hash = "a80006366551ed124763ed7973d4362258d346134bfd55fe44403a5b0c6fc5f0"
+hash = "41bc8e2c85f40e5288658591c29e377d2551033d8f42bd6f21053ccd00903f0d"
 
 [[files]]
 file = "config/iceandfire/iaf-client.json"
@@ -151,6 +151,10 @@ preserve = true
 [[files]]
 file = "config/lithium.properties"
 hash = "d6823c4656c1a997b8c4aa3c4437c5ddd46d08c45b82654803ea504e5a9cbd83"
+
+[[files]]
+file = "config/naturescompass-common.toml"
+hash = "a0b9d063b52c74eedfed2dc3e29ed12c9a3844bb23d83b108d91d57a4a1779b4"
 
 [[files]]
 file = "config/nuclear_radiation-radiation.toml"
@@ -4347,7 +4351,7 @@ hash = "e31e3e974ad646be842354f78f9ff42c33d202f00dd3d0d0ef11af9782a3a72c"
 
 [[files]]
 file = "kubejs/server_scripts/thoughtworks/01b_basics.js"
-hash = "63c8399904eb9565240e669b9ed2fdb72d228a397f0b7224bcb56636862d31b8"
+hash = "42f84c331ad79f510d37f92b3cf05d9183c03ab5eda6392bdd16713e75e65436"
 
 [[files]]
 file = "kubejs/server_scripts/thoughtworks/01c_no_hand_tools.js"
@@ -4364,6 +4368,10 @@ hash = "11172210a5505207d4a4363aa34c591a9c8444193508e548c003e6cc7add7fef"
 [[files]]
 file = "kubejs/server_scripts/thoughtworks/01f_shortcut_fixes.js"
 hash = "a495981716caed09902ff2d929b309d0b4a92fd9a57d285e399074a1ba070032"
+
+[[files]]
+file = "kubejs/server_scripts/thoughtworks/01g_sticks.js"
+hash = "71e3f3d3a5b43705835211cb30d3f95d1a4161fbee3658c5a0bb76350183b811"
 
 [[files]]
 file = "kubejs/server_scripts/thoughtworks/02_arcane_awakening.js"
@@ -5522,6 +5530,11 @@ metafile = true
 [[files]]
 file = "mods/mystical-agriculture.pw.toml"
 hash = "7a2b6564a4b642475e85fb68c1ac6dc5cb63d1d0d7438c183582b9939aaf8a87"
+metafile = true
+
+[[files]]
+file = "mods/natures-compass.pw.toml"
+hash = "35acdf433fe8f8599f59975e848efdb717663c2c471d3a5dc18743799795a736"
 metafile = true
 
 [[files]]

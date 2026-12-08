@@ -48,7 +48,7 @@
 	"quest.6D00000000000016.title": "A Bucket and a Furnace Row"
 	"quest.6D00000000000017.quest_desc": ["Craft the Book of Shadows. It explains every Hexerei block and brew.", "&5Silas's tip:&r Hexerei is utility magic. Herbs and candles are the start of Ring I."]
 	"quest.6D00000000000017.title": "Book of Shadows"
-	"quest.6D00000000000018.quest_desc": ["Mugwort, yellow dock and mandrake grow wild only in swamps. Sage is not a wild plant: break grass for sage seeds and plant them.", "Tip: you will plant them all in the next steps, so keep a few seeds of each.", "&9Mira's tip:&r a Hexerei Dowsing Rod points the way to swamps and jungles. Craft one before you wander."]
+	"quest.6D00000000000018.quest_desc": ["Mugwort, yellow dock and mandrake grow wild only in swamps. Sage is not a wild plant: break grass for sage seeds and plant them.", "Tip: you will plant them all in the next steps, so keep a few seeds of each.", "&9Mira's tip:&r a Nature's Compass lists every biome and points you to it. Saplings, logs and a plain compass make one. Craft it before you wander."]
 	"quest.6D00000000000018.title": "Gather Herbs"
 	"quest.6D00000000000019.quest_desc": ["Hang herbs on the rack and wait for them to dry.", "Tip: bunches dry in real time, so fill the rack and move on."]
 	"quest.6D00000000000019.title": "A Drying Rack"
@@ -100,7 +100,7 @@
 	"quest.6D01000000000015.title": "Backpack"
 	"quest.6D01000000000016.quest_desc": ["Functional Storage drawers hold a lot of one item.", "Tip: label a wall of drawers for your sorter."]
 	"quest.6D01000000000016.title": "Drawers"
-	"quest.6D01000000000017.quest_desc": ["Make a Mahogany Broom in the mixing cauldron. Right-click to mount it and fly. It is the fastest way to get around before jetpacks.", "&bCass's tip:&r best thing I ever flew, until the jetpack. Mahogany grows only in jungles, and a Hexerei Dowsing Rod will point you to one. Bring back saplings, the Cradle needs logs too."]
+	"quest.6D01000000000017.quest_desc": ["Make a Mahogany Broom in the mixing cauldron. Right-click to mount it and fly. It is the fastest way to get around before jetpacks.", "&bCass's tip:&r best thing I ever flew, until the jetpack. Mahogany grows only in jungles, and a Nature's Compass will point you to one. Bring back saplings, the Cradle needs logs too."]
 	"quest.6D01000000000017.title": "Mahogany Broom"
 	"quest.6D01000000000018.quest_desc": ["Kitchen side chapter: balanced meals and a cooking network.", "Optional. Never needed for the Forge."]
 	"quest.6D01000000000018.title": "Kitchen Chapter"
@@ -119,7 +119,7 @@
 	"quest.6D0100000000001E.quest_desc": ["Ring I is a repair kit built from everything this chapter teaches. Besides brass, mechanisms, casings and the iron furnace and cooking table, it needs:", "a Roast Chicken (Farmer's Delight feast block), a White Oven (Cooking for Blockheads), a Crystal Ball and a Candelabra (Hexerei mixing cauldron), a Storage Controller (Functional Storage) and a basic Backpack.", "Tip: the crystal ball needs heat under the cauldron; the candelabra does not. The oven has an iron furnace inside its recipe."]
 	"quest.6D0100000000001E.quest_subtitle": "A tour of the chapter"
 	"quest.6D0100000000001E.title": "Ring I Parts"
-	"quest.6D01000000000020.quest_desc": ["Build the frame. The ports are your own recipes here, no modularium needed: buses from a hopper, a chest, brass sheets and andesite casing; the kinetic hatch from shafts and cogwheels.", "The Cradle wants a gentle spin for shells and a stronger one for rings, and a bigger hatch gives more. Check with your goggles.", "&9Mira's tip:&r mahogany grows only in jungles. A Hexerei Dowsing Rod finds one, and one trip with an axe and some saplings saves the next."]
+	"quest.6D01000000000020.quest_desc": ["Build the frame. The ports are your own recipes here, no modularium needed: buses from a hopper, a chest, brass sheets and andesite casing; the kinetic hatch from shafts and cogwheels.", "The Cradle wants a gentle spin for shells and a stronger one for rings, and a bigger hatch gives more. Check with your goggles.", "&9Mira's tip:&r mahogany grows only in jungles. A Nature's Compass finds one, and one trip with an axe and some saplings saves the next."]
 	"quest.6D01000000000020.quest_subtitle": "Forty casings and a shaft"
 	"quest.6D01000000000020.title": "Frame and Ports"
 	"quest.6D010000000000FF.quest_desc": ["Install the ring and put an Empty Cortex Shell in the Forge. Run rotation and the fabric line together until the cortex pops out.", "After the first run, the Forge runs again by itself every time an Empty Cortex Shell arrives, and makes another cortex in half the time. Unhook the shell hopper if you don't want that. Leftover inputs drop on top of the Forge when a run ends.", "Take the Kinetic Cortex and Engineer's Note 02. They are the key to Chapter 2."]

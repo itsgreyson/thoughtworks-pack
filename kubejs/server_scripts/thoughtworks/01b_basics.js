@@ -57,9 +57,9 @@ ServerEvents.recipes(event => {
     event.remove({ id: 'minecraft:chest' })
     event.shaped('minecraft:chest', ['LPL', 'P P', 'LPL'], { L: '#minecraft:logs', P: '#minecraft:planks' }).id(ID('chest/minecraft/chest'))
   }
-  // Sticks (2026-12-07): Quark's 2 logs -> 16 sticks becomes 2 logs -> 8, the same as going through planks by hand.
+  // Sticks (2026-12-07): Quark's 2 logs -> 16 sticks became 2 logs -> 8; halved to 4 on 2026-12-08 (2 planks -> 2 sticks).
   event.remove({ id: 'quark:tweaks/crafting/utility/misc/easy_sticks' })
-  event.shaped(Item.of('minecraft:stick', 8), ['L', 'L'], { L: '#minecraft:logs' }).id(ID('sticks_from_logs'))
+  event.shaped(Item.of('minecraft:stick', 4), ['L', 'L'], { L: '#minecraft:logs' }).id(ID('sticks_from_logs'))
   // Drying racks (2026-12-07): Hexerei's herb drying rack is the only one. Twilight Forest's racks can't be placed
   // before its chapter anyway (placement gate), so their recipes only confused players.
   event.remove({ output: /^twilightforest:[a-z_]+_drying_rack$/ })
