@@ -3,6 +3,9 @@
 Newest first. One entry per server deploy (restart or reload). "Restart" entries need a client relaunch to pick up the
 pack update; "reload" entries are live without one unless they say so. Times are UTC.
 
+## 2026-12-08 06:50 · restart · core 0.1.62
+- Admin command `/thoughtworks team reset_forge <player>` clears a team's saved Forge progress for fresh-start tests. No gameplay changes.
+
 ## 2026-12-08 06:30 · restart · core 0.1.61
 - Playtime telemetry report now records the chapter you start in. No gameplay changes; clients update the core jar.
 
