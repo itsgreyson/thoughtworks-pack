@@ -5,7 +5,7 @@
 	"chapter.6C01000000000000.title": "1 · Cogs and Candles"
 	"chapter.6C02000000000000.chapter_subtitle": ["Power and source. Two currents, one glyph."]
 	"chapter.6C02000000000000.title": "2 · The Source Awakens"
-	"chapter.6C03000000000000.chapter_subtitle": ["Coke, steel and lightning. Brann's chapter."]
+	"chapter.6C03000000000000.chapter_subtitle": ["Carbon, steel and lightning. Brann's chapter."]
 	"chapter.6C03000000000000.title": "3 · Steel and Sparks"
 	"chapter.6C04000000000000.chapter_subtitle": ["Machines that build machines. Gideon's line."]
 	"chapter.6C04000000000000.title": "4 · Industrial Revolution"
@@ -16,7 +16,7 @@
 	"chapter_group.6B00000000000010.title": "The Path"
 	"chapter_group.6B00000000000011.title": "Side Projects"
 	"file.6B00000000000001.title": "Grey Matter"
-	"quest.6D00000000000001.quest_desc": ["You wake in a ruined lab. A cracked machine hums in the middle of it.", "&6Elias's tip:&r the lab is protected, so nothing in it can be broken or built. Walk away from it to set up camp.", "&6Elias's tip:&r logs give few planks by hand. A Create saw gives far more, so don't waste early logs."]
+	"quest.6D00000000000001.quest_desc": ["You wake in a ruined lab. A cracked machine hums in the middle of it.", "&6Elias's tip:&r the lab is protected, so nothing in it can be broken or built. Walk away from it to set up camp.", "&6Elias's tip:&r logs give few planks by hand. A Create saw gives far more, but it takes two passes: logs to stripped logs, then planks. Don't waste early logs."]
 	"quest.6D00000000000001.title": "The Ruined Lab"
 	"quest.6D00000000000003.quest_desc": ["Right-click the engineer's cache chest. Each team can take its things once.", "You get the Forge core, Note 01 and a compass.", "&6Elias's tip:&r the Forge core belongs to the team that places it, so you made your team first."]
 	"quest.6D00000000000003.title": "The Engineer's Cache"
@@ -100,7 +100,7 @@
 	"quest.6D01000000000015.title": "Backpack"
 	"quest.6D01000000000016.quest_desc": ["Functional Storage drawers hold a lot of one item.", "Tip: label a wall of drawers for your sorter."]
 	"quest.6D01000000000016.title": "Drawers"
-	"quest.6D01000000000017.quest_desc": ["Make a Mahogany Broom in the mixing cauldron. Right-click to mount it and fly. It is the fastest way to get around before jetpacks.", "&bCass's tip:&r best thing I ever flew, until the jetpack. Mahogany grows only in jungles, and a Nature's Compass will point you to one. Bring back saplings, the Cradle needs logs too."]
+	"quest.6D01000000000017.quest_desc": ["Make a Mahogany Broom in the mixing cauldron. Right-click to mount it and fly. It is the fastest way to get around before jetpacks.", "&bCass's tip:&r best thing I ever flew, until the jetpack. Mahogany grows only in jungles, and a Nature's Compass will point you to one. Bring back saplings, the Cradle needs logs too. Brew it with mandrake, wheat and a bit of blood in the cauldron."]
 	"quest.6D01000000000017.title": "Mahogany Broom"
 	"quest.6D01000000000018.quest_desc": ["Kitchen side chapter: balanced meals and a cooking network.", "Optional. Never needed for the Forge."]
 	"quest.6D01000000000018.title": "Kitchen Chapter"
@@ -110,10 +110,10 @@
 	"quest.6D0100000000001A.title": "Engineer's Journal: Cogs"
 	"quest.6D0100000000001B.quest_desc": ["Journal. I lit candles to calm it. It listened.", "Optional lore. Nothing here is needed."]
 	"quest.6D0100000000001B.title": "Engineer's Journal: Candles"
-	"quest.6D0100000000001C.quest_desc": ["Electron tubes, comparators and the pestle all need quartz. Ore is rare and deep, easy to miss.", "&7Brann's tip:&r a millstone grinds diorite into quartz, no hunting needed. Diorite is common in the stone around you. Crushing wheels do it faster later."]
+	"quest.6D0100000000001C.quest_desc": ["Electron tubes, comparators and the pestle all need quartz. Ore hides in the stone and is easy to miss.", "&7Brann's tip:&r a millstone grinds diorite into quartz, no hunting needed. Diorite is common in the stone around you. Crushing wheels do it faster later."]
 	"quest.6D0100000000001C.quest_subtitle": "Mill diorite"
 	"quest.6D0100000000001C.title": "Quartz Without the Nether"
-	"quest.6D0100000000001D.quest_desc": ["Elias didn't build rings on a crafting grid. He built them in a cradle: an open Create frame that holds the parts while a turning shaft fits them together. Every Empty Cortex Shell and Forge Ring I comes from it.", "", "{image:thoughtworks:textures/quests/multiblocks/ring_cradle.png width:150 height:100 align:center}", "Craft the controller to begin: brass sheets, a tube, mechanisms and casings. JEI has the recipe (search \"Ring Cradle\").", "The frame is 7 x 7 and 6 tall. Floor: andesite casing rim around a 5 x 5 of brass casing. Andesite pillars on all four corners, 4 high, capped with brass casing. In the middle of each side wall, a mahogany log pillar 3 high with a Hexerei candle on top.", "Front row: the controller in the middle, an input bus to its left and an output bus to its right (as you look at its face). Back row: a kinetic input hatch in the middle with an input bus on each side.", "Auto-build: place the controller, open it and use the Structure Placer tab. It builds the frame from the blocks in your inventory and tells you in chat which block it couldn't find. JEI's multiblock page shows a 3D preview. A rotating block may need turning with a wrench afterwards.", "&6Elias's tip:&r build it next to the Forge core so one shaft line can feed both."]
+	"quest.6D0100000000001D.quest_desc": ["Elias didn't build rings on a crafting grid. He built them in a cradle: an open Create frame that holds the parts while a turning shaft fits them together. Every Empty Cortex Shell and Forge Ring I comes from it.", "", "{image:thoughtworks:textures/quests/multiblocks/ring_cradle.png width:150 height:100 align:center}", "Craft the controller to begin: brass sheets, a tube, mechanisms and casings. JEI has the recipe (search \"Ring Cradle\").", "Floor: andesite casing rim around a field of brass casing. Andesite pillars on all four corners, capped with brass casing. In the middle of each side wall, a mahogany log pillar with a Hexerei candle on top.", "Front row: the controller in the middle, an input bus to its left and an output bus to its right (as you look at its face). Back row: a kinetic input hatch in the middle with an input bus on each side.", "Auto-build: place the controller, open it and use the Structure Placer tab. It builds the frame from the blocks in your inventory and tells you in chat which block it couldn't find. JEI's multiblock page shows a 3D preview. A rotating block may need turning with a wrench afterwards.", "&6Elias's tip:&r build it next to the Forge core so one shaft line can feed both."]
 	"quest.6D0100000000001D.quest_subtitle": "Where the rings were born"
 	"quest.6D0100000000001D.title": "Elias's Ring Cradle"
 	"quest.6D0100000000001E.quest_desc": ["Ring I is a repair kit built from everything this chapter teaches. Besides brass, mechanisms, casings and the iron furnace and cooking table, it needs:", "a Roast Chicken (Farmer's Delight feast block), a White Oven (Cooking for Blockheads), a Crystal Ball and a Candelabra (Hexerei mixing cauldron), a Storage Controller (Functional Storage) and a basic Backpack.", "Tip: the crystal ball needs heat under the cauldron; the candelabra does not. The oven has an iron furnace inside its recipe."]
@@ -158,7 +158,7 @@
 	"quest.6D0200000000000E.title": "Ars Creo Bridge (optional)"
 	"quest.6D0200000000000F.quest_desc": ["&2Hazel's tip:&r A full jar by the core is the whole secret. Keep it full."]
 	"quest.6D0200000000000F.title": "Source Line"
-	"quest.6D02000000000010.quest_desc": ["Cass found that hot steam carries source better than any relay. Her Still boils it through a glass column until the crystal and the ring form inside. It makes every Thought Crystal and Forge Ring II.", "", "{image:thoughtworks:textures/quests/multiblocks/source_still.png width:150 height:100 align:center}", "Craft the controller to begin: the recipe is in JEI (search \"Source Still\").", "The Still is 7 x 7 and 6 tall. Floor: a sourcestone rim around a 5 x 5 of large sourcestone bricks. On each corner a bronze burner with two bronze boilers stacked on it, capped with sourcestone up to the top. In the middle a source jar with three glass blocks above it and sourcestone on top.", "Front row: the controller in the middle, an input bus to its left and an output bus to its right (as you look at its face). Back row, left to right from the front: an input bus, a source input hatch and a fluid input hatch.", "Auto-build: place the controller, open it and use the Structure Placer tab. It builds the frame from the blocks in your inventory and tells you in chat which block it couldn't find. JEI's multiblock page shows a 3D preview. A rotating block may need turning with a wrench afterwards.", "&dRowan's tip:&r the jar in the middle is part of the frame, not the source supply. Feed the source hatch from your other jars with a relay."]
+	"quest.6D02000000000010.quest_desc": ["Cass found that hot steam carries source better than any relay. Her Still boils it through a glass column until the crystal and the ring form inside. It makes every Thought Crystal and Forge Ring II.", "", "{image:thoughtworks:textures/quests/multiblocks/source_still.png width:150 height:100 align:center}", "Craft the controller to begin: the recipe is in JEI (search \"Source Still\").", "Floor: a sourcestone rim around large sourcestone bricks. On each corner a bronze burner with bronze boilers stacked on it, capped with sourcestone. In the middle a source jar with glass blocks above it and sourcestone on top.", "Front row: the controller in the middle, an input bus to its left and an output bus to its right (as you look at its face). Back row, left to right from the front: an input bus, a source input hatch and a fluid input hatch.", "Auto-build: place the controller, open it and use the Structure Placer tab. It builds the frame from the blocks in your inventory and tells you in chat which block it couldn't find. JEI's multiblock page shows a 3D preview. A rotating block may need turning with a wrench afterwards.", "&dRowan's tip:&r the jar in the middle is part of the frame, not the source supply. Feed the source hatch from your other jars with a relay."]
 	"quest.6D02000000000010.quest_subtitle": "Steam meets source"
 	"quest.6D02000000000010.title": "Cass's Source Still"
 	"quest.6D02000000000011.quest_desc": ["Make a Thought Crystal in the Still: source gems, an electron tube and polished rose quartz in the buses, with source and steam in the hatches. It is the heart of Ring II.", "&5Silas's tip:&r polished rose quartz comes from sanding rose quartz."]
@@ -200,27 +200,27 @@
 	"quest.6D02000000000022.title": "Frame and Ports"
 	"quest.6D020000000000FF.quest_desc": ["Install Ring II and give the Forge an Empty Cortex Shell and your Kinetic Cortex (the new mind is written over the old). Run power and source together until the cortex forms.", "Take the Arcane Cortex. Chapter 3 starts here."]
 	"quest.6D020000000000FF.title": "Ring Ready"
-	"quest.6D03000000000001.quest_desc": ["&cBrann's tip:&r The ring eats power and coke for a good while, and the Forge uses up your Arcane Cortex. Keep a spare.", "Note 03 is in a Nether fortress. Shift-use the core for exact rates."]
+	"quest.6D03000000000001.quest_desc": ["&cBrann's tip:&r The ring eats power and carbon fibre for a good while, and the Forge uses up your Arcane Cortex. Keep a spare.", "Note 03 is in a Nether fortress. Shift-use the core for exact rates."]
 	"quest.6D03000000000001.title": "Forge Brief: Ring III"
-	"quest.6D03000000000002.quest_desc": ["Build an Immersive Engineering Coke Oven (coke bricks: clay, sandstone and brick; hit the middle with an Engineer's Hammer) and bake coal into coal coke.", "&cBrann's tip:&r coke is fuel for the blast furnace and for the Forge itself. Keep a stockpile."]
-	"quest.6D03000000000002.title": "Coke"
-	"quest.6D03000000000003.quest_desc": ["Build a Blast Furnace (blast bricks) and turn iron and coke into steel. Steel is the metal of this chapter: plates, rods, the Quench Forge and Ring III all need it.", "&cBrann's tip:&r the Improved Blast Furnace (reinforced bricks + bellows) is faster. Build it before the big orders."]
+	"quest.6D03000000000002.quest_desc": ["Grind coal to dust, then spin the dust in an Oritech Centrifuge until it comes out as carbon fibre.", "&cBrann's tip:&r the ring burns carbon fibre like it's nothing. Keep a stockpile."]
+	"quest.6D03000000000002.title": "Carbon"
+	"quest.6D03000000000003.quest_desc": ["Build a Foundry and feed it iron and coal dust. Steel is the metal of this chapter: plates, rods, the Quench Forge and Ring III all need it.", "&cBrann's tip:&r it is slow. Run it all day, and run two."]
 	"quest.6D03000000000003.title": "Steel"
-	"quest.6D03000000000004.quest_desc": ["The Engineer's Hammer forms multiblocks; the Workbench (with blueprints) makes molds and components."]
-	"quest.6D03000000000004.title": "Engineer's Tools"
-	"quest.6D03000000000005.quest_desc": ["Generate FE and move it with LV wire: connectors, copper wire coils and an LV capacitor as a buffer. A water wheel or a Crafts and Additions alternator both work.", "&3Tobias's tip:&r put a capacitor next to every big consumer. The Quench Forge pulls hard while it works."]
-	"quest.6D03000000000005.title": "LV Power"
-	"quest.6D03000000000006.quest_desc": ["Crush Thought Crystals in the IE Crusher or an EnderIO SAG Mill for neural dust."]
+	"quest.6D03000000000004.quest_desc": ["The Oritech Wrench rotates and picks up machines. Machine cores are the hearts of the big multiblocks."]
+	"quest.6D03000000000004.title": "Wrench and Cores"
+	"quest.6D03000000000005.quest_desc": ["A generator on the line, energy pipes to carry it. A Crafts and Additions alternator works too.", "&3Tobias's tip:&r put a battery next to every big consumer. The Quench Forge pulls hard while it works."]
+	"quest.6D03000000000005.title": "First Current"
+	"quest.6D03000000000006.quest_desc": ["Crush Thought Crystals in the Oritech Pulverizer or an EnderIO SAG Mill for neural dust."]
 	"quest.6D03000000000006.title": "Neural Dust"
 	"quest.6D03000000000007.quest_desc": ["EnderIO's Alloy Smelter makes conductive alloy, and the synaptic alloy that comes next."]
 	"quest.6D03000000000007.title": "Alloy Smelter"
-	"quest.6D03000000000008.quest_desc": ["Alloy steel, neural dust and conductive alloy into Synaptic Alloy (Alloy Smelter, or faster in the IE Arc Furnace)."]
+	"quest.6D03000000000008.quest_desc": ["Alloy steel, neural dust and conductive alloy into Synaptic Alloy (Alloy Smelter, or in the Foundry)."]
 	"quest.6D03000000000008.title": "Synaptic Alloy"
-	"quest.6D03000000000009.quest_desc": ["Press synaptic alloy into plates (IE Metal Press with a plate mold, or a Create press). Steel Frames, circuits and waystones all use them."]
+	"quest.6D03000000000009.quest_desc": ["Press synaptic alloy into plates with a Create press. Steel Frames, circuits and waystones all use them."]
 	"quest.6D03000000000009.title": "Synaptic Plates"
 	"quest.6D0300000000000A.quest_desc": ["Sequenced assembly on a synaptic plate. Mekanism and Modern Industrialization want these next chapter, so set up a line."]
 	"quest.6D0300000000000A.title": "Basic Neural Circuit"
-	"quest.6D0300000000000B.quest_desc": ["&cBrann's tip:&r The Forge eats coke like I eat stew. Stock up before you light it."]
+	"quest.6D0300000000000B.quest_desc": ["&cBrann's tip:&r The Forge eats carbon fibre like I eat stew. Stock up before you light it."]
 	"quest.6D0300000000000B.title": "Stoke the Furnace"
 	"quest.6D0300000000000C.quest_desc": ["Light a portal and step through. The Nether opened when your team finished Ring II.", "Go first: blast bricks need nether bricks and a magma block, and Brann's camp is out here."]
 	"quest.6D0300000000000C.title": "Into the Nether"
@@ -230,17 +230,17 @@
 	"quest.6D0300000000000F.title": "The Iron Knight"
 	"quest.6D03000000000010.quest_desc": ["&cBrann's tip:&r My old sketch, if you find it. Gantry hammer, hearth, lightning coil, quench pool. You can build without it. It's a nice drawing though.", "", "{image:thoughtworks:textures/quests/multiblocks/quench_forge.png width:150 height:100 align:center}"]
 	"quest.6D03000000000010.title": "Brann's Quench Forge (sketch)"
-	"quest.6D03000000000011.quest_desc": ["&cBrann's tip:&r Steel, blast brick, a heavy engineering block. No frills. Place it facing out, then open its Structure Placer tab and let it build from your pack."]
+	"quest.6D03000000000011.quest_desc": ["&cBrann's tip:&r Steel, nether brick, a machine frame, a magnetic coil, and the Advanced table to put them together. Place it facing out, then open its Structure Placer tab and let it build from your pack."]
 	"quest.6D03000000000011.title": "Forge Controller"
-	"quest.6D03000000000012.quest_desc": ["Build the frame: treated wood rim, blast brick hearth, steel sheetmetal posts, a scaffold gantry, three LV coils under a lightning rod.", "Ports on the front row: an item input bus, an output bus, a fluid hatch for water and an energy input hatch (LV capacitor in steel).", "&cBrann's tip:&r pipe water in from a pump or an infinite source."]
+	"quest.6D03000000000012.quest_desc": ["Build the frame: iron plating rim, brick hearth with a nether brick core, machine plating posts, a girder gantry, three copper casings under a lightning rod.", "Ports on the front row: an item input bus, an output bus, a fluid hatch for water and an energy input hatch.", "&cBrann's tip:&r pipe water in from a pump or an infinite source."]
 	"quest.6D03000000000012.title": "Frame and Ports"
 	"quest.6D03000000000013.quest_desc": ["&cBrann's tip:&r Quenched, never rushed. Every ring from here on wants these, so make a lot."]
 	"quest.6D03000000000013.title": "Steel Frame"
 	"quest.6D03000000000014.quest_desc": ["&cBrann's tip:&r Everything in the Quench Forge, then right-click the core. Read Note 03 first."]
 	"quest.6D03000000000014.title": "Forge Ring III"
-	"quest.6D03000000000015.quest_desc": ["Forbidden and Arcanus: mine arcane crystal ore deep underground."]
+	"quest.6D03000000000015.quest_desc": ["Forbidden and Arcanus: arcane crystal ore hides in the deepslate, y -40 to 0, best around y -13. Bring an iron pickaxe or better."]
 	"quest.6D03000000000015.title": "Arcane Crystal"
-	"quest.6D03000000000016.quest_desc": ["Grind arcane crystals into dust (crusher or SAG mill)."]
+	"quest.6D03000000000016.quest_desc": ["Smelt arcane crystals into dust: a furnace, blast furnace or Alloy Smelter does it."]
 	"quest.6D03000000000016.title": "Arcane Crystal Dust"
 	"quest.6D03000000000017.quest_desc": ["&5Silas's tip:&r The pedestals come first. The Hephaestus Forge itself is a story for later."]
 	"quest.6D03000000000017.title": "Darkstone Pedestal (optional)"
@@ -258,13 +258,21 @@
 	"quest.6D0300000000001D.title": "Waystones"
 	"quest.6D0300000000001E.quest_desc": ["Steel opens trains: a station, track and controls. Rails are the cheap way to haul ore from far mines."]
 	"quest.6D0300000000001E.title": "Create Trains (optional)"
-	"quest.6D030000000000FF.quest_desc": ["Install Ring III and give the Forge an Empty Cortex Shell, your Arcane Cortex and the Wrought Axe. Run power and coke together until the cortex forms. The Arcane Cortex is used up, so keep a spare if you still need one.", "Take the Steel Cortex. Chapter 4 starts here."]
+	"quest.6D03000000000022.quest_desc": ["&cBrann's tip:&r The 3x3 bench is done holding us back. Gold blocks and a good component make a bench with five rows. Big machines get built here from now on."]
+	"quest.6D03000000000022.title": "The Advanced Table"
+	"quest.6D03000000000023.quest_desc": ["&5Silas's tip:&r A rare crop will not grow until the Forge understands it. Hold the lens in one hand and a stack of samples in the other, then use the Forge. Give it power and a few minutes."]
+	"quest.6D03000000000023.title": "Study Lens"
+	"quest.6D03000000000024.quest_desc": ["&2Hazel's tip:&r Rare crops will not grow in ordinary dirt anymore. Plant on this soil, then feed a controller beside it."]
+	"quest.6D03000000000024.title": "Cultivation Soil"
+	"quest.6D03000000000025.quest_desc": ["&5Silas's tip:&r The soil only wakes inside a fed controller's reach. Give it power, source and steam, and right-click it to see what it wants."]
+	"quest.6D03000000000025.title": "Cultivation Controller"
+	"quest.6D030000000000FF.quest_desc": ["Install Ring III and give the Forge an Empty Cortex Shell, your Arcane Cortex and the Wrought Axe. Run power and carbon fibre together until the cortex forms. The Arcane Cortex is used up, so keep a spare if you still need one.", "Take the Steel Cortex. Chapter 4 starts here."]
 	"quest.6D030000000000FF.title": "Ring Ready"
 	"quest.6D04000000000001.quest_desc": ["&8Gideon:&r Ring IV is hungry: power, alloy, and your Steel Cortex goes in the fire. Keep a spare.", "Note 04 is in a lost supply depot. Mineshaft or train ruins."]
 	"quest.6D04000000000001.title": "Forge Brief: Ring IV"
 	"quest.6D04000000000002.quest_desc": ["Mekanism starts here. The infuser takes a Basic Neural Circuit."]
 	"quest.6D04000000000002.title": "Metallurgic Infuser"
-	"quest.6D04000000000003.quest_desc": ["Mine osmium. It is in most Mekanism machines and the steel casing.", "&cBrann's tip:&r an Enrichment Chamber doubles ore. Ore volume grows fast from here, so automate early."]
+	"quest.6D04000000000003.quest_desc": ["Mine osmium. It is in most Mekanism machines and the steel casing.", "&cBrann's tip:&r ore volume grows fast once Oritech's lines come online, so automate early."]
 	"quest.6D04000000000003.title": "Osmium"
 	"quest.6D04000000000004.quest_desc": ["Infuse redstone into manasteel in the Metallurgic Infuser. &8Gideon:&r You'll go through a lot more than you think. Automate it."]
 	"quest.6D04000000000004.title": "Infused Alloy"
@@ -274,7 +282,7 @@
 	"quest.6D04000000000006.title": "Analog Circuits"
 	"quest.6D04000000000007.quest_desc": ["Oritech motors: one per Industrial Core."]
 	"quest.6D04000000000007.title": "Oritech Motor"
-	"quest.6D04000000000008.quest_desc": ["Infused alloy, a Thought Crystal, control circuits and a basic circuit on a synaptic plate. Crafting grid, or the MI Assembler for two at a time."]
+	"quest.6D04000000000008.quest_desc": ["&cBrann's tip:&r the Assembler is the only way to make this one, and it makes two at a time."]
 	"quest.6D04000000000008.title": "Advanced Neural Circuit"
 	"quest.6D04000000000009.quest_desc": ["&8Gideon:&r Hall's hungry. Alloy by the stack, then we run."]
 	"quest.6D04000000000009.title": "Feed the Line"
@@ -292,9 +300,9 @@
 	"quest.6D0400000000000F.title": "The Old Guardian"
 	"quest.6D04000000000010.quest_desc": ["&8Gideon:&r My final plan, if you dig it out of the depot. A rail line past three robot stations. Not required. Build it bigger than I did.", "", "{image:thoughtworks:textures/quests/multiblocks/assembly_hall.png width:150 height:100 align:center}"]
 	"quest.6D04000000000010.title": "Gideon's Assembly Hall (sketch)"
-	"quest.6D04000000000011.quest_desc": ["&8Gideon:&r Steel casings, circuits, a steel frame. Plain parts. Face it out and let the Structure Placer tab do the heavy lifting."]
+	"quest.6D04000000000011.quest_desc": ["&8Gideon:&r Steel casings, circuits, a steel frame, all laid out on the Advanced table. Face it out and let the Structure Placer tab do the heavy lifting."]
 	"quest.6D04000000000011.title": "Hall Controller"
-	"quest.6D04000000000012.quest_desc": ["Build the hall: hazard concrete edges, IE concrete floor, a light engineering track bed with rails, steel casing posts, scaffold roof beams, three robot stations.", "Ports on the front row: item input buses, an output bus, an energy input hatch.", "&3Tobias's tip:&r the hall drinks the full rate of one energy hatch."]
+	"quest.6D04000000000012.quest_desc": ["Build the hall: hazard concrete edges, a gray concrete floor, an iron plating track bed with rails, steel casing posts, girder roof beams, three robot stations.", "Ports on the front row: item input buses, an output bus, an energy input hatch.", "&3Tobias's tip:&r the hall drinks the full rate of one energy hatch."]
 	"quest.6D04000000000012.title": "Frame and Ports"
 	"quest.6D04000000000013.quest_desc": ["&8Gideon:&r Three stations, one rail, no excuses. The Hall will want a whole pile of these."]
 	"quest.6D04000000000013.title": "Industrial Core"
@@ -320,6 +328,8 @@
 	"quest.6D0400000000001D.title": "Bronze Mixer"
 	"quest.6D0400000000001E.quest_desc": ["A bronze wiremill draws wire and fine wire. Hand-craft inductors, resistors, capacitors and circuit boards. No LV machine is needed yet."]
 	"quest.6D0400000000001E.title": "Wire and Parts"
+	"quest.6D04000000000024.quest_desc": ["&2Hazel's tip:&r The second controller reaches farther and feeds more crops. Worth it before the fields get crowded."]
+	"quest.6D04000000000024.title": "Wider Fields"
 	"quest.6D040000000000FF.quest_desc": ["Install Ring IV and give the Forge an Empty Cortex Shell, your Steel Cortex and the Elder Scale. Run power and infused alloy together until the cortex forms. The Steel Cortex is used up, so keep a spare if you still need one.", "Take the Industrial Cortex. Chapter 5 starts here."]
 	"quest.6D040000000000FF.title": "Ring Ready"
 	"quest.6DF1000000000001.quest_desc": ["Food is your first defense on Hard. This chapter walks you from a fire to a full pantry.", "Optional, but the Balanced Plate pays off for the whole pack."]

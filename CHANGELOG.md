@@ -3,6 +3,27 @@
 Newest first. One entry per server deploy (restart or reload). "Restart" entries need a client relaunch to pick up the
 pack update; "reload" entries are live without one unless they say so. Times are UTC.
 
+## 2026-12-09 05:44 · restart · core 0.1.80
+Clients need the pack update and a relaunch (new core jar, mods removed).
+- **Removed mods:** all of RFTools (Builder, Utility, Power, Base) and McJtyLib are gone, along with three unused library mods (HammerLib, Citadel, LibX). Placed RFTools blocks disappear.
+- **Study runs (chapter 3):** craft a Study Lens (brass sheets and a glass pane), hold it in one hand and a stack of 64 samples in the other, and use the Forge. The Forge studies the sample (it needs power) and your team learns that resource. Mystical Agriculture seeds now need that knowledge: the Infusion and Awakening Altar will not craft a seed your team has not learned. Altars placed before this update must be broken and placed again.
+- **Cultivation:** Mystical Agriculture crops can only be planted on Cultivation Soil and only grow inside a powered Cultivation Controller's range (higher chapters need higher tiers). Productive Bees hives need a controller too. Existing crops on farmland stop growing: replant them on soil. Mk I and II recipes exist; Mk III to V come later.
+- **Mutants:** Mutant Monsters (zombie, skeleton, creeper, enderman) no longer spawn before chapter 6, and their gear is gated to chapter 6.
+- **Botania and Ars:** mana bursts can no longer fill Ars Source Jars.
+- **Extended Crafting:** the Advanced 5x5 table opens in chapter 3 and its recipes follow the chapter (Elite and Ultimate tables are far later); the Advanced Neural Circuit is made only in the Assembler; the basic neural circuit only on the Create assembly line.
+- **Solar power:** Environmental Tech solar arrays produce less power per cell (about T1 900 to T6 1.7M FE/t at the top).
+- **Power gates:** Botania and Ars Technica motors open in chapter 9; the Ars Vitalic, Agronomic and Alchemical sourcelinks open in chapters 4, 5 and 6.
+- **Quests:** new Advanced Table, Study Lens, Cultivation Soil and Controller quests (chapters 3 and 4); the Arcane Crystal quests say where the ore is and how to make dust.
+- **Fixes:** the saw no longer turns logs into random Big Cannons moulds; Create sandpaper accepts Biomes O' Plenty sands; a misleading Hexerei candle recipe is hidden; washing redstone no longer gives uranium dust; Oritech's crafting-grid electrum recipe is gone.
+- **Immersive Engineering is gone (plus Immersive Petroleum):** Oritech now makes steel and early power. The Foundry (keyed on your Arcane Cortex) makes steel in 10 seconds per ingot, and it is the only way to make steel. Ring III burns carbon fibre instead of coke, generators are stronger, and the Quench Forge and Assembly Hall are rebuilt from Oritech and Create parts: **any built Quench Forge or Assembly Hall must be rebuilt.** Chapter 3 and 4 quests were rewritten to match.
+- **Other removals:** Industrial Foregoing is gone (storage is AE2, mob farming is Hostile Neural Networks and spawners). LaserIO and the RFTools mods were removed earlier in this batch.
+- **Ore:** Oritech's pulverizer is the only ore line through chapter 5 and only doubles ore; SAG, the Modern Industrialization macerator and hammer, the Oritech grinder and Create copper crushing no longer multiply it. Mekanism ore processing opens later. Mystical Agriculture metal essence now makes an ore block (9 essence), and aluminum and iridium seeds are closed. The Oritech Deep Drill opens in chapter 5 and mines metals only (new worlds); gems and dyes come from Mystical Agriculture.
+- **Magic:** Occultism spirit crushers, gambler gem-to-metal trades, ore-to-gem crystallizing and Neo Vitae meteor rituals are removed.
+- **Power:** Modern Industrialization machines accept FE from pipes and cables (1 EU = 10 FE). Env Tech solar arrays are capped at 6 per team. Cultivation Controllers auto-harvest and grow faster at higher tiers. Radiation Scrubber and Spire tiers IV to VI are added, and reactors leak radiation by measured rates.
+- **Spawns and damage:** strong Enderman Overhaul variants wait for chapter 4; Mutant Creeper explosions deal half damage.
+- **5x5 table fix:** the old 3x3 recipes for the Advanced Table items (controllers, installer, furnaces, upgrades) are gone, so the table is now the only route.
+- **Field Guide:** Mutants and Study Runs entries; a new loading tip about the Study Lens.
+
 ## 2026-12-08 19:17 · reload
 Live, no relaunch needed.
 - **Fixed:** putting a log on a Create saw no longer gives random Big Cannons cast moulds (those recipes are removed until Big Cannons opens).

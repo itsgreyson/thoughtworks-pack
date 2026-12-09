@@ -1,0 +1,9 @@
+{
+ "_doc": "Balance 2026-12-08: Enderman Overhaul variants with 50+ HP (vs vanilla 40) kill a standing ch1-3 player in 3-5 s; gate their natural spawns to ch4. Needs core 0.1.70+ (spawn_gate).",
+ "gate": {
+  "endermanoverhaul:ice_spikes_enderman": 4,
+  "endermanoverhaul:swamp_enderman": 4,
+  "endermanoverhaul:dark_oak_enderman": 4,
+  "endermanoverhaul:windswept_hills_enderman": 4
+ }
+}

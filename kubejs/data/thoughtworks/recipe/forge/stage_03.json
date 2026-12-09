@@ -36,7 +36,7 @@
     {
       "kind": "item",
       "ingredient": {
-        "item": "immersiveengineering:coal_coke"
+        "item": "oritech:carbon_fibre_strands"
       },
       "every": 600
     }

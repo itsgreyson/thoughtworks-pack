@@ -1,0 +1,14 @@
+{
+ "name": "Crew Days 13",
+ "icon": "thoughtworks:lost_page",
+ "category": "patchouli:crew_days",
+ "advancement": "thoughtworks:lost_pages/cd_13",
+ "sortnum": 31,
+ "secret": true,
+ "pages": [
+  {
+   "type": "patchouli:text",
+   "text": "$(o)Brann:$() Gideon's solar field is a graveyard of glass now. He stood in the middle of it for an hour. Hazel took him a sandwich. He said \"a few\", very quietly, to nobody. Then he went and drew up a rule."
+  }
+ ]
+}

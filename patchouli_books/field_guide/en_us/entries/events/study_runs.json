@@ -1,0 +1,14 @@
+{
+ "name": "Study Runs",
+ "icon": "thoughtworks:study_lens",
+ "category": "patchouli:events",
+ "advancement": "thoughtworks:event/knowledge_learned",
+ "sortnum": 81,
+ "secret": true,
+ "pages": [
+  {
+   "type": "patchouli:text",
+   "text": "$(o)Elias:$() The Forge can't remember what it has never touched. So hold the lens in one hand, a good handful of the thing in the other, and let it look. It takes a few minutes and some power. When it's done, your whole team knows that resource, and the seeds that need it will grow. Until then the altar will tell you, politely, that your team does not know it yet.$(br2)$(o)[margin, E] The lens is Silas's design. He said knowing a thing is a kind of manners.$()"
+  }
+ ]
+}

@@ -1,0 +1,14 @@
+{
+ "name": "Solar Arrays",
+ "icon": "minecraft:daylight_detector",
+ "category": "patchouli:events",
+ "advancement": "thoughtworks:event/solar_array_first",
+ "sortnum": 82,
+ "secret": true,
+ "pages": [
+  {
+   "type": "patchouli:text",
+   "text": "$(o)Gideon:$() I covered the lab's south field in arrays, because free power is free power. Within a season the grass was bleached, the air tasted of pennies and the fever came in off the field. Elias made me tear most of them out. A few per base is all the land will bear. Past that, the sky isn't giving you power. It's giving you a fever.$(br2)$(o)[margin, E] He was right to try. He was right to stop.$()"
+  }
+ ]
+}

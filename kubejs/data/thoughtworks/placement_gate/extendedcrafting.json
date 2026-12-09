@@ -1,0 +1,11 @@
+{
+ "_doc": "Greyson 2026-12-08: Basic 3x3 and Advanced 5x5 table open ch3 (value = opening chapter minus 1); Elite 7x7 ch9, Ultimate 9x9 ch13 (DESIGN_REF.md).",
+ "gate": {
+  "extendedcrafting": 2,
+  "extendedcrafting:elite_table": 8,
+  "extendedcrafting:elite_auto_table": 8,
+  "extendedcrafting:crafting_core": 8,
+  "extendedcrafting:ultimate_table": 12,
+  "extendedcrafting:ultimate_auto_table": 12
+ }
+}

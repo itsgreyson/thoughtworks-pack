@@ -1,10 +1,10 @@
 // Thoughtworks ch3 Steel & Sparks (revived from work/_stale 2026-12-07, balance thread; early game now runs to the end of ch4).
-// Immersive Engineering, Create Crafts & Additions, Create New Age, EnderIO (alloys, capacitors, conduits, basic machines).
-// Steel comes from the IE Coke Oven + Blast Furnace (or later the Arc Furnace). EnderIO's chassis and the key IE
-// multiblock blocks need Thought Crystals / source gems from chapter 2.
+// Oritech (Foundry, Pulverizer, first generators), Create Crafts & Additions, Create New Age, EnderIO (alloys, capacitors, conduits).
+// (Immersive Engineering was removed 2026-12-08, Greyson.) Steel comes from the Oritech Foundry (iron + coal dust), whose
+// recipe is the ch3 entry key (Arcane Cortex kept in the grid). EnderIO's chassis needs Thought Crystals from chapter 2.
 // Owns: thoughtworks:neural_dust, thoughtworks:synaptic_alloy_ingot/nugget/plate/block, thoughtworks:neural_circuit_basic.
 //
-// Chain: steel -> void chassis (thought crystal) -> alloy smelter / SAG mill -> neural dust (crushed thought crystal)
+// Chain: steel -> void chassis (thought crystal) -> Foundry / SAG mill -> neural dust (crushed thought crystal)
 //        -> synaptic alloy (steel + neural dust + conductive alloy) -> plates -> Basic Neural Circuit.
 
 // Chapter token for ch3 entry recipes = cortex_arcane (the ch2 Forge result). Kept in the grid, not consumed.
@@ -14,16 +14,7 @@ ServerEvents.recipes(event => {
   var INC = 'create:incomplete_precision_mechanism'
 
   // ================================================================ Grey Matter materials
-  // ---- Neural Dust: crushed Thought Crystals (IE Crusher or EnderIO SAG Mill)
-  if (Platform.isLoaded('immersiveengineering')) {
-    event.custom({
-      type: 'immersiveengineering:crusher',
-      energy: 6000,
-      input: { item: 'thoughtworks:thought_crystal' },
-      result: { id: 'thoughtworks:neural_dust', count: 3 },
-      secondaries: [{ chance: 0.25, output: { item: 'thoughtworks:neural_dust' } }]
-    }).id(P + 'neural_dust_crusher')
-  }
+  // ---- Neural Dust: crushed Thought Crystals (Oritech Pulverizer or EnderIO SAG Mill)
   if (Platform.isLoaded('enderio')) {
     event.custom({
       type: 'enderio:sag_milling',
@@ -37,7 +28,7 @@ ServerEvents.recipes(event => {
     }).id(P + 'neural_dust_sag')
   }
 
-  // ---- Synaptic Alloy ingot: EnderIO Alloy Smelter, or IE Arc Furnace (better yield)
+  // ---- Synaptic Alloy ingot: EnderIO Alloy Smelter, or Oritech Foundry (better yield)
   if (Platform.isLoaded('enderio')) {
     event.custom({
       type: 'enderio:alloy_smelting',
@@ -51,30 +42,8 @@ ServerEvents.recipes(event => {
       output: { count: 1, id: 'thoughtworks:synaptic_alloy_ingot' }
     }).id(P + 'synaptic_alloy_smelting')
   }
-  if (Platform.isLoaded('immersiveengineering')) {
-    event.custom({
-      type: 'immersiveengineering:arc_furnace',
-      additives: [
-        { basePredicate: { item: 'thoughtworks:neural_dust' }, count: 3 },
-        { tag: 'c:ingots/conductive_alloy' }
-      ],
-      energy: 204800,
-      input: { basePredicate: { tag: 'c:ingots/steel' }, count: 2 },
-      results: [{ id: 'thoughtworks:synaptic_alloy_ingot', count: 3 }],
-      time: 300
-    }).id(P + 'synaptic_alloy_arc')
-  }
 
   // ---- Synaptic Alloy plate: IE Metal Press or Create Press
-  if (Platform.isLoaded('immersiveengineering')) {
-    event.custom({
-      type: 'immersiveengineering:metal_press',
-      energy: 2400,
-      input: { item: 'thoughtworks:synaptic_alloy_ingot' },
-      mold: 'immersiveengineering:mold_plate',
-      result: { id: 'thoughtworks:synaptic_alloy_plate' }
-    }).id(P + 'synaptic_alloy_plate_press')
-  }
   if (Platform.isLoaded('create')) {
     event.custom({
       type: 'create:pressing',
@@ -103,7 +72,7 @@ ServerEvents.recipes(event => {
       results: [{ id: 'thoughtworks:neural_circuit_basic' }],
       sequence: [
         { type: 'create:deploying', ingredients: [{ item: INC }, { item: 'enderio:basic_capacitor' }], results: [{ id: INC }] },
-        { type: 'create:deploying', ingredients: [{ item: INC }, { item: 'immersiveengineering:component_electronic' }], results: [{ id: INC }] },
+        { type: 'create:deploying', ingredients: [{ item: INC }, { item: 'oritech:magnetic_coil' }], results: [{ id: INC }] },
         { type: 'create:deploying', ingredients: [{ item: INC }, { item: 'thoughtworks:neural_dust' }], results: [{ id: INC }] },
         { type: 'create:deploying', ingredients: [{ item: INC }, { tag: 'c:wires/copper' }], results: [{ id: INC }] },
         { type: 'create:pressing', ingredients: [{ item: INC }], results: [{ id: INC }] }
@@ -111,88 +80,37 @@ ServerEvents.recipes(event => {
       transitional_item: { id: INC }
     }).id(P + 'neural_circuit_basic_assembly')
   }
-  // Hand route: Engineer's Workbench with the Components blueprint (costs an extra neural dust)
-  if (Platform.isLoaded('immersiveengineering')) {
+  // No hand route (Greyson 2026-12-08): the Engineer's Workbench blueprint bypassed the Create sequence, so it is removed.
+
+  // ================================================================ Oritech (ch3 steel: the Foundry is the entry key)
+  if (Platform.isLoaded('oritech')) {
+    // Foundry: the first steel maker. No motor (the motor needs steel); the Arcane Cortex is the key, kept in the grid.
+    event.remove({ id: 'oritech:crafting/foundry' })
+    event.shaped('oritech:foundry_block', ['f$f', 'fcf', 'sbs'], {
+      f: '#c:ingots/copper', '$': '#c:storage_blocks/copper', c: TOKEN, s: '#c:ingots/electrum', b: 'minecraft:cauldron'
+    }).keepIngredient(TOKEN).id(P + 'foundry')
+
+    // Steel pacing (Greyson 2026-12-08): the Foundry's iron + coal dust -> steel recipe takes 10 s instead of 1.3 s.
+    event.remove({ id: 'oritech:foundry/alloy/steel' })
     event.custom({
-      type: 'immersiveengineering:blueprint',
-      category: 'components',
-      inputs: [
-        { item: 'thoughtworks:synaptic_alloy_plate' },
-        { basePredicate: { item: 'thoughtworks:neural_dust' }, count: 2 },
-        { item: 'immersiveengineering:component_electronic' },
-        { item: 'enderio:basic_capacitor' },
-        { tag: 'c:wires/copper' }
-      ],
-      result: { id: 'thoughtworks:neural_circuit_basic' }
-    }).id(P + 'neural_circuit_basic_blueprint')
-  }
+      type: 'oritech:foundry', time: 200,
+      ingredients: [{ tag: 'c:ingots/iron' }, { tag: 'c:dusts/coal' }],
+      results: [{ id: 'mekanism:ingot_steel', count: 1 }]
+    }).id(P + 'foundry_steel')
 
-  // ================================================================ Immersive Engineering
-  if (Platform.isLoaded('immersiveengineering')) {
-    // Entry gate: the Engineer's Hammer forms every IE multiblock (coke oven, blast furnace, ...).
-    event.remove({ id: 'immersiveengineering:crafting/hammer' })
-    event.shaped('immersiveengineering:hammer', [' if', ' si', 's K'], {
-      i: '#c:ingots/iron', f: '#c:strings', s: '#c:rods/wooden', K: TOKEN
-    }).keepIngredient(TOKEN).id(P + 'ie_hammer')
+    // Neural Dust in the Pulverizer
+    event.custom({
+      type: 'oritech:pulverizer', time: 120,
+      ingredients: [{ item: 'thoughtworks:thought_crystal' }],
+      results: [{ id: 'thoughtworks:neural_dust', count: 3 }]
+    }).id(P + 'neural_dust_pulverizer')
 
-    // Engineer's Workbench: sits on an andesite casing
-    event.remove({ id: 'immersiveengineering:crafting/craftingtable' })
-    event.shaped('immersiveengineering:craftingtable', ['SSS', 'RCR', 'RAR'], {
-      S: '#immersiveengineering:treated_wood_slab',
-      R: '#c:rods/treated_wood',
-      C: 'minecraft:crafting_table',
-      A: 'create:andesite_casing'
-    }).id(P + 'ie_workbench')
-
-    // Light Engineering Block: thought crystal core
-    event.remove({ id: 'immersiveengineering:crafting/light_engineering' })
-    event.shaped(Item.of('immersiveengineering:light_engineering', 4), ['IGI', 'GTG', 'ICI'], {
-      I: '#c:sheetmetals/iron',
-      G: 'immersiveengineering:component_iron',
-      T: 'thoughtworks:thought_crystal',
-      C: '#c:ingots/copper'
-    }).id(P + 'light_engineering')
-
-    // Heavy Engineering Block: thought crystal + precision mechanism
-    event.remove({ id: 'immersiveengineering:crafting/heavy_engineering' })
-    event.shaped(Item.of('immersiveengineering:heavy_engineering', 4), ['IGI', 'PTP', 'IEI'], {
-      I: '#c:sheetmetals/steel',
-      G: 'immersiveengineering:component_steel',
-      P: 'create:precision_mechanism',
-      T: 'thoughtworks:thought_crystal',
-      E: '#c:ingots/electrum'
-    }).id(P + 'heavy_engineering')
-
-    // Redstone Engineering Block: source gem core
-    event.remove({ id: 'immersiveengineering:crafting/rs_engineering' })
-    event.shaped(Item.of('immersiveengineering:rs_engineering', 4), ['IRI', 'RSR', 'IRI'], {
-      I: '#c:sheetmetals/iron',
-      R: 'minecraft:redstone',
-      S: '#c:gems/source'
-    }).id(P + 'rs_engineering')
-
-    // Generator block (diesel generator part): precision mechanism
-    event.remove({ id: 'immersiveengineering:crafting/generator' })
-    event.shaped(Item.of('immersiveengineering:generator', 4), ['ICI', 'CPC', 'ICI'], {
-      I: '#c:sheetmetals/steel',
-      C: 'immersiveengineering:coil_mv',
-      P: 'create:precision_mechanism'
-    }).id(P + 'ie_generator')
-
-    // Kinetic Dynamo: Create shafts
-    event.remove({ id: 'immersiveengineering:crafting/dynamo' })
-    event.shaped('immersiveengineering:dynamo', ['RCR', 'SLS'], {
-      R: 'minecraft:redstone',
-      C: 'immersiveengineering:component_iron',
-      S: 'create:shaft',
-      L: 'immersiveengineering:coil_lv'
-    }).id(P + 'ie_dynamo')
-
-    // Reinforced Blast Brick (Improved Blast Furnace): brass sheet in each brick
-    event.remove({ id: 'immersiveengineering:crafting/blastbrick_reinforced' })
-    event.shapeless('immersiveengineering:blastbrick_reinforced', [
-      'immersiveengineering:blastbrick', '#c:plates/steel', '#c:plates/brass'
-    ]).id(P + 'blastbrick_reinforced')
+    // Synaptic Alloy in the Foundry (better yield than EnderIO)
+    event.custom({
+      type: 'oritech:foundry', time: 300,
+      ingredients: [{ tag: 'c:ingots/steel' }, { item: 'thoughtworks:neural_dust' }],
+      results: [{ id: 'thoughtworks:synaptic_alloy_ingot', count: 1 }]
+    }).id(P + 'synaptic_alloy_foundry')
   }
 
   // ================================================================ Create Crafts & Additions
@@ -228,11 +146,11 @@ ServerEvents.recipes(event => {
 
   // ================================================================ Create New Age
   if (Platform.isLoaded('create_new_age')) {
-    // Carbon Brushes: IE coal coke instead of coal
+    // Carbon Brushes: Oritech carbon fibre instead of coal
     event.remove({ id: 'create_new_age:shaped/carbon_brushes' })
     event.shaped('create_new_age:carbon_brushes', ['AAA', 'CSC', 'AAA'], {
       A: 'create:andesite_alloy',
-      C: 'immersiveengineering:coal_coke',
+      C: 'oritech:carbon_fibre_strands',
       S: 'create:shaft'
     }).id(P + 'carbon_brushes')
 
@@ -343,7 +261,7 @@ ServerEvents.recipes(event => {
     }).id(P + 'double_layer_capacitor')
 
     event.remove({ id: 'enderio:octadic_capacitor' })
-    event.shaped('enderio:octadic_capacitor', [' I ', 'CNC', ' P '], {
+    if (false) event.shaped('enderio:octadic_capacitor', [' I ', 'CNC', ' P '], {
       I: '#c:ingots/vibrant_alloy',
       C: 'enderio:double_layer_capacitor',
       N: 'thoughtworks:neural_circuit_basic',

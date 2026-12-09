@@ -1,10 +1,11 @@
+// NOTE: 14 recipes below are disabled with "if (false)": superseded by 5x5 versions in 05_advanced_table.js (event.remove cannot remove same-reload recipes).
 // Thoughtworks ch4 Industrial Revolution (revived from work/_stale 2026-12-07, balance thread).
 // ch4 token = neural_circuit_basic (review H3: the Advanced circuit is Mekanism-made). Entry gates for Mekanism
 // (Metallurgic Infuser) and MI (bronze casing, LV hull, boiler) live in 00_orientation.js / 02_arcane_awakening.js.
-// Mekanism Generators, Compact Machines and RFTools open later (ch9/ch7/ch5) and are not scripted here.
+// Mekanism Generators and Compact Machines open later (ch9/ch7/ch5) and are not scripted here.
 // Mekanism (+Generators heat/solar/gas, Additions, Tools), Modern Industrialization (steam -> LV/MV),
 // Oritech (early), Iron Furnaces (diamond+ tiers), Pipez, Functional Storage, Sophisticated Storage/Backpacks,
-// Compact Machines, RFTools, Iron Jetpacks, Simply Jetpacks 2.
+// Compact Machines, Iron Jetpacks, Simply Jetpacks 2.
 // Owns: thoughtworks:neural_circuit_advanced (cortex_industrial is the Forge stage 4 result, not crafted)
 // Needs from earlier chapters: neural_circuit_basic, synaptic_alloy_plate, neural_dust (ch3), IE steel/treated wood/
 // components/electron tubes (ch3), EnderIO alloys (ch3), createaddition spools (ch3), thought_crystal (ch2),
@@ -16,15 +17,8 @@ ServerEvents.recipes(event => {
   var redstoneChemId = 'mekanism:redstone'
 
   // ---------------------------------------------------------------- thoughtworks: owned items
-  // Advanced Neural Circuit: hand recipe (1) and Modern Industrialization assembler recipe (2, automation bonus)
-  event.shaped('thoughtworks:neural_circuit_advanced', ['ITI', 'ANA', 'SMS'], {
-    I: 'mekanism:alloy_infused',
-    T: 'thoughtworks:thought_crystal',
-    A: 'mekanism:advanced_control_circuit',
-    N: 'thoughtworks:neural_circuit_basic',
-    S: 'thoughtworks:synaptic_alloy_plate',
-    M: 'modern_industrialization:analog_circuit'
-  }).id(pid + 'neural_circuit_advanced')
+  // Advanced Neural Circuit: machine-only (Greyson 2026-12-08): the grid recipe is removed, the MI assembler recipe below is the route.
+  event.remove({ id: pid + 'neural_circuit_advanced' })
 
   if (Platform.isLoaded('modern_industrialization')) {
     event.custom({
@@ -47,17 +41,17 @@ ServerEvents.recipes(event => {
     event.remove({ id: 'mekanism:steel_casing' })
     event.shaped('mekanism:steel_casing', ['SGS', 'NOC', 'SGS'], {
       S: '#c:ingots/steel', G: '#c:glass_blocks/cheap', O: '#c:ingots/osmium',
-      N: 'thoughtworks:neural_circuit_basic', C: 'immersiveengineering:component_steel'
+      N: 'thoughtworks:neural_circuit_basic', C: 'oritech:magnetic_coil'
     }).id(pid + 'steel_casing')
 
-    // Basic Control Circuit: infuse redstone into an IE electron tube (no more osmium + redstone)
+    // Basic Control Circuit: infuse redstone into a Create electron tube (no more osmium + redstone)
     event.remove({ id: 'mekanism:control_circuit/basic' })
     event.remove({ id: 'oritech:atomicforge/compat/mekanism/basic_control_circuit' })
     event.remove({ id: 'nuclearcraft:alloy_smelter/mekanism/basic_control_circuit' })
     event.custom({
       type: 'mekanism:metallurgic_infusing',
       chemical_input: { amount: 20, tag: redstoneChemId },
-      item_input: { count: 1, item: 'immersiveengineering:electron_tube' },
+      item_input: { count: 1, item: 'create:electron_tube' },
       output: { count: 1, id: 'mekanism:basic_control_circuit' },
       per_tick_usage: false
     }).id(pid + 'basic_control_circuit')
@@ -91,11 +85,11 @@ ServerEvents.recipes(event => {
       G: '#c:glass_blocks/cheap', A: 'mekanism:alloy_infused', '#': '#c:dusts/gold', N: 'thoughtworks:neural_dust'
     }).id(pid + 'upgrade_energy')
 
-    // Basic Tier Installer: treated wood instead of planks
+    // Basic Tier Installer: andesite casing instead of planks
     event.remove({ id: 'mekanism:tier_installer/basic' })
-    event.shaped('mekanism:basic_tier_installer', ['ACA', 'IPI', 'ACA'], {
+    if (false) event.shaped('mekanism:basic_tier_installer', ['ACA', 'IPI', 'ACA'], {
       A: 'mekanism:alloy_infused', C: 'mekanism:basic_control_circuit', I: '#c:ingots/steel',
-      P: 'immersiveengineering:treated_wood_horizontal'
+      P: 'create:andesite_casing'
     }).id(pid + 'basic_tier_installer')
 
     // Digital Miner: Advanced Neural Circuit instead of a basic control circuit (keeps upgrade data)
@@ -126,17 +120,17 @@ ServerEvents.recipes(event => {
 
   // ---------------------------------------------------------------- Modern Industrialization
   if (Platform.isLoaded('modern_industrialization')) {
-    // Steel machine casing: IE steel mechanical components
+    // Steel machine casing: Oritech magnetic coils
     event.remove({ id: 'modern_industrialization:steam_age/steel/machine_casing_asbl' })
     event.remove({ id: 'modern_industrialization:assembler_generated/steam_age/steel/machine_casing' })
     event.shaped('modern_industrialization:steel_machine_casing', ['PCP', 'PGP', 'PCP'], {
-      P: '#c:plates/steel', C: 'immersiveengineering:component_steel', G: '#c:gears/steel'
+      P: '#c:plates/steel', C: 'oritech:magnetic_coil', G: '#c:gears/steel'
     }).id(pid + 'mi_steel_machine_casing')
 
     // MV hull: Advanced Neural Circuit
     event.remove({ id: 'modern_industrialization:electric_age/hull/advanced_machine_hull_asbl' })
     event.remove({ id: 'modern_industrialization:assembler_generated/electric_age/hull/advanced_machine_hull' })
-    event.shaped('modern_industrialization:advanced_machine_hull', [' N ', 'BCB', 'pcp'], {
+    if (false) event.shaped('modern_industrialization:advanced_machine_hull', [' N ', 'BCB', 'pcp'], {
       N: 'thoughtworks:neural_circuit_advanced', c: 'modern_industrialization:electronic_circuit', B: 'modern_industrialization:silicon_battery',
       C: 'modern_industrialization:advanced_machine_casing', p: 'modern_industrialization:electrum_cable'
     }).id(pid + 'mi_mv_hull')
@@ -179,20 +173,20 @@ ServerEvents.recipes(event => {
       N: 'thoughtworks:neural_circuit_basic'
     }).id(pid + 'mi_assembler')
 
-    // Electric Blast Furnace: IE blast furnace preheater
+    // Electric Blast Furnace: a vanilla blast furnace
     event.remove({ id: 'modern_industrialization:electric_age/machine/electric_blast_furnace_asbl' })
     event.remove({ id: 'modern_industrialization:assembler_generated/electric_age/machine/electric_blast_furnace' })
-    event.shaped('modern_industrialization:electric_blast_furnace', ['CCC', 'CHC', 'CFC'], {
-      C: 'modern_industrialization:cupronickel_wire_magnetic', H: 'modern_industrialization:basic_machine_hull', F: 'immersiveengineering:blastfurnace_preheater'
+    if (false) event.shaped('modern_industrialization:electric_blast_furnace', ['CCC', 'CHC', 'CFC'], {
+      C: 'modern_industrialization:cupronickel_wire_magnetic', H: 'modern_industrialization:basic_machine_hull', F: 'minecraft:blast_furnace'
     }).id(pid + 'mi_electric_blast_furnace')
   }
 
   // ---------------------------------------------------------------- Oritech (early)
   if (Platform.isLoaded('oritech')) {
-    // Machine core 1: treated wood
+    // Machine core 1: andesite alloy
     event.remove({ id: 'oritech:crafting/core1' })
     event.shaped('oritech:machine_core_1', ['sss', 'scs', 'sss'], {
-      s: 'immersiveengineering:treated_wood_horizontal', c: 'minecraft:crafting_table'
+      s: 'create:andesite_alloy', c: 'minecraft:crafting_table'
     }).id(pid + 'oritech_core1')
 
     // Motor: EnderIO conductive alloy windings
@@ -223,11 +217,11 @@ ServerEvents.recipes(event => {
   // ---------------------------------------------------------------- Iron Furnaces (diamond and up)
   if (Platform.isLoaded('ironfurnaces')) {
     event.remove({ id: 'ironfurnaces:furnaces/diamond_furnace' })
-    event.shaped('ironfurnaces:diamond_furnace', ['#S#', 'GXG', '#S#'], {
+    if (false) event.shaped('ironfurnaces:diamond_furnace', ['#S#', 'GXG', '#S#'], {
       '#': '#c:gems/diamond', S: 'thoughtworks:synaptic_alloy_plate', G: '#c:glass_blocks/colorless', X: '#c:furnaces/gold'
     }).id(pid + 'if_diamond_furnace')
     event.remove({ id: 'ironfurnaces:upgrades/upgrade_diamond' })
-    event.shaped('ironfurnaces:upgrade_diamond', ['#S#', 'GXG', '#S#'], {
+    if (false) event.shaped('ironfurnaces:upgrade_diamond', ['#S#', 'GXG', '#S#'], {
       '#': '#c:gems/diamond', S: 'thoughtworks:synaptic_alloy_plate', G: '#c:glass_blocks/colorless', X: '#c:ingots/gold'
     }).id(pid + 'if_upgrade_diamond')
 
@@ -249,11 +243,11 @@ ServerEvents.recipes(event => {
     }).id(pid + 'if_upgrade_obsidian2')
 
     event.remove({ id: 'ironfurnaces:furnaces/netherite_furnace' })
-    event.shaped('ironfurnaces:netherite_furnace', ['N#N', '#X#', 'NCN'], {
+    if (false) event.shaped('ironfurnaces:netherite_furnace', ['N#N', '#X#', 'NCN'], {
       N: 'minecraft:netherite_ingot', '#': 'minecraft:magma_cream', X: '#c:furnaces/obsidian', C: 'thoughtworks:neural_circuit_advanced'
     }).id(pid + 'if_netherite_furnace')
     event.remove({ id: 'ironfurnaces:upgrades/upgrade_netherite' })
-    event.shaped('ironfurnaces:upgrade_netherite', ['N#N', '#X#', 'NCN'], {
+    if (false) event.shaped('ironfurnaces:upgrade_netherite', ['N#N', '#X#', 'NCN'], {
       N: 'minecraft:netherite_ingot', '#': 'minecraft:magma_cream', X: '#c:obsidians', C: 'thoughtworks:neural_circuit_advanced'
     }).id(pid + 'if_upgrade_netherite')
 
@@ -274,11 +268,11 @@ ServerEvents.recipes(event => {
       G: '#c:ingots/gold', A: 'mekanism:alloy_infused', R: '#c:dusts/redstone', U: 'pipez:basic_upgrade'
     }).id(pid + 'pipez_improved_upgrade')
     event.remove({ id: 'pipez:advanced_upgrade' })
-    event.shaped('pipez:advanced_upgrade', ['DAD', 'NUN', 'DAD'], {
+    if (false) event.shaped('pipez:advanced_upgrade', ['DAD', 'NUN', 'DAD'], {
       D: '#c:gems/diamond', A: 'mekanism:alloy_reinforced', N: 'thoughtworks:neural_circuit_basic', U: 'pipez:improved_upgrade'
     }).id(pid + 'pipez_advanced_upgrade')
     event.remove({ id: 'pipez:ultimate_upgrade' })
-    event.shaped('pipez:ultimate_upgrade', ['NAN', 'CUC', 'NAN'], {
+    if (false) event.shaped('pipez:ultimate_upgrade', ['NAN', 'CUC', 'NAN'], {
       N: '#c:ingots/netherite', A: 'mekanism:alloy_atomic', C: 'thoughtworks:neural_circuit_advanced', U: 'pipez:advanced_upgrade'
     }).id(pid + 'pipez_ultimate_upgrade')
     event.remove({ id: 'pipez:energy_pipe' })
@@ -303,7 +297,7 @@ ServerEvents.recipes(event => {
       I: '#c:ingots/gold', B: '#c:storage_blocks/gold', C: 'create:brass_casing', D: 'functionalstorage:copper_upgrade'
     }).id(pid + 'fs_gold_upgrade')
     event.remove({ id: 'functionalstorage:diamond_upgrade' })
-    event.shaped('functionalstorage:diamond_upgrade', ['IBI', 'CDC', 'IBI'], {
+    if (false) event.shaped('functionalstorage:diamond_upgrade', ['IBI', 'CDC', 'IBI'], {
       I: '#c:gems/diamond', B: '#c:storage_blocks/diamond', C: 'thoughtworks:synaptic_alloy_plate', D: 'functionalstorage:gold_upgrade'
     }).id(pid + 'fs_diamond_upgrade')
   }
@@ -312,11 +306,11 @@ ServerEvents.recipes(event => {
   if (Platform.isLoaded('sophisticatedstorage')) {
     event.remove({ id: 'sophisticatedstorage:controller' })
     event.shaped('sophisticatedstorage:controller', ['SCS', 'PBP', 'SCS'], {
-      S: '#c:stones', C: 'thoughtworks:neural_circuit_basic', P: 'immersiveengineering:treated_wood_horizontal',
+      S: '#c:stones', C: 'thoughtworks:neural_circuit_basic', P: 'create:andesite_casing',
       B: 'sophisticatedstorage:barrel'
     }).id(pid + 'ss_controller')
     event.remove({ id: 'sophisticatedstorage:stack_upgrade_tier_4' })
-    event.shaped('sophisticatedstorage:stack_upgrade_tier_4', ['DDD', 'DSD', 'BNB'], {
+    if (false) event.shaped('sophisticatedstorage:stack_upgrade_tier_4', ['DDD', 'DSD', 'BNB'], {
       D: '#c:gems/diamond', B: '#c:storage_blocks/diamond', S: 'sophisticatedstorage:stack_upgrade_tier_3',
       N: 'thoughtworks:neural_circuit_basic'
     }).id(pid + 'ss_stack_tier_4')
@@ -341,11 +335,11 @@ ServerEvents.recipes(event => {
   if (Platform.isLoaded('ironjetpacks')) {
     event.remove({ id: 'ironjetpacks:basic_coil' })
     event.shaped('ironjetpacks:basic_coil', [' DR', 'DSD', 'RD '], {
-      D: '#c:ingots/iron', R: '#c:dusts/redstone', S: 'immersiveengineering:wirecoil_copper'
+      D: '#c:ingots/iron', R: '#c:dusts/redstone', S: 'createaddition:copper_spool'
     }).id(pid + 'ij_basic_coil')
     event.remove({ id: 'ironjetpacks:advanced_coil' })
     event.shaped('ironjetpacks:advanced_coil', [' DR', 'DSD', 'RD '], {
-      D: '#c:ingots/gold', R: '#c:dusts/redstone', S: 'immersiveengineering:wirecoil_electrum'
+      D: '#c:ingots/gold', R: '#c:dusts/redstone', S: 'createaddition:electrum_spool'
     }).id(pid + 'ij_advanced_coil')
   }
   if (Platform.isLoaded('simplyjetpacks')) {

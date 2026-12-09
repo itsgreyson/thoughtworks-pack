@@ -8,6 +8,30 @@
   {
    "id": "thoughtworks:engineer_note_06",
    "required": false
+  },
+  {
+   "id": "mutantmonsters:hulk_hammer",
+   "required": false
+  },
+  {
+   "id": "mutantmonsters:endersoul_hand",
+   "required": false
+  },
+  {
+   "id": "mutantmonsters:mutant_skeleton_arms",
+   "required": false
+  },
+  {
+   "id": "mutantmonsters:mutant_skeleton_boots",
+   "required": false
+  },
+  {
+   "id": "mutantmonsters:mutant_skeleton_chestplate",
+   "required": false
+  },
+  {
+   "id": "mutantmonsters:mutant_skeleton_leggings",
+   "required": false
   }
  ]
 }

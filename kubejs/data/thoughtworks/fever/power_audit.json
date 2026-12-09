@@ -59,28 +59,10 @@
   },
   {
    "block": "oritech:lava_generator_block",
-   "fpm": 0.5,
+   "fpm": 2,
    "kind": "burn",
    "active": "progress",
-   "_note": "same probe and rate as oritech:fuel_generator_block (same generator base class)"
-  },
-  {
-   "block": "industrialforegoing:pitiful_generator",
-   "fpm": 0,
-   "kind": "burn",
-   "active": "consumeFuel",
-   "scale": "getEnergyProducedEveryTick",
-   "per_unit": 0.001,
-   "_note": "verified: consumeFuel 0 -> 1600 while burning, 5 repeated reads unchanged; getEnergyProducedEveryTick = 30 FE/t"
-  },
-  {
-   "block": "industrialforegoing:biofuel_generator",
-   "fpm": 0,
-   "kind": "burn",
-   "active": "consumeFuel",
-   "scale": "getEnergyProducedEveryTick",
-   "per_unit": 0.001,
-   "_note": "verified: 0 -> 4 while burning; 160 FE/t"
+   "_note": "same probe and rate as oritech:fuel_generator_block (same generator base class); fpm x4 with the 2026-12-08 generator boost (config/oritech-common.toml)"
   },
   {
    "block": "justdirethings:generatort1",
@@ -105,17 +87,24 @@
   },
   {
    "block": "oritech:bio_generator_block",
-   "fpm": 0.05,
+   "fpm": 0.2,
    "kind": "burn",
    "active": "isActivelyWorking",
-   "_note": "already listed in core with probe 'progress'; isActivelyWorking is safer"
+   "_note": "already listed in core with probe 'progress'; isActivelyWorking is safer; fpm x4 with the 2026-12-08 generator boost (config/oritech-common.toml)"
   },
   {
    "block": "oritech:fuel_generator_block",
-   "fpm": 0.5,
+   "fpm": 2,
    "kind": "burn",
    "active": "isActivelyWorking",
-   "_note": "already listed in core with probe 'progress'; isActivelyWorking is safer"
+   "_note": "already listed in core with probe 'progress'; isActivelyWorking is safer; fpm x4 with the 2026-12-08 generator boost (config/oritech-common.toml)"
+  },
+  {
+   "block": "oritech:basic_generator_block",
+   "fpm": 0.4,
+   "kind": "burn",
+   "active": "isActivelyWorking",
+   "_note": "IE swap 2026-12-08: basic generator boosted 32 -> 128 FE/t (config), so 4x its old rate; probe not run-tested (check /thoughtworks fever sources)"
   }
  ]
 }

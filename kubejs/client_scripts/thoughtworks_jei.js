@@ -7,13 +7,13 @@ RecipeViewerEvents.removeEntries('item', function (event) {
 
 // Greyson (2026-12-07): keep removed things hidden. Unapproved duplication, non-FTB chunk loaders, ore finders.
 RecipeViewerEvents.removeEntries('item', function (event) {
-  ;['industrialforegoing:mob_duplicator', 'modern_industrialization:replicator', 'enderio:powered_spawner',
+  ;['modern_industrialization:replicator', 'enderio:powered_spawner',
     'draconicevolution:stabilized_spawner', 'evilcraft:spirit_furnace', 'evilcraft:spirit_reanimator',
     'mob_grinding_utils:entity_spawner', 'mob_grinding_utils:spawner_upgrade_width', 'mob_grinding_utils:spawner_upgrade_height',
     'mysticalagriculture:soulium_spawner', 'oritech:spawner_controller_block', 'oritech:spawner_cage_block',
     'pneumaticcraft:pressurized_spawner', 'pneumaticcraft:spawner_extractor', 'pneumaticcraft:spawner_core',
     'ars_additions:source_spawner', 'reliquary:alkahestry_tome', 'reliquary:alkahestry_altar',
-    'immersiveengineering:chunk_loader', 'ars_additions:ritual_chunk_loading', 'pneumaticcraft:chunkloader_upgrade',
+    'ars_additions:ritual_chunk_loading', 'pneumaticcraft:chunkloader_upgrade',
     'mekanism:upgrade_anchor', 'ae2:spatial_anchor', 'mekanism:seismic_vibrator', 'mekanism:seismic_reader',
     'advancedperipherals:geo_scanner', 'justdirethings:upgrade_orescanner', 'justdirethings:upgrade_orexray',
     'occultism:divination_rod'].forEach(function (id) { event.remove(id) })
@@ -35,14 +35,16 @@ RecipeViewerEvents.removeEntries('item', function (event) {
     'draconium',
     // mods not in the pack
     'manasteel', 'elementium', 'terrasteel', 'gaia_spirit', 'manyullyn', 'queens_slime', 'hepatizon', 'slimesteel',
-    'starmetal', 'rock_crystal', 'neutronium'
+    'starmetal', 'rock_crystal', 'neutronium',
+    // no ore line (Greyson 2026-12-09): aluminum (IE gone), iridium (MI route). Silver stays open: raw via 03p_ma_ore.js
+    'aluminum', 'iridium'
   ].forEach(function (n) {
     event.remove('mysticalagriculture:' + n + '_seeds')
     event.remove('mysticalagriculture:' + n + '_essence')
   })
   ;['mekanism:dimensional_stabilizer', 'advancedperipherals:chunk_controller', 'ars_nouveau:ritual_scrying',
     'ars_nouveau:scryer_scroll', 'twilightforest:ore_magnet', 'twilightforest:ore_meter',
-    'industrialforegoing:ore_laser_base', 'industrialforegoing:laser_drill', 'occultism:dimensional_mineshaft'
+    'occultism:dimensional_mineshaft'
   ].forEach(function (id) { event.remove(id) })
 })
 
@@ -66,4 +68,9 @@ RecipeViewerEvents.removeEntries('item', function (event) {
 RecipeViewerEvents.removeEntries('item', function (event) {
   ;['create_connected:fan_enriched_catalyst', 'create_connected:fan_transmutation_catalyst',
     'create_connected:fan_glooming_catalyst', 'create_connected:fan_soul_stripping_catalyst'].forEach(function (id) { event.remove(id) })
+})
+
+// Pipe compat audit (2026-12-09): Pipez Gas Pipe is inert, hide it (use Universal Pipe or Mekanism tubes).
+RecipeViewerEvents.removeEntries('item', function (event) {
+  event.remove('pipez:gas_pipe')
 })

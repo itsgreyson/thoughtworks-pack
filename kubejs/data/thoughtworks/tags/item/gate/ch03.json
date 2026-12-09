@@ -2,10 +2,6 @@
  "replace": false,
  "values": [
   {
-   "id": "immersiveengineering:glider",
-   "required": false
-  },
-  {
    "id": "enderio:glider",
    "required": false
   },

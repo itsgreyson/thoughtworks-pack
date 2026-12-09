@@ -32,7 +32,9 @@ ServerEvents.recipes(event => {
     'draconium',
     // mods not in the pack
     'manasteel', 'elementium', 'terrasteel', 'gaia_spirit', 'manyullyn', 'queens_slime', 'hepatizon', 'slimesteel',
-    'starmetal', 'rock_crystal', 'neutronium'
+    'starmetal', 'rock_crystal', 'neutronium',
+    // no ore line (Greyson 2026-12-09): aluminum (IE gone), iridium (MI route). Silver stays open: raw via 03p_ma_ore.js
+    'aluminum', 'iridium'
   ]
   CLOSED.forEach(n => {
     event.remove({ output: 'mysticalagriculture:' + n + '_seeds' })

@@ -485,6 +485,40 @@
        ]
       }
      ]
+    },
+    {
+     "type": "minecraft:item",
+     "name": "thoughtworks:lost_page",
+     "functions": [
+      {
+       "function": "minecraft:set_custom_data",
+       "tag": "{page:\"cd_13\",set:\"crew_days\"}"
+      },
+      {
+       "function": "minecraft:set_name",
+       "target": "item_name",
+       "name": {
+        "text": "Crew Days 13",
+        "italic": false
+       }
+      },
+      {
+       "function": "minecraft:set_lore",
+       "mode": "append",
+       "lore": [
+        {
+         "text": "Crew Days, Brann",
+         "color": "gray",
+         "italic": true
+        },
+        {
+         "text": "Use to bind it into the Field Guide.",
+         "color": "dark_gray",
+         "italic": false
+        }
+       ]
+      }
+     ]
     }
    ]
   }

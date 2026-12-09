@@ -2,13 +2,11 @@
   "mod_priorities": [
     "minecraft",
     "create",
-    "immersiveengineering",
     "mekanism",
     "modern_industrialization",
     "oritech",
     "ad_astra",
     "createaddition",
-    "industrialforegoing",
     "enderio",
     "powah",
     "steampowered"
@@ -41,7 +39,7 @@
   "ignored_recipe_types": [
     "cucumber:shaped_tag"
   ],
-  "ignored_recipe_ids": ["create:crushing/compat/immersiveengineering/coke_block"],
+  "ignored_recipe_ids": [],
   "recipe_viewer_hiding": true,
   "loot_unification": true,
   "ignored_loot_tables": []

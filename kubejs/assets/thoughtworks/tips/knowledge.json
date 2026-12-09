@@ -1,0 +1,17 @@
+{
+  "type": "tipsmod:simple",
+  "title": {
+    "text": "Elias's tip",
+    "color": "#E8B04A"
+  },
+  "text": {
+    "text": "Hold the Study Lens in one hand and a stack of what you want to learn in the other, then use the Forge. When it has finished thinking, your whole team knows that resource, and its seeds will work at the Infusion Altar."
+  },
+  "conditions": {
+    "advancements": {
+      "all_of": [
+        "thoughtworks:chapter/03"
+      ]
+    }
+  }
+}

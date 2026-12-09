@@ -1,0 +1,30 @@
+# Oritech generator boost (IE -> Oritech swap, Greyson 2026-12-08). Oritech's generators replace IE's power line in ch3-4.
+# Only the changed keys are listed; everything else keeps Oritech's defaults.
+[machineSettings]
+	[machineSettings.processingMachines]
+		[machineSettings.processingMachines.foundryData]
+			# Default 128. The Foundry is the first steel maker; its recipe time is raised in 03_steel_and_sparks.js instead.
+			energyPerTick = 128
+	[machineSettings.generators]
+		[machineSettings.generators.basicGeneratorData]
+			# Default 32
+			energyPerTick = 128
+			maxEnergyExtraction = 256
+		[machineSettings.generators.bioGeneratorData]
+			# Default 64
+			energyPerTick = 256
+		[machineSettings.generators.lavaGeneratorData]
+			# Default 64
+			energyPerTick = 256
+		[machineSettings.generators.fuelGeneratorData]
+			# Default 256
+			energyPerTick = 1024
+		[machineSettings.generators.steamEngineData]
+			# Default 1 (about 320 FE/t per boiler set)
+			steamToRfRatio = 3
+	[machineSettings.deepDrillConfig]
+		# Deep Drill (mid-game resource route, Greyson 2026-12-09). Default 20,000 FE buffer, 20 steps/ore, 1,024 FE/step (20,480 FE per ore).
+		# Now 200,000 FE per ore: one drill at 10,000 FE/t gives 1 ore/s; the drill spends whatever power it is given.
+		energyCapacity = 40000
+		stepsPerOre = 20
+		energyPerStep = 10000

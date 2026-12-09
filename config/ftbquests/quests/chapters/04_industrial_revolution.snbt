@@ -179,7 +179,7 @@
 			icon: { count: 1, id: "mekanism:steel_casing" }
 			id: "6D04000000000012"
 			rewards: [{ id: "6F047EBEF59D29A3", type: "xp", xp: 80 }]
-			tasks: [{ count: 20L, id: "6E04FACC3292CE7A", item: { count: 1, id: "mekanism:steel_casing" }, type: "item" }, { count: 52L, id: "6E04DDAF6815DC75", item: { count: 1, id: "immersiveengineering:concrete" }, type: "item" }, { count: 26L, id: "6E040DA8E6BF6B69", item: { count: 1, id: "chipped:hazard_yellow_concrete" }, type: "item" }, { count: 13L, id: "6E0433FC1A426AFC", item: { count: 1, id: "immersiveengineering:light_engineering" }, type: "item" }, { count: 41L, id: "6E04537953F0EA8F", item: { count: 1, id: "immersiveengineering:steel_scaffolding_standard" }, type: "item" }, { count: 6L, id: "6E0427A37207584B", item: { count: 1, id: "immersiveengineering:heavy_engineering" }, type: "item" }, { count: 6L, id: "6E0458EE26BB8FBD", item: { count: 1, id: "immersiveengineering:rs_engineering" }, type: "item" }, { count: 13L, id: "6E04F2CCEFFD3C03", item: { count: 1, id: "minecraft:rail" }, type: "item" }, { count: 6L, id: "6E043B0BE25670E9", item: { count: 1, id: "immersiveengineering:steel_fence" }, type: "item" }, { count: 2L, id: "6E04F088E83C74E9", item: { count: 1, id: "modular_machinery_reborn:inputbus_normal" }, type: "item" }, { count: 1L, id: "6E0446EC55DF4ED6", item: { count: 1, id: "modular_machinery_reborn:outputbus_normal" }, type: "item" }, { count: 1L, id: "6E04FED3D18A252E", item: { count: 1, id: "modular_machinery_reborn:energyinputhatch_normal" }, type: "item" }]
+			tasks: [{ count: 20L, id: "6E04FACC3292CE7A", item: { count: 1, id: "mekanism:steel_casing" }, type: "item" }, { count: 52L, id: "6E04DDAF6815DC75", item: { count: 1, id: "minecraft:gray_concrete" }, type: "item" }, { count: 26L, id: "6E040DA8E6BF6B69", item: { count: 1, id: "chipped:hazard_yellow_concrete" }, type: "item" }, { count: 13L, id: "6E0433FC1A426AFC", item: { count: 1, id: "oritech:iron_plating_block" }, type: "item" }, { count: 41L, id: "6E04537953F0EA8F", item: { count: 1, id: "oritech:metal_girder_block" }, type: "item" }, { count: 6L, id: "6E0427A37207584B", item: { count: 1, id: "oritech:machine_frame_block" }, type: "item" }, { count: 6L, id: "6E0458EE26BB8FBD", item: { count: 1, id: "oritech:carbon_plating_block" }, type: "item" }, { count: 13L, id: "6E04F2CCEFFD3C03", item: { count: 1, id: "minecraft:rail" }, type: "item" }, { count: 6L, id: "6E043B0BE25670E9", item: { count: 1, id: "oritech:metal_beam_block" }, type: "item" }, { count: 2L, id: "6E04F088E83C74E9", item: { count: 1, id: "modular_machinery_reborn:inputbus_normal" }, type: "item" }, { count: 1L, id: "6E0446EC55DF4ED6", item: { count: 1, id: "modular_machinery_reborn:outputbus_normal" }, type: "item" }, { count: 1L, id: "6E04FED3D18A252E", item: { count: 1, id: "modular_machinery_reborn:energyinputhatch_normal" }, type: "item" }]
 			x: 10.0d
 			y: 2.0d
 		}
@@ -310,6 +310,15 @@
 			tasks: [{ count: 4L, id: "6E044B85CA8C2C1B", item: { count: 1, id: "modern_industrialization:inductor" }, type: "item" }, { count: 4L, id: "6E043B5084E611B6", item: { count: 1, id: "modern_industrialization:resistor" }, type: "item" }, { count: 4L, id: "6E04E6BE0B519710", item: { count: 1, id: "modern_industrialization:capacitor" }, type: "item" }]
 			x: 10.0d
 			y: -8.0d
+		}
+		{
+			dependencies: ["6D04000000000001"]
+			hide_until_deps_visible: true
+			id: "6D04000000000024"
+			rewards: [{ id: "6F04C456BBAD1816", type: "xp", xp: 60 }]
+			tasks: [{ count: 1L, id: "6E04653B1D218B78", item: { count: 1, id: "thoughtworks:cultivation_controller_2" }, type: "item" }]
+			x: 1.5d
+			y: 0.0d
 		}
 	]
 	images: [

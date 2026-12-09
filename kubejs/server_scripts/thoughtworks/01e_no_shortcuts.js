@@ -7,7 +7,6 @@
 ServerEvents.recipes(event => {
   var gone = [
     // chunk loaders
-    'immersiveengineering:chunk_loader',
     'ars_additions:ritual_chunk_loading',
     'pneumaticcraft:chunkloader_upgrade',
     'mekanism:upgrade_anchor',
@@ -20,8 +19,7 @@ ServerEvents.recipes(event => {
     // review H5 (2026-12-07): leftovers
     'mekanism:dimensional_stabilizer', 'advancedperipherals:chunk_controller',
     'ars_nouveau:ritual_scrying', 'ars_nouveau:scryer_scroll',
-    // ore generators that are out (DESIGN.md: IF Laser Drill, Occultism Dimensional Mineshaft)
-    'industrialforegoing:ore_laser_base', 'industrialforegoing:laser_drill',
+    // ore generators that are out (DESIGN.md: Occultism Dimensional Mineshaft; IF is gone from the pack)
     'occultism:dimensional_mineshaft',
     // no recipe today (hill-chest loot only, overridden); removed by output too in case an update adds one
     'twilightforest:ore_magnet', 'twilightforest:ore_meter'

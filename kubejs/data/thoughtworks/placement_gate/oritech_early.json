@@ -1,0 +1,32 @@
+{
+ "_doc": "IE -> Oritech swap (2026-12-08, Greyson): exact Oritech ids open at chapter 3 (gate 2); the rest of oritech stays at the core default (ch4). Exact id beats namespace (core >= 0.1.65).",
+ "gate": {
+  "oritech:foundry_block": 2,
+  "oritech:pulverizer_block": 2,
+  "oritech:centrifuge_block": 2,
+  "oritech:basic_generator_block": 2,
+  "oritech:bio_generator_block": 2,
+  "oritech:lava_generator_block": 2,
+  "oritech:steam_engine_block": 2,
+  "oritech:steam_boiler_addon": 2,
+  "oritech:fuel_generator_block": 2,
+  "oritech:machine_core_1": 2,
+  "oritech:machine_core_2": 2,
+  "oritech:energy_pipe": 2,
+  "oritech:item_pipe": 2,
+  "oritech:fluid_pipe": 2,
+  "oritech:iron_plating_block": 2,
+  "oritech:nickel_plating_block": 2,
+  "oritech:machine_plating_block": 2,
+  "oritech:machine_frame_block": 2,
+  "oritech:metal_girder_block": 2,
+  "oritech:metal_beam_block": 2,
+  "oritech:industrial_glass_block": 2,
+  "oritech:ceiling_light": 2,
+  "oritech:powered_furnace_block": 2,
+  "oritech:pump_block": 2,
+  "oritech:small_storage_block": 2,
+  "oritech:small_tank_block": 2,
+  "oritech:deep_drill_block": 4
+ }
+}

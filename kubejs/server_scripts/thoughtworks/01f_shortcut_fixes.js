@@ -19,6 +19,8 @@ ServerEvents.recipes(event => {
   event.remove({ id: 'ironfurnaces:upgrades/upgrade_allthemodium' })
   event.remove({ id: 'ironfurnaces:upgrades/upgrade_vibranium' })
   event.remove({ id: 'ironfurnaces:upgrades/upgrade_unobtainium' })
+  // Greyson 2026-12-08: JEI shows 'redstone block -> Hexerei candle' (add_to_candle is a dynamic recipe that really needs a candle in the grid, but the listing misleads in the quest).
+  event.remove({ id: 'hexerei:candles/add_redstone_base_to_candle' })
   // Live report 2026-12-08: a log thrown on a Create saw gave random Big Cannons cast moulds (CBC cutting recipes take #minecraft:logs).
   // Removed until CBC gets its chapter; re-add then with a non-log input.
   event.remove({ type: 'create:cutting', id: /^createbigcannons:cutting\/[a-z_]*cast_mould$/ })

@@ -25,9 +25,9 @@ ServerEvents.recipes(event => {
 
   // Controller: plain parts + a Steel Frame, no sketch in the recipe (Greyson 2026-12-08) (each machine is built from
   // the tier part before it).
-  event.shaped(Item.of('modular_machinery_reborn:controller', '[modular_machinery_reborn:machine="thoughtworks:assembly_hall"]'),
+  if (false) event.shaped(Item.of('modular_machinery_reborn:controller', '[modular_machinery_reborn:machine="thoughtworks:assembly_hall"]'),
     ['PKP', 'CHC', 'PFP'],
-    { P: 'mekanism:steel_casing', K: 'mekanism:steel_casing', C: 'thoughtworks:neural_circuit_basic', H: 'immersiveengineering:rs_engineering', F: 'thoughtworks:steel_frame' }
+    { P: 'mekanism:steel_casing', K: 'mekanism:steel_casing', C: 'thoughtworks:neural_circuit_basic', H: 'oritech:machine_plating_block', F: 'thoughtworks:steel_frame' }
   ).id(ID('assembly_hall_controller'))
 
   // Industrial Core: 2 Steel Frames + an Advanced Neural Circuit + infused alloy + an Oritech motor + MI analog circuits.

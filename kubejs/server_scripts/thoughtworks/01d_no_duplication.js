@@ -5,7 +5,6 @@
 // Removed here: every other mob/item cloner. Placed blocks are not touched (the world resets at release).
 ServerEvents.recipes(event => {
   var gone = [
-    'industrialforegoing:mob_duplicator',     // IF: clones captured mobs from essence
     'modern_industrialization:replicator',    // MI: copies any item from UU matter
     'enderio:powered_spawner',                // EnderIO: spawns any soul-vial mob from power
     'draconicevolution:stabilized_spawner',   // DE: upgraded spawner for any mob soul

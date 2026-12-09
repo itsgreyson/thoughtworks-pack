@@ -1,0 +1,10 @@
+{
+ "_doc": "Power audit RESOURCE_BALANCE.md fixes 2+5 (Greyson 2026-12-08). Motors open ch9 with the Fluxfield; Ars sourcelinks: Vitalic ch4, Agronomic ch5, Alchemical ch6 (Volcanic, Mycelial stay ch2). Needs core 0.1.65 (exact ids).",
+ "gate": {
+  "botania:mana_motor": 8,
+  "ars_technica:source_motor": 8,
+  "ars_nouveau:vitalic_sourcelink": 3,
+  "ars_nouveau:agronomic_sourcelink": 4,
+  "ars_nouveau:alchemical_sourcelink": 5
+ }
+}

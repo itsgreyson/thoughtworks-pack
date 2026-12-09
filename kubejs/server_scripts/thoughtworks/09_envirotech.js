@@ -16,6 +16,8 @@ ServerEvents.recipes(event => {
   // ch9
   event.remove({ id: 'envirotech_legacy:m_multiblocks/m_lightning/lightning_cont_1' })
   event.shaped('envirotech_legacy:lightning_cont_1', ["CZC", "TRT", "TIT"], { R: 'envirotech_legacy:lightning_rod_insulated', T: '#c:storage_blocks/litherite', I: '#c:storage_blocks/iron', C: 'envirotech_legacy:interconnect', Z: 'thoughtworks:cortex_lunar' }).keepIngredient('thoughtworks:cortex_lunar').id('thoughtworks:envirotech/lightning_cont_1')
+  // RFTools is gone: its dimensional shards no longer exist, so these void ore miner recipes are dead
+  ;['nether', 'overworld', 'end'].forEach(d => event.remove({ id: 'envirotech_legacy:envirotech_legacy/void_ore_miner/rftoolsbase_dimensionalshard_' + d }))
   // ch10
   event.remove({ id: 'envirotech_legacy:m_multiblocks/m_void/m_ore/void_ore_miner_cont_1' })
   event.shaped('envirotech_legacy:void_ore_miner_cont_1', ["TDT", "ZdT", "ILI"], { T: '#c:storage_blocks/litherite', D: '#c:storage_blocks/diamond', d: 'envirotech_legacy:diode', L: '#envirotech_legacy:laser_lenses', I: 'envirotech_legacy:interconnect', Z: 'thoughtworks:cortex_power' }).keepIngredient('thoughtworks:cortex_power').id('thoughtworks:envirotech/void_ore_miner_cont_1')

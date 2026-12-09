@@ -10,7 +10,7 @@ ServerEvents.recipes(event => {
 // (Lunar Cortex = ch9 key, Power ch11, Living ch13) is kept, never consumed. Casing is bulk: 2 per craft.
 ServerEvents.recipes(event => {
   event.shaped('2x thoughtworks:spire_casing', ['LSL', 'SCS', 'LSL'], {
-    L: '#c:plates/lead', S: '#c:plates/steel', C: 'immersiveengineering:concrete_leaded'
+    L: '#c:plates/lead', S: '#c:plates/steel', C: 'chipped:hazard_yellow_concrete'
   })
   event.shaped('thoughtworks:spire_core', ['RPR', 'PCP', 'RPR'], {
     R: 'mekanism:alloy_reinforced', P: '#c:plates/lead', C: 'thoughtworks:spire_casing'

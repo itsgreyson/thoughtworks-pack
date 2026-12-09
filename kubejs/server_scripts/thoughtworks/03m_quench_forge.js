@@ -26,18 +26,18 @@ ServerEvents.recipes(event => {
   var WATER = n => ({ type: 'modular_machinery_reborn:fluid', mode: 'input', fluid: { tag: 'minecraft:water', amount: n } })
 
   // Controller: plain parts only, no sketch in the recipe (Greyson 2026-12-08: players throw sketches away).
-  event.shaped(Item.of('modular_machinery_reborn:controller', '[modular_machinery_reborn:machine="thoughtworks:quench_forge"]'),
+  if (false) event.shaped(Item.of('modular_machinery_reborn:controller', '[modular_machinery_reborn:machine="thoughtworks:quench_forge"]'),
     ['PKP', 'BHB', 'PCP'],
-    { P: '#c:plates/steel', K: '#c:plates/steel', B: 'immersiveengineering:blastbrick', H: 'immersiveengineering:heavy_engineering', C: 'immersiveengineering:component_steel' }
+    { P: '#c:plates/steel', K: '#c:plates/steel', B: 'minecraft:nether_bricks', H: 'oritech:machine_frame_block', C: 'oritech:magnetic_coil' }
   ).id(ID('quench_forge_controller'))
-  // Energy input hatch without modularium (it needs glowstone): an IE LV capacitor in steel. 8,192 FE buffer, 512 FE/t.
+  // Energy input hatch without modularium (it needs glowstone): a Create capacitor in steel. 8,192 FE buffer, 512 FE/t.
   event.shaped('modular_machinery_reborn:energyinputhatch_normal', [' W ', 'PCP', ' S '],
-    { W: 'immersiveengineering:coil_lv', P: '#c:plates/steel', C: 'immersiveengineering:capacitor_lv', S: 'immersiveengineering:sheetmetal_steel' }).id(ID('energy_hatch'))
+    { W: 'oritech:magnetic_coil', P: '#c:plates/steel', C: 'createaddition:capacitor', S: '#c:plates/steel' }).id(ID('energy_hatch'))
 
   // Steel Frame: 4 plates + 4 rods + a steel component + a synaptic plate, quenched. 20 s, 128 FE/t, 250 mB water.
   mmrCustom(event, {
     type: 'modular_machinery_reborn:machine_recipe', machine: 'thoughtworks:quench_forge', time: 400,
-    requirements: [STAG('c:plates/steel', 4), STAG('c:rods/steel', 4), SIN('immersiveengineering:component_steel', 1),
+    requirements: [STAG('c:plates/steel', 4), STAG('c:rods/steel', 4), SIN('oritech:magnetic_coil', 1),
       SIN('thoughtworks:synaptic_alloy_plate', 1), FE(128), WATER(250), SOUT('thoughtworks:steel_frame', 1)]
   }).id(ID('steel_frame'))
 
