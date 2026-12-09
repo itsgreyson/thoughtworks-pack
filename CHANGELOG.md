@@ -3,6 +3,10 @@
 Newest first. One entry per server deploy (restart or reload). "Restart" entries need a client relaunch to pick up the
 pack update; "reload" entries are live without one unless they say so. Times are UTC.
 
+## 2026-12-09 06:39 · restart · core 0.1.81
+Clients need the pack update and a relaunch (new core jar).
+- **Modular Routers** now really open in chapter 3 (the core had them locked until chapter 5), and a router needs a basic neural circuit to craft.
+
 ## 2026-12-09 05:53 · reload
 Live, no relaunch needed.
 - Mekanism uranium processing is capped 1:1 for now.
