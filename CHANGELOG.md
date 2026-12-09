@@ -3,6 +3,11 @@
 Newest first. One entry per server deploy (restart or reload). "Restart" entries need a client relaunch to pick up the
 pack update; "reload" entries are live without one unless they say so. Times are UTC.
 
+## 2026-12-09 05:53 · reload
+Live, no relaunch needed.
+- Mekanism uranium processing is capped 1:1 for now.
+- Platinum, silicon, ruby, sapphire, peridot, aquamarine and steeleaf can now be studied at the Forge.
+
 ## 2026-12-09 05:44 · restart · core 0.1.80
 Clients need the pack update and a relaunch (new core jar, mods removed).
 - **Removed mods:** all of RFTools (Builder, Utility, Power, Base) and McJtyLib are gone, along with three unused library mods (HammerLib, Citadel, LibX). Placed RFTools blocks disappear.
