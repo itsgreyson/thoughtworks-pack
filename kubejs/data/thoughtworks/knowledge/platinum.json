@@ -1,0 +1,7 @@
+{
+ "chapter": 4,
+ "items": ["#c:raw_materials/platinum", "#c:ores/platinum"],
+ "seeds": ["mysticalagriculture:platinum_seeds"],
+ "sources": ["study"],
+ "niche": "mystical_agriculture"
+}

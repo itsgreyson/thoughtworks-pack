@@ -1,0 +1,7 @@
+{
+ "chapter": 5,
+ "items": ["irons_jewelry:ruby"],
+ "seeds": ["mysticalagriculture:ruby_seeds"],
+ "sources": ["study"],
+ "niche": "mystical_agriculture"
+}

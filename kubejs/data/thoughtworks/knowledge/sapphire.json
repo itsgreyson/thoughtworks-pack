@@ -1,0 +1,7 @@
+{
+ "chapter": 5,
+ "items": ["irons_jewelry:sapphire", "iceandfire:sapphire_gem"],
+ "seeds": ["mysticalagriculture:sapphire_seeds"],
+ "sources": ["study"],
+ "niche": "mystical_agriculture"
+}

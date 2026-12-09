@@ -15,6 +15,14 @@ ServerEvents.recipes(event => {
   // gave ore -> 2-3 raw, raw -> dust 3:4, copper ore -> 12 dust. That is a 3-4x ore line from ch0, so Oritech stays the only ore line.
   // Plate/rod/ring hammer recipes (01c_no_hand_tools) are not touched.
   event.remove({ type: 'modern_industrialization:forge_hammer', id: /^modern_industrialization:materials\/.*forge_hammer\/.*(ore_to_|raw_metal_to_)/ })
+  // Uranium (replay audit 2026-12-09): Oritech pulverizer/grinder caps live in 04e_ore_caps.js (shortcut thread); this is only the Mekanism part.
+  // Mekanism enriching gave raw 3 -> 4 dust; capped to 1:1 like every other metal.
+  event.remove({ id: 'mekanism:processing/uranium/dust/from_raw_ore' })
+  event.custom({ type: 'mekanism:enriching', input: { tag: 'c:raw_materials/uranium', count: 1 }, output: { id: 'mekanism:dust_uranium', count: 1 } })
+    .id('mekanism:processing/uranium/dust/from_raw_ore')
+  event.remove({ id: 'mekanism:processing/uranium/dust/from_raw_block' })
+  event.custom({ type: 'mekanism:enriching', input: { tag: 'c:storage_blocks/raw_uranium', count: 1 }, output: { id: 'mekanism:dust_uranium', count: 9 } })
+    .id('mekanism:processing/uranium/dust/from_raw_block')
   var sheol = { amount: 250, fluid: 'oritech:still_sheol_fire' }
   var lava = [{ amount: 100, fluid: 'minecraft:lava' }]
 

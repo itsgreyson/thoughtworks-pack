@@ -1,0 +1,7 @@
+{
+ "chapter": 4,
+ "items": ["#c:silicon", "#c:gems/silicon"],
+ "seeds": ["mysticalagriculture:silicon_seeds"],
+ "sources": ["study"],
+ "niche": "mystical_agriculture"
+}

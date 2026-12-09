@@ -3898,6 +3898,34 @@ file = "kubejs/data/thoughtworks/function/events/ch5_meteor_warn.mcfunction"
 hash = "4e435413a212013698e8e1603c44b4dc8de8140bad92a07b5708ab177cdb4d15"
 
 [[files]]
+file = "kubejs/data/thoughtworks/knowledge/aquamarine.json"
+hash = "828343b6d1448d3868a01437b2d2e59b81e3b278201e16257415c0da0aedcec3"
+
+[[files]]
+file = "kubejs/data/thoughtworks/knowledge/peridot.json"
+hash = "6577c51e6406eb428a65b68741352ffc86de2203429e24112556939aa414f3ac"
+
+[[files]]
+file = "kubejs/data/thoughtworks/knowledge/platinum.json"
+hash = "bbc8c59e7f1ed47a87f8cae0b2202328165c3d146cfcb1dc0d79d1a284a0d19e"
+
+[[files]]
+file = "kubejs/data/thoughtworks/knowledge/ruby.json"
+hash = "2a90a1a8d292c8664195825c3952eed47f570d03e0d2819a37bce7dcf840b91f"
+
+[[files]]
+file = "kubejs/data/thoughtworks/knowledge/sapphire.json"
+hash = "6c08082378a0b0b41921b9bd3732cc756bf0cf173bbf8d7960f9c3f4ee40050e"
+
+[[files]]
+file = "kubejs/data/thoughtworks/knowledge/silicon.json"
+hash = "9aec552732117eb5096d99a9bf7a92d08bc6899fe2b3ef1de8d1881ab8f97527"
+
+[[files]]
+file = "kubejs/data/thoughtworks/knowledge/steeleaf.json"
+hash = "e8c8f81031ef905e533dae7547a35f844fc0120ca74803768ef88814e1edf2d1"
+
+[[files]]
 file = "kubejs/data/thoughtworks/loot_modifiers/elder_scale.json"
 hash = "7c3f7ce8fb942e0b55006570b29a5c10b56b95d96788c9dd48fa52362918bda7"
 
@@ -4523,7 +4551,7 @@ hash = "5f9199c304b17f7e6a77bbf1d683fd28b5f90cc57bc44ecbe644df5384ce28d1"
 
 [[files]]
 file = "kubejs/server_scripts/thoughtworks/04d_oritech_ore_ladder.js"
-hash = "b120c901ebe03f8465f93b58b33d921d43ae7233c18df40baff1f192a08de599"
+hash = "92c4180692c5a0888405e0217715c011c22368f3ded8d20903fd0b178ce66cc7"
 
 [[files]]
 file = "kubejs/server_scripts/thoughtworks/04e_ore_caps.js"
