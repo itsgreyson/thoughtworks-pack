@@ -9,7 +9,7 @@ var TW_GATES = {
   'thoughtworks:cortex_industrial': ['aeronautics:adjustable_burner', 'aeronautics:propeller_bearing', 'aeronautics:gyroscopic_propeller_bearing', 'aeronautics:smart_propeller', 'aeronautics:andesite_propeller', 'aeronautics:steam_vent'],
   'thoughtworks:neural_circuit_basic': ['mekanism:metallurgic_infuser', 'mekanism:steel_casing', 'simplyjetpacks:leather_strap', 'ironjetpacks:strap',
     'modern_industrialization:bronze_machine_casing', 'modern_industrialization:basic_machine_hull', 'modern_industrialization:bronze_boiler',
-    'envirotech_legacy:solar_cont_1', 'thoughtworks:scrubber_controller', 'mysticalagriculture:prudentium_essence'],
+    'envirotech_legacy:solar_cont_1', 'thoughtworks:scrubber_controller', 'mysticalagriculture:prudentium_essence', 'modularrouters:modular_router'],
   'thoughtworks:cortex_arcane': ['mysticalagriculture:infusion_altar', 'enderio:void_chassis', 'botania:apothecary_default', 'botania:apothecary_deepslate',
     'botania:apothecary_blackstone', 'botania:apothecary_nether_brick', 'botania:apothecary_red_nether_brick', 'botania:apothecary_mossy'],
   'thoughtworks:cortex_network': ['mysticalagriculture:tertium_essence'],

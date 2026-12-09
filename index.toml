@@ -4146,6 +4146,10 @@ file = "kubejs/data/thoughtworks/placement_gate/magic_ch7_ch12.json"
 hash = "1ef855f3b34a2d8d9c43b134715919a1850ec22f4057a28a4fad583c29fc8caf"
 
 [[files]]
+file = "kubejs/data/thoughtworks/placement_gate/modular_routers.json"
+hash = "11ca98503d2abb95914d45316d75c73156675da4e0878ef6a9fc5b6ae65c0dee"
+
+[[files]]
 file = "kubejs/data/thoughtworks/placement_gate/oritech_early.json"
 hash = "ec85448d19b13336ccd8f80358a0f605c4354c5033765837e0943a6a0c442b07"
 
@@ -4578,6 +4582,10 @@ file = "kubejs/server_scripts/thoughtworks/05_deep_drill.js"
 hash = "2b08086133aff388c767300c318eff6c3b54cc1e00dfa225aec54f63a035c751"
 
 [[files]]
+file = "kubejs/server_scripts/thoughtworks/05_modular_routers.js"
+hash = "f9db4b7b5e23d0657c8b20c559668294c248175d34205d8bc26c95c4fcd0447d"
+
+[[files]]
 file = "kubejs/server_scripts/thoughtworks/06_mod_entries.js"
 hash = "a5ef6a8081cc42fc9fc574a0415fe596b42c908c1c1be09c53f2697cf4fa3b22"
 
@@ -4639,7 +4647,7 @@ hash = "a284eafdd019d8be685d9ddd4fd717d79b71c4efbadb0e1d9bc6b74768de8708"
 
 [[files]]
 file = "kubejs/server_scripts/thoughtworks/99_gate_selftest.js"
-hash = "ebc3ab404e623e9572e4417d4d41f32e006020d33c81dbd2e935440387f93226"
+hash = "ac67454b6d6362f6c1144ede48ed790b0237d91776f3dfcf5ceb6d3df6164dcf"
 
 [[files]]
 file = "kubejs/server_scripts/thoughtworks/astralsorcery_bees.js"
