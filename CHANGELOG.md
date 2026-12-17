@@ -3,7 +3,12 @@
 Newest first. One entry per server deploy (restart or reload). "Restart" entries need a client relaunch to pick up the
 pack update; "reload" entries are live without one unless they say so. Times are UTC.
 
-## 2026-12-17 18:41 UTC · restart · core 0.1.90
+## 2026-12-17 20:58 UTC · restart · core 0.1.91
+Clients need the pack update and a relaunch (new core jar, new items).
+- **Chapter 1 is longer:** bigger stockpiles (60 leather, 30 string, 30 black dye), the Forge eats the fabric you brew, and Ring I needs a part guarded by the Rusted Sentinel, found through a survey marker in abandoned mineshafts. A lost Sentinel's Escapement can be earned again: markers keep dropping until you hold Ring I. Two new chapter 1 quests. Teams in the middle of chapter 1 see the higher counts.
+- **Waystones** open in chapter 2 again (the earlier note saying chapter 1 was a mistake).
+
+## 2026-12-17 18:41 · restart · core 0.1.90
 Clients need the pack update and a relaunch (new core jar, three mods removed, new startup config). Client memory now defaults to 8 GB.
 - **Removed mods:** Occultism, Ars Ocultas, Simply Jetpacks and Immersive Engineering (with Immersive Petroleum), Industrial Foregoing, RFTools and the libraries behind them. Placed blocks from those mods disappear. Existing built Quench Forges and Assembly Halls must be rebuilt.
 - **Chapter 0, The Awakening:** the Forge hands out Nature's Compass after three diamonds, herb quests move to chapter 1, and each chapter finale needs all required quests. Quests hand out food, iron and gold as rewards. Waystones open in chapter 1.

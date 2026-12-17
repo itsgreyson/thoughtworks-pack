@@ -23,7 +23,7 @@
       "ingredient": {
         "item": "hexerei:infused_fabric"
       },
-      "every": 600
+      "every": 200
     }
   ],
   "result": {

@@ -1,0 +1,12 @@
+{
+  "criteria": {
+    "has_ring": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          { "items": "thoughtworks:forge_ring_01" }
+        ]
+      }
+    }
+  }
+}

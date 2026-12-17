@@ -1,0 +1,7 @@
+{
+ "type": "neoforge:add_table",
+ "table": "thoughtworks:survey_marker",
+ "conditions": [
+  {"condition": "neoforge:loot_table_id", "loot_table_id": "minecraft:chests/abandoned_mineshaft"}
+ ]
+}

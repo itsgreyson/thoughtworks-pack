@@ -1,0 +1,74 @@
+// Thoughtworks ch1: the Rusted Sentinel (Greyson 2026-12-17: ch1 exploration item with a clue, plus a small elite boss).
+// Flow: a Survey Marker turns up in abandoned mineshaft chests (loot modifier survey_marker, 30% per chest). Using it on
+// a block summons Elias's Rusted Sentinel (a husk with absolute stats and two buffs). Its loot table drops the Sentinel's
+// Escapement, which the Ring Cradle's Ring I recipe needs (01_cogs_and_candles.js). Killing it unlocks the advancement
+// thoughtworks:quest/sentinel_slain for the killer and online team mates, which stops further markers from dropping.
+// Apotheosis elites cannot be summoned on demand (spawn weights only), so this one is scripted.
+var TW_W_HP = 120
+var TW_W_MAXMULT = 3.0
+
+function twwTeamMembers(player) {
+  try {
+    var api = Java.loadClass('dev.ftb.mods.ftbteams.api.FTBTeamsAPI').api()
+    if (api != null && api.isManagerLoaded()) {
+      var team = api.getManager().getTeamForPlayer(player).orElse(null)
+      if (team != null) return team.getOnlineMembers()
+    }
+  } catch (err) { console.warn('[ch1] FTB Teams lookup failed: ' + err) }
+  return [player]
+}
+
+// Summons the Sentinel at (x, y, z) for `player`; returns false (with a message) when it cannot.
+function twSummonSentinel(player, level, x, y, z) {
+  if (String(level.dimension) != 'minecraft:overworld') {
+    player.tell(Text.gray("The marker is cold. Elias drew this one for the Overworld."))
+    return false
+  }
+  // one Sentinel at a time near the spot
+  var near = level.getEntitiesWithin(AABB.of(x - 48, y - 24, z - 48, x + 48, y + 24, z + 48))
+  for (var i = 0; i < near.length; i++) {
+    if (near[i].tags.contains('tw_sentinel')) {
+      player.tell(Text.gray('The Sentinel is already awake. Deal with it first.'))
+      return false
+    }
+  }
+  // +50% HP per extra player within 64 blocks (same rule as chapter bosses), max 3x
+  var others = 0
+  level.server.players.forEach(function (o) {
+    if (o != player && o.distanceToSqr(player) < 64 * 64) others++
+  })
+  var hp = Math.round(TW_W_HP * Math.min(TW_W_MAXMULT, 1 + 0.5 * others))
+  var nbt = '{CustomName:\'{"text":"The Rusted Sentinel","color":"gold"}\',CustomNameVisible:1b,PersistenceRequired:1b,Glowing:1b,' +
+    'Tags:["tw_sentinel"],DeathLootTable:"thoughtworks:sentinel_escapement",Health:' + hp + 'f,' +
+    'attributes:[{id:"minecraft:generic.max_health",base:' + hp + '},{id:"minecraft:generic.attack_damage",base:7},' +
+    '{id:"minecraft:generic.armor",base:8},{id:"minecraft:generic.knockback_resistance",base:0.6}],' +
+    'active_effects:[{id:"minecraft:resistance",amplifier:0,duration:-1,show_particles:0b},{id:"minecraft:speed",amplifier:0,duration:-1,show_particles:0b}],' +
+    'ArmorItems:[{id:"minecraft:iron_boots",count:1},{id:"minecraft:iron_leggings",count:1},{id:"minecraft:iron_chestplate",count:1},{id:"minecraft:iron_helmet",count:1}],' +
+    'HandItems:[{id:"minecraft:iron_sword",count:1},{}],ArmorDropChances:[0f,0f,0f,0f],HandDropChances:[0f,0f]}'
+  level.server.runCommandSilent('summon minecraft:husk ' + x + ' ' + y + ' ' + z + ' ' + nbt)
+  level.server.runCommandSilent('playsound minecraft:block.anvil.destroy block @a ' + x + ' ' + y + ' ' + z + ' 1 0.6')
+  level.server.runCommandSilent('particle minecraft:smoke ' + x + ' ' + (y + 1) + ' ' + z + ' 0.4 0.8 0.4 0.02 40 force')
+  player.tell(Text.gold('Gears grind under the ground. Something old stands up.'))
+  return true
+}
+
+BlockEvents.rightClicked(function (event) {
+  var player = event.player
+  if (player == null || String(event.hand) != 'MAIN_HAND') return
+  var held = player.mainHandItem
+  if (held.id != 'thoughtworks:survey_marker') return
+  var p = event.block.pos
+  if (twSummonSentinel(player, event.level, p.x + 0.5, p.y + 1, p.z + 0.5) && !player.creative) held.shrink(1)
+  event.cancel()
+})
+
+EntityEvents.death(function (event) {
+  var e = event.entity
+  if (e == null || !e.tags.contains('tw_sentinel')) return
+  var src = event.source.actual
+  if (src == null || !src.isPlayer()) return
+  twwTeamMembers(src).forEach(function (m) {
+    m.unlockAdvancement('thoughtworks:quest/sentinel_slain')
+    m.tell(Text.gold('The Sentinel stills. Something clockwork rolls out of the wreck.'))
+  })
+})

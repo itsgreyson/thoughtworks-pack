@@ -145,7 +145,8 @@ ServerEvents.recipes(event => {
   // Elias's Ring Cradle (Modular Machinery Reborn + Create addon, DESIGN_MULTIBLOCKS_EARLY.md): the ch1 multiblock.
   // It makes every Empty Cortex Shell and Forge Ring I from the same parts as the old Mechanical Crafter recipes,
   // and runs on Create rotation (kinetic hatch). Machine: kubejs/data/thoughtworks/machines/ring_cradle.json.
-  // Until MMR + mmrcreate are in the pack, the old Mechanical Crafter recipes below stay as the fallback.
+  // Until MMR + mmrcreate are in the pack, the old Mechanical Crafter recipes below stay as the fallback (they do not
+  // need the Sentinel's Escapement: MMR is a hard pack dependency, so the fallback never runs live).
   var CRADLE = Platform.isLoaded('modular_machinery_reborn') && Platform.isLoaded('mmrcreate')
   var IN = (id, n) => ({ type: 'modular_machinery_reborn:item', mode: 'input', sized_ingredient: { ingredient: { item: id }, count: n } })
   var OUT = (id, n) => ({ type: 'modular_machinery_reborn:item', mode: 'output', sized_ingredient: { ingredient: { item: id }, count: n } })
@@ -197,7 +198,7 @@ ServerEvents.recipes(event => {
       requirements: [IN('create:brass_sheet', 2), IN('create:precision_mechanism', 2), IN('create:electron_tube', 1),
         IN('create:brass_casing', 2), IN('farmersdelight:roast_chicken_block', 1), IN('ironfurnaces:iron_furnace', 1),
         IN('cookingforblockheads:cooking_table', 1), IN('cookingforblockheads:white_oven', 1), IN('hexerei:crystal_ball', 1),
-        IN('functionalstorage:storage_controller', 1), IN('sophisticatedbackpacks:backpack', 1), IN('hexerei:candelabra', 1),
+        IN('functionalstorage:storage_controller', 1), IN('sophisticatedbackpacks:backpack', 1), IN('hexerei:candelabra', 1), IN('thoughtworks:sentinel_escapement', 1),
         SPIN(128), OUT(RING1, 1)]
     }).id(ID('forge_ring_01'))
   } else {

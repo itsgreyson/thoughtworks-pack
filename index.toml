@@ -104,7 +104,7 @@ hash = "35beb4c320d2b7b93370b2db3e8b036d37d974b1a64c9424f385e5c303680ab6"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/01_cogs_and_candles.snbt"
-hash = "46981939fc617729a783e01ecc7307a44308ab912e39c1bbbfb9d278f9c40072"
+hash = "b3fc31bb7822fd3e8c54c3b55acda0071382b7205badad9ebd8ebe604c277b53"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/02_arcane_awakening.snbt"
@@ -140,7 +140,7 @@ hash = "4c79be07014b3b3d3384822724bcd1cc6b79cb8fb824a99271187845064101cb"
 
 [[files]]
 file = "config/ftbquests/quests/lang/en_us.snbt"
-hash = "972d3167278295a13d8d8b50684efc9b166f2e7450950d9ed2f1a15dab0709e5"
+hash = "1e627d1e1151121dfda55bb722a4259cac54ff1d7bded8c70aff62f6847eeac7"
 
 [[files]]
 file = "config/iceandfire/iaf-client.json"
@@ -2207,7 +2207,7 @@ hash = "11cf30e5c364bdb4f3b1fcb780344dbe4fd95668252f6c0756108303fe338295"
 
 [[files]]
 file = "kubejs/data/neoforge/loot_modifiers/global_loot_modifiers.json"
-hash = "f935bbe8401df68817df61405b091f45a60c36d9cf458af991e726b23e839303"
+hash = "e2efd95f2dceeed3cb788d1adef6862b20dcb882dd25997242cc90fbedd6b8ae"
 
 [[files]]
 file = "kubejs/data/neovitae/loot_table/chests/mines/decent_loot.json"
@@ -3974,6 +3974,14 @@ file = "kubejs/data/thoughtworks/advancement/quest/recall_scroll.json"
 hash = "1c7099447dde3897c351d59ff8ead806d715fe84a0db45250bf5e06f52e16dc7"
 
 [[files]]
+file = "kubejs/data/thoughtworks/advancement/quest/ring1_made.json"
+hash = "30dd9a5589965ccd5a05947c49232aefa59989b4e46fe35820416bb9d4522f37"
+
+[[files]]
+file = "kubejs/data/thoughtworks/advancement/quest/sentinel_slain.json"
+hash = "1c7099447dde3897c351d59ff8ead806d715fe84a0db45250bf5e06f52e16dc7"
+
+[[files]]
 file = "kubejs/data/thoughtworks/boss_scaling/default.json"
 hash = "3370206e59569f41ffe27bb763a6ae200932e21302b432ada6d679836e63a4c1"
 
@@ -4130,6 +4138,10 @@ file = "kubejs/data/thoughtworks/loot_modifiers/outpost_ch13.json"
 hash = "712649acc97fb581cbe2e0dbc36a76a0fa793c13906846d0750ad99b23f4c0ea"
 
 [[files]]
+file = "kubejs/data/thoughtworks/loot_modifiers/survey_marker.json"
+hash = "ec2bff7e2a757e2d19fa00aa0e207c45871eb724465907c63ee762d60fc2571b"
+
+[[files]]
 file = "kubejs/data/thoughtworks/loot_table/elder_scale.json"
 hash = "5de6bc6dd9149fe7136cb6be208cf9f2b1c6aa3bba3f1b13c5fc342d8a94ab98"
 
@@ -4218,6 +4230,14 @@ file = "kubejs/data/thoughtworks/loot_table/outposts/ch13.json"
 hash = "467c6509965c81f9c38185fdab72f3223cb3a881d98ccc07cbf4fac45ce368ce"
 
 [[files]]
+file = "kubejs/data/thoughtworks/loot_table/sentinel_escapement.json"
+hash = "413c1f3f5e07b5717eb6c996b5bf2118b78431440730a5df0799d50071503ca0"
+
+[[files]]
+file = "kubejs/data/thoughtworks/loot_table/survey_marker.json"
+hash = "93b4c348c1cc403c4bce911c7c5ffe6868f1b1fa8d370de5e129fa1e2e6df5a8"
+
+[[files]]
 file = "kubejs/data/thoughtworks/machines/assembly_hall.json"
 hash = "7d46f921cda6517fc027fe330d2b37f7abcabcba8dc098191e464355b6d15c7e"
 
@@ -4303,7 +4323,7 @@ hash = "ebb4bdf43405556b18176f46f89e766f4357bf9432ad37509211a5364a2b7df9"
 
 [[files]]
 file = "kubejs/data/thoughtworks/recipe/forge/stage_01.json"
-hash = "d5ca2a7406ce0f25de3a8ccbd745561d61af20f0d178663307f9505006ba0572"
+hash = "fc359a57e8fddf9855ac720178e4495f79e8716ddf148298760f8d526e5c9f74"
 
 [[files]]
 file = "kubejs/data/thoughtworks/recipe/forge/stage_02.json"
@@ -4607,7 +4627,7 @@ hash = "ed77d01e3fa6bc2a3b31719b6c17846b8bbc288a4ded543c0e1978b58ea68d20"
 
 [[files]]
 file = "kubejs/server_scripts/thoughtworks/01_cogs_and_candles.js"
-hash = "8cc2b6b1332ac1c48b95ea236070b8bfa0ec5f2b7e0eb991a9979c12bc2967f9"
+hash = "7b3ff79d82f58a7595e0fd215caa64fb684821c00828cbabb1d915fb4d222e53"
 
 [[files]]
 file = "kubejs/server_scripts/thoughtworks/01b_basics.js"
@@ -4636,6 +4656,10 @@ hash = "71e3f3d3a5b43705835211cb30d3f95d1a4161fbee3658c5a0bb76350183b811"
 [[files]]
 file = "kubejs/server_scripts/thoughtworks/01g_toms_early.js"
 hash = "646073d9d52e2b21e4e02f48b1de0387d012b067007f23da37c0930858306b82"
+
+[[files]]
+file = "kubejs/server_scripts/thoughtworks/01h_sentinel.js"
+hash = "e703e3d03be306f22e18155b6cf34042bc8dbcdfeb1a552ebd9844776f66031d"
 
 [[files]]
 file = "kubejs/server_scripts/thoughtworks/02_arcane_awakening.js"
@@ -4827,7 +4851,7 @@ hash = "342dc15a863cd3a4b162bd0cb1594c83e2c5cc04a534c66c8b049c400e119adb"
 
 [[files]]
 file = "kubejs/startup_scripts/thoughtworks_items.js"
-hash = "48e5ea7e63eb36aebad306010c42142ca58ecbb96fa140b57ec9bbca3ea90598"
+hash = "abd2c0b0cb6c5b354d465c2d72e610a0e1ceafdf740fff29c1edebbb35160a10"
 
 [[files]]
 file = "mods/aces-spell-utils.pw.toml"
@@ -6110,8 +6134,8 @@ hash = "cf08653612ce37b29ebabf07c5dfce80c493927d4cb7760d68a361738fb54d1d"
 metafile = true
 
 [[files]]
-file = "mods/thoughtworks-0.1.90.jar"
-hash = "a67fa913021190bf5d7b69628af1c7441d9f0144ed48126285cc5f452a53b9aa"
+file = "mods/thoughtworks-0.1.91.jar"
+hash = "4d5c1c7271eca4b1d31728eaf9169035a848e3e06b04ed349d2b3f22de537256"
 
 [[files]]
 file = "mods/tips.pw.toml"
