@@ -19834,6 +19834,2616 @@
     "nutritional:fruit": 0.9828,
     "nutritional:protein": 0.3172
    }
+  },
+  "quark:ancient_fruit": {
+   "neoforge:conditions": [
+    {
+     "type": "neoforge:mod_loaded",
+     "modid": "quark"
+    }
+   ],
+   "scales": {
+    "nutritional:fruit": 1.0
+   }
+  },
+  "garnished:cashew": {
+   "neoforge:conditions": [
+    {
+     "type": "neoforge:mod_loaded",
+     "modid": "garnished"
+    }
+   ],
+   "scales": {
+    "nutritional:protein": 1.0
+   }
+  },
+  "garnished:cinder_cashew": {
+   "neoforge:conditions": [
+    {
+     "type": "neoforge:mod_loaded",
+     "modid": "garnished"
+    }
+   ],
+   "scales": {
+    "nutritional:protein": 1.0
+   }
+  },
+  "garnished:melted_cinder_cashew": {
+   "neoforge:conditions": [
+    {
+     "type": "neoforge:mod_loaded",
+     "modid": "garnished"
+    }
+   ],
+   "scales": {
+    "nutritional:protein": 1.0
+   }
+  },
+  "garnished:cinder_cashew_speed": {
+   "neoforge:conditions": [
+    {
+     "type": "neoforge:mod_loaded",
+     "modid": "garnished"
+    }
+   ],
+   "scales": {
+    "nutritional:protein": 1.0
+   }
+  },
+  "garnished:sweetened_cashew": {
+   "neoforge:conditions": [
+    {
+     "type": "neoforge:mod_loaded",
+     "modid": "garnished"
+    }
+   ],
+   "scales": {
+    "nutritional:protein": 0.65,
+    "nutritional:grain": 0.65
+   }
+  },
+  "garnished:chocolate_glazed_cashew": {
+   "neoforge:conditions": [
+    {
+     "type": "neoforge:mod_loaded",
+     "modid": "garnished"
+    }
+   ],
+   "scales": {
+    "nutritional:protein": 0.65,
+    "nutritional:grain": 0.65
+   }
+  },
+  "garnished:honeyed_cashew": {
+   "neoforge:conditions": [
+    {
+     "type": "neoforge:mod_loaded",
+     "modid": "garnished"
+    }
+   ],
+   "scales": {
+    "nutritional:protein": 0.65,
+    "nutritional:grain": 0.65
+   }
+  },
+  "garnished:walnut": {
+   "neoforge:conditions": [
+    {
+     "type": "neoforge:mod_loaded",
+     "modid": "garnished"
+    }
+   ],
+   "scales": {
+    "nutritional:protein": 1.0
+   }
+  },
+  "garnished:cinder_walnut": {
+   "neoforge:conditions": [
+    {
+     "type": "neoforge:mod_loaded",
+     "modid": "garnished"
+    }
+   ],
+   "scales": {
+    "nutritional:protein": 1.0
+   }
+  },
+  "garnished:melted_cinder_walnut": {
+   "neoforge:conditions": [
+    {
+     "type": "neoforge:mod_loaded",
+     "modid": "garnished"
+    }
+   ],
+   "scales": {
+    "nutritional:protein": 1.0
+   }
+  },
+  "garnished:cinder_walnut_strength": {
+   "neoforge:conditions": [
+    {
+     "type": "neoforge:mod_loaded",
+     "modid": "garnished"
+    }
+   ],
+   "scales": {
+    "nutritional:protein": 1.0
+   }
+  },
+  "garnished:sweetened_walnut": {
+   "neoforge:conditions": [
+    {
+     "type": "neoforge:mod_loaded",
+     "modid": "garnished"
+    }
+   ],
+   "scales": {
+    "nutritional:protein": 0.65,
+    "nutritional:grain": 0.65
+   }
+  },
+  "garnished:chocolate_glazed_walnut": {
+   "neoforge:conditions": [
+    {
+     "type": "neoforge:mod_loaded",
+     "modid": "garnished"
+    }
+   ],
+   "scales": {
+    "nutritional:protein": 0.65,
+    "nutritional:grain": 0.65
+   }
+  },
+  "garnished:honeyed_walnut": {
+   "neoforge:conditions": [
+    {
+     "type": "neoforge:mod_loaded",
+     "modid": "garnished"
+    }
+   ],
+   "scales": {
+    "nutritional:protein": 0.65,
+    "nutritional:grain": 0.65
+   }
+  },
+  "garnished:almond": {
+   "neoforge:conditions": [
+    {
+     "type": "neoforge:mod_loaded",
+     "modid": "garnished"
+    }
+   ],
+   "scales": {
+    "nutritional:protein": 1.0
+   }
+  },
+  "garnished:cinder_almond": {
+   "neoforge:conditions": [
+    {
+     "type": "neoforge:mod_loaded",
+     "modid": "garnished"
+    }
+   ],
+   "scales": {
+    "nutritional:protein": 1.0
+   }
+  },
+  "garnished:melted_cinder_almond": {
+   "neoforge:conditions": [
+    {
+     "type": "neoforge:mod_loaded",
+     "modid": "garnished"
+    }
+   ],
+   "scales": {
+    "nutritional:protein": 1.0
+   }
+  },
+  "garnished:cinder_almond_haste": {
+   "neoforge:conditions": [
+    {
+     "type": "neoforge:mod_loaded",
+     "modid": "garnished"
+    }
+   ],
+   "scales": {
+    "nutritional:protein": 1.0
+   }
+  },
+  "garnished:sweetened_almond": {
+   "neoforge:conditions": [
+    {
+     "type": "neoforge:mod_loaded",
+     "modid": "garnished"
+    }
+   ],
+   "scales": {
+    "nutritional:protein": 0.65,
+    "nutritional:grain": 0.65
+   }
+  },
+  "garnished:chocolate_glazed_almond": {
+   "neoforge:conditions": [
+    {
+     "type": "neoforge:mod_loaded",
+     "modid": "garnished"
+    }
+   ],
+   "scales": {
+    "nutritional:protein": 0.65,
+    "nutritional:grain": 0.65
+   }
+  },
+  "garnished:honeyed_almond": {
+   "neoforge:conditions": [
+    {
+     "type": "neoforge:mod_loaded",
+     "modid": "garnished"
+    }
+   ],
+   "scales": {
+    "nutritional:protein": 0.65,
+    "nutritional:grain": 0.65
+   }
+  },
+  "garnished:pecan": {
+   "neoforge:conditions": [
+    {
+     "type": "neoforge:mod_loaded",
+     "modid": "garnished"
+    }
+   ],
+   "scales": {
+    "nutritional:protein": 1.0
+   }
+  },
+  "garnished:cinder_pecan": {
+   "neoforge:conditions": [
+    {
+     "type": "neoforge:mod_loaded",
+     "modid": "garnished"
+    }
+   ],
+   "scales": {
+    "nutritional:protein": 1.0
+   }
+  },
+  "garnished:melted_cinder_pecan": {
+   "neoforge:conditions": [
+    {
+     "type": "neoforge:mod_loaded",
+     "modid": "garnished"
+    }
+   ],
+   "scales": {
+    "nutritional:protein": 1.0
+   }
+  },
+  "garnished:cinder_pecan_resistance": {
+   "neoforge:conditions": [
+    {
+     "type": "neoforge:mod_loaded",
+     "modid": "garnished"
+    }
+   ],
+   "scales": {
+    "nutritional:protein": 1.0
+   }
+  },
+  "garnished:sweetened_pecan": {
+   "neoforge:conditions": [
+    {
+     "type": "neoforge:mod_loaded",
+     "modid": "garnished"
+    }
+   ],
+   "scales": {
+    "nutritional:protein": 0.65,
+    "nutritional:grain": 0.65
+   }
+  },
+  "garnished:chocolate_glazed_pecan": {
+   "neoforge:conditions": [
+    {
+     "type": "neoforge:mod_loaded",
+     "modid": "garnished"
+    }
+   ],
+   "scales": {
+    "nutritional:protein": 0.65,
+    "nutritional:grain": 0.65
+   }
+  },
+  "garnished:honeyed_pecan": {
+   "neoforge:conditions": [
+    {
+     "type": "neoforge:mod_loaded",
+     "modid": "garnished"
+    }
+   ],
+   "scales": {
+    "nutritional:protein": 0.65,
+    "nutritional:grain": 0.65
+   }
+  },
+  "garnished:pistachio": {
+   "neoforge:conditions": [
+    {
+     "type": "neoforge:mod_loaded",
+     "modid": "garnished"
+    }
+   ],
+   "scales": {
+    "nutritional:protein": 1.0
+   }
+  },
+  "garnished:cinder_pistachio": {
+   "neoforge:conditions": [
+    {
+     "type": "neoforge:mod_loaded",
+     "modid": "garnished"
+    }
+   ],
+   "scales": {
+    "nutritional:protein": 1.0
+   }
+  },
+  "garnished:melted_cinder_pistachio": {
+   "neoforge:conditions": [
+    {
+     "type": "neoforge:mod_loaded",
+     "modid": "garnished"
+    }
+   ],
+   "scales": {
+    "nutritional:protein": 1.0
+   }
+  },
+  "garnished:cinder_pistachio_night_vision": {
+   "neoforge:conditions": [
+    {
+     "type": "neoforge:mod_loaded",
+     "modid": "garnished"
+    }
+   ],
+   "scales": {
+    "nutritional:protein": 1.0
+   }
+  },
+  "garnished:sweetened_pistachio": {
+   "neoforge:conditions": [
+    {
+     "type": "neoforge:mod_loaded",
+     "modid": "garnished"
+    }
+   ],
+   "scales": {
+    "nutritional:protein": 0.65,
+    "nutritional:grain": 0.65
+   }
+  },
+  "garnished:chocolate_glazed_pistachio": {
+   "neoforge:conditions": [
+    {
+     "type": "neoforge:mod_loaded",
+     "modid": "garnished"
+    }
+   ],
+   "scales": {
+    "nutritional:protein": 0.65,
+    "nutritional:grain": 0.65
+   }
+  },
+  "garnished:honeyed_pistachio": {
+   "neoforge:conditions": [
+    {
+     "type": "neoforge:mod_loaded",
+     "modid": "garnished"
+    }
+   ],
+   "scales": {
+    "nutritional:protein": 0.65,
+    "nutritional:grain": 0.65
+   }
+  },
+  "garnished:macadamia": {
+   "neoforge:conditions": [
+    {
+     "type": "neoforge:mod_loaded",
+     "modid": "garnished"
+    }
+   ],
+   "scales": {
+    "nutritional:protein": 1.0
+   }
+  },
+  "garnished:cinder_macadamia": {
+   "neoforge:conditions": [
+    {
+     "type": "neoforge:mod_loaded",
+     "modid": "garnished"
+    }
+   ],
+   "scales": {
+    "nutritional:protein": 1.0
+   }
+  },
+  "garnished:melted_cinder_macadamia": {
+   "neoforge:conditions": [
+    {
+     "type": "neoforge:mod_loaded",
+     "modid": "garnished"
+    }
+   ],
+   "scales": {
+    "nutritional:protein": 1.0
+   }
+  },
+  "garnished:cinder_macadamia_fire_resistance": {
+   "neoforge:conditions": [
+    {
+     "type": "neoforge:mod_loaded",
+     "modid": "garnished"
+    }
+   ],
+   "scales": {
+    "nutritional:protein": 1.0
+   }
+  },
+  "garnished:sweetened_macadamia": {
+   "neoforge:conditions": [
+    {
+     "type": "neoforge:mod_loaded",
+     "modid": "garnished"
+    }
+   ],
+   "scales": {
+    "nutritional:protein": 0.65,
+    "nutritional:grain": 0.65
+   }
+  },
+  "garnished:chocolate_glazed_macadamia": {
+   "neoforge:conditions": [
+    {
+     "type": "neoforge:mod_loaded",
+     "modid": "garnished"
+    }
+   ],
+   "scales": {
+    "nutritional:protein": 0.65,
+    "nutritional:grain": 0.65
+   }
+  },
+  "garnished:honeyed_macadamia": {
+   "neoforge:conditions": [
+    {
+     "type": "neoforge:mod_loaded",
+     "modid": "garnished"
+    }
+   ],
+   "scales": {
+    "nutritional:protein": 0.65,
+    "nutritional:grain": 0.65
+   }
+  },
+  "garnished:hazelnut": {
+   "neoforge:conditions": [
+    {
+     "type": "neoforge:mod_loaded",
+     "modid": "garnished"
+    }
+   ],
+   "scales": {
+    "nutritional:protein": 1.0
+   }
+  },
+  "garnished:cinder_hazelnut": {
+   "neoforge:conditions": [
+    {
+     "type": "neoforge:mod_loaded",
+     "modid": "garnished"
+    }
+   ],
+   "scales": {
+    "nutritional:protein": 1.0
+   }
+  },
+  "garnished:melted_cinder_hazelnut": {
+   "neoforge:conditions": [
+    {
+     "type": "neoforge:mod_loaded",
+     "modid": "garnished"
+    }
+   ],
+   "scales": {
+    "nutritional:protein": 1.0
+   }
+  },
+  "garnished:cinder_hazelnut_speed_potent": {
+   "neoforge:conditions": [
+    {
+     "type": "neoforge:mod_loaded",
+     "modid": "garnished"
+    }
+   ],
+   "scales": {
+    "nutritional:protein": 1.0
+   }
+  },
+  "garnished:sweetened_hazelnut": {
+   "neoforge:conditions": [
+    {
+     "type": "neoforge:mod_loaded",
+     "modid": "garnished"
+    }
+   ],
+   "scales": {
+    "nutritional:protein": 0.65,
+    "nutritional:grain": 0.65
+   }
+  },
+  "garnished:chocolate_glazed_hazelnut": {
+   "neoforge:conditions": [
+    {
+     "type": "neoforge:mod_loaded",
+     "modid": "garnished"
+    }
+   ],
+   "scales": {
+    "nutritional:protein": 0.65,
+    "nutritional:grain": 0.65
+   }
+  },
+  "garnished:honeyed_hazelnut": {
+   "neoforge:conditions": [
+    {
+     "type": "neoforge:mod_loaded",
+     "modid": "garnished"
+    }
+   ],
+   "scales": {
+    "nutritional:protein": 0.65,
+    "nutritional:grain": 0.65
+   }
+  },
+  "garnished:peanut": {
+   "neoforge:conditions": [
+    {
+     "type": "neoforge:mod_loaded",
+     "modid": "garnished"
+    }
+   ],
+   "scales": {
+    "nutritional:protein": 1.0
+   }
+  },
+  "garnished:cinder_peanut": {
+   "neoforge:conditions": [
+    {
+     "type": "neoforge:mod_loaded",
+     "modid": "garnished"
+    }
+   ],
+   "scales": {
+    "nutritional:protein": 1.0
+   }
+  },
+  "garnished:melted_cinder_peanut": {
+   "neoforge:conditions": [
+    {
+     "type": "neoforge:mod_loaded",
+     "modid": "garnished"
+    }
+   ],
+   "scales": {
+    "nutritional:protein": 1.0
+   }
+  },
+  "garnished:cinder_peanut_effect": {
+   "neoforge:conditions": [
+    {
+     "type": "neoforge:mod_loaded",
+     "modid": "garnished"
+    }
+   ],
+   "scales": {
+    "nutritional:protein": 1.0
+   }
+  },
+  "garnished:sweetened_peanut": {
+   "neoforge:conditions": [
+    {
+     "type": "neoforge:mod_loaded",
+     "modid": "garnished"
+    }
+   ],
+   "scales": {
+    "nutritional:protein": 0.65,
+    "nutritional:grain": 0.65
+   }
+  },
+  "garnished:chocolate_glazed_peanut": {
+   "neoforge:conditions": [
+    {
+     "type": "neoforge:mod_loaded",
+     "modid": "garnished"
+    }
+   ],
+   "scales": {
+    "nutritional:protein": 0.65,
+    "nutritional:grain": 0.65
+   }
+  },
+  "garnished:honeyed_peanut": {
+   "neoforge:conditions": [
+    {
+     "type": "neoforge:mod_loaded",
+     "modid": "garnished"
+    }
+   ],
+   "scales": {
+    "nutritional:protein": 0.65,
+    "nutritional:grain": 0.65
+   }
+  },
+  "garnished:chestnut": {
+   "neoforge:conditions": [
+    {
+     "type": "neoforge:mod_loaded",
+     "modid": "garnished"
+    }
+   ],
+   "scales": {
+    "nutritional:protein": 1.0
+   }
+  },
+  "garnished:cinder_chestnut": {
+   "neoforge:conditions": [
+    {
+     "type": "neoforge:mod_loaded",
+     "modid": "garnished"
+    }
+   ],
+   "scales": {
+    "nutritional:protein": 1.0
+   }
+  },
+  "garnished:melted_cinder_chestnut": {
+   "neoforge:conditions": [
+    {
+     "type": "neoforge:mod_loaded",
+     "modid": "garnished"
+    }
+   ],
+   "scales": {
+    "nutritional:protein": 1.0
+   }
+  },
+  "garnished:cinder_chestnut_slow_falling": {
+   "neoforge:conditions": [
+    {
+     "type": "neoforge:mod_loaded",
+     "modid": "garnished"
+    }
+   ],
+   "scales": {
+    "nutritional:protein": 1.0
+   }
+  },
+  "garnished:sweetened_chestnut": {
+   "neoforge:conditions": [
+    {
+     "type": "neoforge:mod_loaded",
+     "modid": "garnished"
+    }
+   ],
+   "scales": {
+    "nutritional:protein": 0.65,
+    "nutritional:grain": 0.65
+   }
+  },
+  "garnished:chocolate_glazed_chestnut": {
+   "neoforge:conditions": [
+    {
+     "type": "neoforge:mod_loaded",
+     "modid": "garnished"
+    }
+   ],
+   "scales": {
+    "nutritional:protein": 0.65,
+    "nutritional:grain": 0.65
+   }
+  },
+  "garnished:honeyed_chestnut": {
+   "neoforge:conditions": [
+    {
+     "type": "neoforge:mod_loaded",
+     "modid": "garnished"
+    }
+   ],
+   "scales": {
+    "nutritional:protein": 0.65,
+    "nutritional:grain": 0.65
+   }
+  },
+  "garnished:nut_mix": {
+   "neoforge:conditions": [
+    {
+     "type": "neoforge:mod_loaded",
+     "modid": "garnished"
+    }
+   ],
+   "scales": {
+    "nutritional:fruit": 1.0
+   }
+  },
+  "garnished:sweetened_nut_mix": {
+   "neoforge:conditions": [
+    {
+     "type": "neoforge:mod_loaded",
+     "modid": "garnished"
+    }
+   ],
+   "scales": {
+    "nutritional:fruit": 1.0
+   }
+  },
+  "garnished:chocolate_glazed_nut_mix": {
+   "neoforge:conditions": [
+    {
+     "type": "neoforge:mod_loaded",
+     "modid": "garnished"
+    }
+   ],
+   "scales": {
+    "nutritional:fruit": 1.0
+   }
+  },
+  "garnished:honeyed_nut_mix": {
+   "neoforge:conditions": [
+    {
+     "type": "neoforge:mod_loaded",
+     "modid": "garnished"
+    }
+   ],
+   "scales": {
+    "nutritional:fruit": 1.0
+   }
+  },
+  "garnished:garnished_meal": {
+   "neoforge:conditions": [
+    {
+     "type": "neoforge:mod_loaded",
+     "modid": "garnished"
+    }
+   ],
+   "scales": {
+    "nutritional:fruit": 1.0
+   }
+  },
+  "garnished:garnished_sweet_berries": {
+   "neoforge:conditions": [
+    {
+     "type": "neoforge:mod_loaded",
+     "modid": "garnished"
+    }
+   ],
+   "scales": {
+    "nutritional:fruit": 1.0
+   }
+  },
+  "garnished:honeyed_sweet_berries": {
+   "neoforge:conditions": [
+    {
+     "type": "neoforge:mod_loaded",
+     "modid": "garnished"
+    }
+   ],
+   "scales": {
+    "nutritional:fruit": 1.0
+   }
+  },
+  "garnished:apple_cider": {
+   "neoforge:conditions": [
+    {
+     "type": "neoforge:mod_loaded",
+     "modid": "garnished"
+    }
+   ],
+   "scales": {
+    "nutritional:fruit": 1.0
+   }
+  },
+  "garnished:cryptic_apple_cider": {
+   "neoforge:conditions": [
+    {
+     "type": "neoforge:mod_loaded",
+     "modid": "garnished"
+    }
+   ],
+   "scales": {
+    "nutritional:fruit": 1.0
+   }
+  },
+  "garnished:bitter_apple_cider": {
+   "neoforge:conditions": [
+    {
+     "type": "neoforge:mod_loaded",
+     "modid": "garnished"
+    }
+   ],
+   "scales": {
+    "nutritional:fruit": 1.0
+   }
+  },
+  "garnished:peanut_oil": {
+   "neoforge:conditions": [
+    {
+     "type": "neoforge:mod_loaded",
+     "modid": "garnished"
+    }
+   ],
+   "scales": {
+    "nutritional:dairy": 1.0
+   }
+  },
+  "garnished:bitter_almond": {
+   "neoforge:conditions": [
+    {
+     "type": "neoforge:mod_loaded",
+     "modid": "garnished"
+    }
+   ],
+   "scales": {
+    "nutritional:protein": 1.0
+   }
+  },
+  "garnished:brownie_walnuts": {
+   "neoforge:conditions": [
+    {
+     "type": "neoforge:mod_loaded",
+     "modid": "garnished"
+    }
+   ],
+   "scales": {
+    "nutritional:protein": 0.65,
+    "nutritional:grain": 0.65
+   }
+  },
+  "garnished:pecan_pie": {
+   "neoforge:conditions": [
+    {
+     "type": "neoforge:mod_loaded",
+     "modid": "garnished"
+    }
+   ],
+   "scales": {
+    "nutritional:protein": 1.0
+   }
+  },
+  "garnished:cashew_cookie": {
+   "neoforge:conditions": [
+    {
+     "type": "neoforge:mod_loaded",
+     "modid": "garnished"
+    }
+   ],
+   "scales": {
+    "nutritional:grain": 1.0
+   }
+  },
+  "garnished:almond_cheese": {
+   "neoforge:conditions": [
+    {
+     "type": "neoforge:mod_loaded",
+     "modid": "garnished"
+    }
+   ],
+   "scales": {
+    "nutritional:dairy": 0.65,
+    "nutritional:protein": 0.65
+   }
+  },
+  "garnished:salad": {
+   "neoforge:conditions": [
+    {
+     "type": "neoforge:mod_loaded",
+     "modid": "garnished"
+    }
+   ],
+   "scales": {
+    "nutritional:fruit": 0.78,
+    "nutritional:vegetable": 0.52
+   }
+  },
+  "garnished:phantom_steak": {
+   "neoforge:conditions": [
+    {
+     "type": "neoforge:mod_loaded",
+     "modid": "garnished"
+    }
+   ],
+   "scales": {
+    "nutritional:protein": 1.0
+   }
+  },
+  "garnished:peanut_cinder_sandwich": {
+   "neoforge:conditions": [
+    {
+     "type": "neoforge:mod_loaded",
+     "modid": "garnished"
+    }
+   ],
+   "scales": {
+    "nutritional:grain": 1.0
+   }
+  },
+  "garnished:grim_stew": {
+   "neoforge:conditions": [
+    {
+     "type": "neoforge:mod_loaded",
+     "modid": "garnished"
+    }
+   ],
+   "scales": {
+    "nutritional:fruit": 1.0833,
+    "nutritional:dairy": 0.2167
+   }
+  },
+  "garnished:cinder_roll": {
+   "neoforge:conditions": [
+    {
+     "type": "neoforge:mod_loaded",
+     "modid": "garnished"
+    }
+   ],
+   "scales": {
+    "nutritional:grain": 1.0
+   }
+  },
+  "garnished:cashew_mixture": {
+   "neoforge:conditions": [
+    {
+     "type": "neoforge:mod_loaded",
+     "modid": "garnished"
+    }
+   ],
+   "scales": {
+    "nutritional:dairy": 1.0
+   }
+  },
+  "garnished:putrid_stew": {
+   "neoforge:conditions": [
+    {
+     "type": "neoforge:mod_loaded",
+     "modid": "garnished"
+    }
+   ],
+   "scales": {
+    "nutritional:vegetable": 0.65,
+    "nutritional:protein": 0.65
+   }
+  },
+  "garnished:senile_sweet_blackstone": {
+   "neoforge:conditions": [
+    {
+     "type": "neoforge:mod_loaded",
+     "modid": "garnished"
+    }
+   ],
+   "scales": {
+    "nutritional:grain": 1.0
+   }
+  },
+  "garnished:senile_sweet_basalt": {
+   "neoforge:conditions": [
+    {
+     "type": "neoforge:mod_loaded",
+     "modid": "garnished"
+    }
+   ],
+   "scales": {
+    "nutritional:grain": 1.0
+   }
+  },
+  "garnished:senile_sweet_scoria": {
+   "neoforge:conditions": [
+    {
+     "type": "neoforge:mod_loaded",
+     "modid": "garnished"
+    }
+   ],
+   "scales": {
+    "nutritional:grain": 1.0
+   }
+  },
+  "garnished:senile_sweet_scorchia": {
+   "neoforge:conditions": [
+    {
+     "type": "neoforge:mod_loaded",
+     "modid": "garnished"
+    }
+   ],
+   "scales": {
+    "nutritional:grain": 1.0
+   }
+  },
+  "garnished:nut_nacho_bowl": {
+   "neoforge:conditions": [
+    {
+     "type": "neoforge:mod_loaded",
+     "modid": "garnished"
+    }
+   ],
+   "scales": {
+    "nutritional:protein": 1.0
+   }
+  },
+  "garnished:ender_jelly_bottle": {
+   "neoforge:conditions": [
+    {
+     "type": "neoforge:mod_loaded",
+     "modid": "garnished"
+    }
+   ],
+   "scales": {
+    "nutritional:dairy": 1.0
+   }
+  },
+  "garnished:chorus_cocktail": {
+   "neoforge:conditions": [
+    {
+     "type": "neoforge:mod_loaded",
+     "modid": "garnished"
+    }
+   ],
+   "scales": {
+    "nutritional:fruit": 0.8667,
+    "nutritional:dairy": 0.4333
+   }
+  },
+  "garnished:cosmic_brew": {
+   "neoforge:conditions": [
+    {
+     "type": "neoforge:mod_loaded",
+     "modid": "garnished"
+    }
+   ],
+   "scales": {
+    "nutritional:fruit": 1.0
+   }
+  },
+  "garnished:desolate_stew": {
+   "neoforge:conditions": [
+    {
+     "type": "neoforge:mod_loaded",
+     "modid": "garnished"
+    }
+   ],
+   "scales": {
+    "nutritional:fruit": 1.0
+   }
+  },
+  "garnished:ethereal_concoction": {
+   "neoforge:conditions": [
+    {
+     "type": "neoforge:mod_loaded",
+     "modid": "garnished"
+    }
+   ],
+   "scales": {
+    "nutritional:fruit": 1.0
+   }
+  },
+  "garnished:void_mixture": {
+   "neoforge:conditions": [
+    {
+     "type": "neoforge:mod_loaded",
+     "modid": "garnished"
+    }
+   ],
+   "scales": {
+    "nutritional:fruit": 1.0
+   }
+  },
+  "garnished:chorus_bowl": {
+   "neoforge:conditions": [
+    {
+     "type": "neoforge:mod_loaded",
+     "modid": "garnished"
+    }
+   ],
+   "scales": {
+    "nutritional:fruit": 1.0
+   }
+  },
+  "garnished:chorus_cookie": {
+   "neoforge:conditions": [
+    {
+     "type": "neoforge:mod_loaded",
+     "modid": "garnished"
+    }
+   ],
+   "scales": {
+    "nutritional:fruit": 1.0
+   }
+  },
+  "garnished:ender_jelly": {
+   "neoforge:conditions": [
+    {
+     "type": "neoforge:mod_loaded",
+     "modid": "garnished"
+    }
+   ],
+   "scales": {
+    "nutritional:fruit": 1.0
+   }
+  },
+  "garnished:illuminating_cocktail": {
+   "neoforge:conditions": [
+    {
+     "type": "neoforge:mod_loaded",
+     "modid": "garnished"
+    }
+   ],
+   "scales": {
+    "nutritional:fruit": 1.0833,
+    "nutritional:dairy": 0.2167
+   }
+  },
+  "garnished:mud_pie": {
+   "neoforge:conditions": [
+    {
+     "type": "neoforge:mod_loaded",
+     "modid": "garnished"
+    }
+   ],
+   "scales": {
+    "nutritional:grain": 1.0
+   }
+  },
+  "garnished:molten_stew": {
+   "neoforge:conditions": [
+    {
+     "type": "neoforge:mod_loaded",
+     "modid": "garnished"
+    }
+   ],
+   "scales": {
+    "nutritional:protein": 1.0
+   }
+  },
+  "garnished:venerable_delicacy_orange": {
+   "neoforge:conditions": [
+    {
+     "type": "neoforge:mod_loaded",
+     "modid": "garnished"
+    }
+   ],
+   "scales": {
+    "nutritional:fruit": 1.0
+   }
+  },
+  "garnished:slime_drop_orange": {
+   "neoforge:conditions": [
+    {
+     "type": "neoforge:mod_loaded",
+     "modid": "garnished"
+    }
+   ],
+   "scales": {
+    "nutritional:fruit": 1.0
+   }
+  },
+  "garnished:sturdy_waffle": {
+   "neoforge:conditions": [
+    {
+     "type": "neoforge:mod_loaded",
+     "modid": "garnished"
+    }
+   ],
+   "scales": {
+    "nutritional:grain": 1.0
+   }
+  },
+  "garnished:raw_tenebrous_meat": {
+   "neoforge:conditions": [
+    {
+     "type": "neoforge:mod_loaded",
+     "modid": "garnished"
+    }
+   ],
+   "scales": {
+    "nutritional:protein": 1.0
+   }
+  },
+  "garnished:cooked_tenebrous_meat": {
+   "neoforge:conditions": [
+    {
+     "type": "neoforge:mod_loaded",
+     "modid": "garnished"
+    }
+   ],
+   "scales": {
+    "nutritional:protein": 1.0
+   }
+  },
+  "garnished:fishy_surprise": {
+   "neoforge:conditions": [
+    {
+     "type": "neoforge:mod_loaded",
+     "modid": "garnished"
+    }
+   ],
+   "scales": {
+    "nutritional:protein": 1.0
+   }
+  },
+  "garnished:ghandercken": {
+   "neoforge:conditions": [
+    {
+     "type": "neoforge:mod_loaded",
+     "modid": "garnished"
+    }
+   ],
+   "scales": {
+    "nutritional:protein": 1.0
+   }
+  },
+  "garnished:wheat_graze": {
+   "neoforge:conditions": [
+    {
+     "type": "neoforge:mod_loaded",
+     "modid": "garnished"
+    }
+   ],
+   "scales": {
+    "nutritional:grain": 1.0
+   }
+  },
+  "garnished:porkchop_and_graze": {
+   "neoforge:conditions": [
+    {
+     "type": "neoforge:mod_loaded",
+     "modid": "garnished"
+    }
+   ],
+   "scales": {
+    "nutritional:protein": 1.0
+   }
+  },
+  "garnished:cashew_sorbet_scoop": {
+   "neoforge:conditions": [
+    {
+     "type": "neoforge:mod_loaded",
+     "modid": "garnished"
+    }
+   ],
+   "scales": {
+    "nutritional:protein": 1.0
+   }
+  },
+  "garnished:cashew_sorbet_delight": {
+   "neoforge:conditions": [
+    {
+     "type": "neoforge:mod_loaded",
+     "modid": "garnished"
+    }
+   ],
+   "scales": {
+    "nutritional:protein": 1.0
+   }
+  },
+  "garnished:walnut_gorge_cream": {
+   "neoforge:conditions": [
+    {
+     "type": "neoforge:mod_loaded",
+     "modid": "garnished"
+    }
+   ],
+   "scales": {
+    "nutritional:dairy": 0.65,
+    "nutritional:protein": 0.65
+   }
+  },
+  "garnished:murky_jelly": {
+   "neoforge:conditions": [
+    {
+     "type": "neoforge:mod_loaded",
+     "modid": "garnished"
+    }
+   ],
+   "scales": {
+    "nutritional:fruit": 1.0
+   }
+  },
+  "garnished:murky_macadamia_malice": {
+   "neoforge:conditions": [
+    {
+     "type": "neoforge:mod_loaded",
+     "modid": "garnished"
+    }
+   ],
+   "scales": {
+    "nutritional:dairy": 0.65,
+    "nutritional:protein": 0.65
+   }
+  },
+  "garnished:nutty_melody": {
+   "neoforge:conditions": [
+    {
+     "type": "neoforge:mod_loaded",
+     "modid": "garnished"
+    }
+   ],
+   "scales": {
+    "nutritional:protein": 1.0
+   }
+  },
+  "garnished:cackling_pie": {
+   "neoforge:conditions": [
+    {
+     "type": "neoforge:mod_loaded",
+     "modid": "garnished"
+    }
+   ],
+   "scales": {
+    "nutritional:grain": 1.0
+   }
+  },
+  "garnished:shining_dish": {
+   "neoforge:conditions": [
+    {
+     "type": "neoforge:mod_loaded",
+     "modid": "garnished"
+    }
+   ],
+   "scales": {
+    "nutritional:fruit": 0.65,
+    "nutritional:vegetable": 0.65
+   }
+  },
+  "garnished:dried_vermilion_kelp": {
+   "neoforge:conditions": [
+    {
+     "type": "neoforge:mod_loaded",
+     "modid": "garnished"
+    }
+   ],
+   "scales": {
+    "nutritional:vegetable": 1.0
+   }
+  },
+  "garnished:dried_dulse_kelp": {
+   "neoforge:conditions": [
+    {
+     "type": "neoforge:mod_loaded",
+     "modid": "garnished"
+    }
+   ],
+   "scales": {
+    "nutritional:vegetable": 1.0
+   }
+  },
+  "garnished:stew_of_the_damned": {
+   "neoforge:conditions": [
+    {
+     "type": "neoforge:mod_loaded",
+     "modid": "garnished"
+    }
+   ],
+   "scales": {
+    "nutritional:vegetable": 0.65,
+    "nutritional:protein": 0.65
+   }
+  },
+  "garnished:nopalito_wrap": {
+   "neoforge:conditions": [
+    {
+     "type": "neoforge:mod_loaded",
+     "modid": "garnished"
+    }
+   ],
+   "scales": {
+    "nutritional:protein": 1.0
+   }
+  },
+  "garnished:prickly_pear_stew": {
+   "neoforge:conditions": [
+    {
+     "type": "neoforge:mod_loaded",
+     "modid": "garnished"
+    }
+   ],
+   "scales": {
+    "nutritional:fruit": 1.0
+   }
+  },
+  "garnished:sinopia_rock_sweet": {
+   "neoforge:conditions": [
+    {
+     "type": "neoforge:mod_loaded",
+     "modid": "garnished"
+    }
+   ],
+   "scales": {
+    "nutritional:grain": 1.0
+   }
+  },
+  "garnished:thorn_on_a_stick": {
+   "neoforge:conditions": [
+    {
+     "type": "neoforge:mod_loaded",
+     "modid": "garnished"
+    }
+   ],
+   "scales": {
+    "nutritional:vegetable": 1.0
+   }
+  },
+  "garnished:overgrown_brew": {
+   "neoforge:conditions": [
+    {
+     "type": "neoforge:mod_loaded",
+     "modid": "garnished"
+    }
+   ],
+   "scales": {
+    "nutritional:fruit": 1.0
+   }
+  },
+  "garnished:raw_polar_bear_meat": {
+   "neoforge:conditions": [
+    {
+     "type": "neoforge:mod_loaded",
+     "modid": "garnished"
+    }
+   ],
+   "scales": {
+    "nutritional:protein": 1.0
+   }
+  },
+  "garnished:cooked_polar_bear_meat": {
+   "neoforge:conditions": [
+    {
+     "type": "neoforge:mod_loaded",
+     "modid": "garnished"
+    }
+   ],
+   "scales": {
+    "nutritional:protein": 1.0
+   }
+  },
+  "garnished:chilled_apple": {
+   "neoforge:conditions": [
+    {
+     "type": "neoforge:mod_loaded",
+     "modid": "garnished"
+    }
+   ],
+   "scales": {
+    "nutritional:fruit": 1.0
+   }
+  },
+  "garnished:bottled_malodorous_mixture": {
+   "neoforge:conditions": [
+    {
+     "type": "neoforge:mod_loaded",
+     "modid": "garnished"
+    }
+   ],
+   "scales": {
+    "nutritional:dairy": 1.0
+   }
+  },
+  "garnished:meat_scraps": {
+   "neoforge:conditions": [
+    {
+     "type": "neoforge:mod_loaded",
+     "modid": "garnished"
+    }
+   ],
+   "scales": {
+    "nutritional:protein": 1.0
+   }
+  },
+  "garnished:champion_omelette": {
+   "neoforge:conditions": [
+    {
+     "type": "neoforge:mod_loaded",
+     "modid": "garnished"
+    }
+   ],
+   "scales": {
+    "nutritional:protein": 1.0
+   }
+  },
+  "garnished:pecan_pie_slice": {
+   "neoforge:conditions": [
+    {
+     "type": "neoforge:mod_loaded",
+     "modid": "garnished"
+    }
+   ],
+   "scales": {
+    "nutritional:protein": 1.0
+   }
+  },
+  "garnished:phantom_burger": {
+   "neoforge:conditions": [
+    {
+     "type": "neoforge:mod_loaded",
+     "modid": "garnished"
+    }
+   ],
+   "scales": {
+    "nutritional:grain": 1.0
+   }
+  },
+  "garnished:phantom_beef_patty": {
+   "neoforge:conditions": [
+    {
+     "type": "neoforge:mod_loaded",
+     "modid": "garnished"
+    }
+   ],
+   "scales": {
+    "nutritional:protein": 1.0
+   }
+  },
+  "garnished:glow_ink_roll": {
+   "neoforge:conditions": [
+    {
+     "type": "neoforge:mod_loaded",
+     "modid": "garnished"
+    }
+   ],
+   "scales": {
+    "nutritional:vegetable": 0.78,
+    "nutritional:grain": 0.52
+   }
+  },
+  "garnished:glow_ink_roll_slice": {
+   "neoforge:conditions": [
+    {
+     "type": "neoforge:mod_loaded",
+     "modid": "garnished"
+    }
+   ],
+   "scales": {
+    "nutritional:vegetable": 0.78,
+    "nutritional:grain": 0.52
+   }
+  },
+  "garnished:anniversary_cake_slice": {
+   "neoforge:conditions": [
+    {
+     "type": "neoforge:mod_loaded",
+     "modid": "garnished"
+    }
+   ],
+   "scales": {
+    "nutritional:dairy": 0.65,
+    "nutritional:grain": 0.65
+   }
+  },
+  "garnished:brownie_walnuts_piece": {
+   "neoforge:conditions": [
+    {
+     "type": "neoforge:mod_loaded",
+     "modid": "garnished"
+    }
+   ],
+   "scales": {
+    "nutritional:protein": 0.65,
+    "nutritional:grain": 0.65
+   }
+  },
+  "brewinandchewin:flaxen_cheese_wedge": {
+   "neoforge:conditions": [
+    {
+     "type": "neoforge:mod_loaded",
+     "modid": "brewinandchewin"
+    }
+   ],
+   "scales": {
+    "nutritional:dairy": 1.0
+   }
+  },
+  "brewinandchewin:scarlet_cheese_wedge": {
+   "neoforge:conditions": [
+    {
+     "type": "neoforge:mod_loaded",
+     "modid": "brewinandchewin"
+    }
+   ],
+   "scales": {
+    "nutritional:dairy": 1.0
+   }
+  },
+  "brewinandchewin:vegetable_omelet": {
+   "neoforge:conditions": [
+    {
+     "type": "neoforge:mod_loaded",
+     "modid": "brewinandchewin"
+    }
+   ],
+   "scales": {
+    "nutritional:protein": 0.8667,
+    "nutritional:vegetable": 0.4333
+   }
+  },
+  "brewinandchewin:creamy_onion_soup": {
+   "neoforge:conditions": [
+    {
+     "type": "neoforge:mod_loaded",
+     "modid": "brewinandchewin"
+    }
+   ],
+   "scales": {
+    "nutritional:vegetable": 1.3576,
+    "nutritional:grain": 0.1455,
+    "nutritional:protein": 0.097
+   }
+  },
+  "brewinandchewin:cheesy_pasta": {
+   "neoforge:conditions": [
+    {
+     "type": "neoforge:mod_loaded",
+     "modid": "brewinandchewin"
+    }
+   ],
+   "scales": {
+    "nutritional:protein": 1.3714,
+    "nutritional:grain": 0.1143,
+    "nutritional:vegetable": 0.1143
+   }
+  },
+  "brewinandchewin:horror_lasagna": {
+   "neoforge:conditions": [
+    {
+     "type": "neoforge:mod_loaded",
+     "modid": "brewinandchewin"
+    }
+   ],
+   "scales": {
+    "nutritional:vegetable": 0.64,
+    "nutritional:protein": 0.64,
+    "nutritional:grain": 0.32
+   }
+  },
+  "brewinandchewin:scarlet_pierogi": {
+   "neoforge:conditions": [
+    {
+     "type": "neoforge:mod_loaded",
+     "modid": "brewinandchewin"
+    }
+   ],
+   "scales": {
+    "nutritional:vegetable": 0.8,
+    "nutritional:protein": 0.4,
+    "nutritional:grain": 0.4
+   }
+  },
+  "brewinandchewin:pizza_slice": {
+   "neoforge:conditions": [
+    {
+     "type": "neoforge:mod_loaded",
+     "modid": "brewinandchewin"
+    }
+   ],
+   "scales": {
+    "nutritional:vegetable": 0.9,
+    "nutritional:protein": 0.4
+   }
+  },
+  "brewinandchewin:quiche_slice": {
+   "neoforge:conditions": [
+    {
+     "type": "neoforge:mod_loaded",
+     "modid": "brewinandchewin"
+    }
+   ],
+   "scales": {
+    "nutritional:dairy": 0.7273,
+    "nutritional:protein": 0.5818,
+    "nutritional:vegetable": 0.2909
+   }
+  },
+  "brewinandchewin:ham_and_cheese_sandwich": {
+   "neoforge:conditions": [
+    {
+     "type": "neoforge:mod_loaded",
+     "modid": "brewinandchewin"
+    }
+   ],
+   "scales": {
+    "nutritional:grain": 0.8667,
+    "nutritional:protein": 0.4333
+   }
+  },
+  "brewinandchewin:kimchi": {
+   "neoforge:conditions": [
+    {
+     "type": "neoforge:mod_loaded",
+     "modid": "brewinandchewin"
+    }
+   ],
+   "scales": {
+    "nutritional:vegetable": 1.2161,
+    "nutritional:protein": 0.0839
+   }
+  },
+  "brewinandchewin:jerky": {
+   "neoforge:conditions": [
+    {
+     "type": "neoforge:mod_loaded",
+     "modid": "brewinandchewin"
+    }
+   ],
+   "scales": {
+    "nutritional:protein": 1.0
+   }
+  },
+  "brewinandchewin:pickled_pickles": {
+   "neoforge:conditions": [
+    {
+     "type": "neoforge:mod_loaded",
+     "modid": "brewinandchewin"
+    }
+   ],
+   "scales": {
+    "nutritional:fruit": 1.0
+   }
+  },
+  "brewinandchewin:kippers": {
+   "neoforge:conditions": [
+    {
+     "type": "neoforge:mod_loaded",
+     "modid": "brewinandchewin"
+    }
+   ],
+   "scales": {
+    "nutritional:protein": 1.2381,
+    "nutritional:vegetable": 0.0619
+   }
+  },
+  "brewinandchewin:sweet_berry_jam": {
+   "neoforge:conditions": [
+    {
+     "type": "neoforge:mod_loaded",
+     "modid": "brewinandchewin"
+    }
+   ],
+   "scales": {
+    "nutritional:fruit": 0.975,
+    "nutritional:dairy": 0.325
+   }
+  },
+  "brewinandchewin:glow_berry_marmalade": {
+   "neoforge:conditions": [
+    {
+     "type": "neoforge:mod_loaded",
+     "modid": "brewinandchewin"
+    }
+   ],
+   "scales": {
+    "nutritional:fruit": 0.975,
+    "nutritional:dairy": 0.325
+   }
+  },
+  "brewinandchewin:apple_jelly": {
+   "neoforge:conditions": [
+    {
+     "type": "neoforge:mod_loaded",
+     "modid": "brewinandchewin"
+    }
+   ],
+   "scales": {
+    "nutritional:fruit": 0.975,
+    "nutritional:dairy": 0.325
+   }
+  },
+  "occultism:cursed_honey": {
+   "neoforge:conditions": [
+    {
+     "type": "neoforge:mod_loaded",
+     "modid": "occultism"
+    }
+   ],
+   "scales": {
+    "nutritional:grain": 1.0
+   }
+  },
+  "occultism:sweet_honey_heart": {
+   "neoforge:conditions": [
+    {
+     "type": "neoforge:mod_loaded",
+     "modid": "occultism"
+    }
+   ],
+   "scales": {
+    "nutritional:grain": 1.0
+   }
+  },
+  "occultism:demonic_meat": {
+   "neoforge:conditions": [
+    {
+     "type": "neoforge:mod_loaded",
+     "modid": "occultism"
+    }
+   ],
+   "scales": {
+    "nutritional:protein": 1.0
+   }
+  },
+  "ad_astra:cheese": {
+   "neoforge:conditions": [
+    {
+     "type": "neoforge:mod_loaded",
+     "modid": "ad_astra"
+    }
+   ],
+   "scales": {
+    "nutritional:dairy": 1.0
+   }
+  },
+  "ars_nouveau:source_berry_pie": {
+   "neoforge:conditions": [
+    {
+     "type": "neoforge:mod_loaded",
+     "modid": "ars_nouveau"
+    }
+   ],
+   "scales": {
+    "nutritional:protein": 1.0
+   }
+  },
+  "ars_nouveau:source_berry_roll": {
+   "neoforge:conditions": [
+    {
+     "type": "neoforge:mod_loaded",
+     "modid": "ars_nouveau"
+    }
+   ],
+   "scales": {
+    "nutritional:fruit": 0.65,
+    "nutritional:grain": 0.65
+   }
+  },
+  "ars_nouveau:sourceberry_bush": {
+   "neoforge:conditions": [
+    {
+     "type": "neoforge:mod_loaded",
+     "modid": "ars_nouveau"
+    }
+   ],
+   "scales": {
+    "nutritional:fruit": 1.0
+   }
+  },
+  "farmersdelight:barbecue_stick": {
+   "neoforge:conditions": [
+    {
+     "type": "neoforge:mod_loaded",
+     "modid": "farmersdelight"
+    }
+   ],
+   "scales": {
+    "nutritional:protein": 1.1556,
+    "nutritional:vegetable": 0.1444
+   }
+  },
+  "mynethersdelight:bleeding_tartar": {
+   "neoforge:conditions": [
+    {
+     "type": "neoforge:mod_loaded",
+     "modid": "mynethersdelight"
+    }
+   ],
+   "scales": {
+    "nutritional:protein": 1.0
+   }
+  },
+  "mynethersdelight:breakfast_sampler": {
+   "neoforge:conditions": [
+    {
+     "type": "neoforge:mod_loaded",
+     "modid": "mynethersdelight"
+    }
+   ],
+   "scales": {
+    "nutritional:protein": 1.1733,
+    "nutritional:grain": 0.32,
+    "nutritional:fruit": 0.1067
+   }
+  },
+  "mynethersdelight:red_loin_on_a_stick": {
+   "neoforge:conditions": [
+    {
+     "type": "neoforge:mod_loaded",
+     "modid": "mynethersdelight"
+    }
+   ],
+   "scales": {
+    "nutritional:protein": 1.0
+   }
+  },
+  "mynethersdelight:bacon-wrapped_sausage_on_a_stick": {
+   "neoforge:conditions": [
+    {
+     "type": "neoforge:mod_loaded",
+     "modid": "mynethersdelight"
+    }
+   ],
+   "scales": {
+    "nutritional:protein": 1.0
+   }
+  },
+  "mynethersdelight:spicy_cotton": {
+   "neoforge:conditions": [
+    {
+     "type": "neoforge:mod_loaded",
+     "modid": "mynethersdelight"
+    }
+   ],
+   "scales": {
+    "nutritional:protein": 0.65,
+    "nutritional:vegetable": 0.65
+   }
+  },
+  "mynethersdelight:plate_of_ghasta_with_cream": {
+   "neoforge:conditions": [
+    {
+     "type": "neoforge:mod_loaded",
+     "modid": "mynethersdelight"
+    }
+   ],
+   "scales": {
+    "nutritional:dairy": 1.0
+   }
+  },
+  "mynethersdelight:spicy_skewer": {
+   "neoforge:conditions": [
+    {
+     "type": "neoforge:mod_loaded",
+     "modid": "mynethersdelight"
+    }
+   ],
+   "scales": {
+    "nutritional:vegetable": 0.65,
+    "nutritional:protein": 0.65
+   }
+  },
+  "mynethersdelight:hot_wings_bucket": {
+   "neoforge:conditions": [
+    {
+     "type": "neoforge:mod_loaded",
+     "modid": "mynethersdelight"
+    }
+   ],
+   "scales": {
+    "nutritional:protein": 0.6857,
+    "nutritional:vegetable": 0.6857,
+    "nutritional:dairy": 0.2286
+   }
+  },
+  "mynethersdelight:plate_of_stuffed_hoglin_ham": {
+   "neoforge:conditions": [
+    {
+     "type": "neoforge:mod_loaded",
+     "modid": "mynethersdelight"
+    }
+   ],
+   "scales": {
+    "nutritional:protein": 1.0
+   }
+  },
+  "rusticdelight:cooking_oil": {
+   "neoforge:conditions": [
+    {
+     "type": "neoforge:mod_loaded",
+     "modid": "rusticdelight"
+    }
+   ],
+   "scales": {
+    "nutritional:dairy": 1.0
+   }
+  },
+  "oritech:banana": {
+   "neoforge:conditions": [
+    {
+     "type": "neoforge:mod_loaded",
+     "modid": "oritech"
+    }
+   ],
+   "scales": {
+    "nutritional:fruit": 1.0
+   }
+  },
+  "productivebees:sugarbag_honeycomb": {
+   "neoforge:conditions": [
+    {
+     "type": "neoforge:mod_loaded",
+     "modid": "productivebees"
+    }
+   ],
+   "scales": {
+    "nutritional:grain": 1.0
+   }
+  },
+  "create:bar_of_chocolate": {
+   "neoforge:conditions": [
+    {
+     "type": "neoforge:mod_loaded",
+     "modid": "create"
+    }
+   ],
+   "scales": {
+    "nutritional:grain": 1.0
+   }
+  },
+  "artifacts:everlasting_beef": {
+   "neoforge:conditions": [
+    {
+     "type": "neoforge:mod_loaded",
+     "modid": "artifacts"
+    }
+   ],
+   "scales": {
+    "nutritional:protein": 1.0
+   }
+  },
+  "artifacts:eternal_steak": {
+   "neoforge:conditions": [
+    {
+     "type": "neoforge:mod_loaded",
+     "modid": "artifacts"
+    }
+   ],
+   "scales": {
+    "nutritional:protein": 1.0
+   }
+  },
+  "artifacts:onion_ring": {
+   "neoforge:conditions": [
+    {
+     "type": "neoforge:mod_loaded",
+     "modid": "artifacts"
+    }
+   ],
+   "scales": {
+    "nutritional:vegetable": 1.0
+   }
+  },
+  "eidolon_repraised:fungus_sprouts": {
+   "neoforge:conditions": [
+    {
+     "type": "neoforge:mod_loaded",
+     "modid": "eidolon_repraised"
+    }
+   ],
+   "scales": {
+    "nutritional:vegetable": 1.0
+   }
+  },
+  "eidolon_repraised:red_candy": {
+   "neoforge:conditions": [
+    {
+     "type": "neoforge:mod_loaded",
+     "modid": "eidolon_repraised"
+    }
+   ],
+   "scales": {
+    "nutritional:grain": 1.0
+   }
+  },
+  "eidolon_repraised:grape_candy": {
+   "neoforge:conditions": [
+    {
+     "type": "neoforge:mod_loaded",
+     "modid": "eidolon_repraised"
+    }
+   ],
+   "scales": {
+    "nutritional:fruit": 0.65,
+    "nutritional:grain": 0.65
+   }
+  },
+  "extended_industrialization:crystallized_honey": {
+   "neoforge:conditions": [
+    {
+     "type": "neoforge:mod_loaded",
+     "modid": "extended_industrialization"
+    }
+   ],
+   "scales": {
+    "nutritional:grain": 1.0
+   }
+  },
+  "forbidden_arcanus:bat_soup": {
+   "neoforge:conditions": [
+    {
+     "type": "neoforge:mod_loaded",
+     "modid": "forbidden_arcanus"
+    }
+   ],
+   "scales": {
+    "nutritional:vegetable": 1.0
+   }
+  },
+  "reliquary:glowing_bread": {
+   "neoforge:conditions": [
+    {
+     "type": "neoforge:mod_loaded",
+     "modid": "reliquary"
+    }
+   ],
+   "scales": {
+    "nutritional:grain": 1.0
+   }
+  },
+  "quark:cooked_crab_leg": {
+   "neoforge:conditions": [
+    {
+     "type": "neoforge:mod_loaded",
+     "modid": "quark"
+    }
+   ],
+   "scales": {
+    "nutritional:protein": 1.0
+   }
+  },
+  "occultism:beaver_nugget": {
+   "neoforge:conditions": [
+    {
+     "type": "neoforge:mod_loaded",
+     "modid": "occultism"
+    }
+   ],
+   "scales": {
+    "nutritional:protein": 1.0
+   }
+  },
+  "garnished:wrapped_warped_tangle": {
+   "neoforge:conditions": [
+    {
+     "type": "neoforge:mod_loaded",
+     "modid": "garnished"
+    }
+   ],
+   "scales": {
+    "nutritional:grain": 1.0
+   }
+  },
+  "garnished:wrapped_crimson_tangle": {
+   "neoforge:conditions": [
+    {
+     "type": "neoforge:mod_loaded",
+     "modid": "garnished"
+    }
+   ],
+   "scales": {
+    "nutritional:grain": 1.0
+   }
+  },
+  "garnished:wrapped_sepia_tangle": {
+   "neoforge:conditions": [
+    {
+     "type": "neoforge:mod_loaded",
+     "modid": "garnished"
+    }
+   ],
+   "scales": {
+    "nutritional:grain": 1.0
+   }
+  },
+  "garnished:weeping_tangle": {
+   "neoforge:conditions": [
+    {
+     "type": "neoforge:mod_loaded",
+     "modid": "garnished"
+    }
+   ],
+   "scales": {
+    "nutritional:grain": 1.0
+   }
+  },
+  "garnished:blazing_delight": {
+   "neoforge:conditions": [
+    {
+     "type": "neoforge:mod_loaded",
+     "modid": "garnished"
+    }
+   ],
+   "scales": {
+    "nutritional:protein": 0.65,
+    "nutritional:vegetable": 0.65
+   }
+  },
+  "garnished:baklava": {
+   "neoforge:conditions": [
+    {
+     "type": "neoforge:mod_loaded",
+     "modid": "garnished"
+    }
+   ],
+   "scales": {
+    "nutritional:grain": 0.65,
+    "nutritional:fruit": 0.65
+   }
+  },
+  "garnished:muesli": {
+   "neoforge:conditions": [
+    {
+     "type": "neoforge:mod_loaded",
+     "modid": "garnished"
+    }
+   ],
+   "scales": {
+    "nutritional:grain": 0.65,
+    "nutritional:fruit": 0.65
+   }
+  },
+  "garnished:nopalito_wrap_supreme": {
+   "neoforge:conditions": [
+    {
+     "type": "neoforge:mod_loaded",
+     "modid": "garnished"
+    }
+   ],
+   "scales": {
+    "nutritional:vegetable": 0.65,
+    "nutritional:grain": 0.65
+   }
+  },
+  "garnished:piquant_pretzel": {
+   "neoforge:conditions": [
+    {
+     "type": "neoforge:mod_loaded",
+     "modid": "garnished"
+    }
+   ],
+   "scales": {
+    "nutritional:grain": 1.0
+   }
+  },
+  "garnished:frosted_dessert": {
+   "neoforge:conditions": [
+    {
+     "type": "neoforge:mod_loaded",
+     "modid": "garnished"
+    }
+   ],
+   "scales": {
+    "nutritional:dairy": 0.65,
+    "nutritional:grain": 0.65
+   }
+  },
+  "garnished:merry_treat": {
+   "neoforge:conditions": [
+    {
+     "type": "neoforge:mod_loaded",
+     "modid": "garnished"
+    }
+   ],
+   "scales": {
+    "nutritional:grain": 1.0
+   }
+  },
+  "garnished:bewildered_pastry": {
+   "neoforge:conditions": [
+    {
+     "type": "neoforge:mod_loaded",
+     "modid": "garnished"
+    }
+   ],
+   "scales": {
+    "nutritional:grain": 1.0
+   }
+  },
+  "garnished:dusty_regale": {
+   "neoforge:conditions": [
+    {
+     "type": "neoforge:mod_loaded",
+     "modid": "garnished"
+    }
+   ],
+   "scales": {
+    "nutritional:grain": 1.0
+   }
+  },
+  "garnished:shelled_dumpling": {
+   "neoforge:conditions": [
+    {
+     "type": "neoforge:mod_loaded",
+     "modid": "garnished"
+    }
+   ],
+   "scales": {
+    "nutritional:grain": 0.65,
+    "nutritional:protein": 0.65
+   }
+  },
+  "garnished:void_stroganoff": {
+   "neoforge:conditions": [
+    {
+     "type": "neoforge:mod_loaded",
+     "modid": "garnished"
+    }
+   ],
+   "scales": {
+    "nutritional:protein": 0.65,
+    "nutritional:dairy": 0.65
+   }
+  },
+  "garnished:incendiary_stew": {
+   "neoforge:conditions": [
+    {
+     "type": "neoforge:mod_loaded",
+     "modid": "garnished"
+    }
+   ],
+   "scales": {
+    "nutritional:protein": 0.65,
+    "nutritional:vegetable": 0.65
+   }
+  },
+  "garnished:vermilion_stew": {
+   "neoforge:conditions": [
+    {
+     "type": "neoforge:mod_loaded",
+     "modid": "garnished"
+    }
+   ],
+   "scales": {
+    "nutritional:protein": 0.65,
+    "nutritional:vegetable": 0.65
+   }
+  },
+  "garnished:omniscient_stew": {
+   "neoforge:conditions": [
+    {
+     "type": "neoforge:mod_loaded",
+     "modid": "garnished"
+    }
+   ],
+   "scales": {
+    "nutritional:protein": 0.65,
+    "nutritional:vegetable": 0.65
+   }
+  },
+  "garnished:gloomy_gathering": {
+   "neoforge:conditions": [
+    {
+     "type": "neoforge:mod_loaded",
+     "modid": "garnished"
+    }
+   ],
+   "scales": {
+    "nutritional:protein": 0.65,
+    "nutritional:vegetable": 0.65
+   }
+  },
+  "garnished:explorers_concoction": {
+   "neoforge:conditions": [
+    {
+     "type": "neoforge:mod_loaded",
+     "modid": "garnished"
+    }
+   ],
+   "scales": {
+    "nutritional:protein": 0.65,
+    "nutritional:vegetable": 0.65
+   }
+  },
+  "garnished:boarded_pulp": {
+   "neoforge:conditions": [
+    {
+     "type": "neoforge:mod_loaded",
+     "modid": "garnished"
+    }
+   ],
+   "scales": {
+    "nutritional:vegetable": 1.0
+   }
+  },
+  "brewinandchewin:fiery_fondue": {
+   "neoforge:conditions": [
+    {
+     "type": "neoforge:mod_loaded",
+     "modid": "brewinandchewin"
+    }
+   ],
+   "scales": {
+    "nutritional:dairy": 0.65,
+    "nutritional:grain": 0.65
+   }
+  },
+  "mynethersdelight:plate_of_striderloaf": {
+   "neoforge:conditions": [
+    {
+     "type": "neoforge:mod_loaded",
+     "modid": "mynethersdelight"
+    }
+   ],
+   "scales": {
+    "nutritional:protein": 0.65,
+    "nutritional:grain": 0.65
+   }
+  },
+  "mynethersdelight:plate_of_cold_striderloaf": {
+   "neoforge:conditions": [
+    {
+     "type": "neoforge:mod_loaded",
+     "modid": "mynethersdelight"
+    }
+   ],
+   "scales": {
+    "nutritional:protein": 0.65,
+    "nutritional:grain": 0.65
+   }
+  },
+  "mynethersdelight:plate_of_stuffed_hoglin_snout": {
+   "neoforge:conditions": [
+    {
+     "type": "neoforge:mod_loaded",
+     "modid": "mynethersdelight"
+    }
+   ],
+   "scales": {
+    "nutritional:protein": 0.65,
+    "nutritional:vegetable": 0.65
+   }
+  },
+  "mynethersdelight:plate_of_stuffed_hoglin": {
+   "neoforge:conditions": [
+    {
+     "type": "neoforge:mod_loaded",
+     "modid": "mynethersdelight"
+    }
+   ],
+   "scales": {
+    "nutritional:protein": 0.65,
+    "nutritional:vegetable": 0.65
+   }
+  },
+  "garnished:galactic_cane": {
+   "neoforge:conditions": [
+    {
+     "type": "neoforge:mod_loaded",
+     "modid": "garnished"
+    }
+   ],
+   "scales": {
+    "nutritional:grain": 1.0
+   }
+  },
+  "garnished:slime_drop": {
+   "neoforge:conditions": [
+    {
+     "type": "neoforge:mod_loaded",
+     "modid": "garnished"
+    }
+   ],
+   "scales": {
+    "nutritional:fruit": 1.0
+   }
+  },
+  "garnished:slime_drop_red": {
+   "neoforge:conditions": [
+    {
+     "type": "neoforge:mod_loaded",
+     "modid": "garnished"
+    }
+   ],
+   "scales": {
+    "nutritional:fruit": 1.0
+   }
+  },
+  "garnished:slime_drop_yellow": {
+   "neoforge:conditions": [
+    {
+     "type": "neoforge:mod_loaded",
+     "modid": "garnished"
+    }
+   ],
+   "scales": {
+    "nutritional:fruit": 1.0
+   }
+  },
+  "garnished:slime_drop_green": {
+   "neoforge:conditions": [
+    {
+     "type": "neoforge:mod_loaded",
+     "modid": "garnished"
+    }
+   ],
+   "scales": {
+    "nutritional:fruit": 1.0
+   }
+  },
+  "garnished:slime_drop_blue": {
+   "neoforge:conditions": [
+    {
+     "type": "neoforge:mod_loaded",
+     "modid": "garnished"
+    }
+   ],
+   "scales": {
+    "nutritional:fruit": 1.0
+   }
+  },
+  "garnished:slime_drop_purple": {
+   "neoforge:conditions": [
+    {
+     "type": "neoforge:mod_loaded",
+     "modid": "garnished"
+    }
+   ],
+   "scales": {
+    "nutritional:fruit": 1.0
+   }
+  },
+  "garnished:venerable_delicacy_red": {
+   "neoforge:conditions": [
+    {
+     "type": "neoforge:mod_loaded",
+     "modid": "garnished"
+    }
+   ],
+   "scales": {
+    "nutritional:grain": 0.65,
+    "nutritional:fruit": 0.65
+   }
+  },
+  "garnished:venerable_delicacy_yellow": {
+   "neoforge:conditions": [
+    {
+     "type": "neoforge:mod_loaded",
+     "modid": "garnished"
+    }
+   ],
+   "scales": {
+    "nutritional:grain": 0.65,
+    "nutritional:fruit": 0.65
+   }
+  },
+  "garnished:venerable_delicacy_green": {
+   "neoforge:conditions": [
+    {
+     "type": "neoforge:mod_loaded",
+     "modid": "garnished"
+    }
+   ],
+   "scales": {
+    "nutritional:grain": 0.65,
+    "nutritional:fruit": 0.65
+   }
+  },
+  "garnished:venerable_delicacy_blue": {
+   "neoforge:conditions": [
+    {
+     "type": "neoforge:mod_loaded",
+     "modid": "garnished"
+    }
+   ],
+   "scales": {
+    "nutritional:grain": 0.65,
+    "nutritional:fruit": 0.65
+   }
+  },
+  "garnished:venerable_delicacy_purple": {
+   "neoforge:conditions": [
+    {
+     "type": "neoforge:mod_loaded",
+     "modid": "garnished"
+    }
+   ],
+   "scales": {
+    "nutritional:grain": 0.65,
+    "nutritional:fruit": 0.65
+   }
   }
  }
 }

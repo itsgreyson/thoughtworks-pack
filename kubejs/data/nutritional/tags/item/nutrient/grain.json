@@ -1,0 +1,332 @@
+{
+ "values": [
+  {
+   "id": "ars_nouveau:source_berry_roll",
+   "required": false
+  },
+  {
+   "id": "brewinandchewin:cheesy_pasta",
+   "required": false
+  },
+  {
+   "id": "brewinandchewin:creamy_onion_soup",
+   "required": false
+  },
+  {
+   "id": "brewinandchewin:fiery_fondue",
+   "required": false
+  },
+  {
+   "id": "brewinandchewin:ham_and_cheese_sandwich",
+   "required": false
+  },
+  {
+   "id": "brewinandchewin:horror_lasagna",
+   "required": false
+  },
+  {
+   "id": "brewinandchewin:scarlet_pierogi",
+   "required": false
+  },
+  {
+   "id": "create:bar_of_chocolate",
+   "required": false
+  },
+  {
+   "id": "eidolon_repraised:grape_candy",
+   "required": false
+  },
+  {
+   "id": "eidolon_repraised:red_candy",
+   "required": false
+  },
+  {
+   "id": "extended_industrialization:crystallized_honey",
+   "required": false
+  },
+  {
+   "id": "garnished:anniversary_cake_slice",
+   "required": false
+  },
+  {
+   "id": "garnished:baklava",
+   "required": false
+  },
+  {
+   "id": "garnished:bewildered_pastry",
+   "required": false
+  },
+  {
+   "id": "garnished:brownie_walnuts",
+   "required": false
+  },
+  {
+   "id": "garnished:brownie_walnuts_piece",
+   "required": false
+  },
+  {
+   "id": "garnished:cackling_pie",
+   "required": false
+  },
+  {
+   "id": "garnished:cashew_cookie",
+   "required": false
+  },
+  {
+   "id": "garnished:chocolate_glazed_almond",
+   "required": false
+  },
+  {
+   "id": "garnished:chocolate_glazed_cashew",
+   "required": false
+  },
+  {
+   "id": "garnished:chocolate_glazed_chestnut",
+   "required": false
+  },
+  {
+   "id": "garnished:chocolate_glazed_hazelnut",
+   "required": false
+  },
+  {
+   "id": "garnished:chocolate_glazed_macadamia",
+   "required": false
+  },
+  {
+   "id": "garnished:chocolate_glazed_peanut",
+   "required": false
+  },
+  {
+   "id": "garnished:chocolate_glazed_pecan",
+   "required": false
+  },
+  {
+   "id": "garnished:chocolate_glazed_pistachio",
+   "required": false
+  },
+  {
+   "id": "garnished:chocolate_glazed_walnut",
+   "required": false
+  },
+  {
+   "id": "garnished:cinder_roll",
+   "required": false
+  },
+  {
+   "id": "garnished:dusty_regale",
+   "required": false
+  },
+  {
+   "id": "garnished:frosted_dessert",
+   "required": false
+  },
+  {
+   "id": "garnished:galactic_cane",
+   "required": false
+  },
+  {
+   "id": "garnished:glow_ink_roll",
+   "required": false
+  },
+  {
+   "id": "garnished:glow_ink_roll_slice",
+   "required": false
+  },
+  {
+   "id": "garnished:honeyed_almond",
+   "required": false
+  },
+  {
+   "id": "garnished:honeyed_cashew",
+   "required": false
+  },
+  {
+   "id": "garnished:honeyed_chestnut",
+   "required": false
+  },
+  {
+   "id": "garnished:honeyed_hazelnut",
+   "required": false
+  },
+  {
+   "id": "garnished:honeyed_macadamia",
+   "required": false
+  },
+  {
+   "id": "garnished:honeyed_peanut",
+   "required": false
+  },
+  {
+   "id": "garnished:honeyed_pecan",
+   "required": false
+  },
+  {
+   "id": "garnished:honeyed_pistachio",
+   "required": false
+  },
+  {
+   "id": "garnished:honeyed_walnut",
+   "required": false
+  },
+  {
+   "id": "garnished:merry_treat",
+   "required": false
+  },
+  {
+   "id": "garnished:mud_pie",
+   "required": false
+  },
+  {
+   "id": "garnished:muesli",
+   "required": false
+  },
+  {
+   "id": "garnished:nopalito_wrap_supreme",
+   "required": false
+  },
+  {
+   "id": "garnished:peanut_cinder_sandwich",
+   "required": false
+  },
+  {
+   "id": "garnished:phantom_burger",
+   "required": false
+  },
+  {
+   "id": "garnished:piquant_pretzel",
+   "required": false
+  },
+  {
+   "id": "garnished:senile_sweet_basalt",
+   "required": false
+  },
+  {
+   "id": "garnished:senile_sweet_blackstone",
+   "required": false
+  },
+  {
+   "id": "garnished:senile_sweet_scorchia",
+   "required": false
+  },
+  {
+   "id": "garnished:senile_sweet_scoria",
+   "required": false
+  },
+  {
+   "id": "garnished:shelled_dumpling",
+   "required": false
+  },
+  {
+   "id": "garnished:sinopia_rock_sweet",
+   "required": false
+  },
+  {
+   "id": "garnished:sturdy_waffle",
+   "required": false
+  },
+  {
+   "id": "garnished:sweetened_almond",
+   "required": false
+  },
+  {
+   "id": "garnished:sweetened_cashew",
+   "required": false
+  },
+  {
+   "id": "garnished:sweetened_chestnut",
+   "required": false
+  },
+  {
+   "id": "garnished:sweetened_hazelnut",
+   "required": false
+  },
+  {
+   "id": "garnished:sweetened_macadamia",
+   "required": false
+  },
+  {
+   "id": "garnished:sweetened_peanut",
+   "required": false
+  },
+  {
+   "id": "garnished:sweetened_pecan",
+   "required": false
+  },
+  {
+   "id": "garnished:sweetened_pistachio",
+   "required": false
+  },
+  {
+   "id": "garnished:sweetened_walnut",
+   "required": false
+  },
+  {
+   "id": "garnished:venerable_delicacy_blue",
+   "required": false
+  },
+  {
+   "id": "garnished:venerable_delicacy_green",
+   "required": false
+  },
+  {
+   "id": "garnished:venerable_delicacy_purple",
+   "required": false
+  },
+  {
+   "id": "garnished:venerable_delicacy_red",
+   "required": false
+  },
+  {
+   "id": "garnished:venerable_delicacy_yellow",
+   "required": false
+  },
+  {
+   "id": "garnished:weeping_tangle",
+   "required": false
+  },
+  {
+   "id": "garnished:wheat_graze",
+   "required": false
+  },
+  {
+   "id": "garnished:wrapped_crimson_tangle",
+   "required": false
+  },
+  {
+   "id": "garnished:wrapped_sepia_tangle",
+   "required": false
+  },
+  {
+   "id": "garnished:wrapped_warped_tangle",
+   "required": false
+  },
+  {
+   "id": "mynethersdelight:breakfast_sampler",
+   "required": false
+  },
+  {
+   "id": "mynethersdelight:plate_of_cold_striderloaf",
+   "required": false
+  },
+  {
+   "id": "mynethersdelight:plate_of_striderloaf",
+   "required": false
+  },
+  {
+   "id": "occultism:cursed_honey",
+   "required": false
+  },
+  {
+   "id": "occultism:sweet_honey_heart",
+   "required": false
+  },
+  {
+   "id": "productivebees:sugarbag_honeycomb",
+   "required": false
+  },
+  {
+   "id": "reliquary:glowing_bread",
+   "required": false
+  }
+ ]
+}

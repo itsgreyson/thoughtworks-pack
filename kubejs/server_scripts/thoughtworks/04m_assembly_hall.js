@@ -30,19 +30,20 @@ ServerEvents.recipes(event => {
     { P: 'mekanism:steel_casing', K: 'mekanism:steel_casing', C: 'thoughtworks:neural_circuit_basic', H: 'oritech:machine_plating_block', F: 'thoughtworks:steel_frame' }
   ).id(ID('assembly_hall_controller'))
 
-  // Industrial Core: 2 Steel Frames + an Advanced Neural Circuit + infused alloy + an Oritech motor + MI analog circuits.
+  // Industrial Core: 2 Steel Frames + an Advanced Neural Circuit + infused alloy + an Oritech motor + Create New Age copper circuits.
   // 30 s, 512 FE/t (a normal energy hatch's full rate).
   mmrCustom(event, {
     type: 'modular_machinery_reborn:machine_recipe', machine: 'thoughtworks:assembly_hall', time: 600,
     requirements: [SIN('thoughtworks:steel_frame', 2), SIN('thoughtworks:neural_circuit_advanced', 1), SIN('mekanism:alloy_infused', 4),
-      SIN('oritech:motor', 1), SIN('modern_industrialization:analog_circuit', 2), FE(512), SOUT('thoughtworks:industrial_core', 1)]
+      SIN('oritech:motor', 1), SIN('create_new_age:copper_circuit', 2), FE(512), SOUT('thoughtworks:industrial_core', 1)]
   }).id(ID('industrial_core'))
 
   // Forge Ring IV: 8 Industrial Cores (spine, 16 frames; balance 2026-12-07), 2 Advanced Neural Circuits, 4 synaptic alloy plates (ch3, older method),
-  // Occultism spirit attuned gems + Iron's uncommon ink (ch4 magic). 120 s, 512 FE/t.
+  // Forbidden and Arcanus deorum ingots + Iron's uncommon ink (ch4 magic; Occultism was dropped 2026-12-10) + 4 Hexerei infused fabric (the ch1 brewing method, reused:
+  // Greyson 2026-12-10). 120 s, 512 FE/t.
   mmrCustom(event, {
     type: 'modular_machinery_reborn:machine_recipe', machine: 'thoughtworks:assembly_hall', time: 2400,
     requirements: [SIN('thoughtworks:industrial_core', 8), SIN('thoughtworks:neural_circuit_advanced', 2), SIN('thoughtworks:synaptic_alloy_plate', 4),
-      SIN('occultism:spirit_attuned_gem', 2), SIN('irons_spellbooks:uncommon_ink', 1), FE(512), SOUT('thoughtworks:forge_ring_04', 1)]
+      SIN('forbidden_arcanus:deorum_ingot', 4), SIN('irons_spellbooks:uncommon_ink', 1), SIN('hexerei:infused_fabric', 4), FE(512), SOUT('thoughtworks:forge_ring_04', 1)]
   }).id(ID('forge_ring_04'))
 })

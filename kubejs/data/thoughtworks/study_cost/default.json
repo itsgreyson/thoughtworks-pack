@@ -1,0 +1,64 @@
+{
+  "chapter": {
+    "1": {
+      "fe_per_tick": 40,
+      "ticks": 3600
+    },
+    "2": {
+      "fe_per_tick": 80,
+      "ticks": 3600
+    },
+    "3": {
+      "fe_per_tick": 850,
+      "ticks": 6000
+    },
+    "4": {
+      "fe_per_tick": 4000,
+      "ticks": 6000
+    },
+    "5": {
+      "fe_per_tick": 15600,
+      "ticks": 8400
+    },
+    "6": {
+      "fe_per_tick": 22500,
+      "ticks": 8400
+    },
+    "7": {
+      "fe_per_tick": 30800,
+      "ticks": 12000
+    },
+    "8": {
+      "fe_per_tick": 43700,
+      "ticks": 12000
+    },
+    "9": {
+      "fe_per_tick": 76000,
+      "ticks": 12000
+    },
+    "10": {
+      "fe_per_tick": 237000,
+      "ticks": 12000
+    },
+    "11": {
+      "fe_per_tick": 592000,
+      "ticks": 12000
+    },
+    "12": {
+      "fe_per_tick": 1900000,
+      "ticks": 12000
+    },
+    "13": {
+      "fe_per_tick": 7100000,
+      "ticks": 12000
+    },
+    "14": {
+      "fe_per_tick": 23700000,
+      "ticks": 12000
+    },
+    "15": {
+      "fe_per_tick": 71000000,
+      "ticks": 12000
+    }
+  }
+}

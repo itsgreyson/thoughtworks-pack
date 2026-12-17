@@ -1,11 +1,12 @@
 // NOTE: 14 recipes below are disabled with "if (false)": superseded by 5x5 versions in 05_advanced_table.js (event.remove cannot remove same-reload recipes).
 // Thoughtworks ch4 Industrial Revolution (revived from work/_stale 2026-12-07, balance thread).
 // ch4 token = neural_circuit_basic (review H3: the Advanced circuit is Mekanism-made). Entry gates for Mekanism
-// (Metallurgic Infuser) and MI (bronze casing, LV hull, boiler) live in 00_orientation.js / 02_arcane_awakening.js.
+// (Metallurgic Infuser) live in 00_orientation.js; the MI entry gate lives in 04n_mi_late.js.
 // Mekanism Generators and Compact Machines open later (ch9/ch7/ch5) and are not scripted here.
-// Mekanism (+Generators heat/solar/gas, Additions, Tools), Modern Industrialization (steam -> LV/MV),
+// Mekanism (+Generators heat/solar/gas, Additions, Tools),
 // Oritech (early), Iron Furnaces (diamond+ tiers), Pipez, Functional Storage, Sophisticated Storage/Backpacks,
-// Compact Machines, Iron Jetpacks, Simply Jetpacks 2.
+// Compact Machines, Iron Jetpacks. (Modern Industrialization, Occultism and Simply Jetpacks left ch4 on 2026-12-10;
+// MI is late game now, see 04n_mi_late.js.)
 // Owns: thoughtworks:neural_circuit_advanced (cortex_industrial is the Forge stage 4 result, not crafted)
 // Needs from earlier chapters: neural_circuit_basic, synaptic_alloy_plate, neural_dust (ch3), IE steel/treated wood/
 // components/electron tubes (ch3), EnderIO alloys (ch3), createaddition spools (ch3), thought_crystal (ch2),
@@ -20,19 +21,28 @@ ServerEvents.recipes(event => {
   // Advanced Neural Circuit: machine-only (Greyson 2026-12-08): the grid recipe is removed, the MI assembler recipe below is the route.
   event.remove({ id: pid + 'neural_circuit_advanced' })
 
-  if (Platform.isLoaded('modern_industrialization')) {
+  // Create sequenced assembly on a Basic Neural Circuit (Greyson 2026-12-10: Modern Industrialization is late game, so this was
+  // the MI assembler recipe before). Still machine-only: the sequence needs deployers and a press. Deployers can be fed by hand
+  // or by automation. Two circuits come out of each run.
+  if (Platform.isLoaded('create')) {
+    var INC4 = 'create:incomplete_precision_mechanism'
+    var dep4 = function (it) { return { type: 'create:deploying', ingredients: [{ item: INC4 }, it], results: [{ id: INC4 }] } }
     event.custom({
-      type: 'modern_industrialization:assembler', eu: 16, duration: 400,
-      item_inputs: [
-        { item: 'mekanism:alloy_infused', amount: 2 },
-        { item: 'thoughtworks:thought_crystal', amount: 1 },
-        { item: 'mekanism:advanced_control_circuit', amount: 2 },
-        { item: 'thoughtworks:neural_circuit_basic', amount: 1 },
-        { item: 'thoughtworks:synaptic_alloy_plate', amount: 2 },
-        { item: 'modern_industrialization:analog_circuit', amount: 1 }
+      type: 'create:sequenced_assembly',
+      ingredient: { item: 'thoughtworks:neural_circuit_basic' },
+      loops: 1,
+      results: [{ id: 'thoughtworks:neural_circuit_advanced', count: 2 }],
+      sequence: [
+        dep4({ item: 'mekanism:alloy_infused' }), dep4({ item: 'mekanism:alloy_infused' }),
+        dep4({ item: 'thoughtworks:thought_crystal' }),
+        dep4({ item: 'mekanism:advanced_control_circuit' }), dep4({ item: 'mekanism:advanced_control_circuit' }),
+        dep4({ item: 'thoughtworks:synaptic_alloy_plate' }), dep4({ item: 'thoughtworks:synaptic_alloy_plate' }),
+        dep4({ item: 'create_new_age:copper_circuit' }),
+        dep4({ item: 'oritech:silicon' }),
+        { type: 'create:pressing', ingredients: [{ item: INC4 }], results: [{ id: INC4 }] }
       ],
-      item_outputs: [{ item: 'thoughtworks:neural_circuit_advanced', amount: 2 }]
-    }).id(pid + 'neural_circuit_advanced_assembler')
+      transitional_item: { id: INC4 }
+    }).id(pid + 'neural_circuit_advanced_assembly')
   }
 
   // ---------------------------------------------------------------- Mekanism
@@ -341,16 +351,5 @@ ServerEvents.recipes(event => {
     event.shaped('ironjetpacks:advanced_coil', [' DR', 'DSD', 'RD '], {
       D: '#c:ingots/gold', R: '#c:dusts/redstone', S: 'createaddition:electrum_spool'
     }).id(pid + 'ij_advanced_coil')
-  }
-  if (Platform.isLoaded('simplyjetpacks')) {
-    // Review N1 (2026-12-08): te4 needs enderium (no such tag in the pack, so the empty slot made it a strap + 2 redstone): removed.
-    event.remove({ id: 'simplyjetpacks:jetpack/te4' })
-    // Simply Jetpacks 2: the redstone "ignition" of each jetpack becomes a neural circuit
-    ;['vanilla1', 'vanilla2', 'ie1', 'ie2', 'mek1', 'mek2', 'te1', 'te2'].forEach(t => {
-      event.replaceInput({ id: 'simplyjetpacks:jetpack/' + t }, 'minecraft:redstone', 'thoughtworks:neural_circuit_basic')
-    })
-    ;['vanilla3', 'vanilla4', 'ie3', 'mek3', 'mek4', 'te3'].forEach(t => {
-      event.replaceInput({ id: 'simplyjetpacks:jetpack/' + t }, 'minecraft:redstone', 'thoughtworks:neural_circuit_advanced')
-    })
   }
 })

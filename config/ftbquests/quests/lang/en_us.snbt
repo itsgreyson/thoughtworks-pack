@@ -1,6 +1,6 @@
 {
-	"chapter.6C00000000000000.chapter_subtitle": ["Wake up. Eat. Then fix the Forge."]
-	"chapter.6C00000000000000.title": "0 · Orientation"
+	"chapter.6C00000000000000.chapter_subtitle": ["Wake up. Eat. Wake the Forge."]
+	"chapter.6C00000000000000.title": "0 · The Awakening"
 	"chapter.6C01000000000000.chapter_subtitle": ["Spin the Forge with Create. Feed it a witch's brew."]
 	"chapter.6C01000000000000.title": "1 · Cogs and Candles"
 	"chapter.6C02000000000000.chapter_subtitle": ["Power and source. Two currents, one glyph."]
@@ -13,51 +13,69 @@
 	"chapter.6CF1000000000000.title": "Kitchen"
 	"chapter.6CF2000000000000.chapter_subtitle": ["Gear for the first chapters."]
 	"chapter.6CF2000000000000.title": "Armory"
+	"chapter.6CF3000000000000.chapter_subtitle": ["The near lands, charted."]
+	"chapter.6CF3000000000000.title": "Atlas"
+	"chapter.6CF4000000000000.chapter_subtitle": ["Cannons, magnets, souls and cells."]
+	"chapter.6CF4000000000000.title": "Workshop"
 	"chapter_group.6B00000000000010.title": "The Path"
 	"chapter_group.6B00000000000011.title": "Side Projects"
 	"file.6B00000000000001.title": "Grey Matter"
-	"quest.6D00000000000001.quest_desc": ["You wake in a ruined lab. A cracked machine hums in the middle of it.", "&6Elias's tip:&r the lab is protected, so nothing in it can be broken or built. Walk away from it to set up camp.", "&6Elias's tip:&r logs give few planks by hand. A Create saw gives far more, but it takes two passes: logs to stripped logs, then planks. Don't waste early logs."]
+	"quest.6D00000000000001.quest_desc": ["You wake in a ruined lab. A cracked machine hums in the middle of it. Everything else is quiet. The crew is gone.", "&6Elias's note:&r the lab is protected, so nothing in it can be broken or built. Walk away from it to set up camp.", "Start the way everyone starts: punch a tree, make planks, and build a crafting table."]
 	"quest.6D00000000000001.title": "The Ruined Lab"
-	"quest.6D00000000000003.quest_desc": ["Right-click the engineer's cache chest. Each team can take its things once.", "You get the Forge core, Note 01 and a compass.", "&6Elias's tip:&r the Forge core belongs to the team that places it, so you made your team first."]
+	"quest.6D00000000000003.quest_desc": ["Right-click the engineer's cache chest in the lab. Each team can take its things once.", "You get the Forge core, Note 01 and a compass.", "&6Elias's note:&r the core is the Forge, or what is left of it. Don't lose it."]
 	"quest.6D00000000000003.title": "The Engineer's Cache"
-	"quest.6D00000000000004.quest_desc": ["Hold the compass. Until Note 01 is read it points to the lab. After that it hunts for the outpost of your next unread note; while that note comes from the Forge (Note 02) it just spins.", "&6Elias's tip:&r outposts hold my later notes. The compass only searches the dimension you are standing in."]
+	"quest.6D00000000000004.quest_desc": ["Hold the compass. Until Note 01 is read it points back to the lab. After that it hunts for the place where your next unread note lies.", "&6Elias's note:&r later notes are hidden in outposts. The compass only searches the dimension you are standing in."]
 	"quest.6D00000000000004.title": "Engineer's Compass"
-	"quest.6D00000000000005.quest_desc": ["Right-click Note 01 in the air to read it; the Forge Brief shows [read]. It teaches your team the first thing the Forge needs.", "Keep it. It is fireproof and survives death."]
+	"quest.6D00000000000005.quest_desc": ["Right-click Note 01 in the air to read it. Elias wrote one note for every step the Forge needs, and this is the first.", "Reading a note teaches your team what the Forge will ask for next. Keep it: it is fireproof and survives death."]
 	"quest.6D00000000000005.title": "Read Note 01"
-	"quest.6D00000000000006.quest_desc": ["Open the FTB team screen and create a team, or join a friend's.", "&6Elias's tip:&r the Forge, quests and progress belong to the team. Seven of us shared one. It works."]
+	"quest.6D00000000000006.quest_desc": ["Open the team screen from your inventory and create a party, or accept a friend's invite. Being alone in the world is not a party: you need to be in a party team.", "&6Elias's note:&r the Forge, quests and progress belong to the team. Seven of us shared one. It works.", "You can play alone, but decide before you place the Forge. Joining a party means playing on the party's progress; your solo progress waits for you if you ever leave."]
 	"quest.6D00000000000006.title": "Make or Join a Team"
-	"quest.6D00000000000007.quest_desc": ["Open the chunk map and claim chunks around your base.", "Claiming keeps griefers and restless magic out."]
+	"quest.6D00000000000007.quest_desc": ["Open the chunk map and claim the chunks around your base.", "Claiming keeps griefers out and keeps your base loaded while you are away."]
 	"quest.6D00000000000007.title": "Claim Your Chunks"
-	"quest.6D00000000000008.quest_desc": ["Turn on the minimap and set a waypoint at the lab.", "&9Mira's tip:&r deaths are dangerous here. Your items stay in your corpse where you fell, so waypoint it before you respawn. I waypoint everything."]
+	"quest.6D00000000000008.quest_desc": ["Turn on the minimap and set a waypoint at the lab.", "&9Mira's note:&r deaths are dangerous here. Your items stay in a corpse where you fell, so waypoint it before you respawn. I waypoint everything."]
 	"quest.6D00000000000008.title": "Open the Minimap"
-	"quest.6D00000000000009.quest_desc": ["Walk well away from the lab (it is protected) and put the Forge core down on clear ground near your base.", "It will show as broken. That is expected."]
-	"quest.6D00000000000009.title": "Place the Broken Core"
-	"quest.6D0000000000000A.quest_desc": ["The world is on Hard. Hunger can kill you, so eat before you explore.", "Nutritional diet is on. It tracks five food groups: grain, protein, fruit, vegetables and dairy. Eating from all of them gives extra hearts; skipping groups takes hearts away."]
+	"quest.6D00000000000009.quest_desc": ["Walk well away from the lab and put the Forge core down on clear ground near your base. Pick a spot you will pass often.", "It looks broken, and it is. It has been asleep since the crew left.", "&6Elias's note:&r the Forge belongs to the team that places it. Don't build over it."]
+	"quest.6D00000000000009.title": "Place the Forge"
+	"quest.6D0000000000000A.quest_desc": ["The world is on Hard. Hunger can kill you, so eat before you explore.", "Nutritional diet is on. Every food belongs to a group, and the game tracks what you eat from each. Eating from several groups gives you extra hearts. Eating the same thing over and over costs hearts. The bars above your inventory show where you stand.", "&2Hazel's note:&r your reserves drain faster than you would think, so plan meals, not snacks."]
 	"quest.6D0000000000000A.title": "Hard Mode Rules"
-	"quest.6D0000000000000B.quest_desc": ["Everything about food is in the Kitchen side chapter: cutting board, stove and pot, crops, balanced meals and a full kitchen. Open it from the chapter list.", "It is optional and never needed for the Forge, but good food keeps you alive on Hard.", "&2Hazel's tip:&r a stack of bread in your pocket gets you through the first days."]
+	"quest.6D0000000000000B.quest_desc": ["Everything else about food is in the Kitchen side chapter: cutting board, stove and pot, balanced meals and a full kitchen. Open it from the chapter list.", "It is optional and never needed for the Forge, but good food keeps you alive on Hard."]
 	"quest.6D0000000000000B.title": "Food Lives in the Kitchen"
-	"quest.6D00000000000012.quest_desc": ["Build a closed shelter with light inside and craft a bed (any colour). Sleep in it to set your spawn. Dying on Hard is costly; your bed is your way back."]
+	"quest.6D00000000000012.quest_desc": ["Build a closed shelter with light inside and craft a bed (any colour). Sleep in it to set your spawn.", "Dying on Hard is costly, and your bed is your way back."]
 	"quest.6D00000000000012.title": "A Roof and a Bed"
-	"quest.6D00000000000013.quest_desc": ["Chests for loot, a barrel for food. Every chest and barrel you craft is Sophisticated Storage: later you can upgrade it in place without emptying it.", "Tip: a vanilla chest or barrel from loot turns into a Sophisticated one in the crafting grid.", "Tip: the first Sophisticated Backpack is a better chest you carry."]
+	"quest.6D00000000000013.quest_desc": ["Chests for loot, a barrel for food. Every chest and barrel you craft is Sophisticated Storage, and you can upgrade it in place later without emptying it.", "A vanilla chest or barrel from loot turns into a Sophisticated one in the crafting grid."]
 	"quest.6D00000000000013.title": "Storage"
-	"quest.6D00000000000014.quest_desc": ["Mine raw iron, smelt it in the furnace, and make a good stack of ingots.", "&7Brann's tip:&r dig deep in a branch mine, and bring a bucket of water. Lava doesn't care how good you are."]
+	"quest.6D00000000000014.quest_desc": ["Mine raw iron, smelt it in a furnace and make a good stack of ingots. Iron is the metal of this chapter: tools, armor and a bigger backpack all come from it.", "&7Brann's note:&r dig deep in a branch mine and bring a bucket of water. Lava doesn't care how good you are."]
 	"quest.6D00000000000014.title": "Iron Age"
-	"quest.6D00000000000015.quest_desc": ["Make an iron pickaxe, axe and sword. An iron pickaxe mines gold, diamonds and redstone.", "Armor and shield are in the Armory side chapter."]
+	"quest.6D00000000000015.quest_desc": ["Make an iron pickaxe, axe and sword. An iron pickaxe mines gold, diamonds and redstone."]
 	"quest.6D00000000000015.title": "Iron Tools"
-	"quest.6D00000000000016.quest_desc": ["A bucket for water and a smoker for fast meat.", "Tip: a smoker cooks food twice as fast as a furnace."]
+	"quest.6D00000000000016.quest_desc": ["A bucket for water and a smoker for fast meat.", "A smoker cooks food faster than a furnace."]
 	"quest.6D00000000000016.title": "A Bucket and a Furnace Row"
-	"quest.6D00000000000017.quest_desc": ["Craft the Book of Shadows. It explains every Hexerei block and brew.", "&5Silas's tip:&r Hexerei is utility magic. Herbs and candles are the start of Ring I."]
-	"quest.6D00000000000017.title": "Book of Shadows"
-	"quest.6D00000000000018.quest_desc": ["Mugwort, yellow dock and mandrake grow wild only in swamps. Sage is not a wild plant: break grass for sage seeds and plant them.", "&5Silas's tip:&r these herbs have no seeds. Break the bush, carry it home and plant it on grass or dirt. Right-click to harvest and it keeps growing. Never leave a swamp without a bush.", "&9Mira's tip:&r a Nature's Compass lists every biome and points you to it. Saplings, logs and a plain compass make one."]
-	"quest.6D00000000000018.title": "Gather Herbs"
-	"quest.6D00000000000019.quest_desc": ["Hang herbs on the rack and wait for them to dry.", "Tip: bunches dry in real time, so fill the rack and move on."]
-	"quest.6D00000000000019.title": "A Drying Rack"
-	"quest.6D0000000000001A.quest_desc": ["Dry a good bundle of mugwort and sage.", "Keep them. The next chapter mixes dried sage into brass, and keeps needing it."]
-	"quest.6D0000000000001A.title": "Dried Herbs"
-	"quest.6D0000000000001B.quest_desc": ["Journal, day zero. The Forge answered every question until I asked it for more.", "I broke it to stop it. I do not know if that was right. Optional lore."]
+	"quest.6D0000000000001B.quest_desc": ["Journal, day zero. The Forge answered every question until I asked it for more.", "I broke it to stop it. I do not know if that was right. Read it; the chapter will not close until you have."]
 	"quest.6D0000000000001B.title": "Engineer's Journal: Day Zero"
-	"quest.6D000000000000FF.quest_desc": ["Sneak and right-click the core to see the Forge Brief for Ring I.", "Then open Chapter 1 for the full breakdown."]
-	"quest.6D000000000000FF.title": "First Pulse"
+	"quest.6D0000000000001C.quest_desc": ["A helmet, chestplate, leggings and boots. Wear all of it before you go anywhere dangerous.", "&7Brann's note:&r iron is not the best armor in the world. It is the best armor you can afford this week."]
+	"quest.6D0000000000001C.title": "Iron Armor"
+	"quest.6D0000000000001D.quest_desc": ["A lantern is more than decoration here. Craft one and open the Curios screen from your inventory: there is a lantern slot. Put it on and you carry your light with you, and it brightens the ground around you.", "&6Elias's note:&r I walked a whole mine by lantern light with both hands free. Put it on before you go down."]
+	"quest.6D0000000000001D.title": "Light on Your Hip"
+	"quest.6D0000000000001E.quest_desc": ["Craft a Sophisticated Backpack. It is a chest you carry, and it keeps everything inside when you upgrade it.", "Put a pickup upgrade in one of its slots to vacuum up drops while you mine."]
+	"quest.6D0000000000001E.title": "A Pack on Your Back"
+	"quest.6D0000000000001F.quest_desc": ["Upgrade your backpack with iron. Put it in the middle of the grid with iron blocks and ingots around it. It keeps everything inside.", "The iron backpack has more room and more upgrade slots."]
+	"quest.6D0000000000001F.title": "Iron Backpack"
+	"quest.6D00000000000020.quest_desc": ["Gold hides in caves and mountains and needs an iron pickaxe. Mine raw gold and smelt it into ingots; you will want a lot.", "&7Brann's note:&r gold is soft and heavy and there is never enough of it. It is also the finest backpack money can buy."]
+	"quest.6D00000000000020.title": "Strike Gold"
+	"quest.6D00000000000021.quest_desc": ["The biggest backpack you can carry this chapter. Put your iron backpack in the middle of the grid with gold blocks and ingots around it.", "Keep everything you own in it, and everything you find on the way."]
+	"quest.6D00000000000021.title": "The Gold Backpack"
+	"quest.6D00000000000022.quest_desc": ["The Forge is asleep, not dead, and it is hungry. Hold diamonds in your hand and right-click the core. It takes them one at a time and tells you how it feels.", "Diamonds hide deep underground and need an iron pickaxe to mine.", "&7Brann's note:&r dig a branch mine below the lowest cave you can find. Bring water for the lava, and food for the long haul."]
+	"quest.6D00000000000022.title": "Feed the Forge"
+	"quest.6D00000000000023.quest_desc": ["When the Forge had its fill it pushed out something new: a Nature's Compass.", "Right-click it to see a list of every biome. Pick one and press search, and the compass points the way and shows the distance and coordinates.", "&9Mira's note:&r this is how I found everything. Mark what you discover on the map. The Forge will send you to every corner of this world."]
+	"quest.6D00000000000023.title": "Nature's Compass"
+	"quest.6D00000000000024.quest_desc": ["Eat something from every group: a grain, a protein, a fruit, a vegetable and something dairy. Milk counts as dairy.", "&2Hazel's note:&r bread, meat, apples, carrots and a bucket of milk will do. Then watch the bars above your inventory fill up."]
+	"quest.6D00000000000024.title": "A Varied Diet"
+	"quest.6D00000000000025.quest_desc": ["Food you carry runs out. Food you grow doesn't. Till some soil, plant what the quest gives you, keep it watered and harvest it again and again.", "A pen with a few cows, pigs and chickens gives you meat, milk and eggs for good.", "&2Hazel's note:&r put a fence around the plot. Rabbits are cute until they eat your whole carrot patch."]
+	"quest.6D00000000000025.title": "Plant a Garden"
+	"quest.6D00000000000026.quest_desc": ["Keep your diet balanced until the game calls you Nourished. It gives you a lasting edge.", "&2Hazel's note:&r variety matters more than quantity. One of everything beats a stack of the same."]
+	"quest.6D00000000000026.title": "Well Fed"
+	"quest.6D000000000000FF.quest_desc": ["The Forge hums. It answered you.", "Sneak and right-click the core with an empty hand to read the Forge Brief for Ring I. Then open Chapter 1 for the full breakdown.", "&6Elias's note:&r that is the last of my easy notes. From here on you build."]
+	"quest.6D000000000000FF.title": "The Forge Wakes"
 	"quest.6D01000000000001.quest_desc": ["Ring I wants steady rotation and a trickle of Hexerei Infused Fabric, together, for a good while. The run starts by consuming one Empty Cortex Shell.", "Rotation: Create water wheels. Fabric: a Hexerei mixing cauldron, fed in by hopper. Shift-use the core for exact numbers.", "&6Elias's tip:&r build both lines away from the core and run a shaft and a hopper in. Rates are checked every tick."]
 	"quest.6D01000000000001.title": "Forge Brief: Ring I"
 	"quest.6D01000000000002.quest_desc": ["Build a water wheel on running water and set a shaft to it.", "&7Brann's tip:&r two wheels side by side on a river beats one."]
@@ -92,12 +110,12 @@
 	"quest.6D01000000000010.title": "Empty Cortex Shell"
 	"quest.6D01000000000011.quest_desc": ["Build Forge Ring I in the Cradle: load the ring parts and give it a stronger spin than a shell took.", "Install it by right-clicking the core while holding it. Installing needs Note 01 read by your team."]
 	"quest.6D01000000000011.title": "Forge Ring I"
-	"quest.6D01000000000013.quest_desc": ["Iron Furnaces climb a ladder: a copper furnace (copper and copper sheets around a furnace), then the iron furnace (iron, iron sheets and andesite alloy around it). Each tier smelts faster.", "Tip: Ring I needs one iron furnace."]
+	"quest.6D01000000000013.quest_desc": ["Iron Furnaces climb a ladder: a copper furnace (copper and copper sheets around a furnace), then the iron furnace (iron, iron sheets and andesite alloy around it). Each tier smelts faster.", "Tip: Ring I needs an iron furnace."]
 	"quest.6D01000000000013.title": "Iron Furnace"
 	"quest.6D01000000000014.quest_desc": ["Cooking for Blockheads: craft from nearby chests. See the Kitchen chapter.", "&2Hazel's tip:&r put it next to your food chest."]
 	"quest.6D01000000000014.title": "A Cooking Table"
-	"quest.6D01000000000015.quest_desc": ["The iron backpack is band A gear: more slots and upgrade slots. Put a basic backpack in the middle with iron blocks and ingots around it. It keeps everything inside.", "Tip: put a pickup upgrade in it for mining."]
-	"quest.6D01000000000015.title": "Backpack"
+	"quest.6D01000000000015.quest_desc": ["Your gold backpack from Chapter 0 has room for upgrade modules. Craft a pickup upgrade and slot it in so drops fly into the pack while you mine.", "Later chapters add more upgrades, and backpack tiers beyond gold."]
+	"quest.6D01000000000015.title": "Backpack Upgrades"
 	"quest.6D01000000000016.quest_desc": ["Functional Storage drawers hold a lot of one item.", "Tip: label a wall of drawers for your sorter."]
 	"quest.6D01000000000016.title": "Drawers"
 	"quest.6D01000000000017.quest_desc": ["Make a Mahogany Broom in the mixing cauldron. Right-click to mount it and fly. It is the fastest way to get around before jetpacks.", "&bCass's tip:&r best thing I ever flew, until the jetpack. Mahogany grows only in jungles, and a Nature's Compass will point you to one. Bring back saplings, the Cradle needs logs too. Brew it with mandrake, wheat and a bit of blood in the cauldron."]
@@ -106,9 +124,9 @@
 	"quest.6D01000000000018.title": "Kitchen Chapter"
 	"quest.6D01000000000019.quest_desc": ["Iron armor and Create diving gear are in the Armory.", "Optional. Good to have before Chapter 2 mobs."]
 	"quest.6D01000000000019.title": "Armory Chapter"
-	"quest.6D0100000000001A.quest_desc": ["Journal. The Forge liked clockwork. It said so in the hum.", "Optional lore. Nothing here is needed."]
+	"quest.6D0100000000001A.quest_desc": ["Journal. The Forge liked clockwork. It said so in the hum.", "Lore, but the chapter will not close until it is read."]
 	"quest.6D0100000000001A.title": "Engineer's Journal: Cogs"
-	"quest.6D0100000000001B.quest_desc": ["Journal. I lit candles to calm it. It listened.", "Optional lore. Nothing here is needed."]
+	"quest.6D0100000000001B.quest_desc": ["Journal. I lit candles to calm it. It listened.", "Lore, but the chapter will not close until it is read."]
 	"quest.6D0100000000001B.title": "Engineer's Journal: Candles"
 	"quest.6D0100000000001C.quest_desc": ["Electron tubes, comparators and the pestle all need quartz. Ore hides in the stone and is easy to miss.", "&7Brann's tip:&r a millstone grinds diorite into quartz, no hunting needed. Diorite is common in the stone around you. Crushing wheels do it faster later."]
 	"quest.6D0100000000001C.quest_subtitle": "Mill diorite"
@@ -126,6 +144,14 @@
 	"quest.6D01000000000030.title": "Tom's Simple Storage"
 	"quest.6D01000000000031.quest_desc": ["&dMira's tip:&r Craft straight from the whole network. My back thanks you."]
 	"quest.6D01000000000031.title": "Crafting Terminal (optional)"
+	"quest.6D01000000000040.quest_desc": ["Mugwort, yellow dock and mandrake grow wild only in swamps. Sage is not a wild plant: break grass for sage seeds and plant them.", "&5Silas's tip:&r these herbs have no seeds. Break the bush, carry it home and plant it on grass or dirt. Right-click to harvest and it keeps growing. Never leave a swamp without a bush.", "&9Mira's tip:&r use your Nature's Compass to find a swamp. It lists every biome and points you there."]
+	"quest.6D01000000000040.title": "Gather Herbs"
+	"quest.6D01000000000041.quest_desc": ["Craft the Book of Shadows. It explains every Hexerei block and brew.", "&5Silas's tip:&r Hexerei is utility magic. Herbs and candles are the start of Ring I."]
+	"quest.6D01000000000041.title": "Book of Shadows"
+	"quest.6D01000000000042.quest_desc": ["Hang herbs on the rack and wait for them to dry.", "Tip: bunches dry in real time, so fill the rack and move on."]
+	"quest.6D01000000000042.title": "A Drying Rack"
+	"quest.6D01000000000043.quest_desc": ["Dry a good bundle of mugwort and sage.", "Keep them. The next chapter mixes dried sage into brass, and keeps needing it."]
+	"quest.6D01000000000043.title": "Dried Herbs"
 	"quest.6D010000000000FF.quest_desc": ["Install the ring and put an Empty Cortex Shell in the Forge. Run rotation and the fabric line together until the cortex pops out.", "After the first run, the Forge runs again by itself every time an Empty Cortex Shell arrives, and makes another cortex in half the time. Unhook the shell hopper if you don't want that. Leftover inputs drop on top of the Forge when a run ends.", "Take the Kinetic Cortex and Engineer's Note 02. They are the key to Chapter 2."]
 	"quest.6D010000000000FF.title": "Ring Ready"
 	"quest.6D02000000000001.quest_desc": ["Ring II needs FE from a Crafts & Additions alternator and Ars source from jars nearby, together for a good while.", "Power: a steam engine spins an alternator. Source: Ars Nouveau jars and source links.", "&6Elias's tip:&r shift-use the core for exact rates. Both are checked every tick."]
@@ -148,9 +174,9 @@
 	"quest.6D02000000000009.title": "Novice Spell Book"
 	"quest.6D0200000000000A.quest_desc": ["Imbue amethyst shards or lapis in an Imbuement Chamber to make source gems.", "&5Silas's tip:&r gems are cheap, but the Thought Crystal, Ring II and the Forge run all draw from your jars. That is a lot of source, so build source links early."]
 	"quest.6D0200000000000A.title": "Source Gems"
-	"quest.6D0200000000000B.quest_desc": ["A jar stores plenty of source. The Forge draws source from jars close to the core.", "Tip: two or three jars around the core give the run a buffer."]
+	"quest.6D0200000000000B.quest_desc": ["A jar stores plenty of source. The Forge draws source from jars close to the core.", "Tip: a few jars around the core give the run a buffer."]
 	"quest.6D0200000000000B.title": "Source Jar"
-	"quest.6D0200000000000C.quest_desc": ["Source links feed jars from crops or potions.", "&8Tobias's tip:&r the Forge sips source every tick for the whole run, more than one jar holds, so chain two or three jars with relays."]
+	"quest.6D0200000000000C.quest_desc": ["Source links feed jars from crops or potions.", "&8Tobias's tip:&r the Forge sips source every tick for the whole run, more than one jar holds, so chain a few jars with relays."]
 	"quest.6D0200000000000C.title": "A Source Link"
 	"quest.6D0200000000000D.quest_desc": ["Relays send source between jars and machines.", "Tip: link them with a Dominion Wand: click the source side first, then the target."]
 	"quest.6D0200000000000D.title": "Relays"
@@ -163,7 +189,7 @@
 	"quest.6D02000000000010.title": "Cass's Source Still"
 	"quest.6D02000000000011.quest_desc": ["Make a Thought Crystal in the Still: source gems, an electron tube and polished rose quartz in the buses, with source and steam in the hatches. It is the heart of Ring II.", "&5Silas's tip:&r polished rose quartz comes from sanding rose quartz."]
 	"quest.6D02000000000011.title": "Thought Crystal"
-	"quest.6D02000000000012.quest_desc": ["Craft a Warp Stone from an ender pearl, source gems and a Thought Crystal.", "It is the first piece of the waystone road. Full waystones, sharestones and scrolls wait for Chapter 3."]
+	"quest.6D02000000000012.quest_desc": ["Craft a Warp Stone from an ender pearl, source gems and a Thought Crystal.", "It is the first piece of the waystone road. Full waystones are next."]
 	"quest.6D02000000000012.title": "Warp Stone"
 	"quest.6D02000000000013.quest_desc": ["Build Forge Ring II in the Still: the Ring II parts plus a Thought Crystal, with source and steam. Then install it on the core.", "Installing needs Note 02 read by your team."]
 	"quest.6D02000000000013.title": "Forge Ring II"
@@ -185,9 +211,9 @@
 	"quest.6D0200000000001B.title": "Kitchen Chapter"
 	"quest.6D0200000000001C.quest_desc": ["Arcane robes and Wandering Magician sets are in the Armory.", "Optional."]
 	"quest.6D0200000000001C.title": "Armory Chapter"
-	"quest.6D0200000000001D.quest_desc": ["Journal. The source came out of the air and the ground.", "Optional lore. Nothing here is needed."]
+	"quest.6D0200000000001D.quest_desc": ["Journal. The source came out of the air and the ground.", "Lore, but the chapter will not close until it is read."]
 	"quest.6D0200000000001D.title": "Engineer's Journal: Source"
-	"quest.6D0200000000001E.quest_desc": ["Journal. The steam would not stay quiet.", "Optional lore. Nothing here is needed."]
+	"quest.6D0200000000001E.quest_desc": ["Journal. The steam would not stay quiet.", "Lore, but the chapter will not close until it is read."]
 	"quest.6D0200000000001E.title": "Engineer's Journal: Steam"
 	"quest.6D0200000000001F.quest_desc": ["The Imbuement Chamber turns amethyst or lapis into source gems.", "&5Silas's tip:&r your first gem needs no source. The chamber works on its own, slowly. Put lapis in and wait. Once you have gems, a source jar beside it makes it much faster."]
 	"quest.6D0200000000001F.quest_subtitle": "Polished rose quartz"
@@ -198,6 +224,12 @@
 	"quest.6D02000000000022.quest_desc": ["Build the frame. The fluid hatch comes from bronze sheets, fluid pipes and a fluid tank; the source hatch from a relay, sourcestone, a source jar and a brass casing. Make new item buses: keep the Ring Cradle whole, it makes every Empty Cortex Shell.", "A source hatch must hold a whole recipe's source at once, so the Still uses a big hatch. Pipe steam from any bronze boiler into the fluid hatch.", "&bCass's tip:&r the corner boilers are real boilers. Light their burners and pipe them straight into the hatch."]
 	"quest.6D02000000000022.quest_subtitle": "Four boilers and a glass heart"
 	"quest.6D02000000000022.title": "Frame and Ports"
+	"quest.6D02000000000023.quest_desc": ["&8Cass:&r Three kinds of wilden walk the wild: hunter, stalker, guardian. Each leaves a trophy. Bring me one of each.", "The chapter will not close without all three."]
+	"quest.6D02000000000023.title": "The Wilden Hunt"
+	"quest.6D02000000000024.quest_desc": ["&8Cass:&r Put all three trophies to the Wilden ritual. Do it far from home: it eats the ground around the brazier.", "The chapter will not close without it, and it is mean. Bring friends. The tribute it leaves is the archmage's favourite coin."]
+	"quest.6D02000000000024.title": "The Chimera"
+	"quest.6D02000000000040.quest_desc": ["A waystone is built around a Warp Stone. Set one at home and another where you will be spending your time.", "&dMira's tip:&r long hops cost source, and double from a held Warp Stone."]
+	"quest.6D02000000000040.title": "Waystones"
 	"quest.6D020000000000FF.quest_desc": ["Install Ring II and give the Forge an Empty Cortex Shell and your Kinetic Cortex (the new mind is written over the old). Run power and source together until the cortex forms.", "Take the Arcane Cortex. Chapter 3 starts here."]
 	"quest.6D020000000000FF.title": "Ring Ready"
 	"quest.6D03000000000001.quest_desc": ["&cBrann's tip:&r The ring eats power and carbon fibre for a good while, and the Forge uses up your Arcane Cortex. Keep a spare.", "Note 03 is in a Nether fortress. Shift-use the core for exact rates."]
@@ -238,7 +270,7 @@
 	"quest.6D03000000000013.title": "Steel Frame"
 	"quest.6D03000000000014.quest_desc": ["&cBrann's tip:&r Everything in the Quench Forge, then right-click the core. Read Note 03 first."]
 	"quest.6D03000000000014.title": "Forge Ring III"
-	"quest.6D03000000000015.quest_desc": ["Forbidden and Arcanus: arcane crystal ore hides in the deepslate, y -40 to 0, best around y -13. Bring an iron pickaxe or better."]
+	"quest.6D03000000000015.quest_desc": ["Forbidden and Arcanus: arcane crystal ore hides low in the deepslate, down where the diamonds are. Bring an iron pickaxe or better."]
 	"quest.6D03000000000015.title": "Arcane Crystal"
 	"quest.6D03000000000016.quest_desc": ["Smelt arcane crystals into dust: a furnace, blast furnace or Alloy Smelter does it."]
 	"quest.6D03000000000016.title": "Arcane Crystal Dust"
@@ -254,11 +286,9 @@
 	"quest.6D0300000000001B.title": "Old Magic"
 	"quest.6D0300000000001C.quest_desc": ["Mystical Agriculture opens: Inferium essence from inferium crops on Cultivation Soil.", "&5Silas's tip:&r the better seeds are choosy. The Forge has to understand a thing before the altar will make it."]
 	"quest.6D0300000000001C.title": "Mystical Agriculture"
-	"quest.6D0300000000001D.quest_desc": ["A waystone takes synaptic alloy plates now. Set one at home and one at the Nether portal.", "&dMira's tip:&r long hops cost source, and double from a held Warp Stone."]
-	"quest.6D0300000000001D.title": "Waystones"
 	"quest.6D0300000000001E.quest_desc": ["Steel opens trains: a station, track and controls. Rails are the cheap way to haul ore from far mines."]
 	"quest.6D0300000000001E.title": "Create Trains (optional)"
-	"quest.6D03000000000022.quest_desc": ["&cBrann's tip:&r The 3x3 bench is done holding us back. Gold blocks and a good component make a bench with five rows. Big machines get built here from now on."]
+	"quest.6D03000000000022.quest_desc": ["&cBrann's tip:&r The old bench is done holding us back. Gold blocks and a good component make a bigger one. Big machines get built here from now on."]
 	"quest.6D03000000000022.title": "The Advanced Table"
 	"quest.6D03000000000023.quest_desc": ["&5Silas's tip:&r A rare crop will not grow until the Forge understands it. Hold the lens in one hand and a stack of samples in the other, then use the Forge. Give it power and a few minutes."]
 	"quest.6D03000000000023.title": "Study Lens"
@@ -266,9 +296,9 @@
 	"quest.6D03000000000024.title": "Cultivation Soil"
 	"quest.6D03000000000025.quest_desc": ["&5Silas's tip:&r The soil only wakes inside a fed controller's reach. Give it power, source and steam, and right-click it to see what it wants."]
 	"quest.6D03000000000025.title": "Cultivation Controller"
-	"quest.6D030000000000FF.quest_desc": ["Install Ring III and give the Forge an Empty Cortex Shell, your Arcane Cortex and the Wrought Axe. Run power and carbon fibre together until the cortex forms. The Arcane Cortex is used up, so keep a spare if you still need one.", "Take the Steel Cortex. Chapter 4 starts here."]
+	"quest.6D030000000000FF.quest_desc": ["Install Ring III and give the Forge an Empty Cortex Shell, your Arcane Cortex and the Wrought Axe. Run a strong power line and carbon fibre together until the cortex forms. The Arcane Cortex is used up, so keep a spare if you still need one.", "Take the Steel Cortex. Chapter 4 starts here."]
 	"quest.6D030000000000FF.title": "Ring Ready"
-	"quest.6D04000000000001.quest_desc": ["&8Gideon:&r Ring IV is hungry: power, alloy, and your Steel Cortex goes in the fire. Keep a spare.", "Note 04 is in a lost supply depot. Mineshaft or train ruins."]
+	"quest.6D04000000000001.quest_desc": ["&8Gideon:&r Ring IV is hungry: heavy power, alloy, a proper meal, and your Steel Cortex goes in the fire. Keep a spare.", "Note 04 is in a lost supply depot. Mineshaft or train ruins."]
 	"quest.6D04000000000001.title": "Forge Brief: Ring IV"
 	"quest.6D04000000000002.quest_desc": ["Mekanism starts here. The infuser takes a Basic Neural Circuit."]
 	"quest.6D04000000000002.title": "Metallurgic Infuser"
@@ -278,16 +308,16 @@
 	"quest.6D04000000000004.title": "Infused Alloy"
 	"quest.6D04000000000005.quest_desc": ["Mekanism's basic and advanced control circuits."]
 	"quest.6D04000000000005.title": "Control Circuits"
-	"quest.6D04000000000006.quest_desc": ["Hand-craft MI analog circuits from boards, inductors, resistors and capacitors. They disappear fast into cores and circuits."]
-	"quest.6D04000000000006.title": "Analog Circuits"
-	"quest.6D04000000000007.quest_desc": ["Oritech motors: one per Industrial Core."]
+	"quest.6D04000000000006.quest_desc": ["&dRowan's tip:&r A deployer lays wire on a blank. They disappear fast into cores and circuits."]
+	"quest.6D04000000000006.title": "Copper Circuits"
+	"quest.6D04000000000007.quest_desc": ["Oritech motors go into every Industrial Core."]
 	"quest.6D04000000000007.title": "Oritech Motor"
 	"quest.6D04000000000008.quest_desc": ["&cBrann's tip:&r the Assembler is the only way to make this one, and it makes two at a time."]
 	"quest.6D04000000000008.title": "Advanced Neural Circuit"
 	"quest.6D04000000000009.quest_desc": ["&8Gideon:&r Hall's hungry. Alloy by the stack, then we run."]
 	"quest.6D04000000000009.title": "Feed the Line"
-	"quest.6D0400000000000A.quest_desc": ["Powah Basic and Hardened tiers open: furnators and energy cells."]
-	"quest.6D0400000000000A.title": "Powah"
+	"quest.6D0400000000000A.quest_desc": ["&3Tobias's tip:&r Coal, oil, whatever burns. The generator doesn't care, the Forge does."]
+	"quest.6D0400000000000A.title": "Fuel the Line"
 	"quest.6D0400000000000B.quest_desc": ["Environmental Tech's Solar Array T1: clean power, no smoke."]
 	"quest.6D0400000000000B.title": "Solar Array"
 	"quest.6D0400000000000C.quest_desc": ["Burning fuel now makes smog around your base (pollution). Gideon's Scrubber pulls it out of the air; its power use grows with the pollution.", "&3Tobias's tip:&r the Ring IV run is hungry for power. Check your smoke before you start."]
@@ -302,49 +332,53 @@
 	"quest.6D04000000000010.title": "Gideon's Assembly Hall (sketch)"
 	"quest.6D04000000000011.quest_desc": ["&8Gideon:&r Steel casings, circuits, a steel frame, all laid out on the Advanced table. Face it out and let the Structure Placer tab do the heavy lifting."]
 	"quest.6D04000000000011.title": "Hall Controller"
-	"quest.6D04000000000012.quest_desc": ["Build the hall: hazard concrete edges, a gray concrete floor, an iron plating track bed with rails, steel casing posts, girder roof beams, three robot stations.", "Ports on the front row: item input buses, an output bus, an energy input hatch.", "&3Tobias's tip:&r the hall drinks the full rate of one energy hatch."]
+	"quest.6D04000000000012.quest_desc": ["Build the hall: hazard concrete edges, a gray concrete floor, an iron plating track bed with rails, steel casing posts, girder roof beams, three robot stations.", "Ports on the front row: item input buses, an output bus, an energy input hatch.", "&3Tobias's tip:&r the hall drinks the full rate of one energy hatch.", "&3Tobias's tip:&r carbon plating wants a sheet, the sheet wants naphtha, and naphtha wants crude. Oil pools sit deep, down in the deepslate."]
 	"quest.6D04000000000012.title": "Frame and Ports"
 	"quest.6D04000000000013.quest_desc": ["&8Gideon:&r Three stations, one rail, no excuses. The Hall will want a whole pile of these."]
 	"quest.6D04000000000013.title": "Industrial Core"
-	"quest.6D04000000000014.quest_desc": ["&8Gideon:&r Cores, circuits, gems and ink on the line. Set it running and go get a coffee."]
+	"quest.6D04000000000014.quest_desc": ["&8Gideon:&r Cores, circuits, gems, ink and a bolt of old witch cloth. Set it running and go get a coffee."]
 	"quest.6D04000000000014.title": "Forge Ring IV"
-	"quest.6D04000000000015.quest_desc": ["Occultism: the dictionary teaches chalk, bowls and the first rituals."]
-	"quest.6D04000000000015.title": "Dictionary of Spirits"
-	"quest.6D04000000000016.quest_desc": ["Golden bowl in the middle, plain bowls around it, chalk lines."]
-	"quest.6D04000000000016.title": "Sacrificial Bowls"
-	"quest.6D04000000000017.quest_desc": ["Burn diamonds in spirit fire."]
-	"quest.6D04000000000017.title": "Spirit Attuned Gems"
+	"quest.6D04000000000015.quest_desc": ["Forbidden and Arcanus: deep ore, a hot furnace, a glittering reward."]
+	"quest.6D04000000000015.title": "Arcane Crystals"
+	"quest.6D04000000000016.quest_desc": ["Crystal dust, a little of everything that bites, and a phantom's wing."]
+	"quest.6D04000000000016.title": "Mundabitur Dust"
+	"quest.6D04000000000017.quest_desc": ["Gold, charcoal and the dust. It hums when you hold it."]
+	"quest.6D04000000000017.title": "Deorum"
 	"quest.6D04000000000018.quest_desc": ["Iron's Spells uncommon ink needs an Advanced Neural Circuit in the cauldron brew."]
 	"quest.6D04000000000018.title": "Uncommon Ink"
 	"quest.6D04000000000019.quest_desc": ["&8Gideon:&r Inscribe a Recall scroll and keep it on you. The road gets long."]
 	"quest.6D04000000000019.title": "The Way Home"
 	"quest.6D0400000000001A.quest_desc": ["&dRowan's tip:&r Gems, ink, plates. Count them twice, the spirits won't."]
-	"quest.6D0400000000001A.title": "Spirit Work"
+	"quest.6D0400000000001A.title": "Arcane Work"
 	"quest.6D0400000000001B.quest_desc": ["Mystical Agriculture's second tier."]
 	"quest.6D0400000000001B.title": "Prudentium"
-	"quest.6D0400000000001C.quest_desc": ["Modern Industrialization starts on steam: its coke oven, then a Steam Blast Furnace. The furnace also makes synthetic oil for rubber."]
-	"quest.6D0400000000001C.title": "MI Steam Age"
-	"quest.6D0400000000001D.quest_desc": ["The bronze mixer turns synthetic oil into rubber sheets, which circuit boards need."]
-	"quest.6D0400000000001D.title": "Bronze Mixer"
-	"quest.6D0400000000001E.quest_desc": ["A bronze wiremill draws wire and fine wire. Hand-craft inductors, resistors, capacitors and circuit boards. No LV machine is needed yet."]
-	"quest.6D0400000000001E.title": "Wire and Parts"
+	"quest.6D0400000000001C.quest_desc": ["&dRowan's tip:&r Stone, redstone, iron and quartz, pressed hot over a superheated burner."]
+	"quest.6D0400000000001C.title": "Blank Circuits"
+	"quest.6D0400000000001D.quest_desc": ["Oritech's quick road to silicon: quartz dust and sand, then the furnace."]
+	"quest.6D0400000000001D.title": "Silicon"
+	"quest.6D0400000000001E.quest_desc": ["Plain copper, drawn thin by a Create New Age wire cutter."]
+	"quest.6D0400000000001E.title": "Copper Wire"
 	"quest.6D04000000000024.quest_desc": ["&2Hazel's tip:&r The second controller reaches farther and feeds more crops. Worth it before the fields get crowded."]
 	"quest.6D04000000000024.title": "Wider Fields"
-	"quest.6D040000000000FF.quest_desc": ["Install Ring IV and give the Forge an Empty Cortex Shell, your Steel Cortex and the Elder Scale. Run power and infused alloy together until the cortex forms. The Steel Cortex is used up, so keep a spare if you still need one.", "Take the Industrial Cortex. Chapter 5 starts here."]
+	"quest.6D04000000000025.quest_desc": ["&8Mira:&r Remember the cauldron? Ring IV wants its fabric woven in. Brew a fresh batch."]
+	"quest.6D04000000000025.title": "A Witch's Thread"
+	"quest.6D04000000000026.quest_desc": ["&8Hazel:&r The keystone wants a feast on the table, not a snack. Cook one the whole crew could sit down to."]
+	"quest.6D04000000000026.title": "A Proper Meal"
+	"quest.6D040000000000FF.quest_desc": ["Install Ring IV and give the Forge an Empty Cortex Shell, your Steel Cortex, the Elder Scale and a feast. Run heavy power and infused alloy together until the cortex forms. The Steel Cortex is used up, so keep a spare if you still need one.", "Take the Industrial Cortex. Chapter 5 starts here."]
 	"quest.6D040000000000FF.title": "Ring Ready"
 	"quest.6DF1000000000001.quest_desc": ["Food is your first defense on Hard. This chapter walks you from a fire to a full pantry.", "Optional, but the Balanced Plate pays off for the whole pack."]
 	"quest.6DF1000000000001.title": "Open the Kitchen"
 	"quest.6DF1000000000002.quest_desc": ["A board and a knife slice, skin and prepare ingredients.", "Tip: iron knives also cut crops fast."]
 	"quest.6DF1000000000002.title": "Cutting Board"
-	"quest.6DF1000000000003.quest_desc": ["The cooking pot makes meals from several groups at once.", "&2Hazel's tip:&r a bowl in the slot gets you soups. Place the pot above the stove."]
-	"quest.6DF1000000000003.title": "Stove and Pot"
+	"quest.6DF1000000000003.quest_desc": ["Mixed meals are made in a mixer now. The pot is just pretty.", "&2Hazel's tip:&r cold dishes mix in any basin, soups want heat under it."]
+	"quest.6DF1000000000003.title": "Stove and Basin"
 	"quest.6DF1000000000004.quest_desc": ["The skillet fries on a stove or a campfire. It also hits hard.", "Tip: bacon and eggs is protein plus grain."]
 	"quest.6DF1000000000004.title": "Skillet"
 	"quest.6DF1000000000005.quest_desc": ["Plant rice in shallow water. It is a grain, and it needs no tilled soil.", "Tip: tomatoes, onions and cabbage grow faster on rich soil."]
 	"quest.6DF1000000000005.title": "Rice Paddy"
 	"quest.6DF1000000000006.quest_desc": ["Grow tomato, onion and cabbage.", "Tip: cabbage leaves and onions are the base of most stews."]
 	"quest.6DF1000000000006.title": "Vegetable Garden"
-	"quest.6DF1000000000007.quest_desc": ["Soups cover protein and vegetables together.", "&2Hazel's tip:&r soup fills the bar and the diet bar."]
+	"quest.6DF1000000000007.quest_desc": ["Soups cover protein and vegetables together.", "&2Hazel's tip:&r a bowl in the mixer, and a blaze burner under the basin."]
 	"quest.6DF1000000000007.title": "Soups and Stews"
 	"quest.6DF1000000000008.quest_desc": ["Make three full meals that cover several food groups.", "&2Hazel's tip:&r A proper meal beats a snack. Mixed dishes feed you better than eating one thing at a time."]
 	"quest.6DF1000000000008.title": "Hearty Meals"
@@ -364,7 +398,7 @@
 	"quest.6DF100000000000F.title": "Brewin' and Chewin'"
 	"quest.6DF1000000000010.quest_desc": ["Rustic Delight adds hearty country dishes. Cook a few.", "Optional. Good for variety on the diet bar."]
 	"quest.6DF1000000000010.title": "Rustic Delight"
-	"quest.6DF1000000000011.quest_desc": ["Create makes treats: chocolate, honey and sweet rolls.", "Tip: sweets are not one of the five food groups. They fill you up but do little for your diet."]
+	"quest.6DF1000000000011.quest_desc": ["Create makes treats: chocolate, honey and sweet rolls.", "Tip: sweet rolls count as grain and honeyed apples as fruit. Plain chocolate is just a treat."]
 	"quest.6DF1000000000011.title": "Create Sweets"
 	"quest.6DF1000000000012.quest_desc": ["Millstone flour and dough feed any baking.", "&7Brann's tip:&r mill wheat with a spare wheel."]
 	"quest.6DF1000000000012.title": "Dough and Flour"
@@ -406,4 +440,82 @@
 	"quest.6DF2000000000011.title": "Graybeard Staff"
 	"quest.6DF2000000000012.quest_desc": ["A fast blade from Iron's Spells.", "Tip: strong for hit-and-run."]
 	"quest.6DF2000000000012.title": "Amethyst Rapier"
+	"quest.6DF3000000000001.quest_desc": ["Every good map starts with a compass that knows its biomes. The Forge gave you one for your first meal of diamonds.", "&6Elias's tip:&r search for a biome first, then walk it. The good ruins hide in the quiet ones."]
+	"quest.6DF3000000000001.title": "Elias's Map Table"
+	"quest.6DF3000000000002.quest_desc": ["Hunters, fishers and innkeepers all built where the walking is easy.", "&6Elias's tip:&r a lit window at dusk is a free bed and a free map."]
+	"quest.6DF3000000000002.title": "Roadside Rests"
+	"quest.6DF3000000000003.quest_desc": ["Somebody always sets up shop where the roads cross.", "&6Elias's tip:&r traders talk. Buy a drink, hear a rumor."]
+	"quest.6DF3000000000003.title": "Markets and Taverns"
+	"quest.6DF3000000000004.quest_desc": ["The old diggings are still warm with someone else's ambition.", "&6Elias's tip:&r bring torches and a way home."]
+	"quest.6DF3000000000004.title": "Under the Hill"
+	"quest.6DF3000000000005.quest_desc": ["Someone has to keep the roads honest, and it is not going to be the villagers.", "&6Elias's tip:&r come back with armor you trust."]
+	"quest.6DF3000000000005.title": "Raiders' Roads"
+	"quest.6DF3000000000006.quest_desc": ["Cold stone, old banners and nobody home. Mostly nobody."]
+	"quest.6DF3000000000006.title": "The Hollow Keeps"
+	"quest.6DF3000000000007.quest_desc": ["Witches, herbalists and one wizard who clearly never learned to knock.", "&6Elias's tip:&r never drink anything from a cottage you did not light yourself."]
+	"quest.6DF3000000000007.title": "Small Magic"
+	"quest.6DF3000000000008.quest_desc": ["Spires of every school, and every one of them left a door open."]
+	"quest.6DF3000000000008.title": "Tower Country"
+	"quest.6DF3000000000009.quest_desc": ["Gears in the walls, soot in the rafters. Elias would approve.", "&6Elias's tip:&r look at how they lay their shafts. Copy the good ideas."]
+	"quest.6DF3000000000009.title": "Tinkers' Row"
+	"quest.6DF300000000000A.quest_desc": ["The sea keeps everything, and returns some of it."]
+	"quest.6DF300000000000A.title": "Wet Ruins"
+	"quest.6DF300000000000B.quest_desc": ["Optional, and loud. Some places have an owner who wants a word.", "&6Elias's tip:&r one fight at a time, and eat first."]
+	"quest.6DF300000000000B.title": "Strongholds' Keepers"
+	"quest.6DF300000000000C.quest_desc": ["The map is full and your boots are not."]
+	"quest.6DF300000000000C.title": "The Long Road"
+	"quest.6DF300000000000D.quest_desc": ["Red sky, loose footing. Find the old fortress and breathe out.", "&6Elias's tip:&r the Nether does not forgive a missed step."]
+	"quest.6DF300000000000D.title": "Hot Ground"
+	"quest.6DF300000000000E.quest_desc": ["Hamlets, harbours and outposts, all of it gold-minded."]
+	"quest.6DF300000000000E.title": "Piglin Country"
+	"quest.6DF300000000000F.quest_desc": ["Towers of skeletons and keeps of worse."]
+	"quest.6DF300000000000F.title": "Bone Roads"
+	"quest.6DF3000000000010.quest_desc": ["Six kinds of ruin, each with its own weather. Walk into every one.", "&6Elias's tip:&r the quartz flats are the only quiet one, and they are lying."]
+	"quest.6DF3000000000010.title": "The Six Wastes"
+	"quest.6DF3000000000011.quest_desc": ["A citadel of blaze-kin with a crown to lose."]
+	"quest.6DF3000000000011.title": "The Wildfire's Court"
+	"quest.6DF3000000000012.quest_desc": ["Both worlds charted. The Forge will want to hear about it."]
+	"quest.6DF3000000000012.title": "Embers on the Map"
+	"quest.6DF4000000000001.quest_desc": ["The Forge is not the only thing worth building. Take a bench for the odd jobs.", "&6Elias's tip:&r everything on this bench is optional, and most of it is fun."]
+	"quest.6DF4000000000001.title": "Open the Workshop"
+	"quest.6DF4000000000002.quest_desc": ["Pour it, set it, wait for it to stop glowing."]
+	"quest.6DF4000000000002.title": "Cast Iron"
+	"quest.6DF4000000000003.quest_desc": ["The mould gives you a lump. The drill makes it a gun.", "&7Brann's tip:&r bore it slow; a cracked barrel hurts the man behind it."]
+	"quest.6DF4000000000003.title": "A Barrel to Bore"
+	"quest.6DF4000000000004.quest_desc": ["Straight, smooth, and ready to be trusted."]
+	"quest.6DF4000000000004.title": "True Bore"
+	"quest.6DF4000000000005.quest_desc": ["A barrel is a pipe until it has something to stand on."]
+	"quest.6DF4000000000005.title": "The Mount"
+	"quest.6DF4000000000006.quest_desc": ["For when you would like the crowd to leave."]
+	"quest.6DF4000000000006.title": "Grapeshot Garden"
+	"quest.6DF4000000000007.quest_desc": ["Brushes wear. That is how you know they are working."]
+	"quest.6DF4000000000007.title": "Carbon and Copper"
+	"quest.6DF4000000000008.quest_desc": ["Wind it tight, and mind your fingers."]
+	"quest.6DF4000000000008.title": "Generator Coil"
+	"quest.6DF4000000000009.quest_desc": ["Magnetite does the heavy work; you just have to ask nicely."]
+	"quest.6DF4000000000009.title": "A Proper Magnet"
+	"quest.6DF400000000000A.quest_desc": ["Rotation in, current out, and vice versa."]
+	"quest.6DF400000000000A.title": "A Motor of Your Own"
+	"quest.6DF400000000000B.quest_desc": ["Where plain parts learn what current feels like.", "&6Elias's tip:&r the circuit line wants this, so you will build it anyway."]
+	"quest.6DF400000000000B.title": "The Energiser"
+	"quest.6DF400000000000C.quest_desc": ["Experience wants to flow. Give it a place to pour."]
+	"quest.6DF400000000000C.title": "A Hatch for Thought"
+	"quest.6DF400000000000D.quest_desc": ["The old table, rebuilt around a flame that does not mind."]
+	"quest.6DF400000000000D.title": "Blaze Enchanter"
+	"quest.6DF400000000000E.quest_desc": ["Copy a page, copy a spell, copy yourself into trouble."]
+	"quest.6DF400000000000E.title": "The Printer"
+	"quest.6DF400000000000F.quest_desc": ["Two wheels, one furious little room."]
+	"quest.6DF400000000000F.title": "Grind it Fine"
+	"quest.6DF4000000000010.quest_desc": ["One bundle, many jobs. Tidy beats clever."]
+	"quest.6DF4000000000010.title": "Conduit Work"
+	"quest.6DF4000000000011.quest_desc": ["A battery you can stand next to without apologising."]
+	"quest.6DF4000000000011.title": "Capacitor Bank"
+	"quest.6DF4000000000012.quest_desc": ["Silas will have opinions about this. Ignore them gently."]
+	"quest.6DF4000000000012.title": "A Soul on a Leash"
+	"quest.6DF4000000000013.quest_desc": ["Peelings in, sparks out. Honest work."]
+	"quest.6DF4000000000013.title": "Biomass Burner"
+	"quest.6DF4000000000014.quest_desc": ["Store the sunny day for the rainy one."]
+	"quest.6DF4000000000014.title": "A Cell for Later"
+	"quest.6DF4000000000015.quest_desc": ["Pour lava in one side, take power out the other."]
+	"quest.6DF4000000000015.title": "Lava Works"
 }

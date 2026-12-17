@@ -31,7 +31,7 @@
     },
     {
       "kind": "energy",
-      "per_tick": 1024
+      "per_tick": 4800
     },
     {
       "kind": "item",
@@ -39,6 +39,14 @@
         "item": "mekanism:alloy_infused"
       },
       "every": 600
+    },
+    {
+      "kind": "item",
+      "ingredient": {
+        "item": "farmersdelight:shepherds_pie_block"
+      },
+      "count": 1,
+      "once": true
     }
   ],
   "result": {

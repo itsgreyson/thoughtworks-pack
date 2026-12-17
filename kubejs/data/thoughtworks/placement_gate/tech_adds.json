@@ -1,8 +1,8 @@
 {
- "_doc": "Greyson 2026-12-07: Evolved Mekanism opens ch10, Extended Industrialization ch8, Applied Create ch5 (value = opening chapter minus 1). Recipe gates in 10_evolved_mekanism.js and 08_tech_adds.js.",
+ "_doc": "Greyson 2026-12-07: Evolved Mekanism opens ch10, Extended Industrialization ch10 (2026-12-10: needs Modern Industrialization, which opens ch10; keep >= MI), Applied Create ch5 (value = opening chapter minus 1). Recipe gates in 10_evolved_mekanism.js and 08_tech_adds.js.",
  "gate": {
   "evolvedmekanism": 9,
-  "extended_industrialization": 7,
+  "extended_industrialization": 9,
   "appliedcreate": 4
  }
 }

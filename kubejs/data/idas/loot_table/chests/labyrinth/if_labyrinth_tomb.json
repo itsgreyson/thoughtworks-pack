@@ -28,7 +28,7 @@
     {
      "type": "minecraft:item",
      "weight": 10,
-     "name": "iceandfire:sapphire_gem",
+     "name": "minecraft:emerald",
      "functions": [
       {
        "function": "minecraft:set_count",
@@ -60,7 +60,7 @@
     {
      "type": "minecraft:item",
      "weight": 25,
-     "name": "iceandfire:witherbone",
+     "name": "minecraft:bone",
      "functions": [
       {
        "function": "minecraft:set_count",
@@ -140,7 +140,7 @@
     {
      "type": "minecraft:item",
      "weight": 10,
-     "name": "iceandfire:witherbone",
+     "name": "minecraft:bone",
      "functions": [
       {
        "function": "minecraft:set_count",
@@ -236,7 +236,7 @@
     {
      "type": "minecraft:item",
      "weight": 10,
-     "name": "iceandfire:dragonbone",
+     "name": "minecraft:bone_block",
      "functions": [
       {
        "function": "minecraft:set_count",

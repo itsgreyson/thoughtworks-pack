@@ -1,0 +1,208 @@
+{
+ "values": [
+  {
+   "id": "ars_nouveau:source_berry_roll",
+   "required": false
+  },
+  {
+   "id": "ars_nouveau:sourceberry_bush",
+   "required": false
+  },
+  {
+   "id": "brewinandchewin:apple_jelly",
+   "required": false
+  },
+  {
+   "id": "brewinandchewin:glow_berry_marmalade",
+   "required": false
+  },
+  {
+   "id": "brewinandchewin:pickled_pickles",
+   "required": false
+  },
+  {
+   "id": "brewinandchewin:sweet_berry_jam",
+   "required": false
+  },
+  {
+   "id": "eidolon_repraised:grape_candy",
+   "required": false
+  },
+  {
+   "id": "garnished:apple_cider",
+   "required": false
+  },
+  {
+   "id": "garnished:baklava",
+   "required": false
+  },
+  {
+   "id": "garnished:bitter_apple_cider",
+   "required": false
+  },
+  {
+   "id": "garnished:chilled_apple",
+   "required": false
+  },
+  {
+   "id": "garnished:chocolate_glazed_nut_mix",
+   "required": false
+  },
+  {
+   "id": "garnished:chorus_bowl",
+   "required": false
+  },
+  {
+   "id": "garnished:chorus_cocktail",
+   "required": false
+  },
+  {
+   "id": "garnished:chorus_cookie",
+   "required": false
+  },
+  {
+   "id": "garnished:cosmic_brew",
+   "required": false
+  },
+  {
+   "id": "garnished:cryptic_apple_cider",
+   "required": false
+  },
+  {
+   "id": "garnished:desolate_stew",
+   "required": false
+  },
+  {
+   "id": "garnished:ender_jelly",
+   "required": false
+  },
+  {
+   "id": "garnished:ethereal_concoction",
+   "required": false
+  },
+  {
+   "id": "garnished:garnished_meal",
+   "required": false
+  },
+  {
+   "id": "garnished:garnished_sweet_berries",
+   "required": false
+  },
+  {
+   "id": "garnished:grim_stew",
+   "required": false
+  },
+  {
+   "id": "garnished:honeyed_nut_mix",
+   "required": false
+  },
+  {
+   "id": "garnished:honeyed_sweet_berries",
+   "required": false
+  },
+  {
+   "id": "garnished:illuminating_cocktail",
+   "required": false
+  },
+  {
+   "id": "garnished:muesli",
+   "required": false
+  },
+  {
+   "id": "garnished:murky_jelly",
+   "required": false
+  },
+  {
+   "id": "garnished:nut_mix",
+   "required": false
+  },
+  {
+   "id": "garnished:overgrown_brew",
+   "required": false
+  },
+  {
+   "id": "garnished:prickly_pear_stew",
+   "required": false
+  },
+  {
+   "id": "garnished:salad",
+   "required": false
+  },
+  {
+   "id": "garnished:shining_dish",
+   "required": false
+  },
+  {
+   "id": "garnished:slime_drop",
+   "required": false
+  },
+  {
+   "id": "garnished:slime_drop_blue",
+   "required": false
+  },
+  {
+   "id": "garnished:slime_drop_green",
+   "required": false
+  },
+  {
+   "id": "garnished:slime_drop_orange",
+   "required": false
+  },
+  {
+   "id": "garnished:slime_drop_purple",
+   "required": false
+  },
+  {
+   "id": "garnished:slime_drop_red",
+   "required": false
+  },
+  {
+   "id": "garnished:slime_drop_yellow",
+   "required": false
+  },
+  {
+   "id": "garnished:sweetened_nut_mix",
+   "required": false
+  },
+  {
+   "id": "garnished:venerable_delicacy_blue",
+   "required": false
+  },
+  {
+   "id": "garnished:venerable_delicacy_green",
+   "required": false
+  },
+  {
+   "id": "garnished:venerable_delicacy_orange",
+   "required": false
+  },
+  {
+   "id": "garnished:venerable_delicacy_purple",
+   "required": false
+  },
+  {
+   "id": "garnished:venerable_delicacy_red",
+   "required": false
+  },
+  {
+   "id": "garnished:venerable_delicacy_yellow",
+   "required": false
+  },
+  {
+   "id": "garnished:void_mixture",
+   "required": false
+  },
+  {
+   "id": "mynethersdelight:breakfast_sampler",
+   "required": false
+  },
+  {
+   "id": "oritech:banana",
+   "required": false
+  },
+  {
+   "id": "quark:ancient_fruit",
+   "required": false
+  }
+ ]
+}

@@ -1,6 +1,6 @@
 {
- "_doc": "Greyson 2026-12-09: Modular Routers opens ch3 (value = opening chapter minus 1). Entry recipe in 05_modular_routers.js.",
+ "_doc": "Greyson 2026-12-11: Modular Routers is available from the start (no gate, vanilla recipes). 0 = never blocks.",
  "gate": {
-  "modularrouters": 2
+  "modularrouters": 0
  }
 }

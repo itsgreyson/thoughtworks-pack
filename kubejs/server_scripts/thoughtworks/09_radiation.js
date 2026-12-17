@@ -20,8 +20,10 @@ ServerEvents.recipes(event => {
     N: 'thoughtworks:cortex_lunar'
   }).keepIngredient('thoughtworks:cortex_lunar')
   // Tier caps: each tier is the previous one plus the next chapter's material.
-  event.shaped('thoughtworks:spire_cap_1', ['RLR', 'LCL', 'RLR'], {
-    R: 'mekanism:alloy_reinforced', L: '#c:plates/lead', C: 'thoughtworks:spire_casing'
+  // 2026-12-12 sweep: this was lead plates, identical to the Spire core recipe, so the core always won and no cap could be crafted.
+  // Greyson approved steel plates here (core keeps lead).
+  event.shaped('thoughtworks:spire_cap_1', ['RSR', 'SCS', 'RSR'], {
+    R: 'mekanism:alloy_reinforced', S: '#c:plates/steel', C: 'thoughtworks:spire_casing'
   })
   event.shaped('thoughtworks:spire_cap_2', ['DAD', 'KCK', 'DAD'], {
     D: '#c:plates/desh', A: 'mekanism:alloy_atomic', K: 'thoughtworks:cortex_power', C: 'thoughtworks:spire_cap_1'

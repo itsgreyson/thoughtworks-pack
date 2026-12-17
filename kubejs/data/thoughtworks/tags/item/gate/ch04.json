@@ -26,10 +26,6 @@
    "required": false
   },
   {
-   "id": "modern_industrialization:diesel_jetpack",
-   "required": false
-  },
-  {
    "id": "thoughtworks:engineer_note_04",
    "required": false
   },
@@ -38,7 +34,19 @@
    "required": false
   },
   {
-   "id": "simplyjetpacks:jetpack",
+   "id": "mekanism:teleporter",
+   "required": false
+  },
+  {
+   "id": "mekanism:portable_teleporter",
+   "required": false
+  },
+  {
+   "id": "mekanism:teleportation_core",
+   "required": false
+  },
+  {
+   "id": "mekanism:teleporter_frame",
    "required": false
   }
  ]

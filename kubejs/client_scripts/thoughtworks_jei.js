@@ -15,8 +15,7 @@ RecipeViewerEvents.removeEntries('item', function (event) {
     'ars_additions:source_spawner', 'reliquary:alkahestry_tome', 'reliquary:alkahestry_altar',
     'ars_additions:ritual_chunk_loading', 'pneumaticcraft:chunkloader_upgrade',
     'mekanism:upgrade_anchor', 'ae2:spatial_anchor', 'mekanism:seismic_vibrator', 'mekanism:seismic_reader',
-    'advancedperipherals:geo_scanner', 'justdirethings:upgrade_orescanner', 'justdirethings:upgrade_orexray',
-    'occultism:divination_rod'].forEach(function (id) { event.remove(id) })
+    'advancedperipherals:geo_scanner', 'justdirethings:upgrade_orescanner', 'justdirethings:upgrade_orexray'].forEach(function (id) { event.remove(id) })
 })
 
 // Review H1/H5 (2026-12-07): closed MA seeds (+ their essences), leftover chunk loaders, ore finders, ore generators.
@@ -43,8 +42,7 @@ RecipeViewerEvents.removeEntries('item', function (event) {
     event.remove('mysticalagriculture:' + n + '_essence')
   })
   ;['mekanism:dimensional_stabilizer', 'advancedperipherals:chunk_controller', 'ars_nouveau:ritual_scrying',
-    'ars_nouveau:scryer_scroll', 'twilightforest:ore_magnet', 'twilightforest:ore_meter',
-    'occultism:dimensional_mineshaft'
+    'ars_nouveau:scryer_scroll', 'twilightforest:ore_magnet', 'twilightforest:ore_meter'
   ].forEach(function (id) { event.remove(id) })
 })
 
@@ -73,4 +71,9 @@ RecipeViewerEvents.removeEntries('item', function (event) {
 // Pipe compat audit (2026-12-09): Pipez Gas Pipe is inert, hide it (use Universal Pipe or Mekanism tubes).
 RecipeViewerEvents.removeEntries('item', function (event) {
   event.remove('pipez:gas_pipe')
+})
+
+// Greyson 2026-12-11 (ch0 brief): Nature's Compass has no crafting recipe. The Forge hands it out; say so in JEI.
+RecipeViewerEvents.addInformation('item', function (event) {
+  event.add('naturescompass:naturescompass', [Text.of("Not craftable. Place the Forge from the Engineer's Cache and feed it diamonds: when it has had enough it pushes out a Nature's Compass. Each member of your team gets one.")])
 })

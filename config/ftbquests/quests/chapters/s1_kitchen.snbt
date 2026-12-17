@@ -26,9 +26,10 @@
 		}
 		{
 			dependencies: ["6DF1000000000001"]
+			icon: { count: 1, id: "create:mechanical_mixer" }
 			id: "6DF1000000000003"
 			rewards: [{ count: 8, id: "6FF19C88CF76959F", item: { count: 1, id: "minecraft:coal" }, type: "item" }]
-			tasks: [{ count: 1L, id: "6EF1EA79973CF372", item: { count: 1, id: "farmersdelight:stove" }, type: "item" }, { count: 1L, id: "6EF14430F6C478D3", item: { count: 1, id: "farmersdelight:cooking_pot" }, type: "item" }]
+			tasks: [{ count: 1L, id: "6EF1EA79973CF372", item: { count: 1, id: "farmersdelight:stove" }, type: "item" }, { count: 1L, id: "6EF14430F6C478D3", item: { count: 1, id: "create:mechanical_mixer" }, type: "item" }]
 			x: 2.0d
 			y: 2.0d
 		}
@@ -57,7 +58,7 @@
 			y: -2.0d
 		}
 		{
-			dependencies: ["6DF1000000000004"]
+			dependencies: ["6DF1000000000004", "6D0300000000000C"]
 			id: "6DF1000000000007"
 			rewards: [{ id: "6FF14DE8791436C0", type: "xp", xp: 30 }]
 			tasks: [{ count: 1L, id: "6EF117FE294E32D3", item: { count: 1, id: "farmersdelight:vegetable_soup" }, type: "item" }, { count: 1L, id: "6EF1E918642F7A83", item: { count: 1, id: "farmersdelight:beef_stew" }, type: "item" }, { count: 1L, id: "6EF174D51BD8A433", item: { count: 1, id: "farmersdelight:chicken_soup" }, type: "item" }]

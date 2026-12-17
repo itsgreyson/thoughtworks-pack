@@ -4,6 +4,10 @@
   {
    "id": "thoughtworks:engineer_note_10",
    "required": false
+  },
+  {
+   "id": "modern_industrialization:diesel_jetpack",
+   "required": false
   }
  ]
 }

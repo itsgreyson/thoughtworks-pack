@@ -109,7 +109,7 @@
     {
      "type": "minecraft:item",
      "weight": 5,
-     "name": "iceandfire:silver_nugget",
+     "name": "minecraft:iron_nugget",
      "functions": [
       {
        "function": "minecraft:set_count",
@@ -248,7 +248,7 @@
     {
      "type": "minecraft:item",
      "weight": 10,
-     "name": "iceandfire:ectoplasm",
+     "name": "minecraft:phantom_membrane",
      "functions": [
       {
        "function": "minecraft:set_count",

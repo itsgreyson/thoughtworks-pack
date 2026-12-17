@@ -4,6 +4,10 @@
   {
    "id": "mowziesmobs:ferrous_wroughtnaut",
    "required": false
+  },
+  {
+   "id": "ars_nouveau:wilden_boss",
+   "required": false
   }
  ]
 }

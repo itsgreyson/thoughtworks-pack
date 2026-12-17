@@ -1,0 +1,8 @@
+{
+  "_doc": "Combat audit ch0-4 (approved by Greyson 2026-12-10): early hazards that outclass the player's chapter. Core merges spawn_gate files by taking the highest chapter.",
+  "gate": {
+    "iceandfire:troll": 2,
+    "cataclysm:amethyst_crab": 10,
+    "cataclysm:coral_golem": 10
+  }
+}

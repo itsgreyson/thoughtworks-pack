@@ -11,101 +11,109 @@
 		{
 			icon: { count: 1, id: "thoughtworks:ruined_forge" }
 			id: "6D00000000000001"
-			rewards: [{ id: "6F001B1D5C432E5B", type: "xp", xp: 10 }]
-			tasks: [{ id: "6E009596A552E7CE", type: "checkmark" }]
+			rewards: [{ count: 4, id: "6F001B1D5C432E5B", item: { count: 1, id: "minecraft:cooked_chicken" }, type: "item" }, { id: "6F0076DF76284A34", type: "xp", xp: 10 }]
+			tasks: [{ count: 1L, id: "6E009596A552E7CE", item: { count: 1, id: "minecraft:crafting_table" }, type: "item" }]
 			x: 0.0d
 			y: 0.0d
 		}
 		{
-			dependencies: ["6D00000000000006"]
+			dependencies: ["6D00000000000001"]
 			icon: { count: 1, id: "thoughtworks:engineer_cache" }
 			id: "6D00000000000003"
 			rewards: [{ count: 8, id: "6F00BA159A6D11BF", item: { count: 1, id: "minecraft:bread" }, type: "item" }, { id: "6F00DA67C2299631", type: "xp", xp: 20 }]
 			tasks: [{ count: 1L, id: "6E000AABA21DB9AB", item: { count: 1, id: "thoughtworks:cortex_forge" }, type: "item" }]
-			x: 4.0d
+			x: 2.0d
 			y: 0.0d
+		}
+		{
+			dependencies: ["6D00000000000003"]
+			id: "6D00000000000005"
+			rewards: [{ count: 8, id: "6F0008F4D6116D0C", item: { count: 1, id: "minecraft:sweet_berries" }, type: "item" }, { id: "6F00B67DC3336981", type: "xp", xp: 25 }, { command: "/thoughtworks knowledge grant {p} thoughtworks:note_01", elevate_perms: true, id: "6F0045E0BAB4D1F3", permission_level: 2, silent: true, type: "command" }]
+			tasks: [{ count: 1L, id: "6E0050F3DDEAB0EF", item: { count: 1, id: "thoughtworks:engineer_note_01" }, type: "item" }]
+			x: 4.0d
+			y: 1.5d
 		}
 		{
 			dependencies: ["6D00000000000003"]
 			id: "6D00000000000004"
 			rewards: [{ count: 16, id: "6F00442022C5ABCB", item: { count: 1, id: "minecraft:torch" }, type: "item" }]
 			tasks: [{ count: 1L, id: "6E00474212E5ECCF", item: { count: 1, id: "thoughtworks:engineer_compass" }, type: "item" }]
-			x: 6.0d
+			x: 4.0d
 			y: -1.5d
-		}
-		{
-			dependencies: ["6D00000000000003"]
-			id: "6D00000000000005"
-			rewards: [{ id: "6F0008F4D6116D0C", type: "xp", xp: 25 }, { command: "/thoughtworks knowledge grant {p} thoughtworks:note_01", elevate_perms: true, id: "6F0045E0BAB4D1F3", permission_level: 2, silent: true, type: "command" }]
-			tasks: [{ count: 1L, id: "6E0050F3DDEAB0EF", item: { count: 1, id: "thoughtworks:engineer_note_01" }, type: "item" }]
-			x: 6.0d
-			y: 1.5d
-		}
-		{
-			dependencies: ["6D00000000000001"]
-			icon: { count: 1, id: "minecraft:paper" }
-			id: "6D00000000000006"
-			rewards: [{ id: "6F0048B2D24E9546", type: "xp", xp: 15 }]
-			tasks: [{ id: "6E008616BBD0D260", type: "checkmark" }]
-			x: 2.0d
-			y: 0.0d
 		}
 		{
 			dependencies: ["6D00000000000004", "6D00000000000005"]
 			icon: { count: 1, id: "minecraft:filled_map" }
 			id: "6D00000000000007"
-			rewards: [{ id: "6F00B004683A60E9", type: "xp", xp: 15 }]
+			rewards: [{ count: 6, id: "6F00B004683A60E9", item: { count: 1, id: "minecraft:cooked_porkchop" }, type: "item" }, { id: "6F008980C23DE23D", type: "xp", xp: 15 }]
 			tasks: [{ id: "6E008DE17634863E", type: "checkmark" }]
-			x: 8.0d
+			x: 6.0d
 			y: 0.0d
 		}
 		{
 			dependencies: ["6D00000000000007"]
 			icon: { count: 1, id: "minecraft:map" }
 			id: "6D00000000000008"
-			rewards: [{ id: "6F00D8CA09A06C9B", type: "xp", xp: 10 }]
+			rewards: [{ count: 2, id: "6F00D8CA09A06C9B", item: { count: 1, id: "farmersdelight:milk_bottle" }, type: "item" }, { id: "6F00DD345305F778", type: "xp", xp: 10 }]
 			tasks: [{ id: "6E00FD53D6A88C31", type: "checkmark" }]
-			x: 10.0d
+			x: 8.0d
 			y: 0.0d
 		}
 		{
 			dependencies: ["6D00000000000008"]
 			icon: { count: 1, id: "thoughtworks:cortex_forge" }
 			id: "6D00000000000009"
-			rewards: [{ id: "6F00184ED6BDA80E", type: "xp", xp: 20 }]
+			rewards: [{ count: 8, id: "6F00184ED6BDA80E", item: { count: 1, id: "minecraft:cooked_mutton" }, type: "item" }, { id: "6F009D86D17806B1", type: "xp", xp: 20 }]
 			shape: "diamond"
-			tasks: [{ id: "6E00CCD51BA87A00", type: "checkmark" }]
+			tasks: [{ advancement: "thoughtworks:quest/forge_placed", criterion: "", id: "6E00CCD51BA87A00", type: "advancement" }]
+			x: 10.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["6D00000000000009", "6D00000000000015"]
+			icon: { count: 1, id: "minecraft:diamond" }
+			id: "6D00000000000022"
+			rewards: [{ count: 8, id: "6F008D9C90664E11", item: { count: 1, id: "minecraft:cooked_beef" }, type: "item" }, { id: "6F00427EE36B734A", type: "xp", xp: 40 }]
+			tasks: [{ advancement: "thoughtworks:quest/forge_fed", criterion: "", id: "6E001DC6D95CC7FC", type: "advancement" }]
 			x: 12.0d
 			y: 0.0d
 		}
 		{
-			dependencies: ["6D00000000000009"]
+			dependencies: ["6D00000000000022"]
+			id: "6D00000000000023"
+			rewards: [{ count: 8, id: "6F00C1124A88E914", item: { count: 1, id: "minecraft:golden_carrot" }, type: "item" }, { id: "6F0015AEDD2A8386", type: "xp", xp: 25 }]
+			tasks: [{ count: 1L, id: "6E002EA0BBCAE786", item: { count: 1, id: "naturescompass:naturescompass" }, type: "item" }]
+			x: 14.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["6D00000000000023", "6D0000000000001B", "6D0000000000001C", "6D0000000000001D", "6D00000000000016", "6D00000000000021", "6D00000000000026"]
 			icon: { count: 1, id: "thoughtworks:cortex_forge" }
 			id: "6D000000000000FF"
-			rewards: [{ id: "6F00D22E9C0CCD8E", type: "xp", xp: 50 }, { count: 8, id: "6F000E0FDEF0993D", item: { count: 1, id: "minecraft:golden_carrot" }, type: "item" }, { command: "/advancement grant {p} only thoughtworks:chapter/01", elevate_perms: true, id: "6F00E63796A15A66", permission_level: 2, silent: true, type: "command" }]
+			rewards: [{ id: "6F00D22E9C0CCD8E", type: "xp", xp: 50 }, { count: 16, id: "6F000E0FDEF0993D", item: { count: 1, id: "minecraft:cooked_beef" }, type: "item" }, { command: "/advancement grant {p} only thoughtworks:chapter/01", elevate_perms: true, id: "6F00E63796A15A66", permission_level: 2, silent: true, type: "command" }]
 			shape: "hexagon"
 			size: 1.5d
-			tasks: [{ id: "6E003F0A4741A7B4", type: "checkmark" }]
-			x: 15.0d
+			tasks: [{ advancement: "thoughtworks:quest/forge_briefed", criterion: "", id: "6E003F0A4741A7B4", type: "advancement" }]
+			x: 17.0d
 			y: 0.0d
 		}
 		{
 			dependencies: ["6D00000000000001"]
-			icon: { count: 1, id: "minecraft:cooked_beef" }
-			id: "6D0000000000000A"
-			rewards: [{ id: "6F0087F6F03FB64B", type: "xp", xp: 10 }]
-			tasks: [{ id: "6E00A0872E695B76", type: "checkmark" }]
+			icon: { count: 1, id: "minecraft:paper" }
+			id: "6D00000000000006"
+			rewards: [{ count: 4, id: "6F0048B2D24E9546", item: { count: 1, id: "minecraft:pumpkin_pie" }, type: "item" }, { id: "6F00580B88724A0A", type: "xp", xp: 15 }]
+			optional: true
+			tasks: [{ advancement: "thoughtworks:quest/in_party", criterion: "", id: "6E008616BBD0D260", type: "advancement" }]
 			x: 0.0d
-			y: 4.5d
+			y: 2.5d
 		}
 		{
-			dependencies: ["6D0000000000000A"]
-			icon: { count: 1, id: "farmersdelight:cooking_pot" }
-			id: "6D0000000000000B"
-			rewards: [{ count: 4, id: "6F00CCA82D3B072F", item: { count: 1, id: "minecraft:cooked_beef" }, type: "item" }]
-			tasks: [{ id: "6E0007F3339D1BAB", type: "checkmark" }]
+			dependencies: ["6D00000000000003"]
+			icon: { count: 1, id: "minecraft:paper" }
+			id: "6D0000000000001B"
+			tasks: [{ id: "6E007FFC72A60366", type: "checkmark" }]
 			x: 2.0d
-			y: 4.5d
+			y: -2.0d
 		}
 		{
 			dependencies: ["6D00000000000001"]
@@ -127,7 +135,7 @@
 		{
 			dependencies: ["6D00000000000013"]
 			id: "6D00000000000014"
-			rewards: [{ id: "6F00E6E26335F21C", type: "xp", xp: 25 }, { command: "/thoughtworks knowledge grant {p} thoughtworks:iron", elevate_perms: true, id: "6F00F732F9119F7D", permission_level: 2, silent: true, type: "command" }]
+			rewards: [{ count: 10, id: "6F00E6E26335F21C", item: { count: 1, id: "minecraft:iron_ingot" }, type: "item" }, { id: "6F00F30E16C2AB77", type: "xp", xp: 25 }, { command: "/thoughtworks knowledge grant {p} thoughtworks:iron", elevate_perms: true, id: "6F00F732F9119F7D", permission_level: 2, silent: true, type: "command" }]
 			tasks: [{ count: 16L, id: "6E00B3750B90609D", item: { count: 1, id: "minecraft:iron_ingot" }, type: "item" }]
 			x: 4.0d
 			y: -4.5d
@@ -143,51 +151,110 @@
 		}
 		{
 			dependencies: ["6D00000000000015"]
-			id: "6D00000000000016"
-			rewards: [{ count: 16, id: "6F0034AF268EF0CC", item: { count: 1, id: "minecraft:coal" }, type: "item" }]
-			tasks: [{ count: 1L, id: "6E00A00C62497064", item: { count: 1, id: "minecraft:bucket" }, type: "item" }, { count: 1L, id: "6E00415C6650FFFE", item: { count: 1, id: "minecraft:smoker" }, type: "item" }]
+			icon: { count: 1, id: "minecraft:iron_chestplate" }
+			id: "6D0000000000001C"
+			rewards: [{ count: 8, id: "6F00B51A96AB80FF", item: { count: 1, id: "minecraft:cooked_salmon" }, type: "item" }, { id: "6F00EEA0AA120E2C", type: "xp", xp: 30 }]
+			tasks: [{ count: 1L, id: "6E005C8B6CEF63D0", item: { count: 1, id: "minecraft:iron_helmet" }, type: "item" }, { count: 1L, id: "6E0037356B5AFE51", item: { count: 1, id: "minecraft:iron_chestplate" }, type: "item" }, { count: 1L, id: "6E003F6FB2A9CB60", item: { count: 1, id: "minecraft:iron_leggings" }, type: "item" }, { count: 1L, id: "6E006CAF320B5B0B", item: { count: 1, id: "minecraft:iron_boots" }, type: "item" }]
 			x: 8.0d
 			y: -4.5d
 		}
 		{
-			dependencies: ["6D00000000000018"]
-			id: "6D00000000000017"
-			rewards: [{ id: "6F009669306137E3", type: "xp", xp: 20 }]
-			tasks: [{ count: 1L, id: "6E0015FEC578E47A", item: { count: 1, id: "hexerei:book_of_shadows" }, type: "item" }]
+			dependencies: ["6D00000000000014"]
+			id: "6D0000000000001D"
+			rewards: [{ count: 1, id: "6F005CFA6F59F96A", item: { count: 1, id: "minecraft:soul_lantern" }, type: "item" }, { id: "6F002695A83829E6", type: "xp", xp: 15 }]
+			tasks: [{ count: 1L, id: "6E001CF0A42FE37D", item: { count: 1, id: "minecraft:lantern" }, type: "item" }]
+			x: 4.0d
+			y: -3.0d
+		}
+		{
+			dependencies: ["6D00000000000015"]
+			id: "6D00000000000016"
+			rewards: [{ count: 16, id: "6F0034AF268EF0CC", item: { count: 1, id: "minecraft:coal" }, type: "item" }]
+			tasks: [{ count: 1L, id: "6E00A00C62497064", item: { count: 1, id: "minecraft:bucket" }, type: "item" }, { count: 1L, id: "6E00415C6650FFFE", item: { count: 1, id: "minecraft:smoker" }, type: "item" }]
+			x: 6.0d
+			y: -7.0d
+		}
+		{
+			dependencies: ["6D00000000000013"]
+			icon: { count: 1, id: "sophisticatedbackpacks:backpack" }
+			id: "6D0000000000001E"
+			rewards: [{ count: 1, id: "6F0003E1B57F0EF6", item: { count: 1, id: "sophisticatedbackpacks:crafting_upgrade" }, type: "item" }, { id: "6F00FAEB1B74EB1B", type: "xp", xp: 15 }]
+			tasks: [{ count: 1L, id: "6E00DF43AE3B6F8C", item: { count: 1, id: "sophisticatedbackpacks:backpack" }, type: "item" }]
 			x: 2.0d
-			y: 7.5d
+			y: -7.0d
+		}
+		{
+			dependencies: ["6D0000000000001E", "6D00000000000014"]
+			id: "6D0000000000001F"
+			rewards: [{ count: 1, id: "6F006BA15D520D1B", item: { count: 1, id: "sophisticatedbackpacks:upgrade_base" }, type: "item" }, { id: "6F005CB773530FBE", type: "xp", xp: 25 }]
+			tasks: [{ count: 1L, id: "6E00FDF69844AA4F", item: { count: 1, id: "sophisticatedbackpacks:iron_backpack" }, type: "item" }]
+			x: 4.0d
+			y: -7.0d
+		}
+		{
+			dependencies: ["6D00000000000015"]
+			id: "6D00000000000020"
+			rewards: [{ count: 10, id: "6F00F090A641C289", item: { count: 1, id: "minecraft:gold_ingot" }, type: "item" }, { id: "6F000207F2B1C6F0", type: "xp", xp: 25 }]
+			tasks: [{ count: 24L, id: "6E004E0E7927239C", item: { count: 1, id: "minecraft:gold_ingot" }, type: "item" }]
+			x: 6.0d
+			y: -9.0d
+		}
+		{
+			dependencies: ["6D0000000000001F", "6D00000000000020"]
+			icon: { count: 1, id: "sophisticatedbackpacks:gold_backpack" }
+			id: "6D00000000000021"
+			rewards: [{ count: 1, id: "6F00D60EFD8F0765", item: { count: 1, id: "sophisticatedbackpacks:pickup_upgrade" }, type: "item" }, { count: 16, id: "6F00E251908DB7E7", item: { count: 1, id: "minecraft:cooked_beef" }, type: "item" }, { id: "6F00E793208D395C", type: "xp", xp: 100 }]
+			shape: "hexagon"
+			size: 1.5d
+			tasks: [{ count: 1L, id: "6E0091DADE8F528C", item: { count: 1, id: "sophisticatedbackpacks:gold_backpack" }, type: "item" }]
+			x: 8.0d
+			y: -7.0d
+		}
+		{
+			dependencies: ["6D00000000000001"]
+			icon: { count: 1, id: "minecraft:cooked_beef" }
+			id: "6D0000000000000A"
+			rewards: [{ count: 8, id: "6F0087F6F03FB64B", item: { count: 1, id: "minecraft:bread" }, type: "item" }]
+			tasks: [{ count: 1L, id: "6E00A0872E695B76", item: { count: 1, id: "minecraft:bread" }, type: "item" }]
+			x: 0.0d
+			y: 4.5d
 		}
 		{
 			dependencies: ["6D0000000000000A"]
-			id: "6D00000000000018"
-			rewards: [{ count: 4, id: "6F00FC6637CEA64F", item: { count: 1, id: "hexerei:sage_seed" }, type: "item" }]
-			tasks: [{ count: 8L, id: "6E00928CA8C0008C", item: { count: 1, id: "hexerei:mugwort_leaves" }, type: "item" }, { count: 4L, id: "6E000B50FC1E58C7", item: { count: 1, id: "hexerei:sage" }, type: "item" }]
-			x: 0.0d
-			y: 7.5d
+			icon: { count: 1, id: "minecraft:apple" }
+			id: "6D00000000000024"
+			rewards: [{ count: 6, id: "6F00E28AB6952C5D", item: { count: 1, id: "minecraft:cooked_salmon" }, type: "item" }, { count: 6, id: "6F00DD1A39A30458", item: { count: 1, id: "minecraft:apple" }, type: "item" }, { count: 6, id: "6F005EBEE493BF2E", item: { count: 1, id: "minecraft:carrot" }, type: "item" }, { count: 6, id: "6F0072074163C08B", item: { count: 1, id: "minecraft:bread" }, type: "item" }, { count: 4, id: "6F0058AFEE33E8AB", item: { count: 1, id: "farmersdelight:milk_bottle" }, type: "item" }, { id: "6F000A5974819934", type: "xp", xp: 25 }]
+			tasks: [{ advancement: "nutritional:diet/varied_diet", criterion: "", id: "6E001586F63A3974", type: "advancement" }]
+			x: 2.0d
+			y: 4.5d
 		}
 		{
-			dependencies: ["6D00000000000017"]
-			id: "6D00000000000019"
-			rewards: [{ id: "6F001587016E4137", type: "xp", xp: 15 }]
-			tasks: [{ count: 1L, id: "6E0037DD23437473", item: { count: 1, id: "hexerei:herb_drying_rack" }, type: "item" }]
+			dependencies: ["6D00000000000024"]
+			icon: { count: 1, id: "minecraft:wheat" }
+			id: "6D00000000000025"
+			rewards: [{ count: 8, id: "6F00DE338AFED6BB", item: { count: 1, id: "minecraft:carrot" }, type: "item" }, { count: 8, id: "6F00D2AD2FCB32E2", item: { count: 1, id: "minecraft:potato" }, type: "item" }, { count: 16, id: "6F003BB35F59E54B", item: { count: 1, id: "minecraft:wheat_seeds" }, type: "item" }, { count: 8, id: "6F00AE0070ACBE67", item: { count: 1, id: "minecraft:beetroot_seeds" }, type: "item" }, { count: 8, id: "6F001B354F76E9F2", item: { count: 1, id: "minecraft:sweet_berries" }, type: "item" }, { count: 16, id: "6F00DF07A82E80C6", item: { count: 1, id: "minecraft:cooked_beef" }, type: "item" }]
+			tasks: [{ count: 8L, id: "6E00F9CA44081C5F", item: { count: 1, id: "minecraft:carrot" }, type: "item" }, { count: 8L, id: "6E0077AC60A5BF39", item: { count: 1, id: "minecraft:potato" }, type: "item" }, { count: 8L, id: "6E00B907B4163ECB", item: { count: 1, id: "minecraft:wheat" }, type: "item" }]
 			x: 4.0d
-			y: 7.5d
+			y: 4.5d
 		}
 		{
-			dependencies: ["6D00000000000019"]
-			id: "6D0000000000001A"
-			rewards: [{ count: 1, id: "6F007357C7936A06", item: { count: 1, id: "hexerei:herb_jar" }, type: "item" }, { id: "6F002A02420795D4", type: "xp", xp: 20 }]
-			tasks: [{ count: 8L, id: "6E0037F445EF5FE1", item: { count: 1, id: "hexerei:dried_mugwort_leaves" }, type: "item" }, { count: 4L, id: "6E005F6B786705C8", item: { count: 1, id: "hexerei:dried_sage" }, type: "item" }]
+			dependencies: ["6D00000000000025"]
+			icon: { count: 1, id: "minecraft:golden_carrot" }
+			id: "6D00000000000026"
+			rewards: [{ count: 8, id: "6F002755554B2F44", item: { count: 1, id: "minecraft:golden_carrot" }, type: "item" }, { count: 8, id: "6F00838F25817EB3", item: { count: 1, id: "minecraft:melon_slice" }, type: "item" }, { count: 8, id: "6F00BD6EDCFD0167", item: { count: 1, id: "minecraft:cooked_rabbit" }, type: "item" }, { id: "6F005BBF81146E8F", type: "xp", xp: 40 }]
+			tasks: [{ advancement: "nutritional:diet/reach_nourished", criterion: "", id: "6E0039E92A6194EB", type: "advancement" }]
 			x: 6.0d
-			y: 7.5d
+			y: 4.5d
 		}
 		{
-			dependencies: ["6D00000000000003"]
-			icon: { count: 1, id: "minecraft:paper" }
-			id: "6D0000000000001B"
-			tasks: [{ id: "6E007FFC72A60366", type: "checkmark" }]
-			x: 4.0d
-			y: -2.0d
+			dependencies: ["6D00000000000024"]
+			icon: { count: 1, id: "farmersdelight:cooking_pot" }
+			id: "6D0000000000000B"
+			rewards: [{ count: 4, id: "6F00CCA82D3B072F", item: { count: 1, id: "minecraft:cooked_beef" }, type: "item" }]
+			optional: true
+			tasks: [{ id: "6E0007F3339D1BAB", type: "checkmark" }]
+			x: 2.0d
+			y: 7.0d
 		}
 	]
 	images: [

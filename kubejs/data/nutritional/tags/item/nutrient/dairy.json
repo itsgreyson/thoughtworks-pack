@@ -1,0 +1,100 @@
+{
+ "values": [
+  {
+   "id": "ad_astra:cheese",
+   "required": false
+  },
+  {
+   "id": "brewinandchewin:apple_jelly",
+   "required": false
+  },
+  {
+   "id": "brewinandchewin:fiery_fondue",
+   "required": false
+  },
+  {
+   "id": "brewinandchewin:flaxen_cheese_wedge",
+   "required": false
+  },
+  {
+   "id": "brewinandchewin:glow_berry_marmalade",
+   "required": false
+  },
+  {
+   "id": "brewinandchewin:quiche_slice",
+   "required": false
+  },
+  {
+   "id": "brewinandchewin:scarlet_cheese_wedge",
+   "required": false
+  },
+  {
+   "id": "brewinandchewin:sweet_berry_jam",
+   "required": false
+  },
+  {
+   "id": "garnished:almond_cheese",
+   "required": false
+  },
+  {
+   "id": "garnished:anniversary_cake_slice",
+   "required": false
+  },
+  {
+   "id": "garnished:bottled_malodorous_mixture",
+   "required": false
+  },
+  {
+   "id": "garnished:cashew_mixture",
+   "required": false
+  },
+  {
+   "id": "garnished:chorus_cocktail",
+   "required": false
+  },
+  {
+   "id": "garnished:ender_jelly_bottle",
+   "required": false
+  },
+  {
+   "id": "garnished:frosted_dessert",
+   "required": false
+  },
+  {
+   "id": "garnished:grim_stew",
+   "required": false
+  },
+  {
+   "id": "garnished:illuminating_cocktail",
+   "required": false
+  },
+  {
+   "id": "garnished:murky_macadamia_malice",
+   "required": false
+  },
+  {
+   "id": "garnished:peanut_oil",
+   "required": false
+  },
+  {
+   "id": "garnished:void_stroganoff",
+   "required": false
+  },
+  {
+   "id": "garnished:walnut_gorge_cream",
+   "required": false
+  },
+  {
+   "id": "mynethersdelight:hot_wings_bucket",
+   "required": false
+  },
+  {
+   "id": "mynethersdelight:plate_of_ghasta_with_cream",
+   "required": false
+  },
+  {
+   "id": "rusticdelight:cooking_oil",
+   "required": false
+  }
+ ]
+}

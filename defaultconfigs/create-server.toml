@@ -1,0 +1,4 @@
+# Thoughtworks (food audit 2026-12-10): hand crank hunger. Create's default 0.01 cost 0.32 exhaustion per click (3x sprinting while held).
+# defaultconfigs only seeds NEW worlds; on the live world edit world/serverconfig/create-server.toml: [kinetics] crankHungerMultiplier = 0.003
+[kinetics]
+	crankHungerMultiplier = 0.003

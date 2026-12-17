@@ -17,7 +17,7 @@ ServerEvents.recipes(event => {
     ['mekanism/osmium_ingot', 'osmium', ['mekanism:osmium_ore']],
     ['common/zinc_ingot', 'zinc', ['create:zinc_ore']],
     ['common/uranium_ingot', 'uranium', ['mekanism:uranium_ore', 'modern_industrialization:uranium_ore']],
-    ['common/silver_ingot', 'silver', ['occultism:silver_ore', 'eidolon_repraised:silver_ore', 'iceandfire:silver_ore']]
+    ['common/silver_ingot', 'silver', ['eidolon_repraised:silver_ore', 'iceandfire:silver_ore']]
   ]
   METALS.forEach(m => {
     // always drop the direct-ingot bypass

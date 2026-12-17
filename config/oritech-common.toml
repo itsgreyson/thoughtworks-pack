@@ -2,9 +2,23 @@
 # Only the changed keys are listed; everything else keeps Oritech's defaults.
 [machineSettings]
 	[machineSettings.processingMachines]
-		[machineSettings.processingMachines.foundryData]
-			# Default 128. The Foundry is the first steel maker; its recipe time is raised in 03_steel_and_sparks.js instead.
+		# Energy audit 2026-12-10 (Greyson): ore processing cost almost no energy (pulverizer 3,200 FE per ore), so processing draws are x4.
+		# Recipe times are untouched, only the FE per tick. Insertion limits (256/512/1024) already cover the new draws.
+		[machineSettings.processingMachines.pulverizerData]
+			# Default 32
 			energyPerTick = 128
+		[machineSettings.processingMachines.furnaceData]
+			# Default 32
+			energyPerTick = 128
+		[machineSettings.processingMachines.centrifugeData]
+			# Default 64
+			energyPerTick = 256
+		[machineSettings.processingMachines.assemblerData]
+			# Default 128
+			energyPerTick = 512
+		[machineSettings.processingMachines.foundryData]
+			# Default 128, now x4. The Foundry is the first steel maker; its recipe time is raised in 03_steel_and_sparks.js (200 t per ingot, so 102,400 FE per steel).
+			energyPerTick = 512
 	[machineSettings.generators]
 		[machineSettings.generators.basicGeneratorData]
 			# Default 32

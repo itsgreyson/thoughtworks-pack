@@ -31,7 +31,7 @@
     },
     {
       "kind": "energy",
-      "per_tick": 256
+      "per_tick": 1000
     },
     {
       "kind": "item",

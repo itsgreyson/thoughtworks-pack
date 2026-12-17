@@ -1,0 +1,9 @@
+{
+ "_doc": "Energy audit 2026-12-10 (Greyson approved): Modern Industrialization diesel generators pay 8,000 FE per mB through the 1 EU = 10 FE bridge (Oritech gets 819 from the same diesel). Originally held 2-3 chapters after MI; MI now opens ch10 (pack_overrides.json), so they open with it (value 9 = ch10). Exact ids beat the namespace gate, so these must stay >= the MI value. Core merges placement files by the HIGHER value.",
+ "gate": {
+  "modern_industrialization:lv_diesel_generator": 9,
+  "modern_industrialization:mv_diesel_generator": 9,
+  "modern_industrialization:hv_diesel_generator": 9,
+  "modern_industrialization:large_diesel_generator": 9
+ }
+}

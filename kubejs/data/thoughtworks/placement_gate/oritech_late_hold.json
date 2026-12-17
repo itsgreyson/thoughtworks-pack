@@ -1,5 +1,5 @@
 {
- "_doc": "Placeholder hold (design 2026-12-09, Greyson: no progression skipping). Core default oritech=3 would open every Oritech machine at ch4; exact ids beat namespace. Value = chapter-1: 7 = ch8, 4 = ch5. Late = reactor, particle accelerator, atomic forge, laser, refinery, augments, spawner, solar, nukes. Revisit when the ch5+ Oritech arc is designed. Items (exo suit, jetpacks) are already item-tag gated ch5/ch8.",
+ "_doc": "Placeholder hold (design 2026-12-09, Greyson: no progression skipping). Core default oritech=3 would open every Oritech machine at ch4; exact ids beat namespace. Value = chapter-1: 7 = ch8, 4 = ch5. Late = reactor, particle accelerator, atomic forge, laser, refinery, augments, spawner, solar, nukes. Revisit when the ch5+ Oritech arc is designed. Items (exo suit, jetpacks) are already item-tag gated ch5/ch8. 2026-12-10: assembler_block lowered 4 -> 3 (opens ch4) so ch4 has an Oritech assembler now that MI no longer provides one.",
  "gate": {
   "oritech:accelerator_controller": 7,
   "oritech:accelerator_motor": 7,
@@ -50,6 +50,6 @@
   "oritech:machine_core_3": 4,
   "oritech:machine_core_4": 4,
   "oritech:simple_augment_station": 4,
-  "oritech:assembler_block": 4
+  "oritech:assembler_block": 3
  }
 }

@@ -3,6 +3,20 @@
 Newest first. One entry per server deploy (restart or reload). "Restart" entries need a client relaunch to pick up the
 pack update; "reload" entries are live without one unless they say so. Times are UTC.
 
+## 2026-12-17 18:41 UTC · restart · core 0.1.90
+Clients need the pack update and a relaunch (new core jar, three mods removed, new startup config). Client memory now defaults to 8 GB.
+- **Removed mods:** Occultism, Ars Ocultas, Simply Jetpacks and Immersive Engineering (with Immersive Petroleum), Industrial Foregoing, RFTools and the libraries behind them. Placed blocks from those mods disappear. Existing built Quench Forges and Assembly Halls must be rebuilt.
+- **Chapter 0, The Awakening:** the Forge hands out Nature's Compass after three diamonds, herb quests move to chapter 1, and each chapter finale needs all required quests. Quests hand out food, iron and gold as rewards. Waystones open in chapter 1.
+- **Forge:** a stage will not start until the previous chapter's questlines are done, and a locked Forge returns anything you put in it. Core 0.1.90 adds the Forge Rate Lock groundwork (nothing changes until the stage files that use it go in).
+- **Power and tech:** Oritech makes steel (Foundry only) and early power; Modern Industrialization opens in chapter 10, Flux Networks and Forbidden Arcanus in chapter 4, Powah later. A reinforced carbon sheet can be pressed in a heated Create basin. Env Tech solar arrays are capped at 6 per team. Oritech machines draw about 4x, Iron Furnaces generators and diesel generators are re-tiered, MI machines accept FE from pipes.
+- **Ore:** only the Oritech pulverizer doubles ore through chapter 5. Create crushing gives the same for every metal, Mekanism ore processing opens later, uranium and string loops are closed, Mystical Agriculture metal essence makes an ore block.
+- **Food:** more foods count toward your diet, stews and pot meals move to the Create mixer (chapter 3), the hand crank costs less hunger, Glowing Bread restores less.
+- **Combat:** trolls wait for chapter 2, Cataclysm crabs and coral golems for chapter 10, strong Endermen for chapter 4, Mutant Creeper blasts do half damage, no champions before chapter 3, Apotheosis tiers need the matching cortex. Magic duplication tricks (Occultism crushers, ore crystallizing, Neo Vitae meteor) are removed.
+- **Loot:** structure chests follow one rule: half the bulk, caps on valuables, the budget grows with your chapter, and magic-mod items stay out of chests before chapter 2.
+- **New side chapters:** Atlas (find the structures and Nether wastes) and Workshop (cannons, magnets, enchanting, conduits, power cells). Big Cannons cast moulds can be crafted again on a Create mechanical crafter.
+- **Modular Routers** are available from the start. Cultivation Controllers auto-harvest and grow faster at higher tiers; Radiation Scrubber and Spire tiers IV to VI are added.
+- **Telemetry** can no longer be turned off by players.
+
 ## 2026-12-09 06:39 · restart · core 0.1.81
 Clients need the pack update and a relaunch (new core jar).
 - **Modular Routers** now really open in chapter 3 (the core had them locked until chapter 5), and a router needs a basic neural circuit to craft.

@@ -28,6 +28,50 @@
   {
    "id": "thoughtworks:engineer_note_09",
    "required": false
+  },
+  {
+   "id": "evolvedmekanism:noctis_rozuli_pickaxe",
+   "required": false
+  },
+  {
+   "id": "evolvedmekanism:noctis_rozuli_sword",
+   "required": false
+  },
+  {
+   "id": "evolvedmekanism:noctis_rozuli_axe",
+   "required": false
+  },
+  {
+   "id": "evolvedmekanism:noctis_rozuli_shovel",
+   "required": false
+  },
+  {
+   "id": "evolvedmekanism:noctis_rozuli_hoe",
+   "required": false
+  },
+  {
+   "id": "evolvedmekanism:noctis_rozuli_helmet",
+   "required": false
+  },
+  {
+   "id": "evolvedmekanism:noctis_rozuli_chestplate",
+   "required": false
+  },
+  {
+   "id": "evolvedmekanism:noctis_rozuli_leggings",
+   "required": false
+  },
+  {
+   "id": "evolvedmekanism:noctis_rozuli_boots",
+   "required": false
+  },
+  {
+   "id": "evolvedmekanism:noctis_rozuli_paxel",
+   "required": false
+  },
+  {
+   "id": "evolvedmekanism:noctis_rozuli_shield",
+   "required": false
   }
  ]
 }

@@ -1,0 +1,144 @@
+{
+ "values": [
+  {
+   "id": "artifacts:onion_ring",
+   "required": false
+  },
+  {
+   "id": "brewinandchewin:cheesy_pasta",
+   "required": false
+  },
+  {
+   "id": "brewinandchewin:creamy_onion_soup",
+   "required": false
+  },
+  {
+   "id": "brewinandchewin:horror_lasagna",
+   "required": false
+  },
+  {
+   "id": "brewinandchewin:kimchi",
+   "required": false
+  },
+  {
+   "id": "brewinandchewin:kippers",
+   "required": false
+  },
+  {
+   "id": "brewinandchewin:pizza_slice",
+   "required": false
+  },
+  {
+   "id": "brewinandchewin:quiche_slice",
+   "required": false
+  },
+  {
+   "id": "brewinandchewin:scarlet_pierogi",
+   "required": false
+  },
+  {
+   "id": "brewinandchewin:vegetable_omelet",
+   "required": false
+  },
+  {
+   "id": "eidolon_repraised:fungus_sprouts",
+   "required": false
+  },
+  {
+   "id": "farmersdelight:barbecue_stick",
+   "required": false
+  },
+  {
+   "id": "forbidden_arcanus:bat_soup",
+   "required": false
+  },
+  {
+   "id": "garnished:blazing_delight",
+   "required": false
+  },
+  {
+   "id": "garnished:boarded_pulp",
+   "required": false
+  },
+  {
+   "id": "garnished:dried_dulse_kelp",
+   "required": false
+  },
+  {
+   "id": "garnished:dried_vermilion_kelp",
+   "required": false
+  },
+  {
+   "id": "garnished:explorers_concoction",
+   "required": false
+  },
+  {
+   "id": "garnished:gloomy_gathering",
+   "required": false
+  },
+  {
+   "id": "garnished:glow_ink_roll",
+   "required": false
+  },
+  {
+   "id": "garnished:glow_ink_roll_slice",
+   "required": false
+  },
+  {
+   "id": "garnished:incendiary_stew",
+   "required": false
+  },
+  {
+   "id": "garnished:nopalito_wrap_supreme",
+   "required": false
+  },
+  {
+   "id": "garnished:omniscient_stew",
+   "required": false
+  },
+  {
+   "id": "garnished:putrid_stew",
+   "required": false
+  },
+  {
+   "id": "garnished:salad",
+   "required": false
+  },
+  {
+   "id": "garnished:shining_dish",
+   "required": false
+  },
+  {
+   "id": "garnished:stew_of_the_damned",
+   "required": false
+  },
+  {
+   "id": "garnished:thorn_on_a_stick",
+   "required": false
+  },
+  {
+   "id": "garnished:vermilion_stew",
+   "required": false
+  },
+  {
+   "id": "mynethersdelight:hot_wings_bucket",
+   "required": false
+  },
+  {
+   "id": "mynethersdelight:plate_of_stuffed_hoglin",
+   "required": false
+  },
+  {
+   "id": "mynethersdelight:plate_of_stuffed_hoglin_snout",
+   "required": false
+  },
+  {
+   "id": "mynethersdelight:spicy_cotton",
+   "required": false
+  },
+  {
+   "id": "mynethersdelight:spicy_skewer",
+   "required": false
+  }
+ ]
+}

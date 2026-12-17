@@ -1,9 +1,7 @@
 // Shortcut-hunter fixes (SHORTCUT_REPORT.md, 2026-12-08). No progression skipping: only the approved duplication stays.
 // Each line removes ONE half of a loop that returned more than it consumed.
 ServerEvents.recipes(event => {
-  // 1-2: EnderIO SAG (1 pearl -> 9 dust, 1 obsidian -> 4 powder) + Occultism crystallize (1 dust -> 1 item).
-  event.remove({ id: 'occultism:crystallize/ender_pearl' })
-  event.remove({ id: 'occultism:crystallize/obsidian' })
+  // 1-2: EnderIO SAG (1 pearl -> 9 dust, 1 obsidian -> 4 powder); its Occultism crystallize half went with the mod (2026-12-10).
   // 3: Apothic infusion 1 honey bottle -> 8 / 32 XP bottles, then Create emptying. Keep only the 1:1 recipe.
   event.remove({ id: 'apothic_enchanting:infusion/xp_bottle_2' })
   event.remove({ id: 'apothic_enchanting:infusion/xp_bottle_3' })

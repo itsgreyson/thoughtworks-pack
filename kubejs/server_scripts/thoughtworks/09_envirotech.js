@@ -1,7 +1,7 @@
 // Environmental Tech Legacy gating (MOD_CANDIDATES.md "Environmental Tech: which build", Greyson approved 2026-12-07).
 // Controllers take the previous chapter's cortex (one repeated slot swapped for it):
 //   Solar Array T1 = ch4 (Basic Neural Circuit, Greyson 2026-12-07: a clean option when Mekanism and pollution
-//   start); Lightning Rod T1 = ch9 (Lunar Cortex). Solar T2 = ch7 (see below). Solar/Lightning T2+ otherwise need void-miner crystals, so they
+//   start); Lightning Rod T1 = ch9 (Lunar Cortex). Solar T2 = ch8 (see below). Solar/Lightning T2+ otherwise need void-miner crystals, so they
 //   follow the miner gates with no token: T2-3 ch10 (erodium T1+, kyronite T2+), T4-5 ch12 (pladium T3+, ionite T4+), T6 ch14 (aethium T5+); void ore/resource/botanic miners T1-2 = ch10 (Power Cortex),
 //   T3-4 = ch12 (Living Cortex), T5-6 = ch14 (Draconic Cortex); Nanobot Beacons (personal + ranged, so reach/haste/
 //   regen/saturation) = ch12; the creative_flight modifier = ch14. Higher solar/lightning tiers need void-miner crystals.
@@ -111,8 +111,8 @@ ServerEvents.recipes(event => {
   // ch14
   event.remove({ id: 'envirotech_legacy:m_multiblocks/m_nanobot/modifier_creative_flight' })
   event.shaped('envirotech_legacy:modifier_creative_flight', ["STS", "ZNM", "OLO"], { T: '#c:gems/ionite', O: '#c:leathers', S: 'minecraft:elytra', M: '#c:storage_blocks/mica', N: 'envirotech_legacy:modifier_null', L: '#c:gems/lonsdaleite', Z: 'thoughtworks:cortex_draconic' }).keepIngredient('thoughtworks:cortex_draconic').id('thoughtworks:envirotech/modifier_creative_flight')
-  // Solar Array T2 at ch7 (Greyson 2026-12-07): no void-miner erodium. The T2 cell takes Powah Spirited crystals,
-  // the controller takes Twilight ironwood + Aether zanite blocks and an Occult Cortex (ch6 token), and the tier-2
+  // Solar Array T2 at ch8 (was ch7; moved with Powah Spirited, 2026-12-10): no void-miner erodium. The T2 cell takes Powah Spirited crystals,
+  // the controller takes Twilight ironwood + Aether zanite blocks and a Beyond Cortex (ch7 token), and the tier-2
   // structure frame takes zanite. Lightning T2 still needs erodium blocks (ch10); void miner T2 keeps its ch10 cortex.
   event.remove({ id: 'envirotech_legacy:m_multiblocks/m_solar/solar_cell_erodium' })
   event.shaped('envirotech_legacy:solar_cell_erodium', ['ttt', 'scs'], {
@@ -121,8 +121,8 @@ ServerEvents.recipes(event => {
   event.remove({ id: 'envirotech_legacy:m_multiblocks/m_solar/solar_array_cont_2' })
   event.shaped('envirotech_legacy:solar_cont_2', ['ICA', 'CBC', 'AZI'], {
     I: 'twilightforest:ironwood_block', A: 'aether:zanite_block', C: 'envirotech_legacy:solar_cell_erodium',
-    B: 'envirotech_legacy:solar_cont_1', Z: 'thoughtworks:cortex_occult'
-  }).keepIngredient('thoughtworks:cortex_occult').id('thoughtworks:envirotech/solar_array_cont_2')
+    B: 'envirotech_legacy:solar_cont_1', Z: 'thoughtworks:cortex_beyond'
+  }).keepIngredient('thoughtworks:cortex_beyond').id('thoughtworks:envirotech/solar_array_cont_2')
   event.remove({ id: 'envirotech_legacy:m_multiblocks/m_components/m_structureframe/structure_frame_2' })
   event.shaped('envirotech_legacy:structure_frame_2', [' a ', 'tBt', ' b '], {
     a: '#c:ingots/gold', b: '#c:gems/lapis', t: 'aether:zanite_gemstone', B: 'envirotech_legacy:structure_frame_1'

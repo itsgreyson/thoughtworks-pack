@@ -6,21 +6,7 @@ ServerEvents.recipes(event => {
   var RING2 = 'thoughtworks:' + 'forge_ring_02'
 
   // Steam (ch2): Create: Steam Powered bronze boiler + burner -> steampowered:steam (tagged #c:steam below).
-  // Modern Industrialization (incl. its steam age) is ch4: its bronze machine casing needs a Basic Neural Circuit.
-  // Its ELECTRIC age entry (LV machine hull) needs a Basic Neural Circuit (ch4).
-  if (Platform.isLoaded('modern_industrialization')) {
-    event.replaceInput({ id: 'modern_industrialization:steam_age/bronze/machine_casing_asbl' }, '#c:gears/bronze', 'thoughtworks:neural_circuit_basic')
-    event.replaceInput({ id: 'modern_industrialization:electric_age/hull/lv_machine_hull_asbl' }, 'modern_industrialization:analog_circuit', 'thoughtworks:neural_circuit_basic')
-  }
-
-  // MI's bronze boiler would also give #c:steam in ch2: gate it so MI stays ch4
-  if (Platform.isLoaded('modern_industrialization')) {
-    // MI's assembler copies of the two gated recipes skip the token (gate self-test, 2026-12-07): remove them.
-    event.remove({ id: 'modern_industrialization:assembler_generated/steam_age/bronze/machine_casing' })
-    event.remove({ id: 'modern_industrialization:assembler_generated/electric_age/hull/lv_machine_hull' })
-    event.replaceInput({ id: 'modern_industrialization:steam_age/bronze/boiler_asbl' }, 'minecraft:furnace', 'thoughtworks:neural_circuit_basic')
-    event.remove({ id: 'modern_industrialization:assembler_generated/steam_age/bronze/boiler' })
-  }
+  // Modern Industrialization (incl. its steam age) is late game (ch10): its entry recipes are gated in 04n_mi_late.js.
 
   // ch2 bronze for Create: Steam Powered (Mekanism/MI bronze routes are ch4): copper + tin in a Create mixer, no heat
   event.custom({ type: 'create:mixing', ingredients: [{ tag: 'c:ingots/copper' }, { tag: 'c:ingots/copper' }, { tag: 'c:ingots/copper' }, { tag: 'c:ingots/tin' }],
@@ -90,27 +76,19 @@ ServerEvents.recipes(event => {
     }).id(ID('electric_motor'))
   }
 
-  // Waystones: Warp Stone is ch2 magic, the full Waystone block is ch3 (Synaptic Alloy plates)
+  // Waystones (Greyson 2026-12-11: no waystones before thought essence, which is chapter 2).
+  // Every Waystone, Sharestone and Portstone recipe already takes a Warp Stone, and the Warp Stone takes a Thought Crystal,
+  // so the whole block family opens in ch2 with no further change (obsidian and stone bricks stay as the mod has them).
+  // The recipes with no Warp Stone in them (warp dust, scrolls, feather, epitaph) get one Thought Crystal instead of a plain part.
   if (Platform.isLoaded('waystones')) {
     event.remove({ id: 'waystones:warp_stone' })
     event.shaped('waystones:warp_stone', ['GEG', 'ETE', 'GEG'], { G: '#c:gems/source', E: 'minecraft:ender_pearl', T: 'thoughtworks:thought_crystal' }).id(ID('warp_stone'))
-    ;['waystone', 'mossy_waystone', 'blackstone_waystone', 'sandy_waystone', 'deepslate_waystone', 'end_stone_waystone',
-      'mud_bricks_waystone', 'prismarine_waystone', 'purpur_waystone', 'red_nether_bricks_waystone'].forEach(w => {
-      event.replaceInput({ output: 'waystones:' + w }, 'minecraft:obsidian', 'thoughtworks:synaptic_alloy_plate')
-    })
     event.replaceInput({ output: 'waystones:waystone' }, 'minecraft:stone_bricks', 'ars_nouveau:sourcestone_small_bricks')
-    // Rest of the waystone family is ch3 too: sharestones (obsidian), portstones (stone bricks), warp dust and scrolls get a Synaptic Alloy plate
-    ;['black', 'blue', 'brown', 'cyan', 'gray', 'green', 'light_blue', 'light_gray', 'lime', 'magenta', 'orange', 'pink', 'purple', 'red', 'yellow'].forEach(c => {
-      event.replaceInput({ output: 'waystones:' + c + '_sharestone' }, 'minecraft:obsidian', 'thoughtworks:synaptic_alloy_plate')
-    })
-    ;['black', 'blue', 'brown', 'cyan', 'gray', 'green', 'light_blue', 'light_gray', 'lime', 'magenta', 'orange', 'pink', 'purple', 'red', 'white', 'yellow'].forEach(c => {
-      event.replaceInput({ output: 'waystones:' + c + '_portstone' }, 'minecraft:stone_bricks', 'thoughtworks:synaptic_alloy_plate')
-    })
-    event.replaceInput({ output: 'waystones:warp_dust' }, 'minecraft:amethyst_shard', 'thoughtworks:synaptic_alloy_plate')
+    event.replaceInput({ output: 'waystones:warp_dust' }, 'minecraft:amethyst_shard', 'thoughtworks:thought_crystal')
     ;['warp_scroll', 'return_scroll', 'portal_scroll', 'twinbound_feather'].forEach(w => {
-      event.replaceInput({ output: 'waystones:' + w }, 'minecraft:ink_sac', 'thoughtworks:synaptic_alloy_plate')
+      event.replaceInput({ output: 'waystones:' + w }, 'minecraft:ink_sac', 'thoughtworks:thought_crystal')
     })
-    event.replaceInput({ output: 'waystones:epitaph' }, 'minecraft:deepslate', 'thoughtworks:synaptic_alloy_plate')
+    event.replaceInput({ output: 'waystones:epitaph' }, 'minecraft:deepslate', 'thoughtworks:thought_crystal')
   }
 
   // Ars Additions Warp Index is a fast-travel network: needs a ch3 Synaptic Alloy plate

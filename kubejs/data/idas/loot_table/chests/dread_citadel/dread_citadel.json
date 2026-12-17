@@ -9,7 +9,7 @@
    "entries": [
     {
      "type": "item",
-     "name": "iceandfire:dread_shard",
+     "name": "minecraft:iron_nugget",
      "functions": [
       {
        "function": "set_count",
@@ -23,7 +23,7 @@
     },
     {
      "type": "item",
-     "name": "iceandfire:troll_leather_frost",
+     "name": "minecraft:leather",
      "functions": [
       {
        "function": "set_count",
@@ -37,7 +37,7 @@
     },
     {
      "type": "item",
-     "name": "iceandfire:witherbone",
+     "name": "minecraft:bone",
      "functions": [
       {
        "function": "set_count",
@@ -51,7 +51,7 @@
     },
     {
      "type": "item",
-     "name": "iceandfire:troll_tusk",
+     "name": "minecraft:bone",
      "functions": [
       {
        "function": "set_count",
@@ -107,7 +107,7 @@
     },
     {
      "type": "item",
-     "name": "iceandfire:dread_torch",
+     "name": "minecraft:soul_torch",
      "functions": [
       {
        "function": "set_count",
@@ -121,7 +121,7 @@
     },
     {
      "type": "item",
-     "name": "iceandfire:ash",
+     "name": "minecraft:charcoal",
      "functions": [
       {
        "function": "set_count",
@@ -135,7 +135,7 @@
     },
     {
      "type": "item",
-     "name": "iceandfire:silver_ingot",
+     "name": "minecraft:iron_ingot",
      "functions": [
       {
        "function": "set_count",
@@ -235,7 +235,7 @@
     },
     {
      "type": "item",
-     "name": "iceandfire:dragonbone",
+     "name": "minecraft:bone_block",
      "functions": [
       {
        "function": "set_count",
@@ -249,7 +249,7 @@
     },
     {
      "type": "item",
-     "name": "iceandfire:manuscript",
+     "name": "minecraft:paper",
      "functions": [
       {
        "function": "set_count",
@@ -291,7 +291,7 @@
     },
     {
      "type": "item",
-     "name": "iceandfire:dragon_ice",
+     "name": "minecraft:blue_ice",
      "functions": [
       {
        "function": "set_count",
@@ -313,7 +313,7 @@
    "entries": [
     {
      "type": "item",
-     "name": "iceandfire:ice_dragon_blood",
+     "name": "minecraft:amethyst_shard",
      "functions": [
       {
        "function": "set_count",
@@ -327,7 +327,7 @@
     },
     {
      "type": "item",
-     "name": "iceandfire:ice_dragon_heart",
+     "name": "minecraft:lapis_lazuli",
      "functions": [
       {
        "function": "set_count",
@@ -355,7 +355,7 @@
     },
     {
      "type": "item",
-     "name": "iceandfire:sapphire_gem",
+     "name": "minecraft:emerald",
      "functions": [
       {
        "function": "set_count",
@@ -369,7 +369,7 @@
     },
     {
      "type": "item",
-     "name": "iceandfire:ice_dragon_flesh",
+     "name": "minecraft:rotten_flesh",
      "functions": [
       {
        "function": "set_count",
@@ -433,7 +433,7 @@
    "entries": [
     {
      "type": "item",
-     "name": "iceandfire:dragon_flute",
+     "name": "minecraft:goat_horn",
      "functions": [
       {
        "function": "set_count",
@@ -447,7 +447,7 @@
     },
     {
      "type": "item",
-     "name": "iceandfire:dread_key",
+     "name": "minecraft:tripwire_hook",
      "functions": [
       {
        "function": "set_count",
@@ -461,7 +461,7 @@
     },
     {
      "type": "item",
-     "name": "iceandfire:dragonarmor_iron_head",
+     "name": "minecraft:iron_horse_armor",
      "functions": [
       {
        "function": "set_count",
@@ -475,7 +475,7 @@
     },
     {
      "type": "item",
-     "name": "iceandfire:dragonarmor_iron_neck",
+     "name": "minecraft:iron_horse_armor",
      "functions": [
       {
        "function": "set_count",
@@ -489,7 +489,7 @@
     },
     {
      "type": "item",
-     "name": "iceandfire:dragonarmor_iron_body",
+     "name": "minecraft:iron_horse_armor",
      "functions": [
       {
        "function": "set_count",
@@ -503,7 +503,7 @@
     },
     {
      "type": "item",
-     "name": "iceandfire:dragonarmor_iron_tail",
+     "name": "minecraft:iron_horse_armor",
      "functions": [
       {
        "function": "set_count",
@@ -517,7 +517,7 @@
     },
     {
      "type": "item",
-     "name": "iceandfire:dread_sword",
+     "name": "minecraft:iron_sword",
      "functions": [
       {
        "function": "minecraft:enchant_with_levels",
@@ -533,7 +533,7 @@
     },
     {
      "type": "item",
-     "name": "iceandfire:dread_knight_sword",
+     "name": "minecraft:diamond_sword",
      "functions": [
       {
        "function": "minecraft:enchant_with_levels",

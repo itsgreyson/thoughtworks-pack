@@ -1,0 +1,192 @@
+{
+ "_doc": "Energy audit 2026-12-10 fever corrections (loaded after default/envirotech/power_audit: files merge in id order). Burning = 1.0 fever/min per 1,000 FE/t (DESIGN_POLLUTION). MI numbers use the 1 EU = 10 FE bridge.",
+ "sources": [
+  {
+   "block": "oritech:basic_generator_block",
+   "fpm": 0.128,
+   "kind": "burn",
+   "active": "isActivelyWorking",
+   "_note": "energy audit 2026-12-10: measured 128 FE/t, 1.0 per 1,000 FE/t"
+  },
+  {
+   "block": "oritech:bio_generator_block",
+   "fpm": 0.256,
+   "kind": "burn",
+   "active": "isActivelyWorking",
+   "_note": "energy audit 2026-12-10: measured 256 FE/t"
+  },
+  {
+   "block": "oritech:lava_generator_block",
+   "fpm": 0.256,
+   "kind": "burn",
+   "active": "progress",
+   "_note": "energy audit 2026-12-10: measured 256 FE/t (was 2, 8x too high)"
+  },
+  {
+   "block": "oritech:fuel_generator_block",
+   "fpm": 1.024,
+   "kind": "burn",
+   "active": "isActivelyWorking",
+   "_note": "energy audit 2026-12-10: measured 1,024 FE/t"
+  },
+  {
+   "block": "modern_industrialization:bronze_boiler",
+   "fpm": 0.08,
+   "kind": "burn",
+   "active": "isActive.isActive",
+   "_note": "energy audit 2026-12-10: 8 mB/t steam x 10 FE per mB = 80 FE/t (1 EU = 10 FE bridge)"
+  },
+  {
+   "block": "modern_industrialization:steel_boiler",
+   "fpm": 0.16,
+   "kind": "burn",
+   "active": "isActive.isActive",
+   "_note": "energy audit 2026-12-10: 16 mB/t steam x 10 = 160 FE/t"
+  },
+  {
+   "block": "modern_industrialization:lv_diesel_generator",
+   "fpm": 0.64,
+   "kind": "burn",
+   "active": "isActive.isActive",
+   "_note": "energy audit 2026-12-10: measured 640 FE/t"
+  },
+  {
+   "block": "modern_industrialization:mv_diesel_generator",
+   "fpm": 2.56,
+   "kind": "burn",
+   "active": "isActive.isActive",
+   "_note": "energy audit 2026-12-10: measured 2,560 FE/t"
+  },
+  {
+   "block": "modern_industrialization:hv_diesel_generator",
+   "fpm": 10.24,
+   "kind": "burn",
+   "active": "isActive.isActive",
+   "_note": "energy audit 2026-12-10: measured 10,240 FE/t"
+  },
+  {
+   "block": "modern_industrialization:large_diesel_generator",
+   "fpm": 40.96,
+   "kind": "burn",
+   "active": "isActive.isActive",
+   "_note": "energy audit 2026-12-10: 4,096 EU/t x 10 FE, NOT measured (multiblock)"
+  },
+  {
+   "block": "ironfurnaces:copper_furnace",
+   "fpm": 0,
+   "kind": "burn",
+   "active": "getGeneratorBurn",
+   "scale": "getGeneration",
+   "per_unit": 0.001,
+   "_note": "generator augment: 1.0 per 1,000 FE/t while the generator burns (probe not run-tested, check /thoughtworks fever sources)"
+  },
+  {
+   "block": "ironfurnaces:iron_furnace",
+   "fpm": 0,
+   "kind": "burn",
+   "active": "getGeneratorBurn",
+   "scale": "getGeneration",
+   "per_unit": 0.001,
+   "_note": "generator augment: 1.0 per 1,000 FE/t while the generator burns (probe not run-tested, check /thoughtworks fever sources)"
+  },
+  {
+   "block": "ironfurnaces:silver_furnace",
+   "fpm": 0,
+   "kind": "burn",
+   "active": "getGeneratorBurn",
+   "scale": "getGeneration",
+   "per_unit": 0.001,
+   "_note": "generator augment: 1.0 per 1,000 FE/t while the generator burns (probe not run-tested, check /thoughtworks fever sources)"
+  },
+  {
+   "block": "ironfurnaces:gold_furnace",
+   "fpm": 0,
+   "kind": "burn",
+   "active": "getGeneratorBurn",
+   "scale": "getGeneration",
+   "per_unit": 0.001,
+   "_note": "generator augment: 1.0 per 1,000 FE/t while the generator burns (probe not run-tested, check /thoughtworks fever sources)"
+  },
+  {
+   "block": "ironfurnaces:diamond_furnace",
+   "fpm": 0,
+   "kind": "burn",
+   "active": "getGeneratorBurn",
+   "scale": "getGeneration",
+   "per_unit": 0.001,
+   "_note": "generator augment: 1.0 per 1,000 FE/t while the generator burns (probe not run-tested, check /thoughtworks fever sources)"
+  },
+  {
+   "block": "ironfurnaces:emerald_furnace",
+   "fpm": 0,
+   "kind": "burn",
+   "active": "getGeneratorBurn",
+   "scale": "getGeneration",
+   "per_unit": 0.001,
+   "_note": "generator augment: 1.0 per 1,000 FE/t while the generator burns (probe not run-tested, check /thoughtworks fever sources)"
+  },
+  {
+   "block": "ironfurnaces:crystal_furnace",
+   "fpm": 0,
+   "kind": "burn",
+   "active": "getGeneratorBurn",
+   "scale": "getGeneration",
+   "per_unit": 0.001,
+   "_note": "generator augment: 1.0 per 1,000 FE/t while the generator burns (probe not run-tested, check /thoughtworks fever sources)"
+  },
+  {
+   "block": "ironfurnaces:obsidian_furnace",
+   "fpm": 0,
+   "kind": "burn",
+   "active": "getGeneratorBurn",
+   "scale": "getGeneration",
+   "per_unit": 0.001,
+   "_note": "generator augment: 1.0 per 1,000 FE/t while the generator burns (probe not run-tested, check /thoughtworks fever sources)"
+  },
+  {
+   "block": "ironfurnaces:netherite_furnace",
+   "fpm": 0,
+   "kind": "burn",
+   "active": "getGeneratorBurn",
+   "scale": "getGeneration",
+   "per_unit": 0.001,
+   "_note": "generator augment: 1.0 per 1,000 FE/t while the generator burns (probe not run-tested, check /thoughtworks fever sources)"
+  },
+  {
+   "block": "ironfurnaces:million_furnace",
+   "fpm": 0,
+   "kind": "burn",
+   "active": "getGeneratorBurn",
+   "scale": "getGeneration",
+   "per_unit": 0.001,
+   "_note": "generator augment: 1.0 per 1,000 FE/t while the generator burns (probe not run-tested, check /thoughtworks fever sources)"
+  },
+  {
+   "block": "ironfurnaces:vibranium_furnace",
+   "fpm": 0,
+   "kind": "burn",
+   "active": "getGeneratorBurn",
+   "scale": "getGeneration",
+   "per_unit": 0.001,
+   "_note": "generator augment: 1.0 per 1,000 FE/t while the generator burns (probe not run-tested, check /thoughtworks fever sources)"
+  },
+  {
+   "block": "ironfurnaces:allthemodium_furnace",
+   "fpm": 0,
+   "kind": "burn",
+   "active": "getGeneratorBurn",
+   "scale": "getGeneration",
+   "per_unit": 0.001,
+   "_note": "generator augment: 1.0 per 1,000 FE/t while the generator burns (probe not run-tested, check /thoughtworks fever sources)"
+  },
+  {
+   "block": "ironfurnaces:unobtainium_furnace",
+   "fpm": 0,
+   "kind": "burn",
+   "active": "getGeneratorBurn",
+   "scale": "getGeneration",
+   "per_unit": 0.001,
+   "_note": "generator augment: 1.0 per 1,000 FE/t while the generator burns (probe not run-tested, check /thoughtworks fever sources)"
+  }
+ ]
+}

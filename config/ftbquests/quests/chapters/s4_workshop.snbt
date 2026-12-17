@@ -1,0 +1,207 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: ""
+	filename: "s4_workshop"
+	group: "6B00000000000011"
+	icon: { count: 1, id: "create:mechanical_press" }
+	id: "6CF4000000000000"
+	order_index: 244
+	quest_links: [ ]
+	quests: [
+		{
+			dependencies: ["6D01000000000002"]
+			hide_until_deps_complete: true
+			icon: { count: 1, id: "create:mechanical_press" }
+			id: "6DF4000000000001"
+			rewards: [{ id: "6FF42B0DC7307230", type: "xp", xp: 20 }]
+			tasks: [{ count: 1L, id: "6EF49094EF88B713", item: { count: 1, id: "create:mechanical_press" }, type: "item" }]
+			x: 0.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["6DF4000000000001", "6D03000000000003"]
+			hide_until_deps_complete: true
+			id: "6DF4000000000002"
+			rewards: [{ id: "6FF48A405988E71C", type: "xp", xp: 30 }]
+			tasks: [{ count: 4L, id: "6EF405D8CB950D5C", item: { count: 1, id: "createbigcannons:cast_iron_ingot" }, type: "item" }]
+			x: 2.5d
+			y: -6.0d
+		}
+		{
+			dependencies: ["6DF4000000000002"]
+			hide_until_deps_visible: true
+			id: "6DF4000000000003"
+			rewards: [{ id: "6FF43B964648B008", type: "xp", xp: 40 }]
+			tasks: [{ count: 1L, id: "6EF4882743F5E204", item: { count: 1, id: "createbigcannons:unbored_cast_iron_cannon_barrel" }, type: "item" }, { count: 1L, id: "6EF489DFD49E6180", item: { count: 1, id: "createbigcannons:cannon_drill" }, type: "item" }]
+			x: 5.0d
+			y: -6.0d
+		}
+		{
+			dependencies: ["6DF4000000000003"]
+			hide_until_deps_visible: true
+			id: "6DF4000000000004"
+			rewards: [{ id: "6FF456D4B709DBAD", type: "xp", xp: 40 }]
+			tasks: [{ count: 1L, id: "6EF42B89282F11FD", item: { count: 1, id: "createbigcannons:cast_iron_cannon_barrel" }, type: "item" }]
+			x: 7.5d
+			y: -6.0d
+		}
+		{
+			dependencies: ["6DF4000000000004"]
+			hide_until_deps_visible: true
+			id: "6DF4000000000005"
+			rewards: [{ id: "6FF4121201120588", type: "xp_levels", xp_levels: 2 }]
+			tasks: [{ count: 1L, id: "6EF44F64106A81CC", item: { count: 1, id: "createbigcannons:cannon_mount" }, type: "item" }, { count: 1L, id: "6EF47B2BE47D5DE3", item: { count: 1, id: "createbigcannons:solid_shot" }, type: "item" }]
+			x: 10.0d
+			y: -6.0d
+		}
+		{
+			dependencies: ["6DF4000000000005"]
+			hide_until_deps_visible: true
+			id: "6DF4000000000006"
+			rewards: [{ id: "6FF40CAE712BB73B", type: "xp_levels", xp_levels: 3 }]
+			shape: "hexagon"
+			tasks: [{ count: 1L, id: "6EF486E7E555F64D", item: { count: 1, id: "createbigcannons:bag_of_grapeshot" }, type: "item" }]
+			x: 12.5d
+			y: -6.0d
+		}
+		{
+			dependencies: ["6DF4000000000001", "6D03000000000003"]
+			hide_until_deps_complete: true
+			id: "6DF4000000000007"
+			rewards: [{ id: "6FF43B2C66DAA769", type: "xp", xp: 30 }]
+			tasks: [{ count: 1L, id: "6EF4FD836835EA39", item: { count: 1, id: "create_new_age:carbon_brushes" }, type: "item" }]
+			x: 2.5d
+			y: -2.0d
+		}
+		{
+			dependencies: ["6DF4000000000007"]
+			hide_until_deps_visible: true
+			id: "6DF4000000000008"
+			rewards: [{ id: "6FF4EE92714E363D", type: "xp", xp: 40 }]
+			tasks: [{ count: 1L, id: "6EF4C1C850D952E9", item: { count: 1, id: "create_new_age:generator_coil" }, type: "item" }]
+			x: 5.0d
+			y: -2.0d
+		}
+		{
+			dependencies: ["6DF4000000000008"]
+			hide_until_deps_visible: true
+			id: "6DF4000000000009"
+			rewards: [{ id: "6FF41018CABF3E69", type: "xp", xp: 40 }]
+			tasks: [{ count: 1L, id: "6EF450996740D099", item: { count: 1, id: "create_new_age:layered_magnet" }, type: "item" }]
+			x: 7.5d
+			y: -2.0d
+		}
+		{
+			dependencies: ["6DF4000000000009"]
+			hide_until_deps_visible: true
+			id: "6DF400000000000A"
+			rewards: [{ id: "6FF4BD47086931B6", type: "xp_levels", xp_levels: 2 }]
+			tasks: [{ count: 1L, id: "6EF42D045869E5D2", item: { count: 1, id: "create_new_age:basic_motor" }, type: "item" }]
+			x: 10.0d
+			y: -2.0d
+		}
+		{
+			dependencies: ["6DF400000000000A"]
+			hide_until_deps_visible: true
+			id: "6DF400000000000B"
+			rewards: [{ id: "6FF42BECDF88C012", type: "xp_levels", xp_levels: 3 }]
+			shape: "hexagon"
+			tasks: [{ count: 1L, id: "6EF416BB18D80131", item: { count: 1, id: "create_new_age:basic_energiser" }, type: "item" }]
+			x: 12.5d
+			y: -2.0d
+		}
+		{
+			dependencies: ["6DF4000000000001", "6D03000000000003"]
+			hide_until_deps_complete: true
+			id: "6DF400000000000C"
+			rewards: [{ id: "6FF449CA4FF5A19E", type: "xp", xp: 30 }]
+			tasks: [{ count: 1L, id: "6EF4A8D012B1CEE2", item: { count: 1, id: "create_enchantment_industry:experience_hatch" }, type: "item" }]
+			x: 2.5d
+			y: 2.0d
+		}
+		{
+			dependencies: ["6DF400000000000C"]
+			hide_until_deps_visible: true
+			id: "6DF400000000000D"
+			rewards: [{ id: "6FF411C4E9F9752B", type: "xp_levels", xp_levels: 2 }]
+			tasks: [{ count: 1L, id: "6EF4D1C7771C9B1A", item: { count: 1, id: "create_enchantment_industry:blaze_enchanter" }, type: "item" }]
+			x: 5.0d
+			y: 2.0d
+		}
+		{
+			dependencies: ["6DF400000000000D"]
+			hide_until_deps_visible: true
+			id: "6DF400000000000E"
+			rewards: [{ id: "6FF47E13D670643F", type: "xp_levels", xp_levels: 2 }]
+			shape: "hexagon"
+			tasks: [{ count: 1L, id: "6EF4B1337806ADDC", item: { count: 1, id: "create_enchantment_industry:printer" }, type: "item" }]
+			x: 7.5d
+			y: 2.0d
+		}
+		{
+			dependencies: ["6DF4000000000001", "6D03000000000007"]
+			hide_until_deps_complete: true
+			id: "6DF400000000000F"
+			rewards: [{ id: "6FF436D5298366A1", type: "xp", xp: 30 }]
+			tasks: [{ count: 1L, id: "6EF4A8E08A724935", item: { count: 1, id: "enderio:sag_mill" }, type: "item" }]
+			x: 2.5d
+			y: 6.0d
+		}
+		{
+			dependencies: ["6DF400000000000F"]
+			hide_until_deps_visible: true
+			id: "6DF4000000000010"
+			rewards: [{ id: "6FF499973BB6F518", type: "xp", xp: 40 }]
+			tasks: [{ count: 8L, id: "6EF41B5946548A89", item: { count: 1, id: "enderio:conduit" }, type: "item" }]
+			x: 5.0d
+			y: 6.0d
+		}
+		{
+			dependencies: ["6DF4000000000010"]
+			hide_until_deps_visible: true
+			id: "6DF4000000000011"
+			rewards: [{ id: "6FF4B5D843594EEF", type: "xp_levels", xp_levels: 2 }]
+			tasks: [{ count: 1L, id: "6EF4CBF9216F1254", item: { count: 1, id: "enderio:basic_capacitor_bank" }, type: "item" }]
+			x: 7.5d
+			y: 6.0d
+		}
+		{
+			dependencies: ["6DF4000000000011"]
+			hide_until_deps_visible: true
+			id: "6DF4000000000012"
+			rewards: [{ id: "6FF462FD5B963F0F", type: "xp_levels", xp_levels: 3 }]
+			shape: "hexagon"
+			tasks: [{ count: 1L, id: "6EF45568CB43F2E9", item: { count: 1, id: "enderio:soul_binder" }, type: "item" }, { count: 1L, id: "6EF425C810AD8BAF", item: { count: 1, id: "enderio:soul_vial" }, type: "item" }]
+			x: 10.0d
+			y: 6.0d
+		}
+		{
+			dependencies: ["6DF4000000000001", "6D0400000000000A"]
+			hide_until_deps_complete: true
+			id: "6DF4000000000013"
+			rewards: [{ id: "6FF4A8932DE989B8", type: "xp", xp: 40 }]
+			tasks: [{ count: 1L, id: "6EF4E42C051A1F22", item: { count: 1, id: "oritech:bio_generator_block" }, type: "item" }]
+			x: 2.5d
+			y: 9.0d
+		}
+		{
+			dependencies: ["6DF4000000000013"]
+			hide_until_deps_visible: true
+			id: "6DF4000000000014"
+			rewards: [{ id: "6FF4D98DF4702EDA", type: "xp_levels", xp_levels: 2 }]
+			tasks: [{ count: 1L, id: "6EF4D22A958779C1", item: { count: 1, id: "oritech:small_storage_block" }, type: "item" }, { count: 1L, id: "6EF4054BB09B074D", item: { count: 1, id: "oritech:energy_pipe" }, type: "item" }]
+			x: 5.0d
+			y: 9.0d
+		}
+		{
+			dependencies: ["6DF4000000000014"]
+			hide_until_deps_visible: true
+			id: "6DF4000000000015"
+			rewards: [{ id: "6FF4C1D1979823FB", type: "xp_levels", xp_levels: 3 }]
+			shape: "hexagon"
+			tasks: [{ count: 1L, id: "6EF4A18CB8C55C4A", item: { count: 1, id: "oritech:lava_generator_block" }, type: "item" }]
+			x: 7.5d
+			y: 9.0d
+		}
+	]
+}

@@ -24,7 +24,7 @@
 			dependencies: ["6D04000000000001"]
 			hide_until_deps_visible: true
 			id: "6D04000000000002"
-			rewards: [{ id: "6F04C77855D9DA2C", type: "xp", xp: 40 }]
+			rewards: [{ id: "6F04C77855D9DA2C", type: "xp", xp: 40 }, { count: 16, id: "6F0457278CF667FB", item: { count: 1, id: "minecraft:redstone" }, type: "item" }]
 			tasks: [{ count: 1L, id: "6E04A4D35B518E6C", item: { count: 1, id: "mekanism:metallurgic_infuser" }, type: "item" }]
 			x: 2.5d
 			y: -6.0d
@@ -33,7 +33,7 @@
 			dependencies: ["6D04000000000002"]
 			hide_until_deps_visible: true
 			id: "6D04000000000003"
-			rewards: [{ id: "6F044873871617A0", type: "xp", xp: 40 }]
+			rewards: [{ id: "6F044873871617A0", type: "xp", xp: 40 }, { count: 6, id: "6F045BCA88E02A2B", item: { count: 1, id: "minecraft:experience_bottle" }, type: "item" }]
 			tasks: [{ count: 32L, id: "6E04E1C8CAFCEB4A", item: { count: 1, id: "mekanism:ingot_osmium" }, type: "item" }, { count: 1L, id: "6E04746E46422246", item: { count: 1, id: "mekanism:enrichment_chamber" }, type: "item" }]
 			x: 5.0d
 			y: -6.0d
@@ -60,8 +60,8 @@
 			dependencies: ["6D0400000000001E"]
 			hide_until_deps_visible: true
 			id: "6D04000000000006"
-			rewards: [{ id: "6F0478540510EB3F", type: "xp", xp: 40 }]
-			tasks: [{ count: 27L, id: "6E047378E07DFCDF", item: { count: 1, id: "modern_industrialization:analog_circuit" }, type: "item" }]
+			rewards: [{ id: "6F0478540510EB3F", type: "xp", xp: 40 }, { count: 8, id: "6F042464F0CC514A", item: { count: 1, id: "modern_industrialization:rubber_sheet" }, type: "item" }]
+			tasks: [{ count: 1L, id: "6E047378E07DFCDF", item: { count: 1, id: "create_new_age:copper_circuit" }, type: "item" }]
 			x: 12.5d
 			y: -6.0d
 		}
@@ -69,7 +69,7 @@
 			dependencies: ["6D04000000000006"]
 			hide_until_deps_visible: true
 			id: "6D04000000000007"
-			rewards: [{ id: "6F0404C91B4CC794", type: "xp", xp: 40 }]
+			rewards: [{ id: "6F0404C91B4CC794", type: "xp", xp: 40 }, { count: 2, id: "6F04C35FF510B4A0", item: { count: 1, id: "oritech:machine_core_2" }, type: "item" }]
 			tasks: [{ count: 8L, id: "6E046BDFC8BC3CA1", item: { count: 1, id: "oritech:motor" }, type: "item" }]
 			x: 15.0d
 			y: -6.0d
@@ -99,8 +99,8 @@
 			dependencies: ["6D04000000000001"]
 			hide_until_deps_visible: true
 			id: "6D0400000000000A"
-			rewards: [{ id: "6F0464F5C61A6E9C", type: "xp", xp: 40 }]
-			tasks: [{ count: 1L, id: "6E0492DF0C9796E9", item: { count: 1, id: "powah:furnator_basic" }, type: "item" }, { count: 1L, id: "6E04E5BD25FFCD9A", item: { count: 1, id: "powah:energy_cell_basic" }, type: "item" }]
+			rewards: [{ id: "6F0464F5C61A6E9C", type: "xp", xp: 40 }, { count: 4, id: "6F044E7C4224711A", item: { count: 1, id: "powah:dielectric_paste" }, type: "item" }]
+			tasks: [{ count: 1L, id: "6E0492DF0C9796E9", item: { count: 1, id: "oritech:fuel_generator_block" }, type: "item" }]
 			x: 2.5d
 			y: -4.0d
 		}
@@ -108,7 +108,7 @@
 			dependencies: ["6D0400000000000A"]
 			hide_until_deps_visible: true
 			id: "6D0400000000000B"
-			rewards: [{ id: "6F0408EF79D62FE8", type: "xp", xp: 40 }]
+			rewards: [{ id: "6F0408EF79D62FE8", type: "xp", xp: 40 }, { count: 8, id: "6F047CD4826D9323", item: { count: 1, id: "minecraft:quartz" }, type: "item" }]
 			tasks: [{ count: 1L, id: "6E0409B2156EB6B6", item: { count: 1, id: "envirotech_legacy:solar_cont_1" }, type: "item" }]
 			x: 5.0d
 			y: -4.0d
@@ -146,7 +146,7 @@
 			hide_until_deps_visible: true
 			icon: { count: 1, id: "thoughtworks:elder_scale" }
 			id: "6D0400000000000F"
-			rewards: [{ id: "6F040FF6E52FB2A9", type: "xp", xp: 150 }]
+			rewards: [{ id: "6F040FF6E52FB2A9", type: "xp", xp: 150 }, { count: 4, id: "6F042335A400C08C", item: { count: 1, id: "minecraft:diamond" }, type: "item" }]
 			shape: "square"
 			size: 1.5d
 			tasks: [{ entity: "minecraft:elder_guardian", id: "6E049C0E21364EE8", type: "kill", value: 1L }, { count: 1L, id: "6E040101CDE4CF71", item: { count: 1, id: "thoughtworks:elder_scale" }, type: "item" }]
@@ -159,6 +159,7 @@
 			icon: { count: 1, id: "thoughtworks:sketch_assembly_hall" }
 			id: "6D04000000000010"
 			rewards: [{ id: "6F04BFE54893E96F", type: "xp", xp: 40 }]
+			optional: true
 			shape: "diamond"
 			tasks: [{ count: 1L, id: "6E041456479932FD", item: { count: 1, id: "thoughtworks:sketch_assembly_hall" }, type: "item" }]
 			x: 5.0d
@@ -196,11 +197,11 @@
 			y: 2.0d
 		}
 		{
-			dependencies: ["6D04000000000013"]
+			dependencies: ["6D04000000000025"]
 			hide_until_deps_visible: true
 			icon: { count: 1, id: "thoughtworks:forge_ring_04" }
 			id: "6D04000000000014"
-			rewards: [{ id: "6F04D1CBE42C7246", type: "xp", xp: 150 }]
+			rewards: [{ id: "6F04D1CBE42C7246", type: "xp", xp: 150 }, { count: 16, id: "6F041BE935C31D51", item: { count: 1, id: "minecraft:cooked_beef" }, type: "item" }]
 			shape: "gear"
 			size: 1.5d
 			tasks: [{ count: 1L, id: "6E04DF84D5DAD119", item: { count: 1, id: "thoughtworks:forge_ring_04" }, type: "item" }]
@@ -212,7 +213,7 @@
 			hide_until_deps_visible: true
 			id: "6D04000000000015"
 			rewards: [{ id: "6F0413B9029659CC", type: "xp", xp: 40 }]
-			tasks: [{ count: 1L, id: "6E04C6234CA88DE6", item: { count: 1, id: "occultism:dictionary_of_spirits" }, type: "item" }]
+			tasks: [{ count: 4L, id: "6E04C6234CA88DE6", item: { count: 1, id: "forbidden_arcanus:arcane_crystal" }, type: "item" }]
 			x: 2.5d
 			y: 6.0d
 		}
@@ -221,7 +222,7 @@
 			hide_until_deps_visible: true
 			id: "6D04000000000016"
 			rewards: [{ id: "6F04ADFA73AE4349", type: "xp", xp: 40 }]
-			tasks: [{ count: 1L, id: "6E041E4D921D1D1A", item: { count: 1, id: "occultism:golden_sacrificial_bowl" }, type: "item" }, { count: 4L, id: "6E04584FEEAF717F", item: { count: 1, id: "occultism:sacrificial_bowl" }, type: "item" }]
+			tasks: [{ count: 4L, id: "6E041E4D921D1D1A", item: { count: 1, id: "forbidden_arcanus:mundabitur_dust" }, type: "item" }]
 			x: 5.0d
 			y: 6.0d
 		}
@@ -229,8 +230,8 @@
 			dependencies: ["6D04000000000016"]
 			hide_until_deps_visible: true
 			id: "6D04000000000017"
-			rewards: [{ id: "6F04F82EEBFC3512", type: "xp", xp: 40 }]
-			tasks: [{ count: 4L, id: "6E04B80536E6A904", item: { count: 1, id: "occultism:spirit_attuned_gem" }, type: "item" }]
+			rewards: [{ id: "6F04F82EEBFC3512", type: "xp", xp: 40 }, { count: 16, id: "6F04A6A4EFDAC94C", item: { count: 1, id: "minecraft:lapis_lazuli" }, type: "item" }]
+			tasks: [{ count: 4L, id: "6E04B80536E6A904", item: { count: 1, id: "forbidden_arcanus:deorum_ingot" }, type: "item" }]
 			x: 7.5d
 			y: 6.0d
 		}
@@ -259,7 +260,7 @@
 			rewards: [{ id: "6F04001DE54EDBF9", type: "xp", xp: 40 }]
 			shape: "diamond"
 			size: 1.5d
-			tasks: [{ count: 2L, id: "6E04EC9E891EC654", item: { count: 1, id: "occultism:spirit_attuned_gem" }, type: "item" }, { count: 1L, id: "6E045A58C830A345", item: { count: 1, id: "irons_spellbooks:uncommon_ink" }, type: "item" }, { count: 4L, id: "6E048C6F780F6BBD", item: { count: 1, id: "thoughtworks:synaptic_alloy_plate" }, type: "item" }, { count: 2L, id: "6E0403BBE6F5E44C", item: { count: 1, id: "thoughtworks:neural_circuit_advanced" }, type: "item" }]
+			tasks: [{ count: 4L, id: "6E04EC9E891EC654", item: { count: 1, id: "forbidden_arcanus:deorum_ingot" }, type: "item" }, { count: 1L, id: "6E045A58C830A345", item: { count: 1, id: "irons_spellbooks:uncommon_ink" }, type: "item" }, { count: 4L, id: "6E048C6F780F6BBD", item: { count: 1, id: "thoughtworks:synaptic_alloy_plate" }, type: "item" }, { count: 2L, id: "6E0403BBE6F5E44C", item: { count: 1, id: "thoughtworks:neural_circuit_advanced" }, type: "item" }]
 			x: 22.5d
 			y: 6.0d
 		}
@@ -267,13 +268,13 @@
 			dependencies: ["6D04000000000001"]
 			hide_until_deps_visible: true
 			id: "6D0400000000001B"
-			rewards: [{ id: "6F04423A38A055F8", type: "xp", xp: 40 }]
+			rewards: [{ id: "6F04423A38A055F8", type: "xp", xp: 40 }, { count: 32, id: "6F040DB9070812F7", item: { count: 1, id: "minecraft:bone_meal" }, type: "item" }]
 			tasks: [{ count: 32L, id: "6E043FAB2090DF8C", item: { count: 1, id: "mysticalagriculture:prudentium_essence" }, type: "item" }]
 			x: 2.5d
 			y: 4.0d
 		}
 		{
-			dependencies: ["6D04000000000014", "6D04000000000009", "6D0400000000000F", "6D0400000000001A"]
+			dependencies: ["6D04000000000009", "6D0400000000000F", "6D04000000000014", "6D04000000000026", "6D04000000000005", "6D0400000000000D", "6D04000000000019", "6D0400000000001B", "6D04000000000024"]
 			hide_until_deps_visible: true
 			icon: { count: 1, id: "thoughtworks:cortex_industrial" }
 			id: "6D040000000000FF"
@@ -289,7 +290,7 @@
 			hide_until_deps_visible: true
 			id: "6D0400000000001C"
 			rewards: [{ id: "6F0486A23C03E157", type: "xp", xp: 40 }]
-			tasks: [{ count: 1L, id: "6E049560D7A2A8C5", item: { count: 1, id: "modern_industrialization:coke_oven" }, type: "item" }, { count: 1L, id: "6E04ADD13A6309CA", item: { count: 1, id: "modern_industrialization:steam_blast_furnace" }, type: "item" }]
+			tasks: [{ count: 1L, id: "6E049560D7A2A8C5", item: { count: 1, id: "create_new_age:blank_circuit" }, type: "item" }]
 			x: 5.0d
 			y: -8.0d
 		}
@@ -298,7 +299,7 @@
 			hide_until_deps_visible: true
 			id: "6D0400000000001D"
 			rewards: [{ id: "6F04D7DC5B24E130", type: "xp", xp: 40 }]
-			tasks: [{ count: 1L, id: "6E0439BC5BF4333F", item: { count: 1, id: "modern_industrialization:bronze_mixer" }, type: "item" }, { count: 16L, id: "6E04680AA0526CB3", item: { count: 1, id: "modern_industrialization:rubber_sheet" }, type: "item" }]
+			tasks: [{ count: 1L, id: "6E0439BC5BF4333F", item: { count: 1, id: "oritech:silicon" }, type: "item" }]
 			x: 7.5d
 			y: -8.0d
 		}
@@ -307,7 +308,7 @@
 			hide_until_deps_visible: true
 			id: "6D0400000000001E"
 			rewards: [{ id: "6F04E818A363AC9B", type: "xp", xp: 40 }]
-			tasks: [{ count: 4L, id: "6E044B85CA8C2C1B", item: { count: 1, id: "modern_industrialization:inductor" }, type: "item" }, { count: 4L, id: "6E043B5084E611B6", item: { count: 1, id: "modern_industrialization:resistor" }, type: "item" }, { count: 4L, id: "6E04E6BE0B519710", item: { count: 1, id: "modern_industrialization:capacitor" }, type: "item" }]
+			tasks: [{ count: 1L, id: "6E044B85CA8C2C1B", item: { count: 1, id: "create_new_age:copper_wire" }, type: "item" }]
 			x: 10.0d
 			y: -8.0d
 		}
@@ -319,6 +320,24 @@
 			tasks: [{ count: 1L, id: "6E04653B1D218B78", item: { count: 1, id: "thoughtworks:cultivation_controller_2" }, type: "item" }]
 			x: 1.5d
 			y: 0.0d
+		}
+		{
+			dependencies: ["6D04000000000013"]
+			hide_until_deps_visible: true
+			id: "6D04000000000025"
+			rewards: [{ id: "6F04753C4B7B1511", type: "xp", xp: 50 }]
+			tasks: [{ count: 4L, id: "6E04937E39EEC984", item: { count: 1, id: "hexerei:infused_fabric" }, type: "item" }]
+			x: 15.0d
+			y: 2.0d
+		}
+		{
+			dependencies: ["6D0400000000001A"]
+			hide_until_deps_visible: true
+			id: "6D04000000000026"
+			rewards: [{ id: "6F04F76F3CE3B01E", type: "xp", xp: 50 }, { count: 8, id: "6F04A4CAA4AD1878", item: { count: 1, id: "minecraft:cooked_porkchop" }, type: "item" }]
+			tasks: [{ count: 1L, id: "6E045DFA4EDCB48B", item: { count: 1, id: "farmersdelight:shepherds_pie_block" }, type: "item" }]
+			x: 22.5d
+			y: 4.0d
 		}
 	]
 	images: [
