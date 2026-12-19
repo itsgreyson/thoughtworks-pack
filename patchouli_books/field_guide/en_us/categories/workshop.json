@@ -1,0 +1,6 @@
+{
+ "name": "Workshop",
+ "description": "$(o)Elias:$() How the machines go together. Read it before you build, not after.",
+ "icon": "modular_machinery_reborn:controller",
+ "sortnum": 4
+}

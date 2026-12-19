@@ -1,0 +1,22 @@
+{
+ "name": "Elias's Ring Cradle",
+ "icon": "modular_machinery_reborn:controller",
+ "category": "patchouli:workshop",
+ "advancement": "thoughtworks:field_guide/ring_cradle",
+ "sortnum": 83,
+ "secret": true,
+ "pages": [
+  {
+   "type": "patchouli:text",
+   "text": "$(o)Elias:$() A ring is a delicate thing, so I don't build it on a bench. I hang it in a cradle and let a shaft turn it while the parts find each other.$(br2)$(l)Floor:$() a rim of andesite casing around a field of brass casing.$(br)$(l)Corners:$() andesite pillars capped with brass casing.$(br)$(l)Side walls:$() in the middle of each, a Hexerei mahogany log pillar with a candle on top."
+  },
+  {
+   "type": "patchouli:text",
+   "text": "$(l)Front row:$() the controller in the middle, an input bus to its left and an output bus to its right (as you look at its face).$(br)$(l)Back row:$() a kinetic input hatch in the middle with an input bus on each side.$(br2)Open the controller and use the $(l)Structure Placer$() tab: it builds the frame from the blocks in your inventory and tells you what it couldn't find. A rotating block may need a wrench afterwards. JEI shows the layout in 3D."
+  },
+  {
+   "type": "patchouli:text",
+   "text": "$(l)Running it:$() load parts in the input buses, spin the shaft, take the result from the output bus. It runs either way round, but it wants speed: a shell is happy at a gentle turn, a ring wants a stronger one. Read the dial.$(br2)$(l)If it sits idle:$() pull one part out and put it back, then check the shaft's speed and direction. Nothing is wrong with the Cradle. It is only waiting to be asked.$(br2)$(o)Build it beside the Forge and one shaft line can feed both. — E.$()"
+  }
+ ]
+}

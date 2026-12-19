@@ -1,13 +1,13 @@
 // Thoughtworks ch1: the Rusted Sentinel (Greyson 2026-12-17: ch1 exploration item with a clue, plus a small elite boss).
-// Flow: a Survey Marker turns up in abandoned mineshaft chests (loot modifier survey_marker, 30% per chest). Using it on
+// Flow: a Survey Marker turns up in abandoned mineshaft chests (loot modifier survey_marker, 40% per chest, vanilla and Repurposed Structures mineshaft tables). Using it on
 // a block summons Elias's Rusted Sentinel (a husk with absolute stats and two buffs). Its loot table drops the Sentinel's
 // Escapement, which the Ring Cradle's Ring I recipe needs (01_cogs_and_candles.js). Killing it unlocks the advancement
-// thoughtworks:quest/sentinel_slain for the killer and online team mates, which stops further markers from dropping.
+// thoughtworks:quest/sentinel_slain for the killer and online team mates (bookkeeping only). Markers stop dropping for a player once their team's Forge holds a ring (quest/ring1_made, granted below).
 // Apotheosis elites cannot be summoned on demand (spawn weights only), so this one is scripted.
 var TW_W_HP = 120
 var TW_W_MAXMULT = 3.0
 
-function twwTeamMembers(player) {
+function twsTeamMembers(player) {
   try {
     var api = Java.loadClass('dev.ftb.mods.ftbteams.api.FTBTeamsAPI').api()
     if (api != null && api.isManagerLoaded()) {
@@ -23,6 +23,14 @@ function twSummonSentinel(player, level, x, y, z) {
   if (String(level.dimension) != 'minecraft:overworld') {
     player.tell(Text.gray("The marker is cold. Elias drew this one for the Overworld."))
     return false
+  }
+  // needs open air: 3 free blocks above the spot, or it could be suffocated for a free drop
+  for (var a = 0; a < 3; a++) {
+    var blk = level.getBlock(Math.floor(x), Math.floor(y) + a, Math.floor(z))
+    if (!String(blk.id).endsWith('air')) {
+      player.tell(Text.gray('Not here. The Sentinel needs open air to stand up in. Find open ground.'))
+      return false
+    }
   }
   // one Sentinel at a time near the spot
   var near = level.getEntitiesWithin(AABB.of(x - 48, y - 24, z - 48, x + 48, y + 24, z + 48))
@@ -41,8 +49,8 @@ function twSummonSentinel(player, level, x, y, z) {
   var nbt = '{CustomName:\'{"text":"The Rusted Sentinel","color":"gold"}\',CustomNameVisible:1b,PersistenceRequired:1b,Glowing:1b,' +
     'Tags:["tw_sentinel"],DeathLootTable:"thoughtworks:sentinel_escapement",Health:' + hp + 'f,' +
     'attributes:[{id:"minecraft:generic.max_health",base:' + hp + '},{id:"minecraft:generic.attack_damage",base:7},' +
-    '{id:"minecraft:generic.armor",base:8},{id:"minecraft:generic.knockback_resistance",base:0.6}],' +
-    'active_effects:[{id:"minecraft:resistance",amplifier:0,duration:-1,show_particles:0b},{id:"minecraft:speed",amplifier:0,duration:-1,show_particles:0b}],' +
+    '{id:"minecraft:generic.armor",base:12},{id:"minecraft:generic.knockback_resistance",base:0.6}],' +
+    'active_effects:[{id:"minecraft:speed",amplifier:0,duration:-1,show_particles:0b}],' +
     'ArmorItems:[{id:"minecraft:iron_boots",count:1},{id:"minecraft:iron_leggings",count:1},{id:"minecraft:iron_chestplate",count:1},{id:"minecraft:iron_helmet",count:1}],' +
     'HandItems:[{id:"minecraft:iron_sword",count:1},{}],ArmorDropChances:[0f,0f,0f,0f],HandDropChances:[0f,0f]}'
   level.server.runCommandSilent('summon minecraft:husk ' + x + ' ' + y + ' ' + z + ' ' + nbt)
@@ -67,8 +75,31 @@ EntityEvents.death(function (event) {
   if (e == null || !e.tags.contains('tw_sentinel')) return
   var src = event.source.actual
   if (src == null || !src.isPlayer()) return
-  twwTeamMembers(src).forEach(function (m) {
+  twsTeamMembers(src).forEach(function (m) {
     m.unlockAdvancement('thoughtworks:quest/sentinel_slain')
     m.tell(Text.gold('The Sentinel stills. Something clockwork rolls out of the wreck.'))
+  })
+})
+
+// The Sentinel only dies to a fight: ignore suffocation, falling, lava, fire and drowning.
+EntityEvents.beforeHurt(function (event) {
+  var e = event.entity
+  if (e == null || !e.tags.contains('tw_sentinel')) return
+  var id = ''
+  try { id = String(event.source.type().msgId()) } catch (err) { try { id = String(event.source.getType()) } catch (err2) {} }
+  if (id == 'inWall' || id == 'fall' || id == 'lava' || id == 'inFire' || id == 'onFire' || id == 'drown' || id == 'cramming' || id == 'fallingBlock') event.cancel()
+})
+
+// Ring I installed in the team's Forge: the marker stops dropping for the team (a lost ring or escapement before this can still be re-earned).
+BlockEvents.rightClicked('thoughtworks:cortex_forge', function (event) {
+  var player = event.player
+  if (player == null || String(event.hand) != 'MAIN_HAND') return
+  if (!String(player.mainHandItem.id).startsWith('thoughtworks:forge_ring_')) return
+  var block = event.block
+  var server = event.server
+  server.scheduleInTicks(10, function () {
+    var tag = block.entityData
+    if (tag == null || tag.getInt('installed_rings') < 1) return
+    twsTeamMembers(player).forEach(function (m) { m.unlockAdvancement('thoughtworks:quest/ring1_made') })
   })
 })

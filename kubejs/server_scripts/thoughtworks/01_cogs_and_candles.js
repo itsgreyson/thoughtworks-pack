@@ -166,7 +166,7 @@ ServerEvents.recipes(event => {
     }
     return ev.custom(o)
   }
-  var SPIN = su => ({ type: 'modular_machinery_reborn:kinetic', mode: 'input', rmp: 16, stress: su })
+  var SPIN = (su, rpm) => ({ type: 'modular_machinery_reborn:kinetic', mode: 'input', rmp: rpm || 16, stress: su })
 
   if (CRADLE) {
     // Controller: a brass frame with the Create parts the player already makes for ring 1, no sketch needed (Greyson 2026-12-08).
@@ -199,7 +199,7 @@ ServerEvents.recipes(event => {
         IN('create:brass_casing', 2), IN('farmersdelight:roast_chicken_block', 1), IN('ironfurnaces:iron_furnace', 1),
         IN('cookingforblockheads:cooking_table', 1), IN('cookingforblockheads:white_oven', 1), IN('hexerei:crystal_ball', 1),
         IN('functionalstorage:storage_controller', 1), IN('sophisticatedbackpacks:backpack', 1), IN('hexerei:candelabra', 1), IN('thoughtworks:sentinel_escapement', 1),
-        SPIN(128), OUT(RING1, 1)]
+        SPIN(128, 32), OUT(RING1, 1)]
     }).id(ID('forge_ring_01'))
   } else {
     // Empty Cortex Shell (Mechanical Crafter)

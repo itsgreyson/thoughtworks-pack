@@ -104,7 +104,7 @@ hash = "35beb4c320d2b7b93370b2db3e8b036d37d974b1a64c9424f385e5c303680ab6"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/01_cogs_and_candles.snbt"
-hash = "b3fc31bb7822fd3e8c54c3b55acda0071382b7205badad9ebd8ebe604c277b53"
+hash = "ff4f41f3311eeaa9664b38cfda7e505b3106827a3f8f83a72bfc73a3aedbc61e"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/02_arcane_awakening.snbt"
@@ -140,7 +140,7 @@ hash = "4c79be07014b3b3d3384822724bcd1cc6b79cb8fb824a99271187845064101cb"
 
 [[files]]
 file = "config/ftbquests/quests/lang/en_us.snbt"
-hash = "1e627d1e1151121dfda55bb722a4259cac54ff1d7bded8c70aff62f6847eeac7"
+hash = "6c85c60a97b13ba2211370c84b97d926c96a9d0a8b346f6853e43919a6332435"
 
 [[files]]
 file = "config/iceandfire/iaf-client.json"
@@ -3658,6 +3658,10 @@ file = "kubejs/data/thoughtworks/advancement/field_guide/phantoms.json"
 hash = "0d9d8a97cbb8d7a83c6078def3fb915587e2bb2a732a0079271c5d4dc07770b1"
 
 [[files]]
+file = "kubejs/data/thoughtworks/advancement/field_guide/ring_cradle.json"
+hash = "de9c0276ab65039d9dfbd08b65625279df9751097bcb7d8dd3e2f6e93d0a48b6"
+
+[[files]]
 file = "kubejs/data/thoughtworks/advancement/field_guide/root.json"
 hash = "1f8fa1d45a3ba800eefa9d6991da04bdcbc55b377914c03e593d11e63b0ae7de"
 
@@ -3975,7 +3979,7 @@ hash = "1c7099447dde3897c351d59ff8ead806d715fe84a0db45250bf5e06f52e16dc7"
 
 [[files]]
 file = "kubejs/data/thoughtworks/advancement/quest/ring1_made.json"
-hash = "30dd9a5589965ccd5a05947c49232aefa59989b4e46fe35820416bb9d4522f37"
+hash = "b4cec753e9b1c699889d97c6b66c73642c295662c309cb7f24ea9e9f96df9787"
 
 [[files]]
 file = "kubejs/data/thoughtworks/advancement/quest/sentinel_slain.json"
@@ -4139,7 +4143,7 @@ hash = "712649acc97fb581cbe2e0dbc36a76a0fa793c13906846d0750ad99b23f4c0ea"
 
 [[files]]
 file = "kubejs/data/thoughtworks/loot_modifiers/survey_marker.json"
-hash = "ec2bff7e2a757e2d19fa00aa0e207c45871eb724465907c63ee762d60fc2571b"
+hash = "0c4e8cb00d65d5da39526f2d091701a3b3c82f316da4c5915d6e940aa5a0643c"
 
 [[files]]
 file = "kubejs/data/thoughtworks/loot_table/elder_scale.json"
@@ -4231,11 +4235,11 @@ hash = "467c6509965c81f9c38185fdab72f3223cb3a881d98ccc07cbf4fac45ce368ce"
 
 [[files]]
 file = "kubejs/data/thoughtworks/loot_table/sentinel_escapement.json"
-hash = "413c1f3f5e07b5717eb6c996b5bf2118b78431440730a5df0799d50071503ca0"
+hash = "007eea34050fafa5789612372a5273d49f5a1c9e6469bc3319b7ddfb478618bb"
 
 [[files]]
 file = "kubejs/data/thoughtworks/loot_table/survey_marker.json"
-hash = "93b4c348c1cc403c4bce911c7c5ffe6868f1b1fa8d370de5e129fa1e2e6df5a8"
+hash = "86b661a5bac96437b995a4e9caa05e1bd81a483de13371390621c154f510443c"
 
 [[files]]
 file = "kubejs/data/thoughtworks/machines/assembly_hall.json"
@@ -4627,7 +4631,7 @@ hash = "ed77d01e3fa6bc2a3b31719b6c17846b8bbc288a4ded543c0e1978b58ea68d20"
 
 [[files]]
 file = "kubejs/server_scripts/thoughtworks/01_cogs_and_candles.js"
-hash = "7b3ff79d82f58a7595e0fd215caa64fb684821c00828cbabb1d915fb4d222e53"
+hash = "7cdf67ee56b15fa8974a9c59dc53f1e9efdfbe0b861f43a46d8d3b429f847426"
 
 [[files]]
 file = "kubejs/server_scripts/thoughtworks/01b_basics.js"
@@ -4659,7 +4663,7 @@ hash = "646073d9d52e2b21e4e02f48b1de0387d012b067007f23da37c0930858306b82"
 
 [[files]]
 file = "kubejs/server_scripts/thoughtworks/01h_sentinel.js"
-hash = "e703e3d03be306f22e18155b6cf34042bc8dbcdfeb1a552ebd9844776f66031d"
+hash = "d8bc00085a839adb4702c875e980077eacecd0ef61798843e6d5ce9fe90fed89"
 
 [[files]]
 file = "kubejs/server_scripts/thoughtworks/02_arcane_awakening.js"
@@ -6134,8 +6138,8 @@ hash = "cf08653612ce37b29ebabf07c5dfce80c493927d4cb7760d68a361738fb54d1d"
 metafile = true
 
 [[files]]
-file = "mods/thoughtworks-0.1.91.jar"
-hash = "4d5c1c7271eca4b1d31728eaf9169035a848e3e06b04ed349d2b3f22de537256"
+file = "mods/thoughtworks-0.1.92.jar"
+hash = "6c50244dd43d6f00c0e6030b862ea3863aec27f30a3dfd48245b91cd136072f4"
 
 [[files]]
 file = "mods/tips.pw.toml"
@@ -6326,6 +6330,10 @@ hash = "1d536379d69c3e9647e124c4f7cbac2d1864e95459029d6cc2788b6a350969e6"
 [[files]]
 file = "patchouli_books/field_guide/en_us/categories/places.json"
 hash = "b7300fca06c606315aa51ddbd62a657221faa8dff3fd56cc201c49913467b7b1"
+
+[[files]]
+file = "patchouli_books/field_guide/en_us/categories/workshop.json"
+hash = "5be821d695b89f4279a7b8ba311217713d52f9bc845737079bd36f8e4e10e758"
 
 [[files]]
 file = "patchouli_books/field_guide/en_us/entries/bosses/ignis.json"
@@ -6778,6 +6786,10 @@ hash = "fb2a401a76d7ae5f9d4211ac8f36d2d51ac3f3317a2216d30642a4821a0935f9"
 [[files]]
 file = "patchouli_books/field_guide/en_us/entries/places/venus.json"
 hash = "d861466abdec159db987f189e277e56b2c4fceaeda6536787c19ce693050c373"
+
+[[files]]
+file = "patchouli_books/field_guide/en_us/entries/workshop/ring_cradle.json"
+hash = "6868f4437ca27b67a0ee83b8408217fb13db72bdba3c922a7d71425719d43cb6"
 
 [[files]]
 file = "servers.dat"

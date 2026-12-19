@@ -3,7 +3,15 @@
 Newest first. One entry per server deploy (restart or reload). "Restart" entries need a client relaunch to pick up the
 pack update; "reload" entries are live without one unless they say so. Times are UTC.
 
-## 2026-12-17 20:58 UTC · restart · core 0.1.91
+## 2026-12-19 01:35 UTC · restart · core 0.1.92
+Clients need the pack update and a relaunch (new core jar).
+- **Waystones** open when your team starts chapter 2 of the questbook.
+- **Ring Cradle:** works with the shaft turning either way, and wakes up when you fix the shaft speed instead of sitting idle.
+- **Rusted Sentinel:** needs open air to appear, so it can't be cheesed in a tunnel; it only drops its part when a player kills it.
+- **Survey markers** turn up in every kind of mineshaft, and stop dropping once a Ring is installed in your Forge.
+- **Chapter 1 text:** Dried Herbs now asks for 64 sage, the Ring I JEI entry shows the right speed, and some quest wording is fixed.
+
+## 2026-12-17 20:58 · restart · core 0.1.91
 Clients need the pack update and a relaunch (new core jar, new items).
 - **Chapter 1 is longer:** bigger stockpiles (60 leather, 30 string, 30 black dye), the Forge eats the fabric you brew, and Ring I needs a part guarded by the Rusted Sentinel, found through a survey marker in abandoned mineshafts. A lost Sentinel's Escapement can be earned again: markers keep dropping until you hold Ring I. Two new chapter 1 quests. Teams in the middle of chapter 1 see the higher counts.
 - **Waystones** open in chapter 2 again (the earlier note saying chapter 1 was a mistake).

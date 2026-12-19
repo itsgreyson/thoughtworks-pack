@@ -363,31 +363,31 @@
 			hide_until_deps_visible: true
 			id: "6D01000000000043"
 			rewards: [{ count: 1, id: "6F01110381403E88", item: { count: 1, id: "hexerei:herb_jar" }, type: "item" }, { id: "6F012A70C6C54D22", type: "xp", xp: 20 }]
-			tasks: [{ count: 8L, id: "6E01D65BE183FEBF", item: { count: 1, id: "hexerei:dried_mugwort_leaves" }, type: "item" }, { count: 4L, id: "6E012BC4A818DDF1", item: { count: 1, id: "hexerei:dried_sage" }, type: "item" }]
+			tasks: [{ count: 8L, id: "6E01D65BE183FEBF", item: { count: 1, id: "hexerei:dried_mugwort_leaves" }, type: "item" }, { count: 64L, id: "6E012BC4A818DDF1", item: { count: 1, id: "hexerei:dried_sage" }, type: "item" }]
 			x: 7.5d
 			y: 9.0d
 		}
 		{
-			dependencies: ["6D0100000000001D"]
+			dependencies: ["6D01000000000004"]
 			hide_until_deps_visible: true
 			icon: { count: 1, id: "thoughtworks:survey_marker" }
 			id: "6D01000000000050"
 			rewards: [{ id: "6F0102672D630625", type: "xp", xp: 40 }]
 			shape: "diamond"
 			tasks: [{ count: 1L, id: "6E01FDBA8940A00E", item: { count: 1, id: "thoughtworks:survey_marker" }, type: "item" }]
-			x: 15.0d
-			y: -1.0d
+			x: 10.0d
+			y: 2.0d
 		}
 		{
-			dependencies: ["6D01000000000050"]
+			dependencies: ["6D01000000000050", "6D01000000000013"]
 			hide_until_deps_visible: true
 			icon: { count: 1, id: "thoughtworks:sentinel_escapement" }
 			id: "6D01000000000051"
 			rewards: [{ id: "6F019CBB3B6AC48E", type: "xp", xp: 120 }, { count: 1, id: "6F011FE07BBE76D4", item: { count: 1, id: "minecraft:golden_apple" }, type: "item" }]
 			shape: "diamond"
 			tasks: [{ count: 1L, id: "6E013F8AD825A47B", item: { count: 1, id: "thoughtworks:sentinel_escapement" }, type: "item" }]
-			x: 17.5d
-			y: -1.0d
+			x: 12.5d
+			y: 2.0d
 		}
 	]
 	images: [

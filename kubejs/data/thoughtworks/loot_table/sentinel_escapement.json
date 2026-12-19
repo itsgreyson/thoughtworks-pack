@@ -4,13 +4,38 @@
   {
    "rolls": 1,
    "entries": [
-    {"type": "minecraft:item", "name": "thoughtworks:sentinel_escapement"}
+    {
+     "type": "minecraft:item",
+     "name": "thoughtworks:sentinel_escapement"
+    }
+   ],
+   "conditions": [
+    {
+     "condition": "minecraft:killed_by_player"
+    }
    ]
   },
   {
    "rolls": 1,
    "entries": [
-    {"type": "minecraft:item", "name": "minecraft:iron_ingot", "functions": [{"function": "minecraft:set_count", "count": {"min": 2, "max": 5}}]}
+    {
+     "type": "minecraft:item",
+     "name": "minecraft:iron_ingot",
+     "functions": [
+      {
+       "function": "minecraft:set_count",
+       "count": {
+        "min": 2,
+        "max": 5
+       }
+      }
+     ]
+    }
+   ],
+   "conditions": [
+    {
+     "condition": "minecraft:killed_by_player"
+    }
    ]
   }
  ]
