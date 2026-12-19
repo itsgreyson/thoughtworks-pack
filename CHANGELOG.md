@@ -3,6 +3,10 @@
 Newest first. One entry per server deploy (restart or reload). "Restart" entries need a client relaunch to pick up the
 pack update; "reload" entries are live without one unless they say so. Times are UTC.
 
+## 2026-12-19 02:16 UTC · reload · alloy start
+
+- The first Andesite Alloy can be crafted by hand from raw andesite and iron nuggets (slow, 3 and 3 for 1). The Ring I brief no longer hands out alloy.
+
 ## 2026-12-19 02:02 UTC · restart · hub items
 
 - Andesite alloy is now made from Forged Andesite (flint and gravel, pressed) mixed with a nugget. The first Forge brief hands out 40 alloy to get you started.
