@@ -22,9 +22,9 @@ ServerEvents.recipes(event => {
   if (Platform.isLoaded('oritech')) {
     event.remove({ id: 'oritech:foundry/alloy/biosteel' })
     event.custom({
-      type: 'oritech:foundry', time: 200,
-      ingredients: [{ item: 'oritech:raw_biopolymer' }, { tag: 'c:ingots/iron' }],
-      results: [{ id: 'mekanism:ingot_steel', count: 1 }]
+      type: 'oritech:foundry', time: 1200,
+      ingredients: [{ item: 'oritech:raw_biopolymer' }, { tag: 'c:storage_blocks/iron' }],
+      results: [{ id: 'mekanism:ingot_steel', count: 4 }]
     }).id(P + 'foundry_steel_biopolymer')
   }
 })

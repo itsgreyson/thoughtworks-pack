@@ -48,6 +48,9 @@ StartupEvents.registry('item', e => {
     .tooltip(Text.gray('A circle round a hole in the hills. "SENTINEL HERE."').italic()).tooltip(Text.gray('Use on solid ground (Overworld).'))
   e.create('thoughtworks:sentinel_escapement').displayName("Sentinel's Escapement").rarity('rare').maxStackSize(16).texture('minecraft:item/gold_nugget')
     .tooltip(Text.gray('Clockwork heart of a rusted guard. Ring I needs one.'))
+  // Hub chains (2026-12-19): the Cobble Line binder (Create compacting; the only input of andesite alloy) and the ch4 circuit ladder tube
+  e.create('thoughtworks:forged_andesite').displayName('Forged Andesite').tooltip(Text.gray('Flint and gravel, pressed hard. Andesite alloy starts here.'))
+  e.create('thoughtworks:wired_tube').displayName('Wired Electron Tube').rarity('uncommon').tooltip(Text.gray('An electron tube with its leads on. Ready to take a charge.'))
   e.create('thoughtworks:empty_cortex').displayName('Empty Cortex Shell').maxStackSize(16)
   // Multiblock sketches (Greyson 2026-12-07): found while exploring; each controller recipe needs its sketch, which stays
   // in the grid (keepIngredient on the controller recipe; a self containerItem resolves to air). Text: lore/OUTPOSTS.md. ch1-2 in the lab cache (ch2 moves to Cass's glider shed after release), ch3+ in outpost chests (loot table thoughtworks:outposts/chNN).

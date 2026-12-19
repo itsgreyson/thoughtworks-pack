@@ -90,12 +90,15 @@ ServerEvents.recipes(event => {
       f: '#c:ingots/copper', '$': '#c:storage_blocks/copper', c: TOKEN, s: '#c:ingots/electrum', b: 'minecraft:cauldron'
     }).keepIngredient(TOKEN).id(P + 'foundry')
 
-    // Steel pacing (Greyson 2026-12-08): the Foundry's iron + coal dust -> steel recipe takes 10 s instead of 1.3 s.
+    // Steel pacing (Greyson 2026-12-08): 10 s per steel. Carbon Line (2026-12-19, hub items, Greyson "do all 5"): the Foundry takes an
+    // iron BLOCK and a COAL BLOCK (9 each) and makes 6 steel in 60 s, so a steel costs 1.5 iron and 1.5 coal (was 1 + 1). The Foundry has one output
+    // slot, so there is no slag byproduct here; the loop lives in the compacting/crushing side of the line. Chain: ore -> ingot/coal -> compacting into blocks (Create press over a basin, or the grid)
+    // -> Foundry; steel stays Foundry-only (03b_steel_only_foundry.js). Carbon strands stay the stage 3 flow and the circuit parts.
     event.remove({ id: 'oritech:foundry/alloy/steel' })
     event.custom({
-      type: 'oritech:foundry', time: 200,
-      ingredients: [{ tag: 'c:ingots/iron' }, { tag: 'c:dusts/coal' }],
-      results: [{ id: 'mekanism:ingot_steel', count: 1 }]
+      type: 'oritech:foundry', time: 1200,
+      ingredients: [{ tag: 'c:storage_blocks/iron' }, { tag: 'c:storage_blocks/coal' }],
+      results: [{ id: 'mekanism:ingot_steel', count: 6 }]
     }).id(P + 'foundry_steel')
 
     // Neural Dust in the Pulverizer

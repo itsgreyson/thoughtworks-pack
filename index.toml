@@ -104,7 +104,7 @@ hash = "35beb4c320d2b7b93370b2db3e8b036d37d974b1a64c9424f385e5c303680ab6"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/01_cogs_and_candles.snbt"
-hash = "ff4f41f3311eeaa9664b38cfda7e505b3106827a3f8f83a72bfc73a3aedbc61e"
+hash = "6b347ebfac38161d72cf69c8f91ecdf63a3857dfc6fa16141e0fc0e04b1ec983"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/02_arcane_awakening.snbt"
@@ -140,7 +140,7 @@ hash = "4c79be07014b3b3d3384822724bcd1cc6b79cb8fb824a99271187845064101cb"
 
 [[files]]
 file = "config/ftbquests/quests/lang/en_us.snbt"
-hash = "6c85c60a97b13ba2211370c84b97d926c96a9d0a8b346f6853e43919a6332435"
+hash = "08af2f267da33dc09a26d507b6510aa6657f9c3e6ac699e7f756a7b3f8db81b5"
 
 [[files]]
 file = "config/iceandfire/iaf-client.json"
@@ -290,6 +290,10 @@ file = "kubejs/assets/thoughtworks/textures/item/empty_cortex.png"
 hash = "5a66a945d944167bd8d78491c6199baa2e3b1a83a267fa0450f8d92237cffe29"
 
 [[files]]
+file = "kubejs/assets/thoughtworks/textures/item/forged_andesite.png"
+hash = "c92f959242cb3abfba9ddc1d9083c4023bf45b0068d96915575cff0496bc3297"
+
+[[files]]
 file = "kubejs/assets/thoughtworks/textures/item/grey_matter_fragment.png"
 hash = "1e72f7b6e7b1028db37449e977af9980bedfeda52ec29ce5ab587b63e60c995c"
 
@@ -404,6 +408,10 @@ hash = "c7383435c226611326674ec495c1604d273e60556ed13d61835e1736d5d9f072"
 [[files]]
 file = "kubejs/assets/thoughtworks/textures/item/thought_crystal.png"
 hash = "2c8f3311adf5b2b3cf84409bc564532128cacdfa40f3ed6d24952ac76e9a9141"
+
+[[files]]
+file = "kubejs/assets/thoughtworks/textures/item/wired_tube.png"
+hash = "5c880e3ffebb72d3adcf722e7d2afd552a16109fe93859047c16bd85336d505f"
 
 [[files]]
 file = "kubejs/assets/thoughtworks/textures/quests/multiblocks/assembly_hall.png"
@@ -4635,7 +4643,7 @@ hash = "7cdf67ee56b15fa8974a9c59dc53f1e9efdfbe0b861f43a46d8d3b429f847426"
 
 [[files]]
 file = "kubejs/server_scripts/thoughtworks/01b_basics.js"
-hash = "c73b4aad5ef012aba1d64bcc6b22944a961c5609b3aac818d83006bfbfa0cde4"
+hash = "8097bebe512a59ffdbe8c46e12ea0ac73373e301f08ddc86bdfd1a5aa7e2a5c8"
 
 [[files]]
 file = "kubejs/server_scripts/thoughtworks/01c_no_hand_tools.js"
@@ -4666,6 +4674,10 @@ file = "kubejs/server_scripts/thoughtworks/01h_sentinel.js"
 hash = "d8bc00085a839adb4702c875e980077eacecd0ef61798843e6d5ce9fe90fed89"
 
 [[files]]
+file = "kubejs/server_scripts/thoughtworks/01i_cobble_line.js"
+hash = "8c0d755d7fb78ea42843d7dcee0ef614d2fce78114cb2b7d95140180ab771ca0"
+
+[[files]]
 file = "kubejs/server_scripts/thoughtworks/02_arcane_awakening.js"
 hash = "10edbd204ef1b2f768d2330bc9c4ea8472d355877340535bf6c1e9fe2f2c0df4"
 
@@ -4675,7 +4687,7 @@ hash = "a4ebbfc9f554f1e641522d5b62e48e077a0f98ae1fc35e8a00f85edddc8e1b29"
 
 [[files]]
 file = "kubejs/server_scripts/thoughtworks/03_steel_and_sparks.js"
-hash = "ee32601b5b4529d1390090a76b70c9c022249a2a1b3197e3f039cb9f42e32e36"
+hash = "8ce866e16c49a97c6c61967328e1ee3a6104dfab33be44e490e8d7b128a31a2c"
 
 [[files]]
 file = "kubejs/server_scripts/thoughtworks/03b_botania.js"
@@ -4683,7 +4695,7 @@ hash = "764747fc4ada5eed467a5ed9047e3df215737df50f487cfae8c34e94f43ae3a0"
 
 [[files]]
 file = "kubejs/server_scripts/thoughtworks/03b_steel_only_foundry.js"
-hash = "0a2a9e536385ccf1340b586593c7783ae22acb255c17151e36b4eefa471c6808"
+hash = "6589402854342f344cfd21b2f1b8ae67a119be310d92d5ada8de43dca6ea9a0b"
 
 [[files]]
 file = "kubejs/server_scripts/thoughtworks/03m_quench_forge.js"
@@ -4707,7 +4719,7 @@ hash = "56d07739261edc9b305bc2bb1cddabdbef73ad5d2283d346e1e971f2911558eb"
 
 [[files]]
 file = "kubejs/server_scripts/thoughtworks/04_industrial_revolution.js"
-hash = "d87b8971b82cd1148866719d0770466728db9cc9897a771322d9f2a97f56a719"
+hash = "d2a2591a77bc7f3b31f32f034f128891334ff604a5014001dca0c8305e677e9a"
 
 [[files]]
 file = "kubejs/server_scripts/thoughtworks/04b_recall_scroll.js"
@@ -4855,7 +4867,7 @@ hash = "342dc15a863cd3a4b162bd0cb1594c83e2c5cc04a534c66c8b049c400e119adb"
 
 [[files]]
 file = "kubejs/startup_scripts/thoughtworks_items.js"
-hash = "abd2c0b0cb6c5b354d465c2d72e610a0e1ceafdf740fff29c1edebbb35160a10"
+hash = "4c6428fe199ab17b709b09f4c1d6cf9c1f7fcf314965246449305c6236bd602a"
 
 [[files]]
 file = "mods/aces-spell-utils.pw.toml"

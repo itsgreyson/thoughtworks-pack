@@ -3,6 +3,13 @@
 Newest first. One entry per server deploy (restart or reload). "Restart" entries need a client relaunch to pick up the
 pack update; "reload" entries are live without one unless they say so. Times are UTC.
 
+## 2026-12-19 02:02 UTC · restart · hub items
+
+- Andesite alloy is now made from Forged Andesite (flint and gravel, pressed) mixed with a nugget. The first Forge brief hands out 40 alloy to get you started.
+- Steel takes iron and coal blocks in the Foundry (6 steel per run).
+- Control circuits need a wired electron tube.
+- Large cogwheels are deployer-only.
+
 ## 2026-12-19 01:35 UTC · restart · core 0.1.92
 Clients need the pack update and a relaunch (new core jar).
 - **Waystones** open when your team starts chapter 2 of the questbook.

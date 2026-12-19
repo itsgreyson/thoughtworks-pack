@@ -64,11 +64,12 @@ ServerEvents.recipes(event => {
   // before its chapter anyway (placement gate), so their recipes only confused players.
   event.remove({ output: /^twilightforest:[a-z_]+_drying_rack$/ })
   if (Platform.isLoaded('create')) {
-    // 3. Large cogwheel: shaft + log (was shaft + 2 planks); upgrading a small cogwheel takes a log too
+    // 3. Large cogwheel (2026-12-19, hub items): machine only. The Create deployer (cogwheel + plank) is the only route; no machine
+    //    needed before the deployer asks for one (press, millstone, fan, basin, mixer take casings, small cogwheels and shafts).
+    //    The hand routes for the small cogwheel and the andesite casing STAY: the press and millstone that start every machine
+    //    chain need both, and the deployer that automates them needs a press first (bootstrap, checked 2026-12-19).
     event.remove({ id: 'create:crafting/kinetics/large_cogwheel' })
-    event.shapeless('create:large_cogwheel', ['create:shaft', '#minecraft:logs']).id(ID('large_cogwheel'))
     event.remove({ id: 'create:crafting/kinetics/large_cogwheel_from_little' })
-    event.shapeless('create:large_cogwheel', ['create:cogwheel', '#minecraft:logs']).id(ID('large_cogwheel_from_little'))
     // 4. Water wheel: 4 logs + 4 planks + shaft
     event.remove({ id: 'create:crafting/kinetics/water_wheel' })
     event.shaped('create:water_wheel', ['LPL', 'PSP', 'LPL'], { L: '#minecraft:logs', P: '#minecraft:planks', S: 'create:shaft' }).id(ID('water_wheel'))

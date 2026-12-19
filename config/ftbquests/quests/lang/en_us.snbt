@@ -80,7 +80,7 @@
 	"quest.6D01000000000001.title": "Forge Brief: Ring I"
 	"quest.6D01000000000002.quest_desc": ["Build a water wheel on running water and set a shaft to it.", "&7Brann's tip:&r one wheel will not carry the Forge. Build more, or bigger ones, and check the speedometer."]
 	"quest.6D01000000000002.title": "Wheels and Water"
-	"quest.6D01000000000003.quest_desc": ["Craft andesite alloy from andesite and iron nuggets. It is the base of every Create part.", "Tip: once you have a mixer and basin, mix it in bulk."]
+	"quest.6D01000000000003.quest_desc": ["Brann: \"A loan from the lab. Spend it on a millstone, a press, a basin and a mixer.\"", "Raw andesite won't bind any more. Mill gravel to flint, press it into forged andesite, mix with an iron nugget."]
 	"quest.6D01000000000003.title": "Andesite Alloy"
 	"quest.6D01000000000004.quest_desc": ["Press ingots into sheets under a running press.", "Tip: drop ingots on a depot under the press.", "&6Elias's tip:&r the press is a shaft, an andesite casing and a block of iron. Andesite alloy around a stripped log makes casings by hand; a deployer does it faster later."]
 	"quest.6D01000000000004.title": "Mechanical Press"
@@ -242,7 +242,7 @@
 	"quest.6D03000000000001.title": "Forge Brief: Ring III"
 	"quest.6D03000000000002.quest_desc": ["Grind coal to dust, then spin the dust in an Oritech Centrifuge until it comes out as carbon fibre.", "&cBrann's tip:&r the ring burns carbon fibre like it's nothing. Keep a stockpile."]
 	"quest.6D03000000000002.title": "Carbon"
-	"quest.6D03000000000003.quest_desc": ["Build a Foundry and feed it iron and coal dust. Steel is the metal of this chapter: plates, rods, the Quench Forge and Ring III all need it.", "&cBrann's tip:&r it is slow. Run it all day, and run two."]
+	"quest.6D03000000000003.quest_desc": ["Build a Foundry and feed it blocks of iron and blocks of coal. Steel is the metal of this chapter: plates, rods, the Quench Forge and Ring III all need it.", "&cBrann's tip:&r it is slow. Run it all day, and run two."]
 	"quest.6D03000000000003.title": "Steel"
 	"quest.6D03000000000004.quest_desc": ["The Oritech Wrench rotates and picks up machines. Machine cores are the hearts of the big multiblocks."]
 	"quest.6D03000000000004.title": "Wrench and Cores"

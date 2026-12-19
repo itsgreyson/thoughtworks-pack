@@ -61,10 +61,24 @@ ServerEvents.recipes(event => {
     event.custom({
       type: 'mekanism:metallurgic_infusing',
       chemical_input: { amount: 20, tag: redstoneChemId },
-      item_input: { count: 1, item: 'create:electron_tube' },
+      item_input: { count: 1, item: 'thoughtworks:wired_tube' },
       output: { count: 1, id: 'mekanism:basic_control_circuit' },
       per_tick_usage: false
     }).id(pid + 'basic_control_circuit')
+    // Circuit ladder (2026-12-19, hub items): the tube gets its leads in a Create sequenced assembly (deployer: copper wire x2, press)
+    // before the infuser; a failed run hands the tube back. The electron tube itself keeps its hand recipe (the deployer needs one).
+    event.custom({
+      type: 'create:sequenced_assembly',
+      ingredient: { item: 'create:electron_tube' },
+      loops: 1,
+      results: [{ id: 'thoughtworks:wired_tube', chance: 90 }, { id: 'create:electron_tube', chance: 10 }],
+      sequence: [
+        { type: 'create:deploying', ingredients: [{ item: 'create:incomplete_precision_mechanism' }, { tag: 'c:wires/copper' }], results: [{ id: 'create:incomplete_precision_mechanism' }] },
+        { type: 'create:deploying', ingredients: [{ item: 'create:incomplete_precision_mechanism' }, { tag: 'c:wires/copper' }], results: [{ id: 'create:incomplete_precision_mechanism' }] },
+        { type: 'create:pressing', ingredients: [{ item: 'create:incomplete_precision_mechanism' }], results: [{ id: 'create:incomplete_precision_mechanism' }] }
+      ],
+      transitional_item: { id: 'create:incomplete_precision_mechanism' }
+    }).id(pid + 'wired_tube')
 
     // Elite Control Circuit needs the Advanced Neural Circuit
     event.remove({ id: 'mekanism:control_circuit/elite' })
