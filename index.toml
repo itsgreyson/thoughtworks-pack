@@ -104,7 +104,7 @@ hash = "35beb4c320d2b7b93370b2db3e8b036d37d974b1a64c9424f385e5c303680ab6"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/01_cogs_and_candles.snbt"
-hash = "ff4f41f3311eeaa9664b38cfda7e505b3106827a3f8f83a72bfc73a3aedbc61e"
+hash = "cba59260d3857022643984d0820c27f5e6b99378bedc6faa8fc01868cbe42b0b"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/02_arcane_awakening.snbt"
@@ -140,7 +140,7 @@ hash = "4c79be07014b3b3d3384822724bcd1cc6b79cb8fb824a99271187845064101cb"
 
 [[files]]
 file = "config/ftbquests/quests/lang/en_us.snbt"
-hash = "4ed873a30becc2eccb4e4b8d8ca6495e4f4b40ef472b82d0a2e1571751210bdd"
+hash = "a1871dcb944aa00d4e385dc34e83a42dff66539b6c7e67e0720e4168d829b1f6"
 
 [[files]]
 file = "config/iceandfire/iaf-client.json"
@@ -4643,7 +4643,7 @@ hash = "7cdf67ee56b15fa8974a9c59dc53f1e9efdfbe0b861f43a46d8d3b429f847426"
 
 [[files]]
 file = "kubejs/server_scripts/thoughtworks/01b_basics.js"
-hash = "8097bebe512a59ffdbe8c46e12ea0ac73373e301f08ddc86bdfd1a5aa7e2a5c8"
+hash = "52c8d00efd0b3c0e0d6c8d953286280ac6daaa3045cda32c9ad7c28b2ba56c2c"
 
 [[files]]
 file = "kubejs/server_scripts/thoughtworks/01c_no_hand_tools.js"
@@ -4671,11 +4671,11 @@ hash = "646073d9d52e2b21e4e02f48b1de0387d012b067007f23da37c0930858306b82"
 
 [[files]]
 file = "kubejs/server_scripts/thoughtworks/01h_sentinel.js"
-hash = "d8bc00085a839adb4702c875e980077eacecd0ef61798843e6d5ce9fe90fed89"
+hash = "e613df2dde8b3c83102f03994d5a831f7147eaab10144a640da2fbaf13318294"
 
 [[files]]
 file = "kubejs/server_scripts/thoughtworks/01i_cobble_line.js"
-hash = "489e22d316e64ca0f71b3c93eeec0f3513bf7fa8e68a2847343943f65d906422"
+hash = "0344fe94e97e2e005df9a78d8562fd3e25deca73d5f904e5c51be94b171e96e5"
 
 [[files]]
 file = "kubejs/server_scripts/thoughtworks/02_arcane_awakening.js"

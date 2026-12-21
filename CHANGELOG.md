@@ -3,6 +3,12 @@
 Newest first. One entry per server deploy (restart or reload). "Restart" entries need a client relaunch to pick up the
 pack update; "reload" entries are live without one unless they say so. Times are UTC.
 
+## 2026-12-21 01:56 UTC · reload · chapter 1 fixes
+
+- Hand-made Andesite Alloy now takes 3 andesite and an iron ingot, and Create mixers ignore that recipe. Gravel bricks and flint blocks no longer block pressing Forged Andesite.
+- The Rusted Sentinel is easier with iron gear and never turns while you are underwater.
+- Chapter 1 quests: Wheels and Water also rewards 2 large cogwheels, and several quest texts were corrected.
+
 ## 2026-12-19 02:16 UTC · reload · alloy start
 
 - The first Andesite Alloy can be crafted by hand from raw andesite and iron nuggets (slow, 3 and 3 for 1). The Ring I brief no longer hands out alloy.

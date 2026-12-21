@@ -64,8 +64,8 @@ ServerEvents.recipes(event => {
   // before its chapter anyway (placement gate), so their recipes only confused players.
   event.remove({ output: /^twilightforest:[a-z_]+_drying_rack$/ })
   if (Platform.isLoaded('create')) {
-    // 3. Large cogwheel (2026-12-19, hub items): machine only. The Create deployer (cogwheel + plank) is the only route; no machine
-    //    needed before the deployer asks for one (press, millstone, fan, basin, mixer take casings, small cogwheels and shafts).
+    // 3. Large cogwheel (2026-12-19, hub items): machine only. The Create deployer (cogwheel + plank) is the only route. No early machine
+    //    is built from one, but the mixer needs 30+ RPM and a water wheel gives 8, so the Wheels and Water quest rewards two (2026-12-21).
     //    The hand routes for the small cogwheel and the andesite casing STAY: the press and millstone that start every machine
     //    chain need both, and the deployer that automates them needs a press first (bootstrap, checked 2026-12-19).
     event.remove({ id: 'create:crafting/kinetics/large_cogwheel' })

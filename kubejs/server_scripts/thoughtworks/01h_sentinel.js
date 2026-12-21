@@ -49,7 +49,7 @@ function twSummonSentinel(player, level, x, y, z) {
   var nbt = '{CustomName:\'{"text":"The Rusted Sentinel","color":"gold"}\',CustomNameVisible:1b,PersistenceRequired:1b,Glowing:1b,' +
     'Tags:["tw_sentinel"],DeathLootTable:"thoughtworks:sentinel_escapement",Health:' + hp + 'f,' +
     'attributes:[{id:"minecraft:generic.max_health",base:' + hp + '},{id:"minecraft:generic.attack_damage",base:7},' +
-    '{id:"minecraft:generic.armor",base:12},{id:"minecraft:generic.knockback_resistance",base:0.6}],' +
+    '{id:"minecraft:generic.armor",base:0},{id:"minecraft:generic.knockback_resistance",base:0.6}],' +
     'active_effects:[{id:"minecraft:speed",amplifier:0,duration:-1,show_particles:0b}],' +
     'ArmorItems:[{id:"minecraft:iron_boots",count:1},{id:"minecraft:iron_leggings",count:1},{id:"minecraft:iron_chestplate",count:1},{id:"minecraft:iron_helmet",count:1}],' +
     'HandItems:[{id:"minecraft:iron_sword",count:1},{}],ArmorDropChances:[0f,0f,0f,0f],HandDropChances:[0f,0f]}'
@@ -102,4 +102,13 @@ BlockEvents.rightClicked('thoughtworks:cortex_forge', function (event) {
     if (tag == null || tag.getInt('installed_rings') < 1) return
     twsTeamMembers(player).forEach(function (m) { m.unlockAdvancement('thoughtworks:quest/ring1_made') })
   })
+})
+
+// Fable ch1 audit N4/N5 (2026-12-21). Armor: base is 0 because the iron set it wears already adds 15 (base 12 read as 27).
+// Water: a husk held under water turns into a plain zombie and loses its tag and loot table, so the tagged one never converts.
+NativeEvents.onEvent('net.neoforged.neoforge.event.entity.living.LivingConversionEvent$Pre', function (event) {
+  var e = event.getEntity()
+  if (e == null || !e.getTags().contains('tw_sentinel')) return
+  event.setConversionTimer(600)
+  event.setCanceled(true)
 })

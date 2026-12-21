@@ -24,7 +24,7 @@
 			dependencies: ["6D01000000000001"]
 			hide_until_deps_visible: true
 			id: "6D01000000000002"
-			rewards: [{ count: 8, id: "6F01FFC1A6D1D69A", item: { count: 1, id: "create:shaft" }, type: "item" }]
+			rewards: [{ count: 8, id: "6F01FFC1A6D1D69A", item: { count: 1, id: "create:shaft" }, type: "item" }, { count: 2, id: "6F01076ECD60B526", item: { count: 1, id: "create:large_cogwheel" }, type: "item" }]
 			tasks: [{ count: 1L, id: "6E012D019AFA99AE", item: { count: 1, id: "create:water_wheel" }, type: "item" }]
 			x: 2.5d
 			y: -4.0d
