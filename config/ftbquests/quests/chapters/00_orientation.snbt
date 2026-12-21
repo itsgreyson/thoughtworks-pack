@@ -258,6 +258,25 @@
 		}
 	]
 	images: [
+		{ height: 8.0d, id: "6A00000000000101", image: "thoughtworks:textures/quests/ch00/journal_grid.png", rotation: 0.0d, width: 8.0d, x: -4.0d, y: -12.0d, order: -10 }
+		{ height: 8.0d, id: "6A00000000000102", image: "thoughtworks:textures/quests/ch00/journal_grid.png", rotation: 0.0d, width: 8.0d, x: -4.0d, y: -4.0d, order: -10 }
+		{ height: 8.0d, id: "6A00000000000103", image: "thoughtworks:textures/quests/ch00/journal_grid.png", rotation: 0.0d, width: 8.0d, x: -4.0d, y: 4.0d, order: -10 }
+		{ height: 8.0d, id: "6A00000000000104", image: "thoughtworks:textures/quests/ch00/journal_grid.png", rotation: 0.0d, width: 8.0d, x: -4.0d, y: 12.0d, order: -10 }
+		{ height: 8.0d, id: "6A00000000000105", image: "thoughtworks:textures/quests/ch00/journal_grid.png", rotation: 0.0d, width: 8.0d, x: 4.0d, y: -12.0d, order: -10 }
+		{ height: 8.0d, id: "6A00000000000106", image: "thoughtworks:textures/quests/ch00/journal_grid.png", rotation: 0.0d, width: 8.0d, x: 4.0d, y: -4.0d, order: -10 }
+		{ height: 8.0d, id: "6A00000000000107", image: "thoughtworks:textures/quests/ch00/journal_grid.png", rotation: 0.0d, width: 8.0d, x: 4.0d, y: 4.0d, order: -10 }
+		{ height: 8.0d, id: "6A00000000000108", image: "thoughtworks:textures/quests/ch00/journal_grid.png", rotation: 0.0d, width: 8.0d, x: 4.0d, y: 12.0d, order: -10 }
+		{ height: 8.0d, id: "6A00000000000109", image: "thoughtworks:textures/quests/ch00/journal_grid.png", rotation: 0.0d, width: 8.0d, x: 12.0d, y: -12.0d, order: -10 }
+		{ height: 8.0d, id: "6A0000000000010A", image: "thoughtworks:textures/quests/ch00/journal_grid.png", rotation: 0.0d, width: 8.0d, x: 12.0d, y: -4.0d, order: -10 }
+		{ height: 8.0d, id: "6A0000000000010B", image: "thoughtworks:textures/quests/ch00/journal_grid.png", rotation: 0.0d, width: 8.0d, x: 12.0d, y: 4.0d, order: -10 }
+		{ height: 8.0d, id: "6A0000000000010C", image: "thoughtworks:textures/quests/ch00/journal_grid.png", rotation: 0.0d, width: 8.0d, x: 12.0d, y: 12.0d, order: -10 }
+		{ height: 8.0d, id: "6A0000000000010D", image: "thoughtworks:textures/quests/ch00/journal_grid.png", rotation: 0.0d, width: 8.0d, x: 20.0d, y: -12.0d, order: -10 }
+		{ height: 8.0d, id: "6A0000000000010E", image: "thoughtworks:textures/quests/ch00/journal_grid.png", rotation: 0.0d, width: 8.0d, x: 20.0d, y: -4.0d, order: -10 }
+		{ height: 8.0d, id: "6A0000000000010F", image: "thoughtworks:textures/quests/ch00/journal_grid.png", rotation: 0.0d, width: 8.0d, x: 20.0d, y: 4.0d, order: -10 }
+		{ height: 8.0d, id: "6A00000000000110", image: "thoughtworks:textures/quests/ch00/journal_grid.png", rotation: 0.0d, width: 8.0d, x: 20.0d, y: 12.0d, order: -10 }
+		{ height: 2.4d, id: "6A00000000000120", image: "thoughtworks:textures/quests/ch00/chapter_heading.png", rotation: 0.0d, width: 9.0d, x: 2.5d, y: -13.5d, order: 5 }
+		{ height: 5.5d, id: "6A00000000000121", image: "thoughtworks:textures/quests/ch00/forge_sketch.png", rotation: 0.0d, width: 6.0d, x: 21.5d, y: -4.5d, order: 5 }
+		{ height: 1.8d, id: "6A00000000000122", image: "thoughtworks:textures/quests/ch00/margin_note.png", rotation: -4.0d, width: 8.0d, x: 18.0d, y: 12.5d, order: 5 }
 		{ height: 6.0d, id: "6A00000000000001", image: "thoughtworks:textures/quests/team_notes/ch00_crew_rota.png", rotation: -4.0d, width: 8.0d, x: 18.0d, y: 8.5d, hover: ["FORGE CREW: SHIFT ROTATION", "Elias: core, rings", "Brann: metals", "Silas: spirits, source", "Mira: maps, scouting", "Cass: flight", "Hazel: soil, seeds", "Tobias: sky, shield", "Nobody touches the core alone. (E, that means you.)"] }
 	]
 }
