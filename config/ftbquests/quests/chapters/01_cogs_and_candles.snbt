@@ -61,7 +61,7 @@
 			hide_until_deps_visible: true
 			id: "6D01000000000006"
 			rewards: [{ count: 4, id: "6F0171666C926D81", item: { count: 1, id: "create:sturdy_sheet" }, type: "item" }]
-			tasks: [{ count: 48L, id: "6E016611B506BD56", item: { count: 1, id: "create:precision_mechanism" }, type: "item" }]
+			tasks: [{ count: 1L, id: "6E016611B506BD56", item: { count: 1, id: "create:precision_mechanism" }, type: "item" }]
 			x: 12.5d
 			y: -4.0d
 		}
