@@ -5,6 +5,10 @@ pack update; "reload" entries are live without one unless they say so. Times are
 
 On every deploy: add the entry here, update ROADMAP.md ("coming next") and FEATURES.md if a headline feature changed, then run `python3 tools/site/build_updates.py` and ship `deploy/site/updates.html` to the website (tw.greyson.cc/updates).
 
+## 2026-12-21 21:41 UTC · quest · chapter 0 layout
+
+- The chapter 0 quest map has a new layout so the quests read in order.
+
 ## 2026-12-21 21:29 UTC · restart · core 0.1.95
 
 - New worlds start in a new, larger workshop lab, and players arrive inside it.
