@@ -3,6 +3,12 @@
 Newest first. One entry per server deploy (restart or reload). "Restart" entries need a client relaunch to pick up the
 pack update; "reload" entries are live without one unless they say so. Times are UTC.
 
+On every deploy: add the entry here, update ROADMAP.md ("coming next") and FEATURES.md if a headline feature changed, then run `python3 tools/site/build_updates.py` and ship `deploy/site/updates.html` to the website (tw.greyson.cc/updates).
+
+## 2026-12-21 15:14 UTC · restart · core 0.1.93
+
+- The Ruined Lab no longer ends up buried at the bottom of a new world when its site is far from spawn.
+
 ## 2026-12-21 01:56 UTC · reload · chapter 1 fixes
 
 - Hand-made Andesite Alloy now takes 3 andesite and an iron ingot, and Create mixers ignore that recipe. Gravel bricks and flint blocks no longer block pressing Forged Andesite.
