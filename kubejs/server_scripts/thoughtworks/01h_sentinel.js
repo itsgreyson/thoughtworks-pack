@@ -1,5 +1,5 @@
 // Thoughtworks ch1: the Rusted Sentinel (Greyson 2026-12-17: ch1 exploration item with a clue, plus a small elite boss).
-// Flow: a Survey Marker turns up in abandoned mineshaft chests (loot modifier survey_marker, 40% per chest, vanilla and Repurposed Structures mineshaft tables). Using it on
+// Flow: a Survey Marker turns up in abandoned mineshaft chests (loot modifier survey_marker, 40% per chest on the vanilla mineshaft table only; Repurposed Structures shafts import it from there, so listing them too rolls twice). Using it on
 // a block summons Elias's Rusted Sentinel (a husk with absolute stats and two buffs). Its loot table drops the Sentinel's
 // Escapement, which the Ring Cradle's Ring I recipe needs (01_cogs_and_candles.js). Killing it unlocks the advancement
 // thoughtworks:quest/sentinel_slain for the killer and online team mates (bookkeeping only). Markers stop dropping for a player once their team's Forge holds a ring (quest/ring1_made, granted below).

@@ -5,6 +5,11 @@ pack update; "reload" entries are live without one unless they say so. Times are
 
 On every deploy: add the entry here, update ROADMAP.md ("coming next") and FEATURES.md if a headline feature changed, then run `python3 tools/site/build_updates.py` and ship `deploy/site/updates.html` to the website (tw.greyson.cc/updates).
 
+## 2026-12-21 17:17 UTC · reload · survey marker fix
+
+- Survey Markers now turn up at the same rate in every kind of mineshaft, one at most per chest.
+- Wheels and Water has a tip on sharing one wheel between the press and the mixer.
+
 ## 2026-12-21 15:14 UTC · restart · core 0.1.93
 
 - The Ruined Lab no longer ends up buried at the bottom of a new world when its site is far from spawn.
