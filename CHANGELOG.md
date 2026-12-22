@@ -5,6 +5,11 @@ pack update; "reload" entries are live without one unless they say so. Times are
 
 On every deploy: add the entry here, update ROADMAP.md ("coming next") and FEATURES.md if a headline feature changed, then run `python3 tools/site/build_updates.py` and ship `deploy/site/updates.html` to the website (tw.greyson.cc/updates).
 
+## 2026-12-22 13:37 UTC · restart · core 0.1.98 · Forge takes precision mechanisms
+
+- The Cortex Forge now has 8 input slots, so Ring IV can finally be completed (it asked for more items than the Forge could hold).
+- Ring III and Ring IV now also use up Precision Mechanisms while the Forge runs: 120 for Ring III and 200 for Ring IV. The quest text says so.
+
 ## 2026-12-22 07:00 UTC · restart · core 0.1.96 · Ring Cradle round wheel
 
 - Elias's Ring Cradle is rebuilt with custom parts: a stepped octagonal bed, two mahogany forks with brass bearings, two candles, and a round brass-and-iron wheel (32 teeth, 6 spokes, 3 copper patches) hanging between the forks on a shaft. The wheel is drawn by the game, not made of blocks, so you keep that space clear above the machine (about 10 blocks).

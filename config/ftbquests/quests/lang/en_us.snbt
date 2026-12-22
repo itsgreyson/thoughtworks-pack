@@ -259,7 +259,7 @@
 	"quest.6D02000000000040.title": "Waystones"
 	"quest.6D020000000000FF.quest_desc": ["Install Ring II and give the Forge an Empty Cortex Shell and your Kinetic Cortex (the new mind is written over the old). Run power and source together until the cortex forms.", "Take the Arcane Cortex. Chapter 3 starts here."]
 	"quest.6D020000000000FF.title": "Ring Ready"
-	"quest.6D03000000000001.quest_desc": ["&cBrann's tip:&r The ring eats power and carbon fibre for a good while, and the Forge uses up your Arcane Cortex. Keep a spare.", "Note 03 is in a Nether fortress. Shift-use the core for exact rates."]
+	"quest.6D03000000000001.quest_desc": ["&cBrann's tip:&r The ring eats power, carbon fibre and Precision Mechanisms for a good while, and the Forge uses up your Arcane Cortex. Keep a spare.", "Note 03 is in a Nether fortress. Shift-use the core for exact rates."]
 	"quest.6D03000000000001.title": "Forge Brief: Ring III"
 	"quest.6D03000000000002.quest_desc": ["Grind coal to dust, then spin the dust in an Oritech Centrifuge until it comes out as carbon fibre.", "&cBrann's tip:&r the ring burns carbon fibre like it's nothing. Keep a stockpile."]
 	"quest.6D03000000000002.title": "Carbon"
@@ -323,9 +323,9 @@
 	"quest.6D03000000000024.title": "Cultivation Soil"
 	"quest.6D03000000000025.quest_desc": ["&5Silas's tip:&r The soil only wakes inside a fed controller's reach. Give it power, source and steam, and right-click it to see what it wants."]
 	"quest.6D03000000000025.title": "Cultivation Controller"
-	"quest.6D030000000000FF.quest_desc": ["Install Ring III and give the Forge an Empty Cortex Shell, your Arcane Cortex and the Wrought Axe. Run a strong power line and carbon fibre together until the cortex forms. The Arcane Cortex is used up, so keep a spare if you still need one.", "Take the Steel Cortex. Chapter 4 starts here."]
+	"quest.6D030000000000FF.quest_desc": ["Install Ring III and give the Forge an Empty Cortex Shell, your Arcane Cortex and the Wrought Axe. Run a strong power line, carbon fibre and Precision Mechanisms together until the cortex forms. The Arcane Cortex is used up, so keep a spare if you still need one.", "Take the Steel Cortex. Chapter 4 starts here."]
 	"quest.6D030000000000FF.title": "Ring Ready"
-	"quest.6D04000000000001.quest_desc": ["&8Gideon:&r Ring IV is hungry: heavy power, alloy, a proper meal, and your Steel Cortex goes in the fire. Keep a spare.", "Note 04 is in a lost supply depot. Mineshaft or train ruins."]
+	"quest.6D04000000000001.quest_desc": ["&8Gideon:&r Ring IV is hungry: heavy power, alloy, Precision Mechanisms, a proper meal, and your Steel Cortex goes in the fire. Keep a spare.", "Note 04 is in a lost supply depot. Mineshaft or train ruins."]
 	"quest.6D04000000000001.title": "Forge Brief: Ring IV"
 	"quest.6D04000000000002.quest_desc": ["Mekanism starts here. The infuser takes a Basic Neural Circuit."]
 	"quest.6D04000000000002.title": "Metallurgic Infuser"
@@ -391,7 +391,7 @@
 	"quest.6D04000000000025.title": "A Witch's Thread"
 	"quest.6D04000000000026.quest_desc": ["&8Hazel:&r The keystone wants a feast on the table, not a snack. Cook one the whole crew could sit down to."]
 	"quest.6D04000000000026.title": "A Proper Meal"
-	"quest.6D040000000000FF.quest_desc": ["Install Ring IV and give the Forge an Empty Cortex Shell, your Steel Cortex, the Elder Scale and a feast. Run heavy power and infused alloy together until the cortex forms. The Steel Cortex is used up, so keep a spare if you still need one.", "Take the Industrial Cortex. Chapter 5 starts here."]
+	"quest.6D040000000000FF.quest_desc": ["Install Ring IV and give the Forge an Empty Cortex Shell, your Steel Cortex, the Elder Scale and a feast. Run heavy power, infused alloy and Precision Mechanisms together until the cortex forms. The Steel Cortex is used up, so keep a spare if you still need one.", "Take the Industrial Cortex. Chapter 5 starts here."]
 	"quest.6D040000000000FF.title": "Ring Ready"
 	"quest.6DF1000000000001.quest_desc": ["Food is your first defense on Hard. This chapter walks you from a fire to a full pantry.", "Optional, but the Balanced Plate pays off for the whole pack."]
 	"quest.6DF1000000000001.title": "Open the Kitchen"

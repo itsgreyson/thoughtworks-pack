@@ -140,7 +140,7 @@ hash = "4c79be07014b3b3d3384822724bcd1cc6b79cb8fb824a99271187845064101cb"
 
 [[files]]
 file = "config/ftbquests/quests/lang/en_us.snbt"
-hash = "7874f99adbd17a6d78f7095c2bc6e299d1c634750fcb64230131ca4e1382160a"
+hash = "381e0620a309c22d7dd7d3e29b8599833c3dcfff8c666f6089abfd0462fe9bdb"
 
 [[files]]
 file = "config/iceandfire/iaf-client.json"
@@ -4379,11 +4379,11 @@ hash = "cd462a84bea1742e92b6afcffc4b596671116ce42d1d9d09fd39b5e40b0dbaf9"
 
 [[files]]
 file = "kubejs/data/thoughtworks/recipe/forge/stage_03.json"
-hash = "49e5d66218614a65bb7828abac20309f5eea3d4f9feaf3c6b08ab08b325a39be"
+hash = "8d1b2d673818f2d08dc29273b566863af959ced094d848dcded80eb8a58782b5"
 
 [[files]]
 file = "kubejs/data/thoughtworks/recipe/forge/stage_04.json"
-hash = "acb3a64601f18ff208d2c03237eb34123375fdcb3cdfe79062d73ef44c890f8b"
+hash = "b9757c756ba96e83c147bf31593d2f782c7e1250998011110099bd6a42c8f258"
 
 [[files]]
 file = "kubejs/data/thoughtworks/spawn_gate/early_hazards.json"
@@ -6186,8 +6186,8 @@ hash = "cf08653612ce37b29ebabf07c5dfce80c493927d4cb7760d68a361738fb54d1d"
 metafile = true
 
 [[files]]
-file = "mods/thoughtworks-0.1.96.jar"
-hash = "6da21d3ba98d2d03598034f171d33ab511447e43a26f20cf8a1e87d13acf5b82"
+file = "mods/thoughtworks-0.1.98.jar"
+hash = "ae80c50c71809218f0a929a327221ee1a7a3a3442a55ceb920f37a51799cf4b0"
 
 [[files]]
 file = "mods/tips.pw.toml"

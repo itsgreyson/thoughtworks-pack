@@ -47,6 +47,13 @@
       },
       "count": 1,
       "once": true
+    },
+    {
+      "kind": "item",
+      "ingredient": {
+        "item": "create:precision_mechanism"
+      },
+      "every": 60
     }
   ],
   "result": {

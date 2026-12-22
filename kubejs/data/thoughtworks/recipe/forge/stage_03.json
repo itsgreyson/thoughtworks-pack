@@ -39,6 +39,13 @@
         "item": "oritech:carbon_fibre_strands"
       },
       "every": 600
+    },
+    {
+      "kind": "item",
+      "ingredient": {
+        "item": "create:precision_mechanism"
+      },
+      "every": 80
     }
   ],
   "result": {
