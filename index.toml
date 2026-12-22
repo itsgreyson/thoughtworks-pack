@@ -100,7 +100,7 @@ hash = "acc2528bfb834e136640bbdad2937a7503bf7353c9580c0511eced450c4386e2"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/00_orientation.snbt"
-hash = "8d6401a5eb8fd91a4faf6af6f5c334c184c5c4dbaf7f242496d4596158d7584e"
+hash = "3fb5da49a9eaaaee9007e16dddee296b0348374add5f92bd6764ad4f645cbaa9"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/01_cogs_and_candles.snbt"
@@ -208,6 +208,58 @@ hash = "f93644b6cb2c36e0dc152e0c04190606f25e1b5f201b3acd47f382aedcc1a90a"
 [[files]]
 file = "defaultconfigs/nutritional-server.toml"
 hash = "a4780f3377dee881bcc3e27fd1b9f1c2d5e750ede3c8e69b0f2961b4424507cc"
+
+[[files]]
+file = "kubejs/assets/ftbquests/ftb_quests_theme.txt"
+hash = "a786be9233a6a29acbc100127e304d3a1ddfec481a58c466d34c8b023d55be79"
+
+[[files]]
+file = "kubejs/assets/ftbquests/textures/shapes/journal/background.png"
+hash = "551db600a747cf26f6f8bfc1429873668cc233ce4b707647e41b053282094631"
+
+[[files]]
+file = "kubejs/assets/ftbquests/textures/shapes/journal/outline.png"
+hash = "d5936b6951a3cd5244be29ef1e499eaa7c23e67afbb1a85f27757a6cd049f700"
+
+[[files]]
+file = "kubejs/assets/ftbquests/textures/shapes/journal/shape.png"
+hash = "bb13378bc84c65035f780dfdeb987339960e3b71fc6634c12e745003ea1b5bb9"
+
+[[files]]
+file = "kubejs/assets/ftbquests/textures/shapes/journal_diamond/background.png"
+hash = "0587c4bfe0f02f83684fb5a8bedc8560be4ee96867447f1938741b193f6b060a"
+
+[[files]]
+file = "kubejs/assets/ftbquests/textures/shapes/journal_diamond/outline.png"
+hash = "872d5df80b5ca318e64741c82675e6f6f30d3a7c95db8fd3ba6b6ffcf5a00ef0"
+
+[[files]]
+file = "kubejs/assets/ftbquests/textures/shapes/journal_diamond/shape.png"
+hash = "9418224291e7bab4d0eba5538ae5922445e949e2a06f7e2ed4a6a6c0378ca782"
+
+[[files]]
+file = "kubejs/assets/ftbquests/textures/shapes/journal_hex/background.png"
+hash = "934b298e3fc3f2cfe1946278de59488f5bbc2f01f01d2fe155fb63fe263819d4"
+
+[[files]]
+file = "kubejs/assets/ftbquests/textures/shapes/journal_hex/outline.png"
+hash = "536170f141c9b6053266157e43948729831c2995e3b62a187479da6c574fb950"
+
+[[files]]
+file = "kubejs/assets/ftbquests/textures/shapes/journal_hex/shape.png"
+hash = "f4fa490aaea39705983a7b7e244ee4d19abbe24cd579a3f0c5b433081fe77cee"
+
+[[files]]
+file = "kubejs/assets/ftbquests/textures/shapes/journal_side/background.png"
+hash = "ba17109342808a803af6eae5759bdeac40951727cc39f6027489cfcc22c655f5"
+
+[[files]]
+file = "kubejs/assets/ftbquests/textures/shapes/journal_side/outline.png"
+hash = "d5936b6951a3cd5244be29ef1e499eaa7c23e67afbb1a85f27757a6cd049f700"
+
+[[files]]
+file = "kubejs/assets/ftbquests/textures/shapes/journal_side/shape.png"
+hash = "bb13378bc84c65035f780dfdeb987339960e3b71fc6634c12e745003ea1b5bb9"
 
 [[files]]
 file = "kubejs/assets/thoughtworks/lang/en_us.json"
@@ -414,20 +466,20 @@ file = "kubejs/assets/thoughtworks/textures/item/wired_tube.png"
 hash = "5c880e3ffebb72d3adcf722e7d2afd552a16109fe93859047c16bd85336d505f"
 
 [[files]]
-file = "kubejs/assets/thoughtworks/textures/quests/ch00/chapter_heading.png"
-hash = "6565bdcb7a041c4a7d0c4561c73186aaee5dd42f5a8730de824106b9ae06b465"
-
-[[files]]
-file = "kubejs/assets/thoughtworks/textures/quests/ch00/forge_sketch.png"
-hash = "cabe2f900e7350b4169bcb3fa49ac113f15ee7ba631a4e7518ab7f2889562709"
+file = "kubejs/assets/thoughtworks/textures/quests/ch00/crew_card.png"
+hash = "42299df8d13985bea1c37e59fb796315038c323df17a8af33d341843a8f20a31"
 
 [[files]]
 file = "kubejs/assets/thoughtworks/textures/quests/ch00/journal_grid.png"
 hash = "67f6278f57d46cb78640c65c806823591bbcf2ba470d9e78634c0cf9f17b883a"
 
 [[files]]
-file = "kubejs/assets/thoughtworks/textures/quests/ch00/margin_note.png"
-hash = "52bf741d0051f2105428358f8b2abe2fc78d74e5a7fe378d49df73619b050e4c"
+file = "kubejs/assets/thoughtworks/textures/quests/ch00/journal_page.png"
+hash = "ba7eed791a1eee32efd5b81fbe2caf32cda3f5caafa612f380775faced8a0e5b"
+
+[[files]]
+file = "kubejs/assets/thoughtworks/textures/quests/ch00/line.png"
+hash = "8cce60052e08828a3bafc5a74665510101e25ccfd1544950762385a0c94ce9dc"
 
 [[files]]
 file = "kubejs/assets/thoughtworks/textures/quests/ch01/cauldron_sketch.png"

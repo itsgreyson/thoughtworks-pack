@@ -5,6 +5,10 @@ pack update; "reload" entries are live without one unless they say so. Times are
 
 On every deploy: add the entry here, update ROADMAP.md ("coming next") and FEATURES.md if a headline feature changed, then run `python3 tools/site/build_updates.py` and ship `deploy/site/updates.html` to the website (tw.greyson.cc/updates).
 
+## 2026-12-22 20:23 UTC · no restart · Chapter 0 map redrawn
+
+- Chapter 0 quest map now matches the field journal design (header, section labels, quest names, crew card). Update your pack and relaunch to see it.
+
 ## 2026-12-22 19:50 UTC · no restart · Chapter 1 map pictures no longer under quests
 
 - Four pictures on the chapter 1 questbook map (the heading, the water wheel, the Ring Cradle and the margin note) had quests sitting on top of them. They have been moved clear.

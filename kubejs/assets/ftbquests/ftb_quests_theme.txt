@@ -1,0 +1,15 @@
+// Chapter 0 only (the field journal). Written by tools/render/ch00_journal.py.
+[6C00000000000000]
+dependency_line_texture:            thoughtworks:textures/quests/ch00/line.png
+dependency_line_uncompleted_color:  #FF735032
+dependency_line_unavailable_color:  #FF735032
+dependency_line_completed_color:    #FF246561
+dependency_line_requires_color:     #FF2F8F87
+dependency_line_required_for_color: #FFB9702F
+dependency_line_thickness:          0.07
+
+[6D00000000000001 | 6D00000000000003 | 6D00000000000005 | 6D00000000000004 | 6D00000000000007 | 6D00000000000008 | 6D00000000000009 | 6D00000000000022 | 6D00000000000023 | 6D000000000000FF | 6D00000000000006 | 6D0000000000001B | 6D00000000000012 | 6D00000000000013 | 6D00000000000014 | 6D00000000000015 | 6D0000000000001C | 6D0000000000001D | 6D00000000000016 | 6D0000000000001E | 6D0000000000001F | 6D00000000000020 | 6D00000000000021 | 6D0000000000000A | 6D00000000000024 | 6D00000000000025 | 6D00000000000026 | 6D0000000000000B]
+quest_not_started_color:            #FF392E26
+quest_locked_color:                 #FF392E26
+quest_started_color:                #FFD79F4C
+quest_completed_color:              #FF3FB5A8
