@@ -5,77 +5,62 @@
  "structure": {
   "pattern": [
    [
-    "AOAAmAAIA",
-    "ABBBBBBBA",
-    "AAAAAAAAA",
-    "ABBBBBBBA",
-    "AAIAAAIAA"
+    " SAAAAmAAAAS ",
+    "SADDDDDDDDDAS",
+    "ADDDDDDDDDDDA",
+    "ADDDDDDDDDDDA",
+    "SADDDDDDDDDAS",
+    " SAIIISAOAAS "
    ],
    [
-    "  C B C  ",
-    "         ",
-    "B       B",
-    "         ",
-    "         "
+    "             ",
+    "   V     V   ",
+    "             ",
+    "             ",
+    " P         P ",
+    "             "
    ],
    [
-    "    C    ",
-    "         ",
-    "L B B B L",
-    "         ",
-    "         "
+    "             ",
+    "             ",
+    "             ",
+    "             ",
+    " P         P ",
+    "             "
    ],
    [
-    "         ",
-    "         ",
-    "L AAAAA L",
-    "         ",
-    "         "
+    "             ",
+    "             ",
+    "             ",
+    "             ",
+    " P         P ",
+    "             "
    ],
    [
-    "         ",
-    "B       B",
-    "BBA   ABB",
-    "B       B",
-    "H        "
+    "             ",
+    "             ",
+    "             ",
+    "             ",
+    " F         F ",
+    "             "
    ],
    [
-    "         ",
-    "L       L",
-    "BBASSSABK",
-    "L       L",
-    "D        "
-   ],
-   [
-    "         ",
-    "B       B",
-    " BA   AB ",
-    "B       B",
-    "B        "
-   ],
-   [
-    "         ",
-    "         ",
-    "  AAAAA  ",
-    "         ",
-    "         "
-   ],
-   [
-    "         ",
-    "         ",
-    "  B B B  ",
-    "         ",
-    "         "
+    "             ",
+    "             ",
+    "             ",
+    "             ",
+    " B         BK",
+    "             "
    ]
   ],
   "keys": {
-   "A": "create:andesite_casing",
-   "B": "create:brass_casing",
-   "L": "hexerei:mahogany_log",
-   "S": "create:shaft",
-   "C": "minecraft:candle",
-   "D": "minecraft:chain",
-   "H": "minecraft:lantern",
+   "A": "thoughtworks:cradle_apron",
+   "S": "thoughtworks:cradle_sill",
+   "P": "thoughtworks:cradle_post",
+   "F": "thoughtworks:cradle_fork",
+   "B": "thoughtworks:cradle_bearing",
+   "V": "thoughtworks:cradle_votive",
+   "D": "minecraft:polished_andesite",
    "I": "#modular_machinery_reborn:inputbus",
    "O": "#modular_machinery_reborn:outputbus",
    "K": "#mmrcreate:kinetic_input_hatch"

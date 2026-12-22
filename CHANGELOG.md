@@ -5,6 +5,14 @@ pack update; "reload" entries are live without one unless they say so. Times are
 
 On every deploy: add the entry here, update ROADMAP.md ("coming next") and FEATURES.md if a headline feature changed, then run `python3 tools/site/build_updates.py` and ship `deploy/site/updates.html` to the website (tw.greyson.cc/updates).
 
+## 2026-12-22 07:00 UTC · restart · core 0.1.96 · Ring Cradle round wheel
+
+- Elias's Ring Cradle is rebuilt with custom parts: a stepped octagonal bed, two mahogany forks with brass bearings, two candles, and a round brass-and-iron wheel (32 teeth, 6 spokes, 3 copper patches) hanging between the forks on a shaft. The wheel is drawn by the game, not made of blocks, so you keep that space clear above the machine (about 10 blocks).
+- The wheel appears when the structure is complete and turns while the Cradle runs. Incomplete: you only see the bed, the forks and a bare shaft. Idle: lit candles and a still wheel. Stalled: a frozen wheel and dim embers.
+- Six new craftable parts (Cradle Apron, Sill, Upright, Fork Foot, Bearing, Votive). The whole machine costs the same casings as before (41 brass casing, 42 andesite casing, 8 mahogany log) plus 40 polished andesite and a few small parts. Recipes, speeds and outputs of the Cradle are unchanged.
+- It is 13 wide and 6 deep. A Ring Cradle built to the earlier plans stops forming and must be rebuilt: the controller's Structure Placer tab does it from your inventory. Items left in the old buses stay in them.
+- The Field Guide page and the quest picture show the new build. Needs a server restart and a client pack update (core 0.1.96).
+
 ## 2026-12-22 05:29 UTC · restart · Ring Cradle redesign
 
 - Elias's Ring Cradle has a new look: a toothed brass-and-andesite ring hung on an axle between two mahogany forks, on a low base with three candles. It is 9 wide, 5 deep and 9 tall, so it needs a little more room, and about 12 more brass casings than before. Recipes, speeds and what it makes are unchanged.

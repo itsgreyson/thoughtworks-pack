@@ -184,6 +184,18 @@ ServerEvents.recipes(event => {
     event.shaped('mmrcreate:kinetic_input_hatch_normal_slow', [' S ', 'GAG', ' S '],
       { S: 'create:shaft', G: 'create:large_cogwheel', A: 'create:brass_casing' }).id(ID('kinetic_hatch_normal'))
 
+    // Cradle parts (core 0.1.96: custom models, Codex design). Each recipe uses whole casings so the full Cradle costs
+    // about what the stock-block frame did (41 brass casing, 42 andesite casing, 8 mahogany log) plus polished andesite filler.
+    if (Platform.isLoaded('thoughtworks') && Item.exists('thoughtworks:cradle_apron')) {
+      var CP = { C: 'create:brass_casing', A: 'create:andesite_casing', L: 'hexerei:mahogany_log', T: 'minecraft:andesite', H: 'create:shaft', W: 'hexerei:candle', N: 'create:brass_nugget' }
+      event.shaped('5x thoughtworks:cradle_apron', ['CAC', 'ALA', 'CAC'], { C: CP.C, A: CP.A, L: CP.L }).id(ID('cradle_apron'))
+      event.shaped('3x thoughtworks:cradle_sill', ['TCT', 'AAA', 'ACA'], { T: CP.T, C: CP.C, A: CP.A }).id(ID('cradle_sill'))
+      event.shaped('2x thoughtworks:cradle_post', [' C ', 'ALA', 'C C'], { C: CP.C, A: CP.A, L: CP.L }).id(ID('cradle_post'))
+      event.shaped('2x thoughtworks:cradle_fork', ['ACA', 'CLC', 'ACA'], { C: CP.C, A: CP.A, L: CP.L }).id(ID('cradle_fork'))
+      event.shaped('thoughtworks:cradle_bearing', ['CHC', 'ACA', ' H '], { C: CP.C, A: CP.A, H: CP.H }).id(ID('cradle_bearing'))
+      event.shaped('thoughtworks:cradle_votive', ['W', 'N'], { W: CP.W, N: CP.N }).id(ID('cradle_votive'))
+    }
+
     // Empty Cortex Shell: 10 s, 64 SU.
     mmrCustom(event, {
       type: 'modular_machinery_reborn:machine_recipe', machine: 'thoughtworks:ring_cradle', time: 200,

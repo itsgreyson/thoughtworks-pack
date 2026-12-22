@@ -8,15 +8,15 @@
  "pages": [
   {
    "type": "patchouli:text",
-   "text": "$(o)Elias:$() I tried making the first ring flat on a bench. Spent half the evening looking for a tooth that had rolled underneath it.$(br2)Hang the thing up.$(br2)$(l)The bed$() is nine wide and five deep, andesite with two strips of brass. Stand a mahogany fork at either end and hang the toothed ring between them. Three candles along the front, the middle one raised on brass.$(br2)Leave the lantern round the back. You'll want it there."
+   "text": "$(l)Between the forks$()$(br)Lay the bed thirteen across and six deep. Leave the corners off and put the dial midway along the front. Three lengths of mahogany to either side, a fork foot on each, then the bearings. Set the candles a little way in from the posts.$(br)$(o)I broke the first pair of forks. These have brass shoes.$()"
   },
   {
    "type": "patchouli:text",
-   "text": "$(l)Facing the Cradle$() you'll find the controller in the middle of the front edge. Output bus on your left, input bus on your right. Two more inputs round the back.$(br2)The $(l)kinetic hatch$() sits at the right end of the axle. Leave room for a shaft coming straight out.$(br2)Open the controller's $(l)Structure Placer$() tab. It'll build from your inventory and tell you what's missing. JEI shows the whole affair in 3D. Keep a wrench handy."
+   "text": "$(l)Hanging the wheel$()$(br)Carry the pieces in your inventory and use the Structure Placer on the controller. Three inputs round the back, then a little stone before the output. The kinetic hatch belongs outside the right fork. Leave room there for a shaft.$(br)$(o)When the last piece seats, the wheel will hang itself.$()"
   },
   {
    "type": "patchouli:text",
-   "text": "$(l)Running it$()$(br)Put the parts in the input buses, turn the shaft and collect the work on the left. Either direction will do. An Empty Cortex Shell takes 64 SU. Forge Ring I wants 128 SU.$(br2)$(l)If it sits idle$()$(br)Take one part out and put it back. Check the dial, then make sure the shaft meets the working side of the hatch.$(br2)$(o)Build it beside the Forge. One good shaft line will serve them both. — E.$()"
+   "text": "$(l)First turn$()$(br)A water wheel will serve. Either direction suits her. Feed the three buses by the recipe. Ring I takes the Sentinel’s Escapement. Keep the Cradle for Empty Cortex Shells.$(br)$(o)Watch the candles.$() A steady flame means she’s whole. Embers mean she wants more power. Bare wicks and a bare shaft mean you’ve missed a piece."
   }
  ]
 }

@@ -459,7 +459,7 @@ hash = "40473241a1e7caf1c5a54815370816593c929d9c528fbe3bd066ef92d9bed8ac"
 
 [[files]]
 file = "kubejs/assets/thoughtworks/textures/quests/multiblocks/ring_cradle.png"
-hash = "d3b09dfc01fe561947210e3d358f92db3f27796612dfd464bcf5a3298c30fe40"
+hash = "395d7d8a1752682c9b46c5f5105a62b0ff1b89f54d8b65c01d0c2455b20ac579"
 
 [[files]]
 file = "kubejs/assets/thoughtworks/textures/quests/multiblocks/source_still.png"
@@ -4295,7 +4295,7 @@ hash = "bcc44b8315acba716e7625d35f59eb64957ef8cccacb0e6e30a16d36d7c38cb6"
 
 [[files]]
 file = "kubejs/data/thoughtworks/machines/ring_cradle.json"
-hash = "c736ec5718065a9f392af6c05ba1ea9cb8c98a561d9edc8d7ad91b82df98aef5"
+hash = "11c2e0f5167f3529e870c602c25ad1ae47be6fb5f1b8cbb045282c20fcc6092b"
 
 [[files]]
 file = "kubejs/data/thoughtworks/machines/source_still.json"
@@ -4675,7 +4675,7 @@ hash = "ed77d01e3fa6bc2a3b31719b6c17846b8bbc288a4ded543c0e1978b58ea68d20"
 
 [[files]]
 file = "kubejs/server_scripts/thoughtworks/01_cogs_and_candles.js"
-hash = "7cdf67ee56b15fa8974a9c59dc53f1e9efdfbe0b861f43a46d8d3b429f847426"
+hash = "3e3a752ee8bbc2c99bf7920305863e4d25e11a39d2bb7c4f50afb8ea17517839"
 
 [[files]]
 file = "kubejs/server_scripts/thoughtworks/01b_basics.js"
@@ -6186,8 +6186,8 @@ hash = "cf08653612ce37b29ebabf07c5dfce80c493927d4cb7760d68a361738fb54d1d"
 metafile = true
 
 [[files]]
-file = "mods/thoughtworks-0.1.95.jar"
-hash = "d3cd5b332c188a9483fd53424af5d3427840fcfb32762b1f287478a4b952dcf9"
+file = "mods/thoughtworks-0.1.96.jar"
+hash = "6da21d3ba98d2d03598034f171d33ab511447e43a26f20cf8a1e87d13acf5b82"
 
 [[files]]
 file = "mods/tips.pw.toml"
@@ -6837,7 +6837,7 @@ hash = "d861466abdec159db987f189e277e56b2c4fceaeda6536787c19ce693050c373"
 
 [[files]]
 file = "patchouli_books/field_guide/en_us/entries/workshop/ring_cradle.json"
-hash = "c2fceb3ce9674c1351b484269f07f3d1fcf6b47f7ea5d629ce973965da700557"
+hash = "4e638a70c2c390c72e777a881d1415786c107d77c9fa4e9f87d24f8948f90119"
 
 [[files]]
 file = "servers.dat"
