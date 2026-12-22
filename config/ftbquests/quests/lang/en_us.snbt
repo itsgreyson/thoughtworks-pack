@@ -1,7 +1,7 @@
 {
 	"chapter.6C00000000000000.chapter_subtitle": ["Wake up. Eat. Wake the Forge."]
 	"chapter.6C00000000000000.title": "0 · The Awakening"
-	"chapter.6C01000000000000.chapter_subtitle": ["Spin the Forge with Create. Feed it a witch's brew."]
+	"chapter.6C01000000000000.chapter_subtitle": ["The wheel turns. The candles lean in."]
 	"chapter.6C01000000000000.title": "1 · Cogs and Candles"
 	"chapter.6C02000000000000.chapter_subtitle": ["Power and source. Two currents, one glyph."]
 	"chapter.6C02000000000000.title": "2 · The Source Awakens"
@@ -76,89 +76,110 @@
 	"quest.6D00000000000026.title": "Well Fed"
 	"quest.6D000000000000FF.quest_desc": ["The Forge hums. It answered you.", "Sneak and right-click the core with an empty hand to read the Forge Brief for Ring I. Then open Chapter 1 for the full breakdown.", "&6Elias's note:&r that is the last of my easy notes. From here on you build."]
 	"quest.6D000000000000FF.title": "The Forge Wakes"
-	"quest.6D01000000000001.quest_desc": ["Ring I wants steady rotation and a trickle of Hexerei Infused Fabric, together, for a good while. The run starts by consuming one Empty Cortex Shell.", "Rotation: Create water wheels. Fabric: a Hexerei mixing cauldron, fed in by hopper. Shift-use the core for exact numbers.", "&6Elias's tip:&r build both lines away from the core and run a shaft and a hopper in. Rates are checked every tick."]
+	"quest.6D01000000000001.quest_desc": ["&6Elias's note:&r I remember the smell of warm brass and candle wax. That's how I'll know the Forge is coming round."]
+	"quest.6D01000000000001.quest_subtitle": "A little movement"
 	"quest.6D01000000000001.title": "Forge Brief: Ring I"
-	"quest.6D01000000000002.quest_desc": ["Build a water wheel on running water and set a shaft to it.", "&7Brann's tip:&r a wheel turns slow, and the mixer won't stir at that pace. Take these two big cogs and gear it up. Lost them? A hand crank spins fast enough to mix by hand."]
-	"quest.6D01000000000002.title": "Wheels and Water"
-	"quest.6D01000000000003.quest_desc": ["Brann: \"Start by hand: raw andesite and an iron ingot in the grid. Wasteful, and no machine will do it for you, but it builds a millstone, a press, a basin and a mixer.\"", "Then the real line: mill cobble to gravel and gravel to flint, press flint and gravel into forged andesite, mix it with an iron nugget.", "&6Elias's tip:&r set the basin's filter to forged andesite and the press never guesses wrong.", "&7Brann's tip:&r this pile is only the start. The mechanisms ahead eat alloy by the chestful, so keep the line running."]
+	"quest.6D01000000000002.quest_desc": ["&7Brann's note:&r River's been running past this workshop for years. About time it did a shift."]
+	"quest.6D01000000000002.quest_subtitle": "The mill race"
+	"quest.6D01000000000002.title": "Water Wheel"
+	"quest.6D01000000000003.quest_desc": ["&7Brann's note:&r Ugly grey stuff. Half the workshop would fall over without it."]
 	"quest.6D01000000000003.title": "Andesite Alloy"
-	"quest.6D01000000000004.quest_desc": ["Press ingots into sheets under a running press.", "Tip: drop ingots on a depot under the press.", "&6Elias's tip:&r the press is a shaft, an andesite casing and a block of iron. Andesite alloy around a stripped log makes casings by hand; a deployer does it faster later."]
+	"quest.6D01000000000004.quest_desc": ["&7Brann's note:&r Lovely solid thump. Rattles the spoons in Hazel's kitchen."]
 	"quest.6D01000000000004.title": "Mechanical Press"
-	"quest.6D01000000000005.quest_desc": ["Mix copper, zinc and dried sage in a Create mixer and basin. No heat or Nether items needed.", "Dried sage comes from the Hexerei drying rack. &7Brann's tip:&r automate it, brass is in every later recipe."]
-	"quest.6D01000000000005.title": "Brass"
-	"quest.6D01000000000006.quest_desc": ["Assemble precision mechanisms in a deployer sequence.", "The Ring Cradle makes Ring I and every Empty Cortex Shell, and all of it eats mechanisms. Electron tubes need quartz: see the quartz quest.", "&7Brann's tip:&r every mechanism eats a gold sheet. Gold is the scarce metal of this chapter, so mine it early."]
-	"quest.6D01000000000006.title": "Precision Mechanisms"
-	"quest.6D01000000000007.quest_desc": ["Read speed and stress with goggles. Ring I wants real speed and stress to spare.", "Tip: gears change speed, not capacity. For more stress, add wheels; for more speed, gear up."]
-	"quest.6D01000000000007.title": "Goggles and Stress"
-	"quest.6D01000000000008.quest_desc": ["&6Elias's tip:&r Read it off the dials. A speedometer and a stressometer never lie to you."]
+	"quest.6D01000000000005.quest_desc": ["&7Brann's note:&r Good colour on that brass. Still can't account for the smell of sage."]
+	"quest.6D01000000000005.quest_subtitle": "A familiar gleam"
+	"quest.6D01000000000005.title": "Brass Ingot"
+	"quest.6D01000000000006.quest_desc": ["&6Elias's note:&r There's a lovely little click when the teeth settle together. I missed that."]
+	"quest.6D01000000000006.title": "Precision Mechanism"
+	"quest.6D01000000000007.quest_desc": ["&7Brann's note:&r Elias reckons he can hear a shaft struggling. I'd like that in writing."]
+	"quest.6D01000000000007.quest_subtitle": "Under strain"
+	"quest.6D01000000000007.title": "Engineer's Goggles"
+	"quest.6D01000000000008.quest_desc": ["&6Elias's note:&r The needles have settled. Brann's still standing well clear of the shaft."]
+	"quest.6D01000000000008.quest_subtitle": "Speed and stress"
 	"quest.6D01000000000008.title": "Spinning the Core"
-	"quest.6D01000000000009.quest_desc": ["Brew a pestle and mortar in the mixing cauldron with heat under it. It grinds belladonna berries into black dye for fabric.", "Tip: it needs quartz, so do the quartz quest first."]
+	"quest.6D01000000000009.quest_desc": ["&5Silas's note:&r The black stain on the mortar is permanent. So, apparently, is the matching stain on my cuff."]
 	"quest.6D01000000000009.title": "Pestle and Mortar"
-	"quest.6D0100000000000A.quest_desc": ["Craft a mixing cauldron and fill it with a water bucket. Some brews need heat under it: fire or lava. Pestle, fabric and candles all start here.", "&5Silas's tip:&r it crafts on its own once the right items are inside. No stirring."]
+	"quest.6D0100000000000A.quest_desc": ["&5Silas's note:&r Brann offered to fit my cauldron with a motor. We've since established some boundaries."]
+	"quest.6D0100000000000A.quest_subtitle": "Silas's corner"
 	"quest.6D0100000000000A.title": "Mixing Cauldron"
-	"quest.6D0100000000000B.quest_desc": ["Make candles at a candle dipper on the mixing cauldron: string dipped in melted tallow. Ring I needs a candelabra, so this one is not optional.", "Tip: tallow is animal fat or honeycomb melted with water in a heated cauldron. Keep your pigs."]
-	"quest.6D0100000000000B.title": "Candles and Wax"
-	"quest.6D0100000000000C.quest_desc": ["Gather what Infused Fabric is made of: leather, string and black dye.", "&2Hazel's tip:&r start a leather farm (cows or rabbits). Black dye: squid ink, or grind belladonna berries with the pestle."]
+	"quest.6D0100000000000B.quest_desc": ["&5Silas's note:&r The draught goes towards the door. The flames bend towards the Forge."]
+	"quest.6D0100000000000B.quest_subtitle": "A steady flame"
+	"quest.6D0100000000000B.title": "Candles"
+	"quest.6D0100000000000C.quest_desc": ["&2Hazel's note:&r Silas borrowed my sewing basket. It's come back black right through to the wicker."]
+	"quest.6D0100000000000C.quest_subtitle": "The sewing basket"
 	"quest.6D0100000000000C.title": "Fabric Stock"
-	"quest.6D0100000000000D.quest_desc": ["Brew Infused Fabric in the mixing cauldron. The run needs plenty.", "&5Silas's tip:&r the Forge eats a piece every few seconds, so brew them ahead."]
-	"quest.6D0100000000000D.title": "First Brew"
-	"quest.6D0100000000000E.quest_desc": ["Optional: keep herbs in jars next to the cauldron for fast brewing.", "Tip: label the jars with a sign."]
+	"quest.6D0100000000000D.quest_desc": ["&5Silas's note:&r Quite dry to the touch. Still leaves a wet handprint on the bench."]
+	"quest.6D0100000000000D.quest_subtitle": "Fresh from the brew"
+	"quest.6D0100000000000D.title": "Infused Fabric"
+	"quest.6D0100000000000E.quest_desc": ["&2Hazel's note:&r I know my herbs by smell. Silas knows his by the handwriting on my jars."]
 	"quest.6D0100000000000E.title": "Herb Jars"
-	"quest.6D0100000000000F.quest_desc": ["&8Tobias's tip:&r The Forge eats fabric steadily, start to finish. Have a chest of it ready before you flip the switch."]
+	"quest.6D0100000000000F.quest_desc": ["&3Tobias's note:&r The fabric cupboard is full again. I've pencilled the date inside the door for posterity."]
+	"quest.6D0100000000000F.quest_subtitle": "Infused Fabric"
 	"quest.6D0100000000000F.title": "Brew Line"
-	"quest.6D01000000000010.quest_desc": ["Load the Cradle's input buses with the shell parts and spin it. A moment later the shell drops into the output bus.", "It is the body of every cortex you will ever make: every Forge run consumes one, so this is your first thing worth automating. Hoppers and funnels can feed the buses."]
+	"quest.6D01000000000010.quest_desc": ["&6Elias's note:&r My voice comes back to me when I speak into the shell. For now."]
+	"quest.6D01000000000010.quest_subtitle": "Quiet inside"
 	"quest.6D01000000000010.title": "Empty Cortex Shell"
-	"quest.6D01000000000011.quest_desc": ["Build Forge Ring I in the Cradle: load the ring parts and the Sentinel's escapement, and give it a stronger spin than a shell took.", "Install it by right-clicking the core while holding it. The Forge run itself waits for Note 01."]
+	"quest.6D01000000000011.quest_desc": ["&6Elias's note:&r There's a nick in the rim where my wrench slipped. I'd know this ring anywhere."]
+	"quest.6D01000000000011.quest_subtitle": "Back in its seat"
 	"quest.6D01000000000011.title": "Forge Ring I"
-	"quest.6D01000000000013.quest_desc": ["Iron Furnaces climb a ladder: a copper furnace (copper and copper sheets around a furnace), then the iron furnace (iron, iron sheets and andesite alloy around it). Each tier smelts faster.", "Tip: Ring I needs an iron furnace."]
+	"quest.6D01000000000013.quest_desc": ["&7Brann's note:&r A proper iron furnace. There's a warm spot beside it exactly the shape of my boots."]
 	"quest.6D01000000000013.title": "Iron Furnace"
-	"quest.6D01000000000014.quest_desc": ["Cooking for Blockheads: craft from nearby chests. See the Kitchen chapter.", "&2Hazel's tip:&r put it next to your food chest."]
-	"quest.6D01000000000014.title": "A Cooking Table"
-	"quest.6D01000000000015.quest_desc": ["Your gold backpack from Chapter 0 has room for upgrade modules. Craft a pickup upgrade and slot it in so drops fly into the pack while you mine.", "Later chapters add more upgrades, and backpack tiers beyond gold."]
-	"quest.6D01000000000015.title": "Backpack Upgrades"
-	"quest.6D01000000000016.quest_desc": ["Functional Storage drawers hold a lot of one item.", "Tip: label a wall of drawers for your sorter."]
-	"quest.6D01000000000016.title": "Drawers"
-	"quest.6D01000000000017.quest_desc": ["Make a Mahogany Broom in the mixing cauldron. Right-click to mount it and fly. It is the fastest way to get around before jetpacks.", "&bCass's tip:&r best thing I ever flew, until the jetpack. Mahogany grows only in Jungle and Bamboo Jungle, no other kind. A Nature's Compass will point you to one. Bring back saplings: the Cradle needs Hexerei mahogany logs, not Biomes O' Plenty's. Brew it with mandrake, wheat and a bit of blood in the cauldron."]
+	"quest.6D01000000000014.quest_desc": ["&2Hazel's note:&r The cooking table has a clean end and an end where Elias leaves his wrench."]
+	"quest.6D01000000000014.title": "Cooking Table"
+	"quest.6D01000000000015.quest_desc": ["&9Mira's note:&r The pack's picked up a trail of loose gravel and somebody's lunch. Successful field test."]
+	"quest.6D01000000000015.quest_subtitle": "Backpack fittings"
+	"quest.6D01000000000015.title": "Pickup Upgrade"
+	"quest.6D01000000000016.quest_desc": ["&3Tobias's note:&r A drawer for the loose cogs. The relief is difficult to convey."]
+	"quest.6D01000000000016.title": "Oak Drawers"
+	"quest.6D01000000000017.quest_desc": ["&bCass's note:&r Cleared the workshop roof! Lovely view of the chimney on the way back down."]
+	"quest.6D01000000000017.quest_subtitle": "Flight log"
 	"quest.6D01000000000017.title": "Mahogany Broom"
-	"quest.6D01000000000018.quest_desc": ["Kitchen side chapter: balanced meals and a cooking network.", "Optional. Never needed for the Forge."]
+	"quest.6D01000000000018.quest_desc": ["&2Hazel's note:&r My kitchen notes are tucked in here. The gravy stain marks the good bit."]
+	"quest.6D01000000000018.quest_subtitle": "Hazel's kitchen pages"
 	"quest.6D01000000000018.title": "Kitchen Chapter"
-	"quest.6D01000000000019.quest_desc": ["Iron armor and Create diving gear are in the Armory.", "Optional. Good to have before Chapter 2 mobs."]
+	"quest.6D01000000000019.quest_desc": ["&9Mira's note:&r Armor and diving gear have their own pages. The damp corners are my fault."]
+	"quest.6D01000000000019.quest_subtitle": "Field equipment"
 	"quest.6D01000000000019.title": "Armory Chapter"
-	"quest.6D0100000000001A.quest_desc": ["Journal. The Forge liked clockwork. It said so in the hum.", "Lore, but the chapter will not close until it is read."]
+	"quest.6D0100000000001A.quest_desc": ["The cogs were chattering again tonight. I found myself humming along.", "When I stopped, the Forge finished the tune. E."]
+	"quest.6D0100000000001A.quest_subtitle": "A page in oilcloth"
 	"quest.6D0100000000001A.title": "Engineer's Journal: Cogs"
-	"quest.6D0100000000001B.quest_desc": ["Journal. I lit candles to calm it. It listened.", "Lore, but the chapter will not close until it is read."]
+	"quest.6D0100000000001B.quest_desc": ["Silas left a candle burning beside the core. I stayed until the wick went out.", "The little patch of light on the brass stayed longer. E."]
+	"quest.6D0100000000001B.quest_subtitle": "Wax on the binding"
 	"quest.6D0100000000001B.title": "Engineer's Journal: Candles"
-	"quest.6D0100000000001C.quest_desc": ["Electron tubes, comparators and the pestle all need quartz. Ore hides in the stone and is easy to miss.", "&7Brann's tip:&r a millstone grinds diorite into quartz, no hunting needed. Diorite is common in the stone around you. Crushing wheels do it faster later."]
-	"quest.6D0100000000001C.quest_subtitle": "Mill diorite"
+	"quest.6D0100000000001C.quest_desc": ["&7Brann's note:&r Quartz dust in my beard again. Cass says I look festive."]
 	"quest.6D0100000000001C.title": "Quartz Without the Nether"
-	"quest.6D0100000000001D.quest_desc": ["Elias didn't build rings on a crafting grid. He built them in a cradle: an open Create frame around a turning shaft. Every Empty Cortex Shell and Forge Ring I comes from it.", "{image:thoughtworks:textures/quests/multiblocks/ring_cradle.png width:150 height:100 align:center}", "Craft the controller, place it, open it and use the Structure Placer tab: it builds the frame from your inventory and says what it is missing. The full build is in the Field Guide once you hold the controller.", "&6Elias's tip:&r it turns either way, but it wants speed. The ring wants a stronger spin than the shell.", "Elias also left a survey marker for something that guards a part the ring needs. Its quest is already open: the mineshaft hunt can run while your herbs dry."]
-	"quest.6D0100000000001D.quest_subtitle": "Where the rings were born"
+	"quest.6D0100000000001D.quest_desc": ["&6Elias's note:&r I called it the Cradle because I wanted something that would hold the ring as gently as I could.", "{image:thoughtworks:textures/quests/multiblocks/ring_cradle.png width:150 height:100 align:center}"]
+	"quest.6D0100000000001D.quest_subtitle": "From the workshop plans"
 	"quest.6D0100000000001D.title": "Elias's Ring Cradle"
-	"quest.6D0100000000001E.quest_desc": ["Ring I is a repair kit built from everything this chapter teaches. Besides brass, mechanisms, casings and the iron furnace and cooking table, it needs:", "a Roast Chicken (Farmer's Delight feast block), a White Oven (Cooking for Blockheads), a Crystal Ball and a Candelabra (Hexerei mixing cauldron), a Storage Controller (Functional Storage) and a basic Backpack.", "Tip: the crystal ball needs heat under the cauldron; the candelabra does not. The oven has an iron furnace inside its recipe."]
-	"quest.6D0100000000001E.quest_subtitle": "A tour of the chapter"
-	"quest.6D0100000000001E.title": "Ring I Parts"
-	"quest.6D01000000000020.quest_desc": ["Build the frame. The ports are your own recipes here, no modularium needed: buses from a hopper, a chest, brass sheets and andesite casing; the kinetic hatch from shafts and cogwheels.", "The Cradle wants a gentle spin for shells and a stronger one for rings, and a bigger hatch gives more. Check with your goggles.", "&9Mira's tip:&r the mahogany is Hexerei's, and it grows only in Jungle and Bamboo Jungle. Set your Nature's Compass to one of those two, and bring saplings home."]
-	"quest.6D01000000000020.quest_subtitle": "Forty casings and a shaft"
+	"quest.6D0100000000001E.quest_desc": ["&2Hazel's note:&r I checked the ring manifest with Elias. He really did mean the roast chicken."]
+	"quest.6D0100000000001E.quest_subtitle": "The workshop inventory"
+	"quest.6D0100000000001E.title": "Forge Ring Parts"
+	"quest.6D01000000000020.quest_desc": ["&7Brann's note:&r Solid frame. Neat fittings. He's even polished the brass where nobody can see it."]
+	"quest.6D01000000000020.quest_subtitle": "The Cradle takes shape"
 	"quest.6D01000000000020.title": "Frame and Ports"
-	"quest.6D01000000000030.quest_desc": ["&3Tobias's tip:&r Chests everywhere and no idea which one holds the brass. Cables, a connector on one chest, a terminal on the wall, and it all shows in one window. No power, no channels."]
-	"quest.6D01000000000030.title": "Tom's Simple Storage"
-	"quest.6D01000000000031.quest_desc": ["&dMira's tip:&r Craft straight from the whole network. My back thanks you."]
-	"quest.6D01000000000031.title": "Crafting Terminal (optional)"
-	"quest.6D01000000000040.quest_desc": ["Mugwort, yellow dock and mandrake grow wild only in swamps. Sage is not a wild plant: break grass for sage seeds and plant them.", "&5Silas's tip:&r these herbs have no seeds. Break the bush, carry it home and plant it on grass or dirt. Right-click to harvest and it keeps growing. Never leave a swamp without a bush.", "&9Mira's tip:&r use your Nature's Compass to find a swamp. It lists every biome and points you there."]
+	"quest.6D01000000000030.quest_desc": ["&3Tobias's note:&r The terminal agrees with my ledger. I shall sleep beautifully tonight."]
+	"quest.6D01000000000030.quest_subtitle": "The workshop ledger"
+	"quest.6D01000000000030.title": "Storage Terminal"
+	"quest.6D01000000000031.quest_desc": ["&9Mira's note:&r My route across the storeroom used to wear a groove in the floor. End of an era."]
+	"quest.6D01000000000031.title": "Crafting Terminal"
+	"quest.6D01000000000040.quest_desc": ["&2Hazel's note:&r The herb bed's looking healthy. Silas has been out there talking to it again."]
+	"quest.6D01000000000040.quest_subtitle": "Hazel's field notes"
 	"quest.6D01000000000040.title": "Gather Herbs"
-	"quest.6D01000000000041.quest_desc": ["Craft the Book of Shadows. It explains every Hexerei block and brew.", "&5Silas's tip:&r Hexerei is utility magic. Herbs and candles are the start of Ring I."]
+	"quest.6D01000000000041.quest_desc": ["&5Silas's note:&r The handwriting in the margins is mine. The handwriting underneath it is a recent development."]
 	"quest.6D01000000000041.title": "Book of Shadows"
-	"quest.6D01000000000042.quest_desc": ["Hang herbs on the rack and wait for them to dry.", "Tip: bunches dry in real time, so fill the rack and move on."]
-	"quest.6D01000000000042.title": "A Drying Rack"
-	"quest.6D01000000000043.quest_desc": ["Dry a good bundle of mugwort and sage.", "Brass eats dried sage by the stack. Plant a whole patch of sage and keep the rack full."]
+	"quest.6D01000000000042.quest_desc": ["&2Hazel's note:&r Best smell in the workshop, that rack. Even Brann takes the long way past it."]
+	"quest.6D01000000000042.title": "Herb Drying Rack"
+	"quest.6D01000000000043.quest_desc": ["&5Silas's note:&r Brann has taken an extraordinary interest in my dried sage. Metallurgy has broadened considerably."]
+	"quest.6D01000000000043.quest_subtitle": "A bundle for Brann"
 	"quest.6D01000000000043.title": "Dried Herbs"
-	"quest.6D01000000000050.quest_desc": ["A scrap of Elias's survey: a circle drawn round a hole in the hills, \"SENTINEL HERE\" underneath. Mineshaft chests carry his markers. Search the old shafts (cobwebs, rails, minecart chests).", "&6Elias's tip:&r the ring won't take without what the Sentinel guards. Bring iron gear and a friend, and look while the herbs dry."]
-	"quest.6D01000000000050.quest_subtitle": "Old mine, old secrets"
+	"quest.6D01000000000050.quest_desc": ["&9Mira's note:&r Found Elias's mark on an old mine survey. He's circled the same spot hard enough to tear the paper."]
+	"quest.6D01000000000050.quest_subtitle": "The abandoned mineshaft"
 	"quest.6D01000000000050.title": "Elias's Survey Marker"
-	"quest.6D01000000000051.quest_desc": ["Plant the marker on solid ground. The Sentinel wakes. It is clockwork gone to rust, and it still takes its job seriously.", "What it guards is a clockwork part Ring I cannot work without. &6Elias's tip:&r it will not wake in a tunnel. Find open ground."]
-	"quest.6D01000000000051.quest_subtitle": "Elias's last guard"
+	"quest.6D01000000000051.quest_desc": ["&6Elias's note:&r I knew that tick through all the rust. Poor old guard. Still keeping watch."]
+	"quest.6D01000000000051.quest_subtitle": "Sentinel's Escapement"
 	"quest.6D01000000000051.title": "The Rusted Sentinel"
-	"quest.6D010000000000FF.quest_desc": ["Install the ring and put an Empty Cortex Shell in the Forge. Run rotation and the fabric line together until the cortex pops out.", "After the first run, the Forge runs again by itself every time an Empty Cortex Shell arrives, and makes another cortex in half the time. Unhook the shell hopper if you don't want that. Leftover inputs drop on top of the Forge when a run ends.", "Take the Kinetic Cortex and Engineer's Note 02. They are the key to Chapter 2."]
+	"quest.6D010000000000FF.quest_desc": ["&6Elias's journal:&r The wheel stopped at dusk. I could still feel the Cortex ticking in my palm.", "For a while I sat there and let it. E."]
+	"quest.6D010000000000FF.quest_subtitle": "Kinetic Cortex"
 	"quest.6D010000000000FF.title": "Ring Ready"
 	"quest.6D02000000000001.quest_desc": ["Ring II needs FE from a Crafts & Additions alternator and Ars source from jars nearby, together for a good while.", "Power: a steam engine spins an alternator. Source: Ars Nouveau jars and source links.", "&6Elias's tip:&r shift-use the core for exact rates. Both are checked every tick."]
 	"quest.6D02000000000001.title": "Forge Brief: Ring II"

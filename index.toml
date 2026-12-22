@@ -104,7 +104,7 @@ hash = "8d6401a5eb8fd91a4faf6af6f5c334c184c5c4dbaf7f242496d4596158d7584e"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/01_cogs_and_candles.snbt"
-hash = "445aa8b6e76240c5d2189acc8b570632fca3d08f37104a07f902b1d1ab501a6d"
+hash = "39af3862b33651a65de311200d88316fdc8ee1eecf0a2db6e6371cf746cf0fd1"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/02_arcane_awakening.snbt"
@@ -140,7 +140,7 @@ hash = "4c79be07014b3b3d3384822724bcd1cc6b79cb8fb824a99271187845064101cb"
 
 [[files]]
 file = "config/ftbquests/quests/lang/en_us.snbt"
-hash = "f62d9227a4659eb1809318b076dd7a069791b8810668a92bfd4823470edfff41"
+hash = "7874f99adbd17a6d78f7095c2bc6e299d1c634750fcb64230131ca4e1382160a"
 
 [[files]]
 file = "config/iceandfire/iaf-client.json"
@@ -428,6 +428,26 @@ hash = "67f6278f57d46cb78640c65c806823591bbcf2ba470d9e78634c0cf9f17b883a"
 [[files]]
 file = "kubejs/assets/thoughtworks/textures/quests/ch00/margin_note.png"
 hash = "52bf741d0051f2105428358f8b2abe2fc78d74e5a7fe378d49df73619b050e4c"
+
+[[files]]
+file = "kubejs/assets/thoughtworks/textures/quests/ch01/cauldron_sketch.png"
+hash = "d02225b5e7be28719ad3919164b51eb0ef908a21ff72da0b8babbd32ba1737c3"
+
+[[files]]
+file = "kubejs/assets/thoughtworks/textures/quests/ch01/chapter_heading.png"
+hash = "88419e165e577ae4297e35d5067e9a01aeea8d50af90fc06fa272296b751990d"
+
+[[files]]
+file = "kubejs/assets/thoughtworks/textures/quests/ch01/margin_note.png"
+hash = "f903080d60dce8d4838267f11f77ad1001aa7c7eb19f7b189e310bac41dc7843"
+
+[[files]]
+file = "kubejs/assets/thoughtworks/textures/quests/ch01/ring_cradle_sketch.png"
+hash = "85e6b39bb6482a8a49f1cc37a3d3c974b5bec53fb663b4e05c14e522bdf067e2"
+
+[[files]]
+file = "kubejs/assets/thoughtworks/textures/quests/ch01/water_wheel_sketch.png"
+hash = "7f256b57c9bd2eeb84aa3def9a2d23b3b68709d2dfe05e7c4152f8adaf18c652"
 
 [[files]]
 file = "kubejs/assets/thoughtworks/textures/quests/multiblocks/assembly_hall.png"
