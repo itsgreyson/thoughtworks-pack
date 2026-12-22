@@ -5,6 +5,12 @@ pack update; "reload" entries are live without one unless they say so. Times are
 
 On every deploy: add the entry here, update ROADMAP.md ("coming next") and FEATURES.md if a headline feature changed, then run `python3 tools/site/build_updates.py` and ship `deploy/site/updates.html` to the website (tw.greyson.cc/updates).
 
+## 2026-12-22 23:51 UTC · no restart · Ring I can be made, willow vines work with shears
+
+- Forge Ring I can now be made in the Ring Cradle (it no longer needs a backpack).
+- Willow vines can be harvested with shears again.
+- The Frame and Ports quest now asks for as many casings and logs as the Ring Cradle takes.
+
 ## 2026-12-22 20:32 UTC · no restart · Chapter 1 parchment gaps closed
 
 - The chapter 1 quest map background showed as separate squares with dark gaps. It is now one continuous sheet of parchment. Update your pack to see it.

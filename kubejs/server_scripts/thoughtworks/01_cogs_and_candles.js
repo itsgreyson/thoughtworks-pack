@@ -205,12 +205,14 @@ ServerEvents.recipes(event => {
 
     // Forge Ring I: same parts as the old crafter recipe. 60 s, 128 SU (normal hatch at 32 RPM).
     // No cortex inside (F4, 2026-12-05): every Forge run consumes the empty cortex instead.
+    // No backpack here (2026-12-22): Modular Machinery matches items WITH their data, and a crafted backpack carries slot data
+    // (a used one also a storage id), so the Cradle never accepted it. Quest 001E still asks the player to craft one.
     mmrCustom(event, {
       type: 'modular_machinery_reborn:machine_recipe', machine: 'thoughtworks:ring_cradle', time: 1200,
       requirements: [IN('create:brass_sheet', 2), IN('create:precision_mechanism', 2), IN('create:electron_tube', 1),
         IN('create:brass_casing', 2), IN('farmersdelight:roast_chicken_block', 1), IN('ironfurnaces:iron_furnace', 1),
         IN('cookingforblockheads:cooking_table', 1), IN('cookingforblockheads:white_oven', 1), IN('hexerei:crystal_ball', 1),
-        IN('functionalstorage:storage_controller', 1), IN('sophisticatedbackpacks:backpack', 1), IN('hexerei:candelabra', 1), IN('thoughtworks:sentinel_escapement', 1),
+        IN('functionalstorage:storage_controller', 1), IN('hexerei:candelabra', 1), IN('thoughtworks:sentinel_escapement', 1),
         SPIN(128, 32), OUT(RING1, 1)]
     }).id(ID('forge_ring_01'))
   } else {

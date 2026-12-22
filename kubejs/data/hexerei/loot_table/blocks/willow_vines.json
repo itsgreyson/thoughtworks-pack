@@ -1,0 +1,15 @@
+{
+  "type": "minecraft:block",
+  "pools": [
+    {
+      "rolls": 1,
+      "conditions": [
+        { "condition": "neoforge:can_item_perform_ability", "ability": "shears_dig" }
+      ],
+      "entries": [
+        { "type": "minecraft:item", "name": "hexerei:willow_vines" }
+      ]
+    }
+  ],
+  "random_sequence": "hexerei:blocks/willow_vines"
+}

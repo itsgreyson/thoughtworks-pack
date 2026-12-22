@@ -104,7 +104,7 @@ hash = "3fb5da49a9eaaaee9007e16dddee296b0348374add5f92bd6764ad4f645cbaa9"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/01_cogs_and_candles.snbt"
-hash = "1ca7dc2bcbca2c972aca19df99e04a5c2297f3ada2138537f8c25d70e6f99b6a"
+hash = "dce5eb1a7059c90a8a23d7b38308a33aa372e05964c46066d8f455bb261e39d6"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/02_arcane_awakening.snbt"
@@ -140,7 +140,7 @@ hash = "4c79be07014b3b3d3384822724bcd1cc6b79cb8fb824a99271187845064101cb"
 
 [[files]]
 file = "config/ftbquests/quests/lang/en_us.snbt"
-hash = "381e0620a309c22d7dd7d3e29b8599833c3dcfff8c666f6089abfd0462fe9bdb"
+hash = "459eb54099a91183ce8cb4b56ca3c53ead8a294f2f0a6d1a652e834a41c2a1d8"
 
 [[files]]
 file = "config/iceandfire/iaf-client.json"
@@ -1588,6 +1588,10 @@ hash = "d5e72115928ed142a824f976f8a9e1dc90505062aa508e7ae36654ca8d0796b7"
 [[files]]
 file = "kubejs/data/garnished/recipe/sequenced_assembly/tophet_brew.json"
 hash = "a12d9ceccff3a0c06a5fa424766591f9e40588fdf918c11367e10cb017b3248f"
+
+[[files]]
+file = "kubejs/data/hexerei/loot_table/blocks/willow_vines.json"
+hash = "526db63cbb7ef75c1cba64810eb70595ab4a20d379379ec55f3d68e8f16f5e09"
 
 [[files]]
 file = "kubejs/data/hexerei/loot_table/chests/dark_coven_coffer.json"
@@ -4727,7 +4731,7 @@ hash = "ed77d01e3fa6bc2a3b31719b6c17846b8bbc288a4ded543c0e1978b58ea68d20"
 
 [[files]]
 file = "kubejs/server_scripts/thoughtworks/01_cogs_and_candles.js"
-hash = "3e3a752ee8bbc2c99bf7920305863e4d25e11a39d2bb7c4f50afb8ea17517839"
+hash = "13526722ebe50829b278f758572d37e84ccd6a634e009800a5da70a836a7121f"
 
 [[files]]
 file = "kubejs/server_scripts/thoughtworks/01b_basics.js"

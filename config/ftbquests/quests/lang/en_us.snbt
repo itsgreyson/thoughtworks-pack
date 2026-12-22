@@ -151,7 +151,7 @@
 	"quest.6D0100000000001D.quest_desc": ["&6Elias's note:&r I called it the Cradle because I wanted something that would hold the ring as gently as I could.", "{image:thoughtworks:textures/quests/multiblocks/ring_cradle.png width:150 height:100 align:center}"]
 	"quest.6D0100000000001D.quest_subtitle": "From the workshop plans"
 	"quest.6D0100000000001D.title": "Elias's Ring Cradle"
-	"quest.6D0100000000001E.quest_desc": ["&2Hazel's note:&r I checked the ring manifest with Elias. He really did mean the roast chicken."]
+	"quest.6D0100000000001E.quest_desc": ["&2Hazel's note:&r I checked the ring manifest with Elias. He really did mean the roast chicken.", "&9Mira's note:&r The backpack is yours. It's for hauling this lot, it doesn't go in the ring."]
 	"quest.6D0100000000001E.quest_subtitle": "The workshop inventory"
 	"quest.6D0100000000001E.title": "Forge Ring Parts"
 	"quest.6D01000000000020.quest_desc": ["&7Brann's note:&r Solid frame. Neat fittings. He's even polished the brass where nobody can see it."]
