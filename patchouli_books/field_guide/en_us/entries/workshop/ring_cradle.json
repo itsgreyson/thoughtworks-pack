@@ -8,15 +8,15 @@
  "pages": [
   {
    "type": "patchouli:text",
-   "text": "$(o)Elias:$() A ring is a delicate thing, so I don't build it on a bench. I hang it in a cradle and let a shaft turn it while the parts find each other.$(br2)$(l)Floor:$() a rim of andesite casing around a field of brass casing.$(br)$(l)Corners:$() andesite pillars capped with brass casing.$(br)$(l)Side walls:$() in the middle of each, a Hexerei mahogany log pillar with a candle on top."
+   "text": "$(o)Elias:$() I tried making the first ring flat on a bench. Spent half the evening looking for a tooth that had rolled underneath it.$(br2)Hang the thing up.$(br2)$(l)The bed$() is nine wide and five deep, andesite with two strips of brass. Stand a mahogany fork at either end and hang the toothed ring between them. Three candles along the front, the middle one raised on brass.$(br2)Leave the lantern round the back. You'll want it there."
   },
   {
    "type": "patchouli:text",
-   "text": "$(l)Front row:$() the controller in the middle, an input bus to its left and an output bus to its right (as you look at its face).$(br)$(l)Back row:$() a kinetic input hatch in the middle with an input bus on each side.$(br2)Open the controller and use the $(l)Structure Placer$() tab: it builds the frame from the blocks in your inventory and tells you what it couldn't find. A rotating block may need a wrench afterwards. JEI shows the layout in 3D."
+   "text": "$(l)Facing the Cradle$() you'll find the controller in the middle of the front edge. Output bus on your left, input bus on your right. Two more inputs round the back.$(br2)The $(l)kinetic hatch$() sits at the right end of the axle. Leave room for a shaft coming straight out.$(br2)Open the controller's $(l)Structure Placer$() tab. It'll build from your inventory and tell you what's missing. JEI shows the whole affair in 3D. Keep a wrench handy."
   },
   {
    "type": "patchouli:text",
-   "text": "$(l)Running it:$() load parts in the input buses, spin the shaft, take the result from the output bus. It runs either way round, but it wants speed: a shell is happy at a gentle turn, a ring wants a stronger one. Read the dial.$(br2)$(l)If it sits idle:$() pull one part out and put it back, then check the shaft's speed and direction. Nothing is wrong with the Cradle. It is only waiting to be asked.$(br2)$(o)Build it beside the Forge and one shaft line can feed both. — E.$()"
+   "text": "$(l)Running it$()$(br)Put the parts in the input buses, turn the shaft and collect the work on the left. Either direction will do. An Empty Cortex Shell takes 64 SU. Forge Ring I wants 128 SU.$(br2)$(l)If it sits idle$()$(br)Take one part out and put it back. Check the dial, then make sure the shaft meets the working side of the hatch.$(br2)$(o)Build it beside the Forge. One good shaft line will serve them both. — E.$()"
   }
  ]
 }

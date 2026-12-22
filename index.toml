@@ -459,7 +459,7 @@ hash = "40473241a1e7caf1c5a54815370816593c929d9c528fbe3bd066ef92d9bed8ac"
 
 [[files]]
 file = "kubejs/assets/thoughtworks/textures/quests/multiblocks/ring_cradle.png"
-hash = "faa5bfe02519dcb7b08b4747b5da37e4ae92f11b6f003399b87880267ccbc59a"
+hash = "d3b09dfc01fe561947210e3d358f92db3f27796612dfd464bcf5a3298c30fe40"
 
 [[files]]
 file = "kubejs/assets/thoughtworks/textures/quests/multiblocks/source_still.png"
@@ -4295,7 +4295,7 @@ hash = "bcc44b8315acba716e7625d35f59eb64957ef8cccacb0e6e30a16d36d7c38cb6"
 
 [[files]]
 file = "kubejs/data/thoughtworks/machines/ring_cradle.json"
-hash = "8e02af20e8224f1d0f7f794e1897e3a8b582a5b0402372ac96ed15c9fe8e552d"
+hash = "c736ec5718065a9f392af6c05ba1ea9cb8c98a561d9edc8d7ad91b82df98aef5"
 
 [[files]]
 file = "kubejs/data/thoughtworks/machines/source_still.json"
@@ -6837,7 +6837,7 @@ hash = "d861466abdec159db987f189e277e56b2c4fceaeda6536787c19ce693050c373"
 
 [[files]]
 file = "patchouli_books/field_guide/en_us/entries/workshop/ring_cradle.json"
-hash = "6868f4437ca27b67a0ee83b8408217fb13db72bdba3c922a7d71425719d43cb6"
+hash = "c2fceb3ce9674c1351b484269f07f3d1fcf6b47f7ea5d629ce973965da700557"
 
 [[files]]
 file = "servers.dat"

@@ -5,6 +5,14 @@ pack update; "reload" entries are live without one unless they say so. Times are
 
 On every deploy: add the entry here, update ROADMAP.md ("coming next") and FEATURES.md if a headline feature changed, then run `python3 tools/site/build_updates.py` and ship `deploy/site/updates.html` to the website (tw.greyson.cc/updates).
 
+## 2026-12-22 05:29 UTC · restart · Ring Cradle redesign
+
+- Elias's Ring Cradle has a new look: a toothed brass-and-andesite ring hung on an axle between two mahogany forks, on a low base with three candles. It is 9 wide, 5 deep and 9 tall, so it needs a little more room, and about 12 more brass casings than before. Recipes, speeds and what it makes are unchanged.
+- The controller and ports sit on the base: output bus front left, controller front centre, input bus front right, two more input buses at the back, and the kinetic hatch at the right end of the axle.
+- A Ring Cradle built to the old plan stops forming. Rebuild it to the new plan (use the controller's Structure Placer tab). Items left inside the old buses stay in the buses.
+- The Field Guide page and the quest picture show the new build.
+- Rebuild note: existing Ring Cradles stop forming, rebuild at 9 x 5 x 9 with 12 more brass casings.
+
 ## 2026-12-22 03:27 UTC · quest · chapter 1 redesign
 
 - Chapter 1 has a redesigned quest map with journal artwork: a chapter heading, margin note and three sketches (cauldron, water wheel, Ring Cradle). Quest text is tightened. Tasks, counts and rewards are unchanged. Relaunch or refresh your pack to see the new images.
