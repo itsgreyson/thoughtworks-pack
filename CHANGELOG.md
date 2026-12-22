@@ -5,6 +5,10 @@ pack update; "reload" entries are live without one unless they say so. Times are
 
 On every deploy: add the entry here, update ROADMAP.md ("coming next") and FEATURES.md if a headline feature changed, then run `python3 tools/site/build_updates.py` and ship `deploy/site/updates.html` to the website (tw.greyson.cc/updates).
 
+## 2026-12-22 19:46 UTC · no restart · Chapter 1 map shows the new Ring Cradle
+
+- The drawing of the Ring Cradle on the chapter 1 questbook map now matches the round wheel you actually build. Update your pack and relaunch to see it.
+
 ## 2026-12-22 13:37 UTC · restart · core 0.1.98 · Forge takes precision mechanisms
 
 - The Cortex Forge now has 8 input slots, so Ring IV can finally be completed (it asked for more items than the Forge could hold).
