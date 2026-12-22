@@ -403,11 +403,11 @@
 		{ height: 8.0d, id: "6A0100000000010A", image: "thoughtworks:textures/quests/ch00/journal_grid.png", rotation: 0.0d, width: 8.0d, x: 8.0d, y: 8.0d, order: -10 }
 		{ height: 8.0d, id: "6A0100000000010B", image: "thoughtworks:textures/quests/ch00/journal_grid.png", rotation: 0.0d, width: 8.0d, x: 16.0d, y: 8.0d, order: -10 }
 		{ height: 8.0d, id: "6A0100000000010C", image: "thoughtworks:textures/quests/ch00/journal_grid.png", rotation: 0.0d, width: 8.0d, x: 24.0d, y: 8.0d, order: -10 }
-		{ height: 2.02d, id: "6A01000000000120", image: "thoughtworks:textures/quests/ch01/chapter_heading.png", rotation: 0.0d, width: 9.0d, x: 0.5d, y: -10.25d, order: -3 }
-		{ height: 4.05d, id: "6A01000000000121", image: "thoughtworks:textures/quests/ch01/water_wheel_sketch.png", rotation: -2.0d, width: 4.0d, x: 0.0d, y: -6.75d, order: -4 }
+		{ height: 2.02d, id: "6A01000000000120", image: "thoughtworks:textures/quests/ch01/chapter_heading.png", rotation: 0.0d, width: 9.0d, x: 0.5d, y: -12.6d, order: -3 }
+		{ height: 4.05d, id: "6A01000000000121", image: "thoughtworks:textures/quests/ch01/water_wheel_sketch.png", rotation: -2.0d, width: 4.0d, x: -0.2d, y: -9.0d, order: -4 }
 		{ height: 5.77d, id: "6A01000000000122", image: "thoughtworks:textures/quests/ch01/cauldron_sketch.png", rotation: 2.0d, width: 5.25d, x: 15.25d, y: 8.75d, order: -4 }
-		{ height: 6.29d, id: "6A01000000000123", image: "thoughtworks:textures/quests/ch01/ring_cradle_sketch.png", rotation: -2.0d, width: 5.0d, x: 24.75d, y: -6.75d, order: -4 }
-		{ height: 1.04d, id: "6A01000000000124", image: "thoughtworks:textures/quests/ch01/margin_note.png", rotation: -4.0d, width: 5.5d, x: -0.25d, y: 8.75d, order: -2 }
+		{ height: 6.29d, id: "6A01000000000123", image: "thoughtworks:textures/quests/ch01/ring_cradle_sketch.png", rotation: -2.0d, width: 5.0d, x: 24.75d, y: -7.9d, order: -4 }
+		{ height: 1.04d, id: "6A01000000000124", image: "thoughtworks:textures/quests/ch01/margin_note.png", rotation: -4.0d, width: 5.5d, x: -0.25d, y: 11.0d, order: -2 }
 		{ height: 2.4d, id: "6A010000000000B1", image: "thoughtworks:textures/quests/multiblocks/ring_cradle.png", rotation: 0.0d, width: 3.6d, x: 20.0d, y: -8.75d, hover: ["Elias's Ring Cradle"], order: -1 }
 		{ height: 3.0d, id: "6A01000000000001", image: "thoughtworks:textures/quests/team_notes/ch01_brann_shaft.png", rotation: 5.0d, width: 4.0d, x: 21.0d, y: 6.5d, hover: ["Shaft sheared again at 40 RPM. Told E the core's too heavy for wood. He says spin it gently. GENTLY. It's a world, Elias, not a pie.", "— B."], order: -1 }
 	]
