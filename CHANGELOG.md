@@ -5,6 +5,16 @@ pack update; "reload" entries are live without one unless they say so. Times are
 
 On every deploy: add the entry here, update ROADMAP.md ("coming next") and FEATURES.md if a headline feature changed, then run `python3 tools/site/build_updates.py` and ship `deploy/site/updates.html` to the website (tw.greyson.cc/updates).
 
+## 2026-12-23 18:40 UTC · restart · core 0.1.101 · Party and personal quest books
+
+- What your party finishes is now kept on your own quest book too, even while you're offline. Leaving, being removed or
+  the party disbanding no longer loses it.
+- A party you start begins at your chapter and Forge stage, with your book.
+- A late joiner keeps the party's quest progress as they meet each quest's earlier requirements. Joining doesn't skip chapters.
+- Your own Forge catches up to the stages you earned in a party.
+- Items that earlier Forge stages produced aren't handed out again.
+- Restart your game to pick up the update.
+
 ## 2026-12-23 17:44 UTC · restart · core 0.1.100 · Parties, engineer notes, Ring I diamonds, Agronomic Sourcelink
 
 - The Agronomic Sourcelink now opens in chapter 2 instead of chapter 5.
