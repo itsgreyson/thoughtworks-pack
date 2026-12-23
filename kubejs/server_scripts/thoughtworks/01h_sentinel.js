@@ -2,7 +2,7 @@
 // Flow: a Survey Marker turns up in abandoned mineshaft chests (loot modifier survey_marker, 40% per chest on the vanilla mineshaft table only; Repurposed Structures shafts import it from there, so listing them too rolls twice). Using it on
 // a block summons Elias's Rusted Sentinel (a husk with absolute stats and two buffs). Its loot table drops the Sentinel's
 // Escapement, which the Ring Cradle's Ring I recipe needs (01_cogs_and_candles.js). Killing it unlocks the advancement
-// thoughtworks:quest/sentinel_slain for the killer and online team mates (bookkeeping only). Markers stop dropping for a player once their team's Forge holds a ring (quest/ring1_made, granted below).
+// thoughtworks:quest/sentinel_slain for the killer and online team mates (bookkeeping only). Markers stop dropping for a player once their team's Forge has finished Stage I (quest/ring1_made, synced below).
 // Apotheosis elites cannot be summoned on demand (spawn weights only), so this one is scripted.
 var TW_W_HP = 120
 var TW_W_MAXMULT = 3.0
@@ -90,18 +90,25 @@ EntityEvents.beforeHurt(function (event) {
   if (id == 'inWall' || id == 'fall' || id == 'lava' || id == 'inFire' || id == 'onFire' || id == 'drown' || id == 'cramming' || id == 'fallingBlock') event.cancel()
 })
 
-// Ring I installed in the team's Forge: the marker stops dropping for the team (a lost ring or escapement before this can still be re-earned).
-BlockEvents.rightClicked('thoughtworks:cortex_forge', function (event) {
-  var player = event.player
-  if (player == null || String(event.hand) != 'MAIN_HAND') return
-  if (!String(player.mainHandItem.id).startsWith('thoughtworks:forge_ring_')) return
-  var block = event.block
-  var server = event.server
-  server.scheduleInTicks(10, function () {
-    var tag = block.entityData
-    if (tag == null || tag.getInt('installed_rings') < 1) return
-    twsTeamMembers(player).forEach(function (m) { m.unlockAdvancement('thoughtworks:quest/ring1_made') })
-  })
+// Quest audit H-03: the marker stops dropping once the team's Forge has FINISHED Stage I. A finished ring can't be taken out;
+// an installed one can, and losing it then left a solo player unable to find another marker.
+function twSyncRingMade(player) {
+  if (player == null || player.server == null) return
+  try {
+    var WorldState = Java.loadClass('dev.greyson.greymatter.team.WorldState')
+    var Teams = Java.loadClass('dev.greyson.greymatter.team.Teams')
+    var done = WorldState.get(player.server).peek(Teams.teamOf(player)).forgeCompleted >= 1
+    var cmd = 'advancement ' + (done ? 'grant ' : 'revoke ') + player.username + ' only thoughtworks:quest/ring1_made'
+    player.server.runCommandSilent(cmd)
+  } catch (err) { console.warn('[ch1] ring1 sync failed: ' + err) }
+}
+PlayerEvents.loggedIn(function (event) { twSyncRingMade(event.player) })
+PlayerEvents.inventoryChanged('thoughtworks:cortex_create', function (event) {
+  twsTeamMembers(event.player).forEach(function (m) { twSyncRingMade(m) })
+})
+// Team changes and offline team mates catch up here (once a minute).
+PlayerEvents.tick(function (event) {
+  if (event.player.age % 1200 == 0) twSyncRingMade(event.player)
 })
 
 // Fable ch1 audit N4/N5 (2026-12-21). Armor: base is 0 because the iron set it wears already adds 15 (base 12 read as 27).

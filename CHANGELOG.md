@@ -5,6 +5,18 @@ pack update; "reload" entries are live without one unless they say so. Times are
 
 On every deploy: add the entry here, update ROADMAP.md ("coming next") and FEATURES.md if a headline feature changed, then run `python3 tools/site/build_updates.py` and ship `deploy/site/updates.html` to the website (tw.greyson.cc/updates).
 
+## 2026-12-23 19:42 UTC · restart · Quest fixes
+
+- The Gold Backpack quest now rewards an Upgrade Base instead of a finished Pickup Upgrade.
+- The last cold mixed dishes (including s'mores, Cod 'n' Chips and the Aether pies and cakes) are now made in the Mixer.
+- Dairy in the varied diet quest counts when you eat or drink it, not just when you hold it.
+- Chapter 1: the Mechanical Press quest now comes before the 160 Andesite Alloy, and the oven task takes only the White Oven.
+- Chapter 3: Steel now comes before Carbon. Workshop: the Energiser comes before the magnet.
+- Prudentium Essence now needs a Steel Cortex or later.
+- Survey Markers keep dropping until your Forge has finished Stage I, so losing the first ring no longer locks you out.
+- Closed two recipe loops (Garnished slabs, raw diorite) and removed an extra crafting route for Garnished mixed dishes.
+- Removed quest text that was no longer true.
+
 ## 2026-12-23 18:40 UTC · restart · core 0.1.101 · Party and personal quest books
 
 - What your party finishes is now kept on your own quest book too, even while you're offline. Leaving, being removed or

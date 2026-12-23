@@ -40,9 +40,11 @@ ServerEvents.recipes(event => {
     event.remove({ output: 'mysticalagriculture:' + n + '_seeds' })
     event.remove({ id: 'mysticalagriculture:seed/infusion/' + n })
   })
+  // Quest audit M-07: Prudentium is the chapter 4 tier, so its token is the Steel Cortex or any later cortex (later ones
+  // consume it). The basic circuit opened it a whole chapter early.
   var tiers = [
     // [result, input essence, token, chapter]
-    ['mysticalagriculture:prudentium_essence', 'mysticalagriculture:inferium_essence', 'thoughtworks:neural_circuit_basic', 4],
+    ['mysticalagriculture:prudentium_essence', 'mysticalagriculture:inferium_essence', '#thoughtworks:prudentium_token', 4],
     ['mysticalagriculture:tertium_essence', 'mysticalagriculture:prudentium_essence', 'thoughtworks:cortex_network', 6],
     ['mysticalagriculture:imperium_essence', 'mysticalagriculture:tertium_essence', 'thoughtworks:cortex_beyond', 8],
     ['mysticalagriculture:supremium_essence', 'mysticalagriculture:imperium_essence', 'thoughtworks:cortex_power', 10],
@@ -53,4 +55,10 @@ ServerEvents.recipes(event => {
     event.shaped(t[0], [' E ', 'ECE', 'KE '], { E: t[1], C: '#mysticalagriculture:infusion_crystals', K: t[2] })
       .keepIngredient(t[2]).id('thoughtworks:ch' + (t[3] < 10 ? '0' : '') + t[3] + '/ma/' + t[0].split(':')[1])
   })
+})
+
+// Every cortex from Steel up counts as the Prudentium token (see the tiers above).
+ServerEvents.tags('item', event => {
+  ;['steel', 'industrial', 'network', 'occult', 'beyond', 'power', 'martian', 'inner', 'lunar', 'life', 'glacio', 'draconic']
+    .forEach(c => event.add('thoughtworks:prudentium_token', 'thoughtworks:cortex_' + c))
 })

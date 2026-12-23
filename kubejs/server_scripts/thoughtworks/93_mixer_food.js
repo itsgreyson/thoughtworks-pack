@@ -44,5 +44,31 @@ ServerEvents.recipes(function (event) {
     removed++
     mix(p[0], p[1], p[2], p[3], true)
   })
+  // Cold mixed dishes the generated lists missed (Greyson 2026-12-23: cold food is made in the Mixer).
+  ;[
+    ['garnished:mechanical_crafting/thorn_on_a_stick', 'garnished:thorn_on_a_stick', ['minecraft:stick', 'garnished:antique_swathe', 'garnished:prickly_pear', 'minecraft:beetroot']],
+    ['garnished:deploying/bitter_apple_cider', 'garnished:bitter_apple_cider', ['garnished:apple_cider', 'garnished:cashew_fruit']],
+    ['pneumaticcraft:cod_n_chips', 'pneumaticcraft:cod_n_chips', ['pneumaticcraft:chips', 'minecraft:cooked_cod', 'minecraft:paper']],
+    ['nuclearcraft:smore', 'nuclearcraft:smore', ['nuclearcraft:graham_cracker', 'nuclearcraft:graham_cracker', 'nuclearcraft:milk_chocolate', 'nuclearcraft:marshmallow']],
+    ['nuclearcraft:moresmore', 'nuclearcraft:moresmore', ['nuclearcraft:smore', 'nuclearcraft:smore', 'nuclearcraft:milk_chocolate', 'nuclearcraft:marshmallow']],
+    ['nuclearcraft:foursmore', 'nuclearcraft:foursmore', ['nuclearcraft:moresmore', 'nuclearcraft:moresmore', 'nuclearcraft:milk_chocolate', 'nuclearcraft:marshmallow']]
+  ].forEach(function (g) {
+    if (!exists(g[0])) { MIXER_FOOD_MISSING.push(g[0]); return }
+    event.remove({ id: g[0] })
+    removed++
+    mix(g[0], g[1], 1, g[2].map(function (i) { return { item: i } }), false)
+  })
+  // Second routes around a dish that already has its Mixer recipe.
+  ;['aether:moa_egg_pumpkin_pie', 'aether:moa_egg_cake', 'aether:skyroot_milk_bucket_cake', 'aether:skyroot_milk_bucket_moa_egg_cake', 'botania:mushroom_stew', 'spectrum:crafting_table/mushroom_stew',
+    'garnished:sequenced_assembly/wrapped_crimson_tangle', 'garnished:sequenced_assembly/wrapped_sepia_tangle',
+    'garnished:sequenced_assembly/wrapped_warped_tangle'].forEach(function (id) {
+    if (!exists(id)) { MIXER_FOOD_MISSING.push(id); return }
+    event.remove({ id: id })
+    removed++
+  })
+  // Quest audit M-06: Garnished also ships mixed dishes as mechanical crafting, which skips the basin and the heat.
+  GRID_FOODS.concat(POT_FOODS).forEach(function (f) {
+    event.remove({ type: 'create:mechanical_crafting', mod: 'garnished', output: f[1] })
+  })
   console.info('[mixer_food] removed ' + removed + ', mixer recipes added ' + added + ', missing ' + MIXER_FOOD_MISSING.length + (MIXER_FOOD_MISSING.length ? ' ' + MIXER_FOOD_MISSING.join(',') : ''))
 })

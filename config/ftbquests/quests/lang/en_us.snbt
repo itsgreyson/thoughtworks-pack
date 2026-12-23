@@ -30,7 +30,7 @@
 	"quest.6D00000000000005.title": "Read Note 01"
 	"quest.6D00000000000006.quest_desc": ["Open the team screen from your inventory and create a party, or accept a friend's invite. Being alone in the world is not a party: you need to be in a party team.", "&6Elias's note:&r the Forge, quests and progress belong to the team. Seven of us shared one. It works.", "You can play alone, but decide before you place the Forge. Joining a party means playing on the party's progress; your solo progress waits for you if you ever leave."]
 	"quest.6D00000000000006.title": "Make or Join a Team"
-	"quest.6D00000000000007.quest_desc": ["Open the chunk map and claim the chunks around your base.", "Claiming keeps griefers out and keeps your base loaded while you are away."]
+	"quest.6D00000000000007.quest_desc": ["Open the chunk map and claim the chunks around your base.", "Claiming keeps griefers out."]
 	"quest.6D00000000000007.title": "Claim Your Chunks"
 	"quest.6D00000000000008.quest_desc": ["Turn on the minimap and set a waypoint at the lab.", "&9Mira's note:&r deaths are dangerous here. Your items stay in a corpse where you fell, so waypoint it before you respawn. I waypoint everything."]
 	"quest.6D00000000000008.title": "Open the Minimap"
@@ -62,7 +62,7 @@
 	"quest.6D0000000000001F.title": "Iron Backpack"
 	"quest.6D00000000000020.quest_desc": ["Gold hides in caves and mountains and needs an iron pickaxe. Mine raw gold and smelt it into ingots; you will want a lot.", "&7Brann's note:&r gold is soft and heavy and there is never enough of it. It is also the finest backpack money can buy."]
 	"quest.6D00000000000020.title": "Strike Gold"
-	"quest.6D00000000000021.quest_desc": ["The biggest backpack you can carry this chapter. Put your iron backpack in the middle of the grid with gold blocks and ingots around it.", "Keep everything you own in it, and everything you find on the way."]
+	"quest.6D00000000000021.quest_desc": ["A big step up. Put your iron backpack in the middle of the grid with gold blocks and ingots around it.", "Keep everything you own in it, and everything you find on the way."]
 	"quest.6D00000000000021.title": "The Gold Backpack"
 	"quest.6D00000000000022.quest_desc": ["The Forge is asleep, not dead, and it is hungry. Hold diamonds in your hand and right-click the core. It takes them one at a time and tells you how it feels.", "Diamonds hide deep underground and need an iron pickaxe to mine.", "&7Brann's note:&r dig a branch mine below the lowest cave you can find. Bring water for the lava, and food for the long haul."]
 	"quest.6D00000000000022.title": "Feed the Forge"
@@ -218,7 +218,7 @@
 	"quest.6D02000000000011.title": "Thought Crystal"
 	"quest.6D02000000000012.quest_desc": ["Craft a Warp Stone from an ender pearl, source gems and a Thought Crystal.", "It is the first piece of the waystone road. Full waystones are next."]
 	"quest.6D02000000000012.title": "Warp Stone"
-	"quest.6D02000000000013.quest_desc": ["Build Forge Ring II in the Still: the Ring II parts plus a Thought Crystal, with source and steam. Then install it on the core.", "Installing needs Note 02 read by your team."]
+	"quest.6D02000000000013.quest_desc": ["Build Forge Ring II in the Still: the Ring II parts plus a Thought Crystal, with source and steam. Then install it on the core.", "The Forge won't run it until your team has read Note 02."]
 	"quest.6D02000000000013.title": "Forge Ring II"
 	"quest.6D02000000000014.quest_desc": ["Use Note 02 (you got it with the Kinetic Cortex). The engineer's second voice is quieter.", "Keep it. The Forge needs the team to have read it."]
 	"quest.6D02000000000014.title": "Note 02"
@@ -273,17 +273,17 @@
 	"quest.6D03000000000006.title": "Neural Dust"
 	"quest.6D03000000000007.quest_desc": ["EnderIO's Alloy Smelter makes conductive alloy, and the synaptic alloy that comes next."]
 	"quest.6D03000000000007.title": "Alloy Smelter"
-	"quest.6D03000000000008.quest_desc": ["Alloy steel, neural dust and conductive alloy into Synaptic Alloy (Alloy Smelter, or in the Foundry)."]
+	"quest.6D03000000000008.quest_desc": ["Alloy steel and neural dust into Synaptic Alloy."]
 	"quest.6D03000000000008.title": "Synaptic Alloy"
 	"quest.6D03000000000009.quest_desc": ["Press synaptic alloy into plates with a Create press. Steel Frames, circuits and waystones all use them."]
 	"quest.6D03000000000009.title": "Synaptic Plates"
-	"quest.6D0300000000000A.quest_desc": ["Sequenced assembly on a synaptic plate. Mekanism and Modern Industrialization want these next chapter, so set up a line."]
+	"quest.6D0300000000000A.quest_desc": ["Sequenced assembly on a synaptic plate. Mekanism wants these next chapter, so set up a line."]
 	"quest.6D0300000000000A.title": "Basic Neural Circuit"
 	"quest.6D0300000000000B.quest_desc": ["&cBrann's furnace log:&r Good draw today. Can hear the fire right across camp."]
 	"quest.6D0300000000000B.title": "Stoke the Furnace"
 	"quest.6D0300000000000C.quest_desc": ["Light a portal and step through. The Nether opened when your team finished Ring II.", "Brann made camp out here. He wrote that the heat saved him the trouble of lighting a fire."]
 	"quest.6D0300000000000C.title": "Into the Nether"
-	"quest.6D0300000000000D.quest_desc": ["Brann made camp by a Nether fortress. Search fortress chests for Note 03 (and maybe his old sketch). In the Nether the compass points to the nearest one.", "Use the note: the Forge won't take Ring III until your team has read it."]
+	"quest.6D0300000000000D.quest_desc": ["Brann made camp by a Nether fortress. Search fortress chests for Note 03 (and maybe his old sketch). In the Nether the compass points to the nearest one.", "Use the note: the Forge won't run Ring III until your team has read it."]
 	"quest.6D0300000000000D.title": "Note 03"
 	"quest.6D0300000000000F.quest_desc": ["Defeat the Ferrous Wroughtnaut in its wrought chamber (overworld, underground). It always drops its axe: the Forge takes it for Ring III.", "&cBrann's field sketch:&r Whoever made that knight had a lovely hand with a rivet."]
 	"quest.6D0300000000000F.title": "The Iron Knight"
@@ -351,7 +351,7 @@
 	"quest.6D0400000000000C.title": "Scrubber"
 	"quest.6D0400000000000D.quest_desc": ["Early jetpacks open (fuel-limited)."]
 	"quest.6D0400000000000D.title": "Jetpack"
-	"quest.6D0400000000000E.quest_desc": ["The crew's supply depot is lost. Search chests in mineshafts (chest minecarts too) and train ruins for Note 04 (and maybe Gideon's sketch). The compass points to the nearest.", "Use the note: the Forge won't take Ring IV until your team has read it."]
+	"quest.6D0400000000000E.quest_desc": ["The crew's supply depot is lost. Search chests in mineshafts (chest minecarts too) and train ruins for Note 04 (and maybe Gideon's sketch). The compass points to the nearest.", "Use the note: the Forge won't run Ring IV until your team has read it."]
 	"quest.6D0400000000000E.title": "Note 04"
 	"quest.6D0400000000000F.quest_desc": ["Defeat an Elder Guardian in an ocean monument. Only an Elder Guardian killed by a player drops an Elder Scale, and the Forge takes one for Ring IV.", "&dMira:&r That old eye followed me the whole length of the gallery."]
 	"quest.6D0400000000000F.title": "The Old Guardian"
@@ -383,7 +383,7 @@
 	"quest.6D0400000000001C.title": "Blank Circuits"
 	"quest.6D0400000000001D.quest_desc": ["Oritech's quick road to silicon: quartz dust and sand, then the furnace."]
 	"quest.6D0400000000001D.title": "Silicon"
-	"quest.6D0400000000001E.quest_desc": ["Plain copper, drawn thin by a Create New Age wire cutter."]
+	"quest.6D0400000000001E.quest_desc": ["Plain copper, drawn thin."]
 	"quest.6D0400000000001E.title": "Copper Wire"
 	"quest.6D04000000000024.quest_desc": ["&2Hazel:&r I used to be able to call everyone in for supper from the garden gate."]
 	"quest.6D04000000000024.title": "Wider Fields"

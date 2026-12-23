@@ -100,11 +100,11 @@ hash = "acc2528bfb834e136640bbdad2937a7503bf7353c9580c0511eced450c4386e2"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/00_orientation.snbt"
-hash = "e540d42a08ffcaecd20b93997654c6f1269238dd81e634808d2b17d7337ee671"
+hash = "5c455a9b78fdc0d7bcf4b457bbe8ffd39549c25c16c177d054bf8ea6526a4209"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/01_cogs_and_candles.snbt"
-hash = "dce5eb1a7059c90a8a23d7b38308a33aa372e05964c46066d8f455bb261e39d6"
+hash = "cac814bebb7e8add6f49cba969363813e9b97168bff04b8c0d3af5165f82c845"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/02_arcane_awakening.snbt"
@@ -112,7 +112,7 @@ hash = "44b81ef70cb44c798b3a003107eb31aa74d8845123314debdd8930e1751f4b23"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/03_steel_and_sparks.snbt"
-hash = "98a115c528afeeef8b0dac0d5f4a5dd24fc1264c4a7b755ae33b86d2ed80fa0f"
+hash = "d40172c0cb744ae1e521e298bffe6ace0838e23fc39c846ad0811b1bf607cc9b"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/04_industrial_revolution.snbt"
@@ -132,7 +132,7 @@ hash = "03e0e0947d1a96be8719fc7abc4dbf9c93e2fb1c0044e7eb713eabffb5663638"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/s4_workshop.snbt"
-hash = "577a2ba48e6efd62771b0a59dd0d9a50b0b68759024e06c6ab9c723eb5c1744e"
+hash = "e15d205877f86e75dfa8b14cce266f4f0323c51b839bdaecf8e18ec23edba96b"
 
 [[files]]
 file = "config/ftbquests/quests/data.snbt"
@@ -140,7 +140,7 @@ hash = "4c79be07014b3b3d3384822724bcd1cc6b79cb8fb824a99271187845064101cb"
 
 [[files]]
 file = "config/ftbquests/quests/lang/en_us.snbt"
-hash = "11a38a80a105210d2325347bd2a7e99bc512fb1c784dfd760455a84b1e23e0a7"
+hash = "42005d9388744f06c0147fdeb25cd32f3bbb9fb9938977e0e43e906fd62355ba"
 
 [[files]]
 file = "config/iceandfire/iaf-client.json"
@@ -2786,6 +2786,14 @@ file = "kubejs/data/nuclearcraft/loot_table/chests/village/village_scientist.jso
 hash = "914924ed1329f767da32bc2a5e2a6a9e4b3020133f11ed25260d4c0f67925594"
 
 [[files]]
+file = "kubejs/data/nutritional/advancement/diet/eat_dairy.json"
+hash = "7e42d1d2eb35e63a646b4c182d2fdeae10cce4f250045f80b45a548f9471b044"
+
+[[files]]
+file = "kubejs/data/nutritional/advancement/diet/varied_diet.json"
+hash = "4b9565f2ab39e8a958f2ec187f23aa75ecff6b111d8228f0e98e564aaf53c5b2"
+
+[[files]]
 file = "kubejs/data/nutritional/data_maps/item/nutrient_scales.json"
 hash = "a174631ce231d94412cf639aeceb6b310eef12830567f9508d3e634d7ef9d7d1"
 
@@ -4835,7 +4843,7 @@ hash = "646073d9d52e2b21e4e02f48b1de0387d012b067007f23da37c0930858306b82"
 
 [[files]]
 file = "kubejs/server_scripts/thoughtworks/01h_sentinel.js"
-hash = "db2750312112ef2c30835d6339eb4c33104e8ddba5aad1da29f0f41782fca5f8"
+hash = "ad735a1cb25ffe945725af024a301afac91473644ce8edfaca5767176f35b79a"
 
 [[files]]
 file = "kubejs/server_scripts/thoughtworks/01i_cobble_line.js"
@@ -4847,7 +4855,7 @@ hash = "10edbd204ef1b2f768d2330bc9c4ea8472d355877340535bf6c1e9fe2f2c0df4"
 
 [[files]]
 file = "kubejs/server_scripts/thoughtworks/03_mystical_agriculture.js"
-hash = "a4ebbfc9f554f1e641522d5b62e48e077a0f98ae1fc35e8a00f85edddc8e1b29"
+hash = "a3ff7f61c969dc5f022062f08c03b2d2ae720203507727e71616beae9488e3ef"
 
 [[files]]
 file = "kubejs/server_scripts/thoughtworks/03_steel_and_sparks.js"
@@ -5019,11 +5027,15 @@ hash = "3d8b8af7b30138d7907deeb366f5f703bd98d08a6d48b8505b3937e2c1e0a90b"
 
 [[files]]
 file = "kubejs/server_scripts/thoughtworks/93_mixer_food.js"
-hash = "483d7bc334c6ef132f84b4d3244d8369e596fc245b8b245d7fae0111d4886b6b"
+hash = "0e05e71de655d562d8e7eea308c19b25de0cf97fa2f6c43a95214e207576996b"
+
+[[files]]
+file = "kubejs/server_scripts/thoughtworks/94_quest_audit.js"
+hash = "ace634893122672fe08b53c3564e46a3c863d4151a3cc4eb96e9ff95b96da5c7"
 
 [[files]]
 file = "kubejs/server_scripts/thoughtworks/99_gate_selftest.js"
-hash = "0823bb4d83146108771cad63c9c4e67d94dee835df806a6a85673ddb6ebbd501"
+hash = "bc50ffdd8e4322d8da93888f20244887932621c697d58f38ea59a78f93203135"
 
 [[files]]
 file = "kubejs/server_scripts/thoughtworks/astralsorcery_bees.js"

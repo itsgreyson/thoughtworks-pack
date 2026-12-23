@@ -83,12 +83,12 @@
 			y: -2.0d
 		}
 		{
-			dependencies: ["6DF4000000000008"]
+			dependencies: ["6DF400000000000B"]
 			hide_until_deps_visible: true
 			id: "6DF4000000000009"
 			rewards: [{ id: "6FF41018CABF3E69", type: "xp", xp: 40 }]
 			tasks: [{ count: 1L, id: "6EF450996740D099", item: { count: 1, id: "create_new_age:layered_magnet" }, type: "item" }]
-			x: 7.5d
+			x: 10.0d
 			y: -2.0d
 		}
 		{
@@ -97,17 +97,17 @@
 			id: "6DF400000000000A"
 			rewards: [{ id: "6FF4BD47086931B6", type: "xp_levels", xp_levels: 2 }]
 			tasks: [{ count: 1L, id: "6EF42D045869E5D2", item: { count: 1, id: "create_new_age:basic_motor" }, type: "item" }]
-			x: 10.0d
+			x: 12.5d
 			y: -2.0d
 		}
 		{
-			dependencies: ["6DF400000000000A"]
+			dependencies: ["6DF4000000000008"]
 			hide_until_deps_visible: true
 			id: "6DF400000000000B"
 			rewards: [{ id: "6FF42BECDF88C012", type: "xp_levels", xp_levels: 3 }]
 			shape: "hexagon"
 			tasks: [{ count: 1L, id: "6EF416BB18D80131", item: { count: 1, id: "create_new_age:basic_energiser" }, type: "item" }]
-			x: 12.5d
+			x: 7.5d
 			y: -2.0d
 		}
 		{
