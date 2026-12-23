@@ -4362,6 +4362,62 @@ file = "kubejs/data/thoughtworks/neoforge/biome_modifier/add_livestock_gaps.json
 hash = "dc17b5d53a776dce515e7ec39da8eaa91b519162db5e70b904882d949d0ac231"
 
 [[files]]
+file = "kubejs/data/thoughtworks/nutritional/food_hint/ends_delight_chorus_flower_tea.json"
+hash = "d0dcb78a15d2c02fc761ea07494723e2fa1e2b52f0a78a917c6e3b28e8a9d448"
+
+[[files]]
+file = "kubejs/data/thoughtworks/nutritional/food_hint/ends_delight_chorus_fruit_wine.json"
+hash = "246aae6b2b043f1b290acea27a5bb1289b54244a70abd7ace97c4066bc399c4f"
+
+[[files]]
+file = "kubejs/data/thoughtworks/nutritional/food_hint/ends_delight_dragon_breath_soda.json"
+hash = "263ef91e9d0bda021e2572527c52a158d0935ff1e15a5163b3b507aeab5aecdd"
+
+[[files]]
+file = "kubejs/data/thoughtworks/nutritional/food_hint/farmersdelight_apple_cider.json"
+hash = "36de54bee4c82480f8f47fcd89f7d2891b70421fe8c702b3af3f630fc8d6b9d2"
+
+[[files]]
+file = "kubejs/data/thoughtworks/nutritional/food_hint/farmersdelight_hot_cocoa.json"
+hash = "dd2afd61cef84ecd63c94b15074e1ea66baf7fe028aaafdc5a78344e48b4dbbd"
+
+[[files]]
+file = "kubejs/data/thoughtworks/nutritional/food_hint/farmersdelight_melon_juice.json"
+hash = "73d3267c11a7902c5a1597d6a04a4b5a454f642ba17bf6184d34d493f9ce064b"
+
+[[files]]
+file = "kubejs/data/thoughtworks/nutritional/food_hint/farmersdelight_milk_bottle.json"
+hash = "d0d80f72618f8ca098aa182ae6eb029f38fb2aba5fb59b48f203077f2579a2cd"
+
+[[files]]
+file = "kubejs/data/thoughtworks/nutritional/food_hint/rusticdelight_cherry_blossom_coffee.json"
+hash = "30260be1ce73038e2335c0f5d48ed3f0ec3c8e247608333e0d5025eede84c6b7"
+
+[[files]]
+file = "kubejs/data/thoughtworks/nutritional/food_hint/rusticdelight_chocolate_coffee.json"
+hash = "22c68e4d4b433f4df0624d4cb0da580c4682927ec9f441afdde509cad73f2504"
+
+[[files]]
+file = "kubejs/data/thoughtworks/nutritional/food_hint/rusticdelight_coffee.json"
+hash = "a5c1a0f179155654de9287afb1573c9c5df9618ba0c5a36672ff4a8be68f3468"
+
+[[files]]
+file = "kubejs/data/thoughtworks/nutritional/food_hint/rusticdelight_dark_coffee.json"
+hash = "dfa4d440f71efadd9ac2957f6153bf294216385477d558c6b0e42370d6daf381"
+
+[[files]]
+file = "kubejs/data/thoughtworks/nutritional/food_hint/rusticdelight_milk_coffee.json"
+hash = "628113ea6f57eb06750602ef8940151d187fee7d3d9a06a7095fa759ca22305e"
+
+[[files]]
+file = "kubejs/data/thoughtworks/nutritional/food_hint/rusticdelight_pumpkin_coffee.json"
+hash = "31228670508bd592d2e907816c56b5eb309dc6a110698881d3bdd535a4183350"
+
+[[files]]
+file = "kubejs/data/thoughtworks/nutritional/food_hint/rusticdelight_syrup_coffee.json"
+hash = "ed56da8b0ac8ced4f1ee6136d82f1a62aceafbf1bdb3cbcef9422890c4c75e25"
+
+[[files]]
 file = "kubejs/data/thoughtworks/placement_gate/audit_ch02.json"
 hash = "f33e5dd3c025c7c5184d2590b8d25a077617db09eee344153d600c67d5fb2d8a"
 

@@ -5,6 +5,12 @@ pack update; "reload" entries are live without one unless they say so. Times are
 
 On every deploy: add the entry here, update ROADMAP.md ("coming next") and FEATURES.md if a headline feature changed, then run `python3 tools/site/build_updates.py` and ship `deploy/site/updates.html` to the website (tw.greyson.cc/updates).
 
+## 2026-12-23 16:32 UTC · restart · Drinks fill your nutrition bars
+
+- Hot cocoa, the coffees, Farmer's Delight milk bottles, melon juice and apple cider now raise your nutrition bars.
+- So do chorus flower tea, chorus fruit wine and dragon's breath soda.
+- Nothing to update on your end.
+
 ## 2026-12-23 08:32 UTC · restart · core 0.1.99 · Eat on a full food bar
 
 - You can now eat with a full hunger bar, so you can top up your nutrition bars. An earlier note said this already worked; it did not.
