@@ -5,6 +5,16 @@ pack update; "reload" entries are live without one unless they say so. Times are
 
 On every deploy: add the entry here, update ROADMAP.md ("coming next") and FEATURES.md if a headline feature changed, then run `python3 tools/site/build_updates.py` and ship `deploy/site/updates.html` to the website (tw.greyson.cc/updates).
 
+## 2026-12-23 19:56 UTC · restart · core 0.1.103 · Dodge roll
+
+- New: a dodge roll. Press ` (the key left of 1, rebindable in Controls under Thoughtworks) to roll 3 blocks the way you
+  are moving. It recharges in 6 seconds and gives no damage immunity. You can't roll in the air, in water, while blocking
+  or using an item, or when very hungry.
+- The camera glides behind you during your own roll. To stay in first person, set third_person to OFF in
+  config/thoughtworks-roll-client.toml.
+- A Cortex Forge that is broken or wrenched now keeps fed items, stored Source, repeat runs and studies.
+- Removed a leftover test Forge recipe.
+
 ## 2026-12-23 19:42 UTC · restart · Quest fixes
 
 - The Gold Backpack quest now rewards an Upgrade Base instead of a finished Pickup Upgrade.
