@@ -5014,6 +5014,10 @@ file = "kubejs/startup_scripts/food_tweaks.js"
 hash = "342dc15a863cd3a4b162bd0cb1594c83e2c5cc04a534c66c8b049c400e119adb"
 
 [[files]]
+file = "kubejs/startup_scripts/milk_nutrition.js"
+hash = "0723d2fc78b9ce029df911a7923db6527c526fb6896310c0245046e3de541050"
+
+[[files]]
 file = "kubejs/startup_scripts/thoughtworks_items.js"
 hash = "4c6428fe199ab17b709b09f4c1d6cf9c1f7fcf314965246449305c6236bd602a"
 
