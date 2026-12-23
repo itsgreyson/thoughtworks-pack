@@ -8,7 +8,7 @@ On every deploy: add the entry here, update ROADMAP.md ("coming next") and FEATU
 ## 2026-12-23 08:32 UTC · restart · core 0.1.99 · Eat on a full food bar
 
 - You can now eat with a full hunger bar, so you can top up your nutrition bars. An earlier note said this already worked; it did not.
-- This covers meals, stews, drinks, cakes and pies. Food values, eating time, effects and returned bowls are unchanged.
+- Meals, stews, drinks, cakes and pies can all be eaten at full. Food values, eating time, effects and returned bowls are unchanged. Placed cakes and pies still do not fill nutrition bars, as before.
 - Careful: holding right-click with food, or on a cake or pie, now eats it even when you are not hungry.
 
 ## 2026-12-22 23:51 UTC · no restart · Ring I can be made, willow vines work with shears
