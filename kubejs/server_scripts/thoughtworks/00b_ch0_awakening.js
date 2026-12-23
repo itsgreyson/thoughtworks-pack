@@ -83,7 +83,7 @@ BlockEvents.rightClicked('thoughtworks:cortex_forge', function (event) {
     return
   }
   if (held.id != 'minecraft:diamond' || rec.getBoolean('done')) return
-  if (tag.getInt('installed_rings') > 0) return
+  // diamonds are taken even with a ring already in: a Forge built past them would leave chapter 0 unfinishable
   if (!twOwned(tag, team)) return // the core tells the player whose Forge this is
 
   // event.cancel() throws in KubeJS 7 (it ends the handler), so it is the last call of each branch

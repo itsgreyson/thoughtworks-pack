@@ -136,8 +136,8 @@
 			hide_until_deps_visible: true
 			icon: { count: 1, id: "thoughtworks:engineer_note_04" }
 			id: "6D0400000000000E"
-			rewards: [{ id: "6F04BC48FEB9FD00", type: "xp", xp: 60 }, { command: "/thoughtworks knowledge grant {p} thoughtworks:note_04", elevate_perms: true, id: "6F04602D4CD10DFC", permission_level: 2, silent: true, type: "command" }]
-			tasks: [{ count: 1L, id: "6E0425AF6F0352FD", item: { count: 1, id: "thoughtworks:engineer_note_04" }, type: "item" }]
+			rewards: [{ id: "6F04BC48FEB9FD00", type: "xp", xp: 60 }]
+			tasks: [{ advancement: "thoughtworks:quest/read_note_04", criterion: "", icon: { count: 1, id: "thoughtworks:engineer_note_04" }, id: "6E0425AF6F0352FD", type: "advancement" }]
 			x: 2.5d
 			y: -2.0d
 		}

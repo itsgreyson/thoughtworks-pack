@@ -100,7 +100,7 @@ hash = "acc2528bfb834e136640bbdad2937a7503bf7353c9580c0511eced450c4386e2"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/00_orientation.snbt"
-hash = "3fb5da49a9eaaaee9007e16dddee296b0348374add5f92bd6764ad4f645cbaa9"
+hash = "e540d42a08ffcaecd20b93997654c6f1269238dd81e634808d2b17d7337ee671"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/01_cogs_and_candles.snbt"
@@ -108,15 +108,15 @@ hash = "dce5eb1a7059c90a8a23d7b38308a33aa372e05964c46066d8f455bb261e39d6"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/02_arcane_awakening.snbt"
-hash = "696cd2f7fb416f85c23cfd052c6932e9630c1a687574c9edb08451431fb13c80"
+hash = "44b81ef70cb44c798b3a003107eb31aa74d8845123314debdd8930e1751f4b23"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/03_steel_and_sparks.snbt"
-hash = "ae486c18d9640fdd94e2a17f52458b5649b0887c5f1fc7908232a369fd8d16ec"
+hash = "98a115c528afeeef8b0dac0d5f4a5dd24fc1264c4a7b755ae33b86d2ed80fa0f"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/04_industrial_revolution.snbt"
-hash = "6c8af19aabf86c8825e16af2c091367e34b141d846afdf53e86a7dadbe4c3f11"
+hash = "b49202a09089077e1dc1200bd84e42d4eb3c106058f86058d362ee84c8db475f"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/s1_kitchen.snbt"
@@ -140,7 +140,7 @@ hash = "4c79be07014b3b3d3384822724bcd1cc6b79cb8fb824a99271187845064101cb"
 
 [[files]]
 file = "config/ftbquests/quests/lang/en_us.snbt"
-hash = "459eb54099a91183ce8cb4b56ca3c53ead8a294f2f0a6d1a652e834a41c2a1d8"
+hash = "11a38a80a105210d2325347bd2a7e99bc512fb1c784dfd760455a84b1e23e0a7"
 
 [[files]]
 file = "config/iceandfire/iaf-client.json"
@@ -263,7 +263,7 @@ hash = "bb13378bc84c65035f780dfdeb987339960e3b71fc6634c12e745003ea1b5bb9"
 
 [[files]]
 file = "kubejs/assets/thoughtworks/lang/en_us.json"
-hash = "67688be454719ba35318b689a7946f7b1a8b07ad87dcf53ba859c2eea064b661"
+hash = "5552f830a17e86611b76a204bf8733a63bf4ae1d51eb43a53385354269c071a7"
 
 [[files]]
 file = "kubejs/assets/thoughtworks/models/item/engineer_compass.json"
@@ -4074,6 +4074,22 @@ file = "kubejs/data/thoughtworks/advancement/quest/in_party.json"
 hash = "1c7099447dde3897c351d59ff8ead806d715fe84a0db45250bf5e06f52e16dc7"
 
 [[files]]
+file = "kubejs/data/thoughtworks/advancement/quest/read_note_01.json"
+hash = "1c7099447dde3897c351d59ff8ead806d715fe84a0db45250bf5e06f52e16dc7"
+
+[[files]]
+file = "kubejs/data/thoughtworks/advancement/quest/read_note_02.json"
+hash = "1c7099447dde3897c351d59ff8ead806d715fe84a0db45250bf5e06f52e16dc7"
+
+[[files]]
+file = "kubejs/data/thoughtworks/advancement/quest/read_note_03.json"
+hash = "1c7099447dde3897c351d59ff8ead806d715fe84a0db45250bf5e06f52e16dc7"
+
+[[files]]
+file = "kubejs/data/thoughtworks/advancement/quest/read_note_04.json"
+hash = "1c7099447dde3897c351d59ff8ead806d715fe84a0db45250bf5e06f52e16dc7"
+
+[[files]]
 file = "kubejs/data/thoughtworks/advancement/quest/recall_scroll.json"
 hash = "1c7099447dde3897c351d59ff8ead806d715fe84a0db45250bf5e06f52e16dc7"
 
@@ -4427,7 +4443,7 @@ hash = "689aac42e8ba72a0ee082bf5d12c0aeca8563c1e86b5cfb19f38d01f22017d6f"
 
 [[files]]
 file = "kubejs/data/thoughtworks/placement_gate/converters.json"
-hash = "7611a45cafd5fc11a123e86c40e822b431158c7a52910fc672d689dd2b7ce132"
+hash = "3f645b58336ed40e510a373e695a21d425eaae9b1b326f0fe24ab5df93bafb18"
 
 [[files]]
 file = "kubejs/data/thoughtworks/placement_gate/default.json"
@@ -4783,7 +4799,7 @@ hash = "e90d23c010356526109e3da159c04494a1e9005ce4df227fa13cbd609002f581"
 
 [[files]]
 file = "kubejs/server_scripts/thoughtworks/00b_ch0_awakening.js"
-hash = "ed77d01e3fa6bc2a3b31719b6c17846b8bbc288a4ded543c0e1978b58ea68d20"
+hash = "3579aec7ab07c49701c066e8240efb8c7da6c83d77cd5c3306a86c961fd65986"
 
 [[files]]
 file = "kubejs/server_scripts/thoughtworks/01_cogs_and_candles.js"
@@ -4982,6 +4998,10 @@ file = "kubejs/server_scripts/thoughtworks/80_field_guide.js"
 hash = "8dc0e7a7583eb62b6c48f196908f3e8f34543bd0b9bf9766ce6b279c79e5bcfb"
 
 [[files]]
+file = "kubejs/server_scripts/thoughtworks/81_note_reading.js"
+hash = "4a12c4b38d1ebbcb3ff0224bda77738e68d6efaee53abeb29a87afb3b3dd30a7"
+
+[[files]]
 file = "kubejs/server_scripts/thoughtworks/90_audit_bypasses.js"
 hash = "9463f8939e223d6607e33a2b944644a05d59da07dcc343a85940fea2102d865d"
 
@@ -5019,7 +5039,7 @@ hash = "0723d2fc78b9ce029df911a7923db6527c526fb6896310c0245046e3de541050"
 
 [[files]]
 file = "kubejs/startup_scripts/thoughtworks_items.js"
-hash = "4c6428fe199ab17b709b09f4c1d6cf9c1f7fcf314965246449305c6236bd602a"
+hash = "e843968052790f931932f6bcf306470509b1f9e712699f2fe59679e658a09396"
 
 [[files]]
 file = "mods/aces-spell-utils.pw.toml"
@@ -6302,8 +6322,8 @@ hash = "cf08653612ce37b29ebabf07c5dfce80c493927d4cb7760d68a361738fb54d1d"
 metafile = true
 
 [[files]]
-file = "mods/thoughtworks-0.1.99.jar"
-hash = "9cba0d125caeb94438459e0aa90b6c9b154310b227653a84a08a02c64d1ab8a4"
+file = "mods/thoughtworks-0.1.100.jar"
+hash = "e9eb5a28e1ec1dc1c794c1dac36dd2310229945b21c4941dc9eb5943a5b341a7"
 
 [[files]]
 file = "mods/tips.pw.toml"
@@ -6661,7 +6681,7 @@ hash = "9d894816ff523950b2c9b0b956edb246a21e01f6a721982292f2527476e9debc"
 
 [[files]]
 file = "patchouli_books/field_guide/en_us/entries/events/blight.json"
-hash = "4eb000c8bb3d834a655f6f027f3a91ec048243f65dc098ebc504b85f4e3ba683"
+hash = "6430b07336c9e807e0c1932cbcb945940c4ad908d4828440698432fd6fdac3a2"
 
 [[files]]
 file = "patchouli_books/field_guide/en_us/entries/events/blood_moon.json"

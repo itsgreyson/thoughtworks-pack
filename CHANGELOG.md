@@ -5,6 +5,15 @@ pack update; "reload" entries are live without one unless they say so. Times are
 
 On every deploy: add the entry here, update ROADMAP.md ("coming next") and FEATURES.md if a headline feature changed, then run `python3 tools/site/build_updates.py` and ship `deploy/site/updates.html` to the website (tw.greyson.cc/updates).
 
+## 2026-12-23 17:44 UTC · restart · core 0.1.100 · Parties, engineer notes, Ring I diamonds, Agronomic Sourcelink
+
+- The Agronomic Sourcelink now opens in chapter 2 instead of chapter 5.
+- Joining a party no longer brings your solo quest book or solo Forge clearance into the party.
+- The Forge takes its three diamonds even if Ring I is already in.
+- The "Read Note" quests now finish when you read the note, not when you pick it up.
+- Engineer notes 2, 3, 4 and 10 are rewritten to match how things are built now.
+- Restart your game to pick up the update.
+
 ## 2026-12-23 16:37 UTC · restart · Drinks fill your nutrition bars
 
 - Milk buckets, hot cocoa, the coffees, Farmer's Delight milk bottles, melon juice and apple cider now raise your nutrition bars.

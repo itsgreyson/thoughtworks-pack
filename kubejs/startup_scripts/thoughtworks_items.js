@@ -11,7 +11,7 @@ const CIRCUITS = [
 const CORTEXES = [
   ['cortex_create', 'Kinetic Cortex', 'Chapter 1 keystone: Create and the kitchen'],
   ['cortex_arcane', 'Arcane Cortex', 'Chapter 2 keystone: source and starbuncles'],
-  ['cortex_steel', 'Steel Cortex', 'Chapter 3 keystone: coke, steel and sparks'],
+  ['cortex_steel', 'Steel Cortex', 'Chapter 3 keystone: steel, water and sparks'],
   ['cortex_industrial', 'Industrial Cortex', 'Chapter 4 keystone: steel, osmium and machines'],
   ['cortex_network', 'Network Cortex', 'Chapter 5 keystone: ME and logistics'],
   ['cortex_occult', 'Occult Cortex', 'Chapter 6 keystone: blood, spirits and souls'],
@@ -56,7 +56,7 @@ StartupEvents.registry('item', e => {
   // in the grid (keepIngredient on the controller recipe; a self containerItem resolves to air). Text: lore/OUTPOSTS.md. ch1-2 in the lab cache (ch2 moves to Cass's glider shed after release), ch3+ in outpost chests (loot table thoughtworks:outposts/chNN).
   ;[['ring_cradle', 'Sketch: Ring Cradle', ['RING CRADLE, rev. 4. Holds a ring still while the Forge decides whether it likes it.', "Brass frame, shaft in from below, nothing magic near it until it's turning. \u2014 E."]],
     ['source_still', 'Sketch: Source Still', ["SOURCE STILL. Rowan's maths, my plumbing. Steam in the bottom, source out the top,", "and do NOT let Brann 'improve' the valve. \u2014 Cass.", 'In the margin: "Footnote: the valve is fine." \u2014 R.']],
-    ['quench_forge', 'Sketch: Quench Forge', ["QUENCH FORGE. Coke in, steel out, lightning through it while it's hot.", 'Keep the pool cold. Keep your hands out of the pool. \u2014 Brann.', '(Scorched at one corner.)']],
+    ['quench_forge', 'Sketch: Quench Forge', ["QUENCH FORGE. Finished steel goes in. Current and water go through it.", 'Keep the pool cold. Keep your hands out of the pool. \u2014 Brann.', '(Scorched at one corner.)']],
     ['assembly_hall', 'Sketch: Assembly Hall', ['ASSEMBLY HALL, final plan. Five stations, one line, nobody waits.', 'Build it bigger than you think. You will want it bigger. \u2014 G. (foreman)']],
     ['radiation_scrubber', 'Sketch: Radiation Scrubber', ['BLEED TOWER (draft). Air goes in at the bottom, the bad part stays in the tower. Build this BEFORE the second reactor, not after. \u2014 T.', "Filters are Hazel's. Power is yours. A lot of it."]]
   ].forEach(s => {

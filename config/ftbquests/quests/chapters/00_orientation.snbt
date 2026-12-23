@@ -32,10 +32,10 @@
 		{
 			dependencies: ["6D00000000000003"]
 			id: "6D00000000000005"
-			rewards: [{ count: 8, id: "6F0008F4D6116D0C", item: { count: 1, id: "minecraft:sweet_berries" }, type: "item" }, { id: "6F00B67DC3336981", type: "xp", xp: 25 }, { command: "/thoughtworks knowledge grant {p} thoughtworks:note_01", elevate_perms: true, id: "6F0045E0BAB4D1F3", permission_level: 2, silent: true, type: "command" }]
+			rewards: [{ count: 8, id: "6F0008F4D6116D0C", item: { count: 1, id: "minecraft:sweet_berries" }, type: "item" }, { id: "6F00B67DC3336981", type: "xp", xp: 25 }]
 			shape: "journal"
 			size: 1.27d
-			tasks: [{ count: 1L, id: "6E0050F3DDEAB0EF", item: { count: 1, id: "thoughtworks:engineer_note_01" }, type: "item" }]
+			tasks: [{ advancement: "thoughtworks:quest/read_note_01", criterion: "", icon: { count: 1, id: "thoughtworks:engineer_note_01" }, id: "6E0050F3DDEAB0EF", type: "advancement" }]
 			x: 4.942d
 			y: 1.243d
 		}
