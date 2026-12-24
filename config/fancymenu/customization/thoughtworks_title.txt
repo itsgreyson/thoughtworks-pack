@@ -3,7 +3,7 @@ type = fancymenu_layout
 layout-meta {
   identifier = title_screen
   render_custom_elements_behind_vanilla = false
-  last_edited_time = 1796597482196
+  last_edited_time = 1798084800000
   is_enabled = true
   randommode = false
   randomgroup = 1
@@ -13,7 +13,7 @@ layout-meta {
 
 menu_background {
   background_type = image
-  image_path = [source:local]/config/fancymenu/assets/thoughtworks/background.apng
+  image_path = [source:local]/config/fancymenu/assets/thoughtworks/menu_bg.png
   slide = false
   repeat_texture = false
   parallax = false
@@ -27,13 +27,13 @@ customization {
 
 customization {
   action = setscale
-  scale = 2
+  scale = 3
 }
 
 customization {
   action = autoscale
-  basewidth = 1440
-  baseheight = 810
+  basewidth = 1920
+  baseheight = 1080
 }
 
 element {
@@ -41,10 +41,24 @@ element {
   instance_identifier = tw_logo
   source = [source:local]/config/fancymenu/assets/thoughtworks/logo.png
   anchor_point = top-left
-  x = 30
-  y = 34
-  width = 330
-  height = 60
+  x = 22
+  y = 36
+  width = 248
+  height = 45
+  stay_on_screen = true
+  repeat_texture = false
+  image_tint = #FFFFFF
+}
+
+element {
+  element_type = image
+  instance_identifier = tw_divider
+  source = [source:local]/config/fancymenu/assets/thoughtworks/divider.png
+  anchor_point = top-left
+  x = 54
+  y = 187
+  width = 184
+  height = 1
   stay_on_screen = true
   repeat_texture = false
   image_tint = #FFFFFF
@@ -54,65 +68,131 @@ vanilla_button {
   element_type = vanilla_button
   instance_identifier = mc_titlescreen_singleplayer_button
   anchor_point = top-left
-  x = 36
-  y = 112
-  width = 160
+  x = 54
+  y = 107
+  width = 184
   height = 20
   stay_on_screen = true
-  is_hidden = false
+  backgroundnormal = [source:local]/config/fancymenu/assets/thoughtworks/button.png
+  backgroundhovered = [source:local]/config/fancymenu/assets/thoughtworks/button_hover.png
+  nine_slice_custom_background = true
+  nine_slice_border_x = 1
+  nine_slice_border_y = 1
+  label_base_color = #F3E6CD
+  label_hover_color = #241B13
+  label_shadow = false
   navigatable = true
+  is_hidden = false
 }
 
 vanilla_button {
   element_type = vanilla_button
   instance_identifier = mc_titlescreen_multiplayer_button
   anchor_point = top-left
-  x = 36
-  y = 136
-  width = 160
+  x = 54
+  y = 132
+  width = 184
   height = 20
   stay_on_screen = true
-  is_hidden = false
+  backgroundnormal = [source:local]/config/fancymenu/assets/thoughtworks/button.png
+  backgroundhovered = [source:local]/config/fancymenu/assets/thoughtworks/button_hover.png
+  nine_slice_custom_background = true
+  nine_slice_border_x = 1
+  nine_slice_border_y = 1
+  label_base_color = #F3E6CD
+  label_hover_color = #241B13
+  label_shadow = false
   navigatable = true
+  is_hidden = false
+}
+
+element {
+  element_type = custom_button
+  instance_identifier = tw_join
+  label = Join the server
+  button_element_executable_block_identifier = tw_join_block
+  [executable_block:tw_join_block][type:generic] = [executables:tw_join_action;]
+  [executable_action_instance:tw_join_action][action_type:joinserver] = tw.greyson.cc
+  anchor_point = top-left
+  x = 54
+  y = 157
+  width = 184
+  height = 20
+  stay_on_screen = true
+  backgroundnormal = [source:local]/config/fancymenu/assets/thoughtworks/button.png
+  backgroundhovered = [source:local]/config/fancymenu/assets/thoughtworks/button_hover.png
+  nine_slice_custom_background = true
+  nine_slice_border_x = 1
+  nine_slice_border_y = 1
+  label_base_color = #F3E6CD
+  label_hover_color = #241B13
+  label_shadow = false
+  navigatable = true
+  is_hidden = false
 }
 
 vanilla_button {
   element_type = vanilla_button
   instance_identifier = forge_titlescreen_mods_button
   anchor_point = top-left
-  x = 36
-  y = 160
-  width = 160
+  x = 54
+  y = 198
+  width = 89
   height = 20
   stay_on_screen = true
-  is_hidden = false
+  backgroundnormal = [source:local]/config/fancymenu/assets/thoughtworks/button.png
+  backgroundhovered = [source:local]/config/fancymenu/assets/thoughtworks/button_hover.png
+  nine_slice_custom_background = true
+  nine_slice_border_x = 1
+  nine_slice_border_y = 1
+  label_base_color = #F3E6CD
+  label_hover_color = #241B13
+  label_shadow = false
   navigatable = true
+  is_hidden = false
 }
 
 vanilla_button {
   element_type = vanilla_button
   instance_identifier = mc_titlescreen_options_button
   anchor_point = top-left
-  x = 36
-  y = 184
-  width = 160
+  x = 149
+  y = 198
+  width = 89
   height = 20
   stay_on_screen = true
-  is_hidden = false
+  backgroundnormal = [source:local]/config/fancymenu/assets/thoughtworks/button.png
+  backgroundhovered = [source:local]/config/fancymenu/assets/thoughtworks/button_hover.png
+  nine_slice_custom_background = true
+  nine_slice_border_x = 1
+  nine_slice_border_y = 1
+  label_base_color = #F3E6CD
+  label_hover_color = #241B13
+  label_shadow = false
   navigatable = true
+  is_hidden = false
+  label = Options
 }
 
 vanilla_button {
   element_type = vanilla_button
   instance_identifier = mc_titlescreen_quit_button
   anchor_point = top-left
-  x = 36
-  y = 214
-  width = 160
+  x = 54
+  y = 223
+  width = 184
   height = 20
   stay_on_screen = true
-  is_hidden = false
+  backgroundnormal = [source:local]/config/fancymenu/assets/thoughtworks/button.png
+  backgroundhovered = [source:local]/config/fancymenu/assets/thoughtworks/button_hover.png
+  nine_slice_custom_background = true
+  nine_slice_border_x = 1
+  nine_slice_border_y = 1
+  label_base_color = #F3E6CD
+  label_hover_color = #241B13
+  label_shadow = false
   navigatable = true
+  is_hidden = false
 }
 
 vanilla_button {

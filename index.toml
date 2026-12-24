@@ -56,19 +56,35 @@ hash = "e0414b404d0d33d83f5b67f96fb0004ba6657bb9ba446a841ad39d2e2eb12d1f"
 
 [[files]]
 file = "config/drippyloadingscreen/options.txt"
-hash = "07093545c663dd66126132c4089b4695fbd7e50677e1fd532aea934ff0383b17"
+hash = "2b208c50f099c041d7f6ffd3c2aff8a8d5a13d162ce118729c92914404d9f9a8"
 
 [[files]]
-file = "config/fancymenu/assets/thoughtworks/background.apng"
-hash = "a5e1bc1b29979b2ab54bdf2f482d03c16566f5a44caf075738a155a721a216d8"
+file = "config/fancymenu/assets/thoughtworks/bar_back.png"
+hash = "e384dea0f324df678a266977d379ec1749e0e3212a41ac7130eeaa4ca42bf4e6"
+
+[[files]]
+file = "config/fancymenu/assets/thoughtworks/button.png"
+hash = "681489ebe21105c25b8d8a6a4d19b227cc03f259711ff521b8713580e241f8d2"
+
+[[files]]
+file = "config/fancymenu/assets/thoughtworks/button_hover.png"
+hash = "f7ca83577d371d0850d5c1edf0853321a4051ee54b06b707a15628922c04d44e"
+
+[[files]]
+file = "config/fancymenu/assets/thoughtworks/divider.png"
+hash = "56f4b99e8145fde0b576808c0886f0b218976faf590700810c3cb860b36ab188"
 
 [[files]]
 file = "config/fancymenu/assets/thoughtworks/loading_bg.png"
-hash = "6bf4028ddcebf7cc5127a03bbb875d6e8b4bb7df78ae473daf77180911c4069d"
+hash = "ddc69006b58a69a62595312cf8de7a92cc7db08b772f566a894170f2d9a53922"
 
 [[files]]
 file = "config/fancymenu/assets/thoughtworks/logo.png"
 hash = "4ecb1cb97723dec6256afd93ba3c790aecb98965bd6244ee01dea14e31a2364b"
+
+[[files]]
+file = "config/fancymenu/assets/thoughtworks/menu_bg.png"
+hash = "a531c9af5839e41aa84341dd7be80e13e96eea8a059aaea130ca2211e5754abb"
 
 [[files]]
 file = "config/fancymenu/customizablemenus.txt"
@@ -76,11 +92,11 @@ hash = "8e15b8fdd11e054e25d49c37ce6a448807a7e6e34f9c3b46dc4d222aa0aca44b"
 
 [[files]]
 file = "config/fancymenu/customization/thoughtworks_loading.txt"
-hash = "09169be5d305da9a923ff063557bd0af06dcd4ae9c6b2c9fa65c6c46963b5c01"
+hash = "5b31a7d1184206b7590fdd588ef9ab1e6263c6ba801e7fe521f30be5e23252e6"
 
 [[files]]
 file = "config/fancymenu/customization/thoughtworks_title.txt"
-hash = "897ea29e18cddb5d9da8129ef0d3f9f8d61c318b3a4678efaf3a7edfe6fb05a6"
+hash = "8a64504beb47c7d1163c4a82e7689dc115e22e500912dbc4739acd2aa99e7731"
 
 [[files]]
 file = "config/fancymenu/options.txt"

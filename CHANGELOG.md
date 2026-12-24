@@ -5,6 +5,14 @@ pack update; "reload" entries are live without one unless they say so. Times are
 
 On every deploy: add the entry here, update ROADMAP.md ("coming next") and FEATURES.md if a headline feature changed, then run `python3 tools/site/build_updates.py` and ship `deploy/site/updates.html` to the website (tw.greyson.cc/updates).
 
+## 2026-12-24 04:40 UTC · update · New main menu and loading screen
+
+No server restart. Relaunch the game to get it.
+
+- New main menu and loading screen: the Cortex Forge in the ruined lab at sunrise (background art is AI-generated).
+- New "Join the server" button on the main menu.
+- The old animated menu background is gone, which saves memory at the menu.
+
 ## 2026-12-23 19:56 UTC · restart · core 0.1.103 · Dodge roll
 
 - New: a dodge roll. Press ` (the key left of 1, rebindable in Controls under Thoughtworks) to roll 3 blocks the way you
