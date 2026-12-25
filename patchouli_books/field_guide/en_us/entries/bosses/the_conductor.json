@@ -1,0 +1,14 @@
+{
+  "name": "entity.thoughtworks.rod_boss",
+  "icon": "thoughtworks:rod_boss_core",
+  "category": "patchouli:bosses",
+  "advancement": "thoughtworks:field_guide/the_conductor",
+  "sortnum": 85,
+  "secret": true,
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "$(o)Brann:$() It plants its rods and runs the current between them, so mind the lines. When it goes home to drink, break what feeds it."
+    }
+  ]
+}

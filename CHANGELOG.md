@@ -5,6 +5,14 @@ pack update; "reload" entries are live without one unless they say so. Times are
 
 On every deploy: add the entry here, update ROADMAP.md ("coming next") and FEATURES.md if a headline feature changed, then run `python3 tools/site/build_updates.py` and ship `deploy/site/updates.html` to the website (tw.greyson.cc/updates).
 
+## 2026-12-25 23:29 UTC · restart · core 0.1.116 · Class armor, livelier bosses and the Conductor
+
+- Your class armor now shows on you, using the approved chapter 1 looks.
+- The Source Glutton, Feverwomb, Thornback and Walking Crucible fights are reworked: they keep moving, turn with you and chain attacks, and most hits are smaller.
+- New chapter 3 boss, the Conductor, out by the Nether fortresses. Its Storm Core is now needed at the Forge to finish chapter 3, and there is a new quest and Field Guide page.
+- Nether boss yards are cleared of lava and giant fungus when a boss is called. Arenas generate in new chunks only.
+- Update your pack and relaunch before joining.
+
 ## 2026-12-25 23:11 UTC · reload · Item loopholes closed
 
 - Loops that made items from nothing are closed: coal, quartz, blaze rods, thorium and netherrack no longer come back as more than you put in.

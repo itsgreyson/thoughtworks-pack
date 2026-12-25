@@ -132,7 +132,7 @@ hash = "1f3406b327143333bf6bdfc0b046815c4a853fe3eb689128977996ef601dbb48"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/03_steel_and_sparks.snbt"
-hash = "f5d6adcccb248bba6ac0430d490907f857b1f5397c8df2e998eb229ed6c610b8"
+hash = "18e7ee9274b20e269235dfcacda48570dfd4fc70e18bdcbe5dee6fb74fb49418"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/04_industrial_revolution.snbt"
@@ -160,7 +160,7 @@ hash = "4c79be07014b3b3d3384822724bcd1cc6b79cb8fb824a99271187845064101cb"
 
 [[files]]
 file = "config/ftbquests/quests/lang/en_us.snbt"
-hash = "fdb359ea52518a1a392752765609db8455e62562d73ab432e76972f28a302085"
+hash = "1999789206a8d8c4822b5f2495308f33ee177c78b83348108275ec62d8c94d5c"
 
 [[files]]
 file = "config/iceandfire/iaf-client.json"
@@ -3970,6 +3970,10 @@ file = "kubejs/data/thoughtworks/advancement/field_guide/the_chimera.json"
 hash = "faf9111f903f233088b3ecd93287aa9d53bc6bbb8a27f6f4d02b90ab8f82a573"
 
 [[files]]
+file = "kubejs/data/thoughtworks/advancement/field_guide/the_conductor.json"
+hash = "f3ec688859dc6face21725628d02486c84a80c0e6d3048e415bbef0d0c6166a7"
+
+[[files]]
 file = "kubejs/data/thoughtworks/advancement/field_guide/the_deep_dark.json"
 hash = "27cb6aad12f13a6dda771c3e316ac1354e91154b0771c0c9356b09fd74c7e900"
 
@@ -4715,7 +4719,7 @@ hash = "9c5d96a36deb93f2eb2600485fde1126d5c6770a93efac3674395018a7512392"
 
 [[files]]
 file = "kubejs/data/thoughtworks/recipe/forge/stage_03.json"
-hash = "064372ca36b98d85c0fd27e05602a26e166c40831e3727efb1577032cc897c8a"
+hash = "ba9e5622f9ad378ccdb36e1ff4e2f21275f2a9d5a4e743ed2c2fbc95e046e541"
 
 [[files]]
 file = "kubejs/data/thoughtworks/recipe/forge/stage_04.json"
@@ -6590,8 +6594,8 @@ hash = "cf08653612ce37b29ebabf07c5dfce80c493927d4cb7760d68a361738fb54d1d"
 metafile = true
 
 [[files]]
-file = "mods/thoughtworks-0.1.115.jar"
-hash = "f65e739827fa9b8732a1afe983709966a3be91c77e02927dfc7537a81d0f11e0"
+file = "mods/thoughtworks-0.1.116.jar"
+hash = "134b3846547936bc2987c3bf19d2dbcc51ad8c3db2f57e474a88a7fac48427e8"
 
 [[files]]
 file = "mods/tips.pw.toml"
@@ -6798,6 +6802,10 @@ hash = "21d91a38d19b71f148b3bedabcd1b48a4b7e53902c05530afba206086e2425ee"
 [[files]]
 file = "patchouli_books/field_guide/en_us/entries/bosses/the_chimera.json"
 hash = "1ba3f9341784e01587bf1c14df0fe8e914f12edc97d96a00cdc7a336f672db40"
+
+[[files]]
+file = "patchouli_books/field_guide/en_us/entries/bosses/the_conductor.json"
+hash = "62388d2d70e2876733ffc0e05a6765901ff22763f97a01f0982a43eb65389b37"
 
 [[files]]
 file = "patchouli_books/field_guide/en_us/entries/bosses/the_elder_guardian.json"

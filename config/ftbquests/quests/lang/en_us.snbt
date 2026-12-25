@@ -351,10 +351,12 @@
 	"quest.6D03000000000024.title": "Cultivation Soil"
 	"quest.6D03000000000025.quest_desc": ["&5Silas:&r Hazel has put a little sun hat on the controller. I dare say it suits it."]
 	"quest.6D03000000000025.title": "Cultivation Controller"
+	"quest.6D03000000000026.quest_desc": ["&7Brann:&r We quenched everything in one bath. The frame that held the rods climbed out of it. Keeps a pool by the fortresses."]
+	"quest.6D03000000000026.title": "Grounding"
 	"quest.6D03000000000030.quest_desc": ["&7Brann:&r Hot, cold, hot, cold. Same as my mood before breakfast."]
 	"quest.6D03000000000030.quest_subtitle": "Hot, cold, hot, cold"
 	"quest.6D03000000000030.title": "Tempered Plate"
-	"quest.6D030000000000FF.quest_desc": ["&7Brann:&r Keep a spare Arcane Cortex. The Forge uses yours up making the Steel Cortex, and it takes the Crucible's Living Slag too."]
+	"quest.6D030000000000FF.quest_desc": ["&7Brann:&r Keep a spare Arcane Cortex. The Forge uses yours up making the Steel Cortex, and takes the Living Slag and the Storm Core too."]
 	"quest.6D030000000000FF.quest_subtitle": "Steel Cortex"
 	"quest.6D030000000000FF.title": "Ring Ready"
 	"quest.6D04000000000001.quest_desc": ["&8Gideon:&r Asked E how much work Ring IV could take on. Wish I'd asked him how much it had already done."]
