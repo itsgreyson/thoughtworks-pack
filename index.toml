@@ -128,7 +128,7 @@ hash = "63c71a667424b5db08eb9ee5ca78c7ae1d494880dbdc02cb8428d60278d98eaa"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/02_arcane_awakening.snbt"
-hash = "aaa4a362e811358f61f56361aac3972cd4b1abedec050e93b78e9a278f61cda6"
+hash = "1f3406b327143333bf6bdfc0b046815c4a853fe3eb689128977996ef601dbb48"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/03_steel_and_sparks.snbt"
@@ -160,7 +160,7 @@ hash = "4c79be07014b3b3d3384822724bcd1cc6b79cb8fb824a99271187845064101cb"
 
 [[files]]
 file = "config/ftbquests/quests/lang/en_us.snbt"
-hash = "6c17e4f2f78cd0f2c1f169b34e44675f1af115d890ec21500082c412f860d5c3"
+hash = "d10e81fed798ef6a9f5adca02587ce2fdc71bde4312c9196f8d36c6e686f0c21"
 
 [[files]]
 file = "config/iceandfire/iaf-client.json"
@@ -555,7 +555,7 @@ hash = "395d7d8a1752682c9b46c5f5105a62b0ff1b89f54d8b65c01d0c2455b20ac579"
 
 [[files]]
 file = "kubejs/assets/thoughtworks/textures/quests/multiblocks/source_still.png"
-hash = "56cfc0b74d76cd16f7c5f1cf73a3edd7cad33be3e6627067815238b734028423"
+hash = "385f6ad1f4456629a234a2170e2411c73f61362eeb3ee1d48531b4e721f03c80"
 
 [[files]]
 file = "kubejs/assets/thoughtworks/textures/quests/team_notes/ch00_crew_rota.png"
@@ -4455,7 +4455,7 @@ hash = "11c2e0f5167f3529e870c602c25ad1ae47be6fb5f1b8cbb045282c20fcc6092b"
 
 [[files]]
 file = "kubejs/data/thoughtworks/machines/source_still.json"
-hash = "614a27fd7bc0dff6e94d9aaf6aaf5bb4f7ea5515fc689c6d9920bdf8242f21f9"
+hash = "cbf54b72cd3ec3ec3b9ae2cf395c8f407b6f9dbbf2ef1d2dd391a1ca3d6e40aa"
 
 [[files]]
 file = "kubejs/data/thoughtworks/neoforge/biome_modifier/add_livestock_gaps.json"
@@ -4630,6 +4630,18 @@ file = "kubejs/data/thoughtworks/tags/block/hatch_source_4000.json"
 hash = "133997d49ea86a089d1763f2cbf8e70cb85f406ad4ea18e7bf66971313d9ba2d"
 
 [[files]]
+file = "kubejs/data/thoughtworks/tags/block/still_copper_shingle_stairs.json"
+hash = "1e8b772e23af117b62036fb0849fb07e1c1d49379576b237c3ba18b682e7e518"
+
+[[files]]
+file = "kubejs/data/thoughtworks/tags/block/still_copper_shingles.json"
+hash = "77d5446da2e6ac797a760eaab30e946cbc3b24043e4b4cc151587a8e1cd2e35d"
+
+[[files]]
+file = "kubejs/data/thoughtworks/tags/block/still_cut_copper.json"
+hash = "938911d29e4e34e2baadefd8228eaf52ff2de22f20969daa4cf04a3800e3b8d0"
+
+[[files]]
 file = "kubejs/data/thoughtworks/tags/entity_type/boss/ch03.json"
 hash = "2cadb00e446185a3989af67a3b78b29e72b811edb4199d87f2a9b8ad9140bdd0"
 
@@ -4756,6 +4768,18 @@ hash = "dae45913d7dfce00cb71e37c81b194909a4a88673faa415888ebbd41f3483f53"
 [[files]]
 file = "kubejs/data/thoughtworks/tags/item/gate/ch15.json"
 hash = "9576c047ae7ca83a14d1ee8539b38a3181bf27151a6f13bbc50d53a716e44e10"
+
+[[files]]
+file = "kubejs/data/thoughtworks/tags/item/still_copper_shingle_stairs.json"
+hash = "1e8b772e23af117b62036fb0849fb07e1c1d49379576b237c3ba18b682e7e518"
+
+[[files]]
+file = "kubejs/data/thoughtworks/tags/item/still_copper_shingles.json"
+hash = "77d5446da2e6ac797a760eaab30e946cbc3b24043e4b4cc151587a8e1cd2e35d"
+
+[[files]]
+file = "kubejs/data/thoughtworks/tags/item/still_cut_copper.json"
+hash = "938911d29e4e34e2baadefd8228eaf52ff2de22f20969daa4cf04a3800e3b8d0"
 
 [[files]]
 file = "kubejs/data/thoughtworks/tags/worldgen/structure/outpost.json"
@@ -6442,8 +6466,8 @@ hash = "cf08653612ce37b29ebabf07c5dfce80c493927d4cb7760d68a361738fb54d1d"
 metafile = true
 
 [[files]]
-file = "mods/thoughtworks-0.1.112.jar"
-hash = "1e80755101101191e71b408e0f9e086421cdb1b5fb79a256951aa3c5e47d273f"
+file = "mods/thoughtworks-0.1.113.jar"
+hash = "8f879ebf20c6deefdb09e508d14895b1093c3c5c67d8e26a5b4020a127323b01"
 
 [[files]]
 file = "mods/tips.pw.toml"
