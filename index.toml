@@ -2402,6 +2402,10 @@ file = "kubejs/data/minecraft/loot_table/chests/woodland_mansion.json"
 hash = "6d2a9977bf9926bbb9bb0ec550a8211d01a3e862f9eb5295180dfa655e9223c3"
 
 [[files]]
+file = "kubejs/data/minecraft/loot_table/entities/iron_golem.json"
+hash = "ce3ccf2c57230bdd8aa4a147ca55deefaba6751a0e4b596a13a81e3fc224d685"
+
+[[files]]
 file = "kubejs/data/minecraft/loot_table/loot.json"
 hash = "e4b4b94ec7bd406f028d9980a8eb028f39f61a4c15bdfbd0c5a6a3418edcc08c"
 
@@ -5147,7 +5151,7 @@ hash = "92c4180692c5a0888405e0217715c011c22368f3ded8d20903fd0b178ce66cc7"
 
 [[files]]
 file = "kubejs/server_scripts/thoughtworks/04e_ore_caps.js"
-hash = "dde09f626c550ea3cc5bf4969048f970aceef7407ed593b396c7f5eda214af11"
+hash = "bab87c00e1e822170cdc6ea31477bd9803f2e345266cd0d6593f2a5b074511b0"
 
 [[files]]
 file = "kubejs/server_scripts/thoughtworks/04f_create_copper_cap.js"
@@ -5176,6 +5180,10 @@ hash = "8d7d0002e1c235e2932c4f7a03b5018b62548e8649ab005c75e8fbac1e341832"
 [[files]]
 file = "kubejs/server_scripts/thoughtworks/04o_oil_line.js"
 hash = "cb873094c71abf2364bc9ce534cd535f29d025fd514a571ee4e391b6fb1b8d30"
+
+[[files]]
+file = "kubejs/server_scripts/thoughtworks/04p_item_loops.js"
+hash = "51906012995b352cd8ed06939aa25b42cfb6e94e591188e3beb8cdbdd0d67ef9"
 
 [[files]]
 file = "kubejs/server_scripts/thoughtworks/05_advanced_table.js"

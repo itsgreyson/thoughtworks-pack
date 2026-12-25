@@ -5,6 +5,14 @@ pack update; "reload" entries are live without one unless they say so. Times are
 
 On every deploy: add the entry here, update ROADMAP.md ("coming next") and FEATURES.md if a headline feature changed, then run `python3 tools/site/build_updates.py` and ship `deploy/site/updates.html` to the website (tw.greyson.cc/updates).
 
+## 2026-12-25 23:11 UTC · reload · Item loopholes closed
+
+- Loops that made items from nothing are closed: coal, quartz, blaze rods, thorium and netherrack no longer come back as more than you put in.
+- Metal ores give about double again until chapter 6. EnderIO grinding balls still save power but no longer add output, and Oritech's gem recipes take only real clumps.
+- Mithril gives 2 scraps per ore, and Integrated Dynamics squeezers give 2 per ore.
+- Four Mystical Agriculture stone recipes (crimsite, asurine, veridium, ochrum) and Botania's Rod of Divining are gone.
+- Iron golems drop 3 to 5 iron nuggets instead of ingots. Anything you already made stays yours.
+
 ## 2026-12-25 14:46 UTC · restart · core 0.1.115 · Oil, boss pedestals and the Sentinel fight
 
 - Chapter 4 has an oil line: find a seep, build a derrick and a settling tower, and make tar cake. Four new quests, and they are required.

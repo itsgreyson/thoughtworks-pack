@@ -32,7 +32,7 @@ ServerEvents.recipes(event => {
       var id = o.item && o.item.id ? o.item.id : ''
       if (i === 0) { o.chance = 1; if (o.item) o.item.count = 1; kept.push(o) } else if (!BONUS.test(id)) kept.push(o)
     })
-    j.outputs = kept; put(r, j)
+    j.outputs = kept; j.bonus = 'none'; put(r, j) // grinding balls must not multiply ore
   })
 
   // ---- Modern Industrialization macerator, centrifuge
