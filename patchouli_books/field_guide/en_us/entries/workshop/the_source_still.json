@@ -1,0 +1,14 @@
+{
+ "name": "Cass's Source Still",
+ "icon": "modular_machinery_reborn:controller",
+ "category": "patchouli:workshop",
+ "advancement": "thoughtworks:field_guide/the_source_still",
+ "sortnum": 84,
+ "secret": true,
+ "pages": [
+  {
+   "type": "patchouli:text",
+   "text": "$(o)Cass:$() Steam and source look absolutely beautiful boiling up together through glass. You should see what it does to the light on the sourcestone. Rowan caught me lying on the floor watching it when I was supposed to be collecting the Thought Crystals. I was there when the Forge ring came out, wasn't I?$(br2)$(o)[margin, Rowan] We lost an afternoon to a hatch that could hold nearly enough source. Nearly doesn't count.$()"
+  }
+ ]
+}

@@ -1,0 +1,18 @@
+{
+ "name": "Gideon's Assembly Hall",
+ "icon": "modular_machinery_reborn:controller",
+ "category": "patchouli:workshop",
+ "advancement": "thoughtworks:field_guide/the_assembly_hall",
+ "sortnum": 86,
+ "secret": true,
+ "pages": [
+  {
+   "type": "patchouli:text",
+   "text": "$(o)Gideon:$() I wore out a good pair of boots carrying parts between benches while E made up his mind about factories. The day he finally gave me the go-ahead I had the rail down by supper. Cass asked how long I'd had the plans drawn up. Longer than I'd had the boots."
+  },
+  {
+   "type": "patchouli:text",
+   "text": "You could stand behind the yellow stripes and watch the Industrial Cores go by, every arm along the rail doing its share. Lovely sight. When we ran the Forge ring through, the lights went out clear across the yard. I told them we'd want a bigger powerhouse. I distinctly remember shouting it."
+  }
+ ]
+}

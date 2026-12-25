@@ -80,7 +80,7 @@
    "L": "minecraft:lightning_rod",
    "I": "#modular_machinery_reborn:inputbus",
    "O": "#modular_machinery_reborn:outputbus",
-   "W": "#modular_machinery_reborn:fluidinputhatch",
+   "W": "#thoughtworks:hatch_fluid_1000",
    "E": "#modular_machinery_reborn:energyinputhatch"
   }
  }

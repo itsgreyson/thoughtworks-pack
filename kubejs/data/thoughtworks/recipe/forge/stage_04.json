@@ -64,5 +64,10 @@
     "thoughtworks:osmium",
     "thoughtworks:tin"
   ],
+  "rate_lock": {
+    "window": 600,
+    "start": 0.9,
+    "hold": 0.75
+  },
   "chapter": 4
 }

@@ -156,7 +156,7 @@ hash = "4c79be07014b3b3d3384822724bcd1cc6b79cb8fb824a99271187845064101cb"
 
 [[files]]
 file = "config/ftbquests/quests/lang/en_us.snbt"
-hash = "42005d9388744f06c0147fdeb25cd32f3bbb9fb9938977e0e43e906fd62355ba"
+hash = "5ed63db4863defe2b3a60457cfde9ea561bc7ba5f1c73154c48ea1c301268ef8"
 
 [[files]]
 file = "config/iceandfire/iaf-client.json"
@@ -3818,8 +3818,16 @@ file = "kubejs/data/thoughtworks/advancement/field_guide/the_ancient_remnant.jso
 hash = "6e4178f85792d081b47088be814e21cd23d0f23404127fbae2c37a6f49a8ebc5"
 
 [[files]]
+file = "kubejs/data/thoughtworks/advancement/field_guide/the_assembly_hall.json"
+hash = "346c325112a49112948c481fe8dff029e8c6be3e08418a4630e93f812f67b904"
+
+[[files]]
 file = "kubejs/data/thoughtworks/advancement/field_guide/the_bumblezone.json"
 hash = "009d26defa9000ffba5bb886d427870d4e7087341233791bd45166f967d1b970"
+
+[[files]]
+file = "kubejs/data/thoughtworks/advancement/field_guide/the_chimera.json"
+hash = "faf9111f903f233088b3ecd93287aa9d53bc6bbb8a27f6f4d02b90ab8f82a573"
 
 [[files]]
 file = "kubejs/data/thoughtworks/advancement/field_guide/the_deep_dark.json"
@@ -3872,6 +3880,14 @@ hash = "4f6acd3db71fbab63a83ea027f805f6eb899fa967b681ef831ec13fbe0e79100"
 [[files]]
 file = "kubejs/data/thoughtworks/advancement/field_guide/the_overworld.json"
 hash = "98d955ecae3f4a3022b9367d5e61de5d393e91f01bef5b4c6e81cfb9857040d8"
+
+[[files]]
+file = "kubejs/data/thoughtworks/advancement/field_guide/the_quench_forge.json"
+hash = "b7401ceb493e4ee564cf8447297b5bcb06c7bb2d88f882b1fb4ce5c1768dcb60"
+
+[[files]]
+file = "kubejs/data/thoughtworks/advancement/field_guide/the_source_still.json"
+hash = "9d7eb8042858ebb41ed1e973e3ac66110ac88bd4c5283a61f4afac78ecb4c392"
 
 [[files]]
 file = "kubejs/data/thoughtworks/advancement/field_guide/the_twilight_forest.json"
@@ -4387,7 +4403,7 @@ hash = "7d46f921cda6517fc027fe330d2b37f7abcabcba8dc098191e464355b6d15c7e"
 
 [[files]]
 file = "kubejs/data/thoughtworks/machines/quench_forge.json"
-hash = "bcc44b8315acba716e7625d35f59eb64957ef8cccacb0e6e30a16d36d7c38cb6"
+hash = "34a1495b8abc192c107df57c098a1ac5ce893bbaaf15a8cb1ef94e55d44e58e9"
 
 [[files]]
 file = "kubejs/data/thoughtworks/machines/ring_cradle.json"
@@ -4395,7 +4411,7 @@ hash = "11c2e0f5167f3529e870c602c25ad1ae47be6fb5f1b8cbb045282c20fcc6092b"
 
 [[files]]
 file = "kubejs/data/thoughtworks/machines/source_still.json"
-hash = "f74d9ecf10db32648eb1e1492c417c9c2de1722167231070575e4825af1b8e2a"
+hash = "614a27fd7bc0dff6e94d9aaf6aaf5bb4f7ea5515fc689c6d9920bdf8242f21f9"
 
 [[files]]
 file = "kubejs/data/thoughtworks/neoforge/biome_modifier/add_livestock_gaps.json"
@@ -4527,15 +4543,15 @@ hash = "fc359a57e8fddf9855ac720178e4495f79e8716ddf148298760f8d526e5c9f74"
 
 [[files]]
 file = "kubejs/data/thoughtworks/recipe/forge/stage_02.json"
-hash = "cd462a84bea1742e92b6afcffc4b596671116ce42d1d9d09fd39b5e40b0dbaf9"
+hash = "fa4c14949103f2249faac4601644c35d75978f4a647e9cfe5e4697660f58ae0e"
 
 [[files]]
 file = "kubejs/data/thoughtworks/recipe/forge/stage_03.json"
-hash = "8d1b2d673818f2d08dc29273b566863af959ced094d848dcded80eb8a58782b5"
+hash = "dd3f83bf46e81ff4026bdc13ee58ce6aa9e3aaf54612b8c5a0bda87f911e099a"
 
 [[files]]
 file = "kubejs/data/thoughtworks/recipe/forge/stage_04.json"
-hash = "b9757c756ba96e83c147bf31593d2f782c7e1250998011110099bd6a42c8f258"
+hash = "ef8abfdb8c3a971a3aac1de23eed78da7b03e1fe166f7fa428e55a82ec81fc97"
 
 [[files]]
 file = "kubejs/data/thoughtworks/spawn_gate/early_hazards.json"
@@ -4552,6 +4568,14 @@ hash = "db54a7a3d7f6aae93e422c7271de7ee2443ff84d8305c33d20ec68197b0e28e0"
 [[files]]
 file = "kubejs/data/thoughtworks/study_cost/default.json"
 hash = "94c6bd545953629d3577f11ea534d73d13d906f31704ad25f2a398cec89b0b00"
+
+[[files]]
+file = "kubejs/data/thoughtworks/tags/block/hatch_fluid_1000.json"
+hash = "18834060b6ea086944f9bd73a833341d99c79ab27d19510b4c2e86e0459f7666"
+
+[[files]]
+file = "kubejs/data/thoughtworks/tags/block/hatch_source_4000.json"
+hash = "133997d49ea86a089d1763f2cbf8e70cb85f406ad4ea18e7bf66971313d9ba2d"
 
 [[files]]
 file = "kubejs/data/thoughtworks/tags/entity_type/boss/ch03.json"
@@ -5071,7 +5095,7 @@ hash = "0723d2fc78b9ce029df911a7923db6527c526fb6896310c0245046e3de541050"
 
 [[files]]
 file = "kubejs/startup_scripts/thoughtworks_items.js"
-hash = "e843968052790f931932f6bcf306470509b1f9e712699f2fe59679e658a09396"
+hash = "39b17bbf100bae730eb3a15cc27e28724626c71fd28203c936d079200096a2ad"
 
 [[files]]
 file = "mods/aces-spell-utils.pw.toml"
@@ -6560,6 +6584,10 @@ file = "patchouli_books/field_guide/en_us/entries/bosses/the_ancient_remnant.jso
 hash = "21d91a38d19b71f148b3bedabcd1b48a4b7e53902c05530afba206086e2425ee"
 
 [[files]]
+file = "patchouli_books/field_guide/en_us/entries/bosses/the_chimera.json"
+hash = "7450159adb50fe462987f12e42b0019224e78f24823466d2d19d654b1b5309d8"
+
+[[files]]
 file = "patchouli_books/field_guide/en_us/entries/bosses/the_elder_guardian.json"
 hash = "daeab19a45288ed0b11f402b5973f3503b9630364b490dc43989264ddd86d213"
 
@@ -7006,6 +7034,18 @@ hash = "d861466abdec159db987f189e277e56b2c4fceaeda6536787c19ce693050c373"
 [[files]]
 file = "patchouli_books/field_guide/en_us/entries/workshop/ring_cradle.json"
 hash = "4e638a70c2c390c72e777a881d1415786c107d77c9fa4e9f87d24f8948f90119"
+
+[[files]]
+file = "patchouli_books/field_guide/en_us/entries/workshop/the_assembly_hall.json"
+hash = "2c8bc16830b9a5d10dec4788d8ccf00430452e76832756f48d610cca9dc18788"
+
+[[files]]
+file = "patchouli_books/field_guide/en_us/entries/workshop/the_quench_forge.json"
+hash = "f897fcc5038a2b831079ca2535ff4c6962786345504dd048c171b6fed561d22c"
+
+[[files]]
+file = "patchouli_books/field_guide/en_us/entries/workshop/the_source_still.json"
+hash = "db89419f60cb1d74d8aa2e51c2c9c74ab7f6cf5f8f2f3dd43ad62fde9f67931a"
 
 [[files]]
 file = "servers.dat"

@@ -1,0 +1,14 @@
+{
+ "name": "The Wilden Chimera",
+ "icon": "ars_nouveau:wilden_tribute",
+ "category": "patchouli:bosses",
+ "advancement": "thoughtworks:field_guide/the_chimera",
+ "sortnum": 87,
+ "secret": true,
+ "pages": [
+  {
+   "type": "patchouli:text",
+   "text": "$(o)Mira:$() I marked the spot on my map where Rowan lit the ritual brazier. Horn, spike, wing. Funny how little room the Wilden took up in his pack and how much they wanted when they came back together. I had to draw the hill again. Pick a hill a good walk from home, and take friends. It's mean enough to go round."
+  }
+ ]
+}

@@ -181,141 +181,142 @@
 	"quest.6D010000000000FF.quest_desc": ["&6Elias's journal:&r The wheel stopped at dusk. I could still feel the Cortex ticking in my palm.", "For a while I sat there and let it. E."]
 	"quest.6D010000000000FF.quest_subtitle": "Kinetic Cortex"
 	"quest.6D010000000000FF.title": "Ring Ready"
-	"quest.6D02000000000001.quest_desc": ["Ring II needs FE from a Crafts & Additions alternator and Ars source from jars nearby, together for a good while.", "Power: a steam engine spins an alternator. Source: Ars Nouveau jars and source links.", "&6Elias:&r I can hear the ring humming through the soles of my boots."]
+	"quest.6D02000000000001.quest_desc": ["&6Elias:&r I can hear Ring II humming through the soles of my boots. I'd forgotten how that tickles."]
 	"quest.6D02000000000001.title": "Forge Brief: Ring II"
-	"quest.6D02000000000002.quest_desc": ["Alloy copper and tin into bronze in a Create mixer, no heat. Press the ingots into sheets with a Create Mechanical Press.", "The Source Still controller and its fluid hatch need the sheets; the burner, boiler and engine take bronze or brass sheets.", "&7Brann:&r Bronze. Handsome stuff. Cass has already called dibs on it."]
+	"quest.6D02000000000002.quest_desc": ["&7Brann:&r Bronze. Handsome stuff. Cass has already called dibs on it."]
 	"quest.6D02000000000002.title": "Bronze"
-	"quest.6D02000000000003.quest_desc": ["The bronze burner heats the boiler with normal fuel. No Nether items needed.", "&bCass:&r Brann says the burner roars. I think it purrs."]
+	"quest.6D02000000000003.quest_desc": ["&bCass:&r Brann says the burner roars. I think it purrs."]
 	"quest.6D02000000000003.title": "Bronze Burner"
-	"quest.6D02000000000004.quest_desc": ["The boiler takes water and makes steam when heated by the burner.", "&bCass:&r Lovely curve on that boiler. Shame about the dent. That was me."]
+	"quest.6D02000000000004.quest_desc": ["&bCass:&r Lovely curve on that boiler. Shame about the dent. That was me."]
 	"quest.6D02000000000004.title": "Bronze Boiler"
-	"quest.6D02000000000005.quest_desc": ["A steam engine and flywheel turn steam into rotation.", "&bCass:&r There's a lovely little kick when the engine wakes up."]
+	"quest.6D02000000000005.quest_desc": ["&bCass:&r There's a lovely little kick when the engine wakes up. Nearly had my hat off."]
 	"quest.6D02000000000005.title": "Steam Engine"
-	"quest.6D02000000000006.quest_desc": ["Create Crafts and Additions turns rotation into FE.", "&8Tobias:&r The needle moved. I have been waiting a long time to write that."]
+	"quest.6D02000000000006.quest_desc": ["&3Tobias:&r The needle moved. I have been waiting a long time to write that."]
 	"quest.6D02000000000006.title": "First Power"
-	"quest.6D02000000000007.quest_desc": ["Store FE in a capacitor and drive machines with an electric motor.", "&8Tobias:&r Cass named the motor. I am still trying to get it entered in the ledger."]
+	"quest.6D02000000000007.quest_desc": ["&3Tobias:&r Cass has named the motor. I'm running out of room in the ledger for her spelling of it."]
 	"quest.6D02000000000007.title": "Capacitor and Motor"
 	"quest.6D02000000000008.quest_desc": ["&bCass:&r Funny how quiet the wire is after all that racket at the engine."]
 	"quest.6D02000000000008.title": "Power Line"
-	"quest.6D02000000000009.quest_desc": ["Craft the Novice Spell Book: a book plus an iron shovel, pickaxe, axe and sword.", "&5Silas:&r My old spell book still falls open at the page I got wrong."]
+	"quest.6D02000000000009.quest_desc": ["&5Silas:&r My old spell book still falls open at the page I got wrong."]
 	"quest.6D02000000000009.title": "Novice Spell Book"
-	"quest.6D0200000000000A.quest_desc": ["Imbue amethyst shards or lapis in an Imbuement Chamber to make source gems.", "&5Silas:&r There is a little of the evening sky caught in that gem."]
+	"quest.6D0200000000000A.quest_desc": ["&5Silas:&r There's a little of the evening sky caught in that gem."]
 	"quest.6D0200000000000A.title": "Source Gems"
-	"quest.6D0200000000000B.quest_desc": ["A jar stores plenty of source. The Forge draws source from jars close to the core.", "&5Silas:&r The light in the jar leans towards me when I speak."]
+	"quest.6D0200000000000B.quest_desc": ["&5Silas:&r The light in the jar leans towards me when I speak."]
 	"quest.6D0200000000000B.title": "Source Jar"
-	"quest.6D0200000000000C.quest_desc": ["Source links feed jars from crops or potions.", "&8Tobias:&r Silas calls it a link. I would dearly like to know where it ends."]
+	"quest.6D0200000000000C.quest_desc": ["&3Tobias:&r Silas calls it a link. I would dearly like to know where it ends."]
 	"quest.6D0200000000000C.title": "A Source Link"
-	"quest.6D0200000000000D.quest_desc": ["Relays send source between jars and machines.", "&5Silas:&r The relays remind me of children whispering down a pew."]
+	"quest.6D0200000000000D.quest_desc": ["&5Silas:&r The relays remind me of children whispering down a pew."]
 	"quest.6D0200000000000D.title": "Relays"
-	"quest.6D0200000000000E.quest_desc": ["Optional: a Starbuncle Wheel turns a starbuncle into rotation, linking source and Create. Needs a Starbuncle Token.", "&bCass:&r That little fellow looks considerably happier in his wheel than I do at my crank."]
+	"quest.6D0200000000000E.quest_desc": ["&bCass:&r That little fellow looks considerably happier in his wheel than I do at my crank."]
 	"quest.6D0200000000000E.title": "Ars Creo Bridge (optional)"
 	"quest.6D0200000000000F.quest_desc": ["&2Hazel:&r The source line runs past my kitchen window. Lovely light to wash up by."]
 	"quest.6D0200000000000F.title": "Source Line"
-	"quest.6D02000000000010.quest_desc": ["Cass found that hot steam carries source better than any relay. Her Still boils it through a glass column until the crystal and the ring form inside. It makes every Thought Crystal and Forge Ring II.", "", "{image:thoughtworks:textures/quests/multiblocks/source_still.png width:150 height:100 align:center}", "Craft the controller to begin: the recipe is in JEI (search \"Source Still\").", "Floor: a sourcestone rim around large sourcestone bricks. On each corner a bronze burner with bronze boilers stacked on it, capped with sourcestone. In the middle a source jar with glass blocks above it and sourcestone on top.", "Front row: the controller in the middle, an input bus to its left and an output bus to its right (as you look at its face). Back row, left to right from the front: an input bus, a source input hatch and a fluid input hatch.", "Auto-build: place the controller, open it and use the Structure Placer tab. It builds the frame from the blocks in your inventory and tells you in chat which block it couldn't find. JEI's multiblock page shows a 3D preview. A rotating block may need turning with a wrench afterwards.", "&dRowan's margin note:&r Cass insists it is a still. I have seen less ambitious cathedrals."]
+	"quest.6D02000000000010.quest_desc": ["&dRowan:&r Cass insists it's a still. I've seen less ambitious cathedrals.", "{image:thoughtworks:textures/quests/multiblocks/source_still.png width:150 height:100 align:center}"]
 	"quest.6D02000000000010.quest_subtitle": "Steam meets source"
 	"quest.6D02000000000010.title": "Cass's Source Still"
-	"quest.6D02000000000011.quest_desc": ["Make a Thought Crystal in the Still: source gems, an electron tube and polished rose quartz in the buses, with source and steam in the hatches. It is the heart of Ring II.", "&5Silas:&r I held the crystal and remembered a garden I have never visited."]
+	"quest.6D02000000000011.quest_desc": ["&5Silas:&r I held the crystal and remembered a garden I've never visited."]
 	"quest.6D02000000000011.title": "Thought Crystal"
-	"quest.6D02000000000012.quest_desc": ["Craft a Warp Stone from an ender pearl, source gems and a Thought Crystal.", "It is the first piece of the waystone road. Full waystones are next."]
+	"quest.6D02000000000012.quest_desc": ["&9Mira:&r Funny little thing to carry in your pocket. A way home."]
 	"quest.6D02000000000012.title": "Warp Stone"
-	"quest.6D02000000000013.quest_desc": ["Build Forge Ring II in the Still: the Ring II parts plus a Thought Crystal, with source and steam. Then install it on the core.", "The Forge won't run it until your team has read Note 02."]
+	"quest.6D02000000000013.quest_desc": ["&bCass:&r Ring II came out of the Still looking lovely. The Forge won't run it till we've read Note 02."]
 	"quest.6D02000000000013.title": "Forge Ring II"
-	"quest.6D02000000000014.quest_desc": ["Use Note 02 (you got it with the Kinetic Cortex). The engineer's second voice is quieter.", "Keep it. The Forge needs the team to have read it."]
+	"quest.6D02000000000014.quest_desc": ["&6Elias:&r Note 02 came with the Kinetic Cortex. Read it for me, will you? My voice gets rather quiet there."]
 	"quest.6D02000000000014.title": "Note 02"
-	"quest.6D02000000000015.quest_desc": ["Iron's Spells arrives. The Scroll Forge writes spells to scrolls.", "&5Silas:&r Brann was rather disappointed when he saw what passes for a forge in my trade."]
+	"quest.6D02000000000015.quest_desc": ["&5Silas:&r Brann was rather disappointed when he saw what passes for a forge in my trade."]
 	"quest.6D02000000000015.title": "Scroll Forge"
-	"quest.6D02000000000016.quest_desc": ["Craft common ink: ink sac, glass bottle and a source gem, shapeless. Common ink writes common spells.", "&5Silas:&r Common ink, they call it. My cuffs have taken quite a liking to it."]
+	"quest.6D02000000000016.quest_desc": ["&5Silas:&r Common ink, they call it. My cuffs have taken quite a liking to it."]
 	"quest.6D02000000000016.title": "Common Ink"
-	"quest.6D02000000000017.quest_desc": ["Inscribe a common scroll. Try a ward or a lightning bolt.", "&5Silas:&r My handwriting improves considerably when the words might catch fire."]
+	"quest.6D02000000000017.quest_desc": ["&5Silas:&r My handwriting improves considerably when the words might catch fire."]
 	"quest.6D02000000000017.title": "A First Scroll"
-	"quest.6D02000000000018.quest_desc": ["Wandering Magician robes: a leather chestplate plus arcane essence, which you imbue from a source gem, amethyst and glowstone dust.", "See the Armory for the full set."]
+	"quest.6D02000000000018.quest_desc": ["&9Mira:&r Lovely robes for wandering in. Silas looked quite pained when I mentioned the mud."]
 	"quest.6D02000000000018.title": "Wandering Magician"
-	"quest.6D02000000000019.quest_desc": ["Threads add perks to Ars armor at an Alteration Table.", "&7Brann:&r Never thought I'd be asking a tailor to look at my breastplate."]
+	"quest.6D02000000000019.quest_desc": ["&7Brann:&r Never thought I'd be asking a tailor to look at my breastplate."]
 	"quest.6D02000000000019.title": "Armor Threads"
-	"quest.6D0200000000001A.quest_desc": ["&6Elias:&r The starbuncle has taken a shine to my pocket watch. The feeling is mutual.", "A Dominion Wand sets where it picks up and drops off."]
+	"quest.6D0200000000001A.quest_desc": ["&6Elias:&r The starbuncle has taken a shine to my pocket watch. The feeling is mutual."]
 	"quest.6D0200000000001A.title": "A Starbuncle"
-	"quest.6D0200000000001B.quest_desc": ["Cooking for Blockheads kitchen: fridge, counters and a connected pantry.", "Optional. See the Kitchen chapter."]
+	"quest.6D0200000000001B.quest_desc": ["&2Hazel:&r I've put my pantry notes in the kitchen pages. Somebody's been reading them with jam on their fingers."]
 	"quest.6D0200000000001B.title": "Kitchen Chapter"
-	"quest.6D0200000000001C.quest_desc": ["Arcane robes and Wandering Magician sets are in the Armory.", "Optional."]
+	"quest.6D0200000000001C.quest_desc": ["&9Mira:&r The robes are in the Armory pages. Silas made me redraw the sleeves."]
 	"quest.6D0200000000001C.title": "Armory Chapter"
 	"quest.6D0200000000001D.quest_desc": ["The source came up through the ground and out of the air. Silas held a jar out in the rain.", "The rain stopped at the lip of the jar. It hung there. E."]
 	"quest.6D0200000000001D.title": "Engineer's Journal: Source"
 	"quest.6D0200000000001E.quest_desc": ["Cass let the boiler go cold. We sat on the steps and listened to the pipes ticking.", "She tapped a tune on the railing. The pipes tapped it back. E."]
 	"quest.6D0200000000001E.title": "Engineer's Journal: Steam"
-	"quest.6D0200000000001F.quest_desc": ["The Imbuement Chamber turns amethyst or lapis into source gems.", "&5Silas:&r The chamber sings in a key I cannot quite hum back."]
-	"quest.6D0200000000001F.quest_subtitle": "Polished rose quartz"
+	"quest.6D0200000000001F.quest_desc": ["&5Silas:&r The chamber sings in a key I can't quite hum back."]
+	"quest.6D0200000000001F.quest_subtitle": "An elusive tune"
 	"quest.6D0200000000001F.title": "Imbuement Chamber"
-	"quest.6D02000000000020.quest_desc": ["Ring II is made in the Still around a Thought Crystal. Gather its parts: a precision mechanism, an electric motor, a relay, an advanced prism, a handy haversack, common ink and source gem blocks.", "&5Silas:&r Cass and I have our work laid out together. I can scarcely tell whose is whose."]
-	"quest.6D02000000000020.quest_subtitle": "Pedestal by pedestal"
+	"quest.6D02000000000020.quest_desc": ["&5Silas:&r Cass and I have our work laid out together. I can scarcely tell whose is whose."]
+	"quest.6D02000000000020.quest_subtitle": "A shared workbench"
 	"quest.6D02000000000020.title": "Ring II Parts"
-	"quest.6D02000000000022.quest_desc": ["Build the frame. The fluid hatch comes from bronze sheets, fluid pipes and a fluid tank; the source hatch from a relay, sourcestone, a source jar and a brass casing. Make new item buses: keep the Ring Cradle whole, it makes every Empty Cortex Shell.", "A source hatch must hold a whole recipe's source at once, so the Still uses a big hatch. Pipe steam from any bronze boiler into the fluid hatch.", "&bCass:&r I drew the frame on a napkin. Hazel would like her napkin back."]
-	"quest.6D02000000000022.quest_subtitle": "Four boilers and a glass heart"
+	"quest.6D02000000000022.quest_desc": ["&bCass:&r I drew the frame on a napkin. Hazel would like her napkin back."]
+	"quest.6D02000000000022.quest_subtitle": "A glass heart"
 	"quest.6D02000000000022.title": "Frame and Ports"
-	"quest.6D02000000000023.quest_desc": ["&8Cass:&r Three kinds of wilden walk the wild: hunter, stalker, guardian. Each leaves a trophy. Bring me one of each.", "The chapter will not close without all three."]
+	"quest.6D02000000000023.quest_desc": ["&bCass:&r Wilden hunter, stalker, guardian. Lovely names. I'd have liked a little more time to tell them apart."]
 	"quest.6D02000000000023.title": "The Wilden Hunt"
-	"quest.6D02000000000024.quest_desc": ["&8Cass:&r Put all three trophies to the Wilden ritual. Do it far from home: it eats the ground around the brazier.", "The chapter will not close without it, and it is mean. Bring friends. The tribute it leaves is the archmage's favourite coin."]
+	"quest.6D02000000000024.quest_desc": ["&bCass:&r Do the Wilden ritual well away from home. The Chimera's quite a sight, but the ritual tears up the ground around the brazier."]
 	"quest.6D02000000000024.title": "The Chimera"
-	"quest.6D02000000000040.quest_desc": ["A waystone is built around a Warp Stone. Set one at home and another where you will be spending your time.", "&dMira:&r I like a waystone with moss on it. Means somebody knew this road before me."]
+	"quest.6D02000000000040.quest_desc": ["&9Mira:&r I like a waystone with moss on it. Means somebody knew this road before me."]
 	"quest.6D02000000000040.title": "Waystones"
-	"quest.6D020000000000FF.quest_desc": ["Install Ring II and give the Forge an Empty Cortex Shell and your Kinetic Cortex (the new mind is written over the old). Run power and source together until the cortex forms.", "Take the Arcane Cortex. Chapter 3 starts here."]
+	"quest.6D020000000000FF.quest_desc": ["&6Elias:&r The Forge writes the Arcane Cortex over the Kinetic Cortex. Keep a spare. I'd miss that little tick."]
+	"quest.6D020000000000FF.quest_subtitle": "Arcane Cortex"
 	"quest.6D020000000000FF.title": "Ring Ready"
-	"quest.6D03000000000001.quest_desc": ["&cBrann's margin note:&r Been waiting for the Forge to ask me a proper question about steel.", "Note 03 is in a Nether fortress. Shift-use the core for exact rates."]
+	"quest.6D03000000000001.quest_desc": ["&7Brann:&r Been waiting for the Forge to ask me a proper question about steel."]
 	"quest.6D03000000000001.title": "Forge Brief: Ring III"
-	"quest.6D03000000000002.quest_desc": ["Grind coal to dust, then spin the dust in an Oritech Centrifuge until it comes out as carbon fibre.", "&cBrann's bench note:&r Carbon fibre. Looks like something Hazel would pick off her apron."]
+	"quest.6D03000000000002.quest_desc": ["&7Brann:&r Carbon fibre. Looks like something Hazel would pick off her apron."]
 	"quest.6D03000000000002.title": "Carbon"
-	"quest.6D03000000000003.quest_desc": ["Build a Foundry and feed it blocks of iron and blocks of coal. Steel is the metal of this chapter: plates, rods, the Quench Forge and Ring III all need it.", "&cBrann's scrawl:&r That's the colour I was after. Knew I'd know it when I saw it."]
+	"quest.6D03000000000003.quest_desc": ["&7Brann:&r That's the colour I was after. Knew I'd know it when I saw it."]
 	"quest.6D03000000000003.title": "Steel"
-	"quest.6D03000000000004.quest_desc": ["The Oritech Wrench rotates and picks up machines. Machine cores are the hearts of the big multiblocks."]
+	"quest.6D03000000000004.quest_desc": ["&7Brann:&r E calls the core the heart of the machine. Reckon that makes me the doctor with the wrench."]
 	"quest.6D03000000000004.title": "Wrench and Cores"
-	"quest.6D03000000000005.quest_desc": ["A generator on the line, energy pipes to carry it. A Crafts and Additions alternator works too.", "&3Tobias:&r Brann asked if I could measure lightning. I thought he was joking."]
+	"quest.6D03000000000005.quest_desc": ["&3Tobias:&r Brann asked if I could measure lightning. I thought he was joking."]
 	"quest.6D03000000000005.title": "First Current"
-	"quest.6D03000000000006.quest_desc": ["Crush Thought Crystals in the Oritech Pulverizer or an EnderIO SAG Mill for neural dust."]
+	"quest.6D03000000000006.quest_desc": ["&7Brann:&r Got neural dust in my beard. E's asked me to be careful what I think about."]
 	"quest.6D03000000000006.title": "Neural Dust"
-	"quest.6D03000000000007.quest_desc": ["EnderIO's Alloy Smelter makes conductive alloy, and the synaptic alloy that comes next."]
+	"quest.6D03000000000007.quest_desc": ["&7Brann:&r Good heat off that smelter. Boots were dry by the time the alloy came out."]
 	"quest.6D03000000000007.title": "Alloy Smelter"
-	"quest.6D03000000000008.quest_desc": ["Alloy steel and neural dust into Synaptic Alloy."]
+	"quest.6D03000000000008.quest_desc": ["&7Brann:&r E asked me what I thought of the alloy. Then he asked the alloy."]
 	"quest.6D03000000000008.title": "Synaptic Alloy"
-	"quest.6D03000000000009.quest_desc": ["Press synaptic alloy into plates with a Create press. Steel Frames, circuits and waystones all use them."]
+	"quest.6D03000000000009.quest_desc": ["&7Brann:&r Lovely ring to that plate. Been tapping it with my knuckle all morning."]
 	"quest.6D03000000000009.title": "Synaptic Plates"
-	"quest.6D0300000000000A.quest_desc": ["Sequenced assembly on a synaptic plate. Mekanism wants these next chapter, so set up a line."]
+	"quest.6D0300000000000A.quest_desc": ["&6Elias:&r Brann's left a thumbprint across the circuit. It looks remarkably like the rest of the drawing."]
 	"quest.6D0300000000000A.title": "Basic Neural Circuit"
-	"quest.6D0300000000000B.quest_desc": ["&cBrann's furnace log:&r Good draw today. Can hear the fire right across camp."]
+	"quest.6D0300000000000B.quest_desc": ["&7Brann:&r Good draw today. Can hear the fire right across camp."]
 	"quest.6D0300000000000B.title": "Stoke the Furnace"
-	"quest.6D0300000000000C.quest_desc": ["Light a portal and step through. The Nether opened when your team finished Ring II.", "Brann made camp out here. He wrote that the heat saved him the trouble of lighting a fire."]
+	"quest.6D0300000000000C.quest_desc": ["&7Brann:&r Made camp in the Nether. Saved me the trouble of lighting a fire. Could do with somewhere cool to sit."]
 	"quest.6D0300000000000C.title": "Into the Nether"
-	"quest.6D0300000000000D.quest_desc": ["Brann made camp by a Nether fortress. Search fortress chests for Note 03 (and maybe his old sketch). In the Nether the compass points to the nearest one.", "Use the note: the Forge won't run Ring III until your team has read it."]
+	"quest.6D0300000000000D.quest_desc": ["&7Brann:&r Left Note 03 in a Nether fortress chest. The Forge won't run Ring III till you've read it."]
 	"quest.6D0300000000000D.title": "Note 03"
-	"quest.6D0300000000000F.quest_desc": ["Defeat the Ferrous Wroughtnaut in its wrought chamber (overworld, underground). It always drops its axe: the Forge takes it for Ring III.", "&cBrann's field sketch:&r Whoever made that knight had a lovely hand with a rivet."]
+	"quest.6D0300000000000F.quest_desc": ["&7Brann:&r The Ferrous Wroughtnaut's in a wrought chamber underground in the Overworld. Lovely hand with a rivet, whoever made him."]
 	"quest.6D0300000000000F.title": "The Iron Knight"
-	"quest.6D03000000000010.quest_desc": ["&cBrann's scrawl on the sketch:&r Quite pleased with the hammer. Drew it from the good side.", "", "{image:thoughtworks:textures/quests/multiblocks/quench_forge.png width:150 height:100 align:center}"]
+	"quest.6D03000000000010.quest_desc": ["&7Brann:&r Might find my sketch in a Nether fortress chest. Quite pleased with the hammer. Drew it from the good side.", "{image:thoughtworks:textures/quests/multiblocks/quench_forge.png width:150 height:100 align:center}"]
 	"quest.6D03000000000010.title": "Brann's Quench Forge (sketch)"
-	"quest.6D03000000000011.quest_desc": ["&cBrann's label on the controller:&r Cass, that scorch mark was there when I got it."]
+	"quest.6D03000000000011.quest_desc": ["&7Brann:&r Cass, that scorch mark was there when I got it."]
 	"quest.6D03000000000011.title": "Forge Controller"
-	"quest.6D03000000000012.quest_desc": ["Build the frame: iron plating rim, brick hearth with a nether brick core, machine plating posts, a girder gantry, three copper casings under a lightning rod.", "Ports on the front row: an item input bus, an output bus, a fluid hatch for water and an energy input hatch.", "&cBrann's margin note:&r Ports look a bit crooked on paper. Paper's crooked."]
+	"quest.6D03000000000012.quest_desc": ["&7Brann:&r Ports look a bit crooked on paper. Paper's crooked."]
 	"quest.6D03000000000012.title": "Frame and Ports"
-	"quest.6D03000000000013.quest_desc": ["&cBrann's chalk mark on the frame:&r Straight as a church beam. Checked it myself."]
+	"quest.6D03000000000013.quest_desc": ["&7Brann:&r Straight as a church beam. Checked it myself."]
 	"quest.6D03000000000013.title": "Steel Frame"
-	"quest.6D03000000000014.quest_desc": ["&cBrann's last sketch:&r Wonder what a ring like that sounds like struck with a hammer."]
+	"quest.6D03000000000014.quest_desc": ["&7Brann:&r Wonder what a ring like that sounds like struck with a hammer. E's taken my hammer."]
 	"quest.6D03000000000014.title": "Forge Ring III"
-	"quest.6D03000000000015.quest_desc": ["Forbidden and Arcanus: arcane crystal ore hides low in the deepslate, down where the diamonds are. Bring an iron pickaxe or better."]
+	"quest.6D03000000000015.quest_desc": ["&7Brann:&r Found arcane crystal deep in the deepslate, down where the diamonds are. Nearly walked past it."]
 	"quest.6D03000000000015.title": "Arcane Crystal"
-	"quest.6D03000000000016.quest_desc": ["Smelt arcane crystals into dust: a furnace, blast furnace or Alloy Smelter does it."]
+	"quest.6D03000000000016.quest_desc": ["&7Brann:&r Crystal dust all over the hearth. Prettiest mess I've had to sweep up."]
 	"quest.6D03000000000016.title": "Arcane Crystal Dust"
-	"quest.6D03000000000017.quest_desc": ["&5Silas:&r The pedestal casts a shadow even in the dark. I have decided to leave it be."]
+	"quest.6D03000000000017.quest_desc": ["&5Silas:&r The pedestal casts a shadow even in the dark. I've decided to leave it be."]
 	"quest.6D03000000000017.title": "Darkstone Pedestal (optional)"
-	"quest.6D03000000000018.quest_desc": ["Botania: plant a Pure Daisy and turn stone into livingrock and logs into livingwood."]
+	"quest.6D03000000000018.quest_desc": ["&2Hazel:&r Brann took his gloves off to touch the daisy. Don't think I've ever seen him do that for a flower."]
 	"quest.6D03000000000018.title": "Pure Daisy"
-	"quest.6D03000000000019.quest_desc": ["Fill a mana pool from generating flowers."]
+	"quest.6D03000000000019.quest_desc": ["&5Silas:&r Brann leaned over the mana pool and asked how hot it was. A man of wonderfully consistent interests."]
 	"quest.6D03000000000019.title": "Mana Pool"
-	"quest.6D0300000000001A.quest_desc": ["Drop iron into the full pool: manasteel."]
+	"quest.6D0300000000001A.quest_desc": ["&7Brann:&r Steel the colour of a clear morning. I'll give the flowers their due."]
 	"quest.6D0300000000001A.title": "Manasteel"
 	"quest.6D0300000000001B.quest_desc": ["&5Silas:&r I recognise the marks on that bench. My teacher scratched them out of my books."]
 	"quest.6D0300000000001B.title": "Old Magic"
-	"quest.6D0300000000001C.quest_desc": ["Mystical Agriculture opens: Inferium essence from inferium crops on Cultivation Soil.", "&5Silas:&r Hazel asked what sort of magic grows in rows. A very civilised sort, I think."]
+	"quest.6D0300000000001C.quest_desc": ["&5Silas:&r Hazel asked what sort of magic grows in rows. A very civilised sort, I think."]
 	"quest.6D0300000000001C.title": "Mystical Agriculture"
-	"quest.6D0300000000001E.quest_desc": ["Steel opens trains: a station, track and controls. Rails are the cheap way to haul ore from far mines."]
+	"quest.6D0300000000001E.quest_desc": ["&7Brann:&r Cass has been practising her train whistle. The train's coming along, too."]
 	"quest.6D0300000000001E.title": "Create Trains (optional)"
-	"quest.6D03000000000022.quest_desc": ["&cBrann's bench plans:&r Room for my elbows at last. Might even let E have a corner."]
+	"quest.6D03000000000022.quest_desc": ["&7Brann:&r Room for my elbows at last. Might even let E have a corner."]
 	"quest.6D03000000000022.title": "The Advanced Table"
 	"quest.6D03000000000023.quest_desc": ["&5Silas:&r Through the lens I can see where the old inscription was rubbed away."]
 	"quest.6D03000000000023.title": "Study Lens"
@@ -323,75 +324,77 @@
 	"quest.6D03000000000024.title": "Cultivation Soil"
 	"quest.6D03000000000025.quest_desc": ["&5Silas:&r Hazel has put a little sun hat on the controller. I dare say it suits it."]
 	"quest.6D03000000000025.title": "Cultivation Controller"
-	"quest.6D030000000000FF.quest_desc": ["Install Ring III and give the Forge an Empty Cortex Shell, your Arcane Cortex and the Wrought Axe. Run a strong power line, carbon fibre and Precision Mechanisms together until the cortex forms. The Arcane Cortex is used up, so keep a spare if you still need one.", "Take the Steel Cortex. Chapter 4 starts here."]
+	"quest.6D030000000000FF.quest_desc": ["&7Brann:&r Keep a spare Arcane Cortex. The Forge uses yours up making the Steel Cortex, and it takes the knight's axe too."]
+	"quest.6D030000000000FF.quest_subtitle": "Steel Cortex"
 	"quest.6D030000000000FF.title": "Ring Ready"
-	"quest.6D04000000000001.quest_desc": ["&8Gideon:&r Ring IV is hungry: heavy power, alloy, Precision Mechanisms, a proper meal, and your Steel Cortex goes in the fire. Keep a spare.", "Note 04 is in a lost supply depot. Mineshaft or train ruins."]
+	"quest.6D04000000000001.quest_desc": ["&8Gideon:&r Asked E how much work Ring IV could take on. Wish I'd asked him how much it had already done."]
 	"quest.6D04000000000001.title": "Forge Brief: Ring IV"
-	"quest.6D04000000000002.quest_desc": ["Mekanism starts here. The infuser takes a Basic Neural Circuit."]
+	"quest.6D04000000000002.quest_desc": ["&8Gideon:&r Infuser's running. Brann's pulled up a stool to watch the colour change."]
 	"quest.6D04000000000002.title": "Metallurgic Infuser"
-	"quest.6D04000000000003.quest_desc": ["Mine osmium. It is in most Mekanism machines and the steel casing.", "&cBrann's sample label:&r Osmium. Pretty blue under the grime. Kept a clean bit for Mira."]
+	"quest.6D04000000000003.quest_desc": ["&7Brann:&r Osmium. Pretty blue under the grime. Kept a clean bit for Mira."]
 	"quest.6D04000000000003.title": "Osmium"
-	"quest.6D04000000000004.quest_desc": ["Infuse redstone into manasteel in the Metallurgic Infuser. &8Gideon:&r You'll go through a lot more than you think. Automate it."]
+	"quest.6D04000000000004.quest_desc": ["&8Gideon:&r Put the alloy down on a clear bench. Came back for it and the bench was clear again."]
 	"quest.6D04000000000004.title": "Infused Alloy"
-	"quest.6D04000000000005.quest_desc": ["Mekanism's basic and advanced control circuits."]
+	"quest.6D04000000000005.quest_desc": ["&8Gideon:&r Small enough to lose in a shirt pocket. Big enough to hold up a whole shift."]
 	"quest.6D04000000000005.title": "Control Circuits"
-	"quest.6D04000000000006.quest_desc": ["&dRowan's notebook:&r Copper has a particularly graceful way of spelling things out."]
+	"quest.6D04000000000006.quest_desc": ["&dRowan:&r Copper has a particularly graceful way of spelling things out."]
 	"quest.6D04000000000006.title": "Copper Circuits"
-	"quest.6D04000000000007.quest_desc": ["Oritech motors go into every Industrial Core."]
+	"quest.6D04000000000007.quest_desc": ["&8Gideon:&r Good motor. I can hear the bearing over the rest of the shop when it's due for a look."]
 	"quest.6D04000000000007.title": "Oritech Motor"
-	"quest.6D04000000000008.quest_desc": ["&cBrann's scrawl on a circuit drawing:&r E reckons this is what thinking looks like. Messy business."]
+	"quest.6D04000000000008.quest_desc": ["&7Brann:&r E reckons this is what thinking looks like. Messy business."]
 	"quest.6D04000000000008.title": "Advanced Neural Circuit"
-	"quest.6D04000000000009.quest_desc": ["&8Gideon:&r Hall's hungry. Alloy by the stack, then we run."]
+	"quest.6D04000000000009.quest_desc": ["&8Gideon:&r Hall's hungry again. I know because Tobias has come down here with his ledger open."]
 	"quest.6D04000000000009.title": "Feed the Line"
 	"quest.6D0400000000000A.quest_desc": ["&3Tobias:&r I can tell when the line starts up by the tremor in my handwriting."]
 	"quest.6D0400000000000A.title": "Fuel the Line"
-	"quest.6D0400000000000B.quest_desc": ["Environmental Tech's Solar Array T1: clean power, no smoke."]
+	"quest.6D0400000000000B.quest_desc": ["&8Gideon:&r I covered the south field in solar arrays. Too many give the land a fever. Still remember the taste of the air."]
 	"quest.6D0400000000000B.title": "Solar Array"
-	"quest.6D0400000000000C.quest_desc": ["Burning fuel now makes smog around your base (pollution). Gideon's Scrubber pulls it out of the air; its power use grows with the pollution.", "&3Tobias:&r I had forgotten the hills were visible from the depot."]
+	"quest.6D0400000000000C.quest_desc": ["&3Tobias:&r The scrubber's cleared the smog. I'd forgotten the hills were visible from the depot."]
 	"quest.6D0400000000000C.title": "Scrubber"
-	"quest.6D0400000000000D.quest_desc": ["Early jetpacks open (fuel-limited)."]
+	"quest.6D0400000000000D.quest_desc": ["&bCass:&r Gideon asked how far the fuel would take me. I'd been thinking more about how high."]
 	"quest.6D0400000000000D.title": "Jetpack"
-	"quest.6D0400000000000E.quest_desc": ["The crew's supply depot is lost. Search chests in mineshafts (chest minecarts too) and train ruins for Note 04 (and maybe Gideon's sketch). The compass points to the nearest.", "Use the note: the Forge won't run Ring IV until your team has read it."]
+	"quest.6D0400000000000E.quest_desc": ["&8Gideon:&r Lost the depot. Look for Note 04 in mineshaft chests, chest minecarts or train ruins. The Forge won't run Ring IV till you've read it."]
 	"quest.6D0400000000000E.title": "Note 04"
-	"quest.6D0400000000000F.quest_desc": ["Defeat an Elder Guardian in an ocean monument. Only an Elder Guardian killed by a player drops an Elder Scale, and the Forge takes one for Ring IV.", "&dMira:&r That old eye followed me the whole length of the gallery."]
+	"quest.6D0400000000000F.quest_desc": ["&9Mira:&r The Elder Guardian's deep inside an ocean monument. You'll have to kill it yourself for the Elder Scale."]
 	"quest.6D0400000000000F.title": "The Old Guardian"
-	"quest.6D04000000000010.quest_desc": ["&8Gideon:&r My final plan, if you dig it out of the depot. A rail line past three robot stations. Not required. Build it bigger than I did.", "", "{image:thoughtworks:textures/quests/multiblocks/assembly_hall.png width:150 height:100 align:center}"]
+	"quest.6D04000000000010.quest_desc": ["&8Gideon:&r My Hall sketch might still be in the depot, out in the mineshafts or train ruins. I wore the folds through.", "{image:thoughtworks:textures/quests/multiblocks/assembly_hall.png width:150 height:100 align:center}"]
 	"quest.6D04000000000010.title": "Gideon's Assembly Hall (sketch)"
-	"quest.6D04000000000011.quest_desc": ["&8Gideon:&r Steel casings, circuits, a steel frame, all laid out on the Advanced table. Face it out and let the Structure Placer tab do the heavy lifting."]
+	"quest.6D04000000000011.quest_desc": ["&8Gideon:&r Wore the paint off the controller where my thumb rests. Could find that spot in the dark."]
 	"quest.6D04000000000011.title": "Hall Controller"
-	"quest.6D04000000000012.quest_desc": ["Build the hall: hazard concrete edges, a gray concrete floor, an iron plating track bed with rails, steel casing posts, girder roof beams, three robot stations.", "Ports on the front row: item input buses, an output bus, an energy input hatch.", "&3Tobias:&r Gideon's plans leave a neat little square marked 'foreman'. I left it empty.", "&3Tobias:&r The rails are level. The floor slopes. I have made a note of the distinction."]
+	"quest.6D04000000000012.quest_desc": ["&3Tobias:&r The rails are level. The floor slopes. I have made a note of the distinction."]
 	"quest.6D04000000000012.title": "Frame and Ports"
-	"quest.6D04000000000013.quest_desc": ["&8Gideon:&r Three stations, one rail, no excuses. The Hall will want a whole pile of these."]
+	"quest.6D04000000000013.quest_desc": ["&8Gideon:&r Kept the core that came off the line the day we opened. Makes a good doorstop."]
 	"quest.6D04000000000013.title": "Industrial Core"
-	"quest.6D04000000000014.quest_desc": ["&8Gideon:&r Cores, circuits, gems, ink and a bolt of old witch cloth. Set it running and go get a coffee."]
+	"quest.6D04000000000014.quest_desc": ["&8Gideon:&r Stayed till the ring was finished. Coffee went cold. Drank it anyway."]
 	"quest.6D04000000000014.title": "Forge Ring IV"
-	"quest.6D04000000000015.quest_desc": ["Forbidden and Arcanus: deep ore, a hot furnace, a glittering reward."]
+	"quest.6D04000000000015.quest_desc": ["&7Brann:&r Still find myself holding these up to the light. Even on a busy shift."]
 	"quest.6D04000000000015.title": "Arcane Crystals"
-	"quest.6D04000000000016.quest_desc": ["Crystal dust, a little of everything that bites, and a phantom's wing."]
+	"quest.6D04000000000016.quest_desc": ["&5Silas:&r Gideon has given the Mundabitur dust a shelf of its own. A remarkably quick judge of character."]
 	"quest.6D04000000000016.title": "Mundabitur Dust"
-	"quest.6D04000000000017.quest_desc": ["Gold, charcoal and the dust. It hums when you hold it."]
+	"quest.6D04000000000017.quest_desc": ["&8Gideon:&r Shut the Hall down for the evening. Something was still humming. Deorum in my pocket."]
 	"quest.6D04000000000017.title": "Deorum"
-	"quest.6D04000000000018.quest_desc": ["Iron's Spells uncommon ink needs an Advanced Neural Circuit in the cauldron brew."]
+	"quest.6D04000000000018.quest_desc": ["&5Silas:&r Uncommon ink. Quite the usual stain on my cuff."]
 	"quest.6D04000000000018.title": "Uncommon Ink"
-	"quest.6D04000000000019.quest_desc": ["&8Gideon:&r Inscribe a Recall scroll and keep it on you. The road gets long."]
+	"quest.6D04000000000019.quest_desc": ["&8Gideon:&r Carried a Recall scroll so long the edges went soft. The road gets long."]
 	"quest.6D04000000000019.title": "The Way Home"
-	"quest.6D0400000000001A.quest_desc": ["&dRowan's margin note:&r An assembly hall is a curious place to practise calligraphy."]
+	"quest.6D0400000000001A.quest_desc": ["&dRowan:&r An assembly hall is a curious place to practise calligraphy."]
 	"quest.6D0400000000001A.title": "Arcane Work"
-	"quest.6D0400000000001B.quest_desc": ["Mystical Agriculture's second tier."]
+	"quest.6D0400000000001B.quest_desc": ["&2Hazel:&r Gideon asked when the Prudentium would be ready. Told him he was welcome to sit out here and wait with it."]
 	"quest.6D0400000000001B.title": "Prudentium"
-	"quest.6D0400000000001C.quest_desc": ["&dRowan's sketchbook:&r A blank circuit has much the same appeal as a fresh sheet of vellum."]
+	"quest.6D0400000000001C.quest_desc": ["&dRowan:&r A blank circuit has much the same appeal as a fresh sheet of vellum."]
 	"quest.6D0400000000001C.title": "Blank Circuits"
-	"quest.6D0400000000001D.quest_desc": ["Oritech's quick road to silicon: quartz dust and sand, then the furnace."]
+	"quest.6D0400000000001D.quest_desc": ["&8Gideon:&r Found silicon in the turn of my trouser cuff. That accounts for the difference in Tobias's ledger."]
 	"quest.6D0400000000001D.title": "Silicon"
-	"quest.6D0400000000001E.quest_desc": ["Plain copper, drawn thin."]
+	"quest.6D0400000000001E.quest_desc": ["&7Brann:&r Lovely even wire. Cass has wound it round her finger and asked me how it looks."]
 	"quest.6D0400000000001E.title": "Copper Wire"
 	"quest.6D04000000000024.quest_desc": ["&2Hazel:&r I used to be able to call everyone in for supper from the garden gate."]
 	"quest.6D04000000000024.title": "Wider Fields"
-	"quest.6D04000000000025.quest_desc": ["&8Mira:&r Remember the cauldron? Ring IV wants its fabric woven in. Brew a fresh batch."]
+	"quest.6D04000000000025.quest_desc": ["&9Mira:&r I'd know that cloth anywhere. My pack still smells of Silas's cauldron."]
 	"quest.6D04000000000025.title": "A Witch's Thread"
-	"quest.6D04000000000026.quest_desc": ["&8Hazel:&r The keystone wants a feast on the table, not a snack. Cook one the whole crew could sit down to."]
+	"quest.6D04000000000026.quest_desc": ["&2Hazel:&r Shepherd's pie's on the table. Somebody fetch Gideon before he decides the Hall needs him more than we do."]
 	"quest.6D04000000000026.title": "A Proper Meal"
-	"quest.6D040000000000FF.quest_desc": ["Install Ring IV and give the Forge an Empty Cortex Shell, your Steel Cortex, the Elder Scale and a feast. Run heavy power, infused alloy and Precision Mechanisms together until the cortex forms. The Steel Cortex is used up, so keep a spare if you still need one.", "Take the Industrial Cortex. Chapter 5 starts here."]
+	"quest.6D040000000000FF.quest_desc": ["&8Gideon:&r Keep a spare Steel Cortex. The Forge uses yours up making the Industrial Cortex. I learnt that the expensive way."]
+	"quest.6D040000000000FF.quest_subtitle": "Industrial Cortex"
 	"quest.6D040000000000FF.title": "Ring Ready"
 	"quest.6DF1000000000001.quest_desc": ["Food is your first defense on Hard. This chapter walks you from a fire to a full pantry.", "Optional, but the Balanced Plate pays off for the whole pack."]
 	"quest.6DF1000000000001.title": "Open the Kitchen"

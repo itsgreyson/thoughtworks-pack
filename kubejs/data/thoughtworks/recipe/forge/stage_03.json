@@ -57,6 +57,11 @@
     "thoughtworks:aluminum",
     "thoughtworks:silver"
   ],
+  "rate_lock": {
+    "window": 600,
+    "start": 0.9,
+    "hold": 0.75
+  },
   "chapter": 3,
   "next_note": false
 }

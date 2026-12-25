@@ -5,6 +5,14 @@ pack update; "reload" entries are live without one unless they say so. Times are
 
 On every deploy: add the entry here, update ROADMAP.md ("coming next") and FEATURES.md if a headline feature changed, then run `python3 tools/site/build_updates.py` and ship `deploy/site/updates.html` to the website (tw.greyson.cc/updates).
 
+## 2026-12-25 04:28 UTC · restart · Chapters 2 to 4
+
+- Quest text for chapters 2 to 4 is now mostly short lines from the crew.
+- New Field Guide pages for the Source Still, the Quench Forge, the Assembly Hall and the Wilden Chimera.
+- The chapter 2 Forge run now also takes brass sheets.
+- The chapter 2 to 4 Forge runs need a steady feed: progress starts once every input has been arriving reliably, and pauses if the supply gets too patchy.
+- The Source Still and Quench Forge only accept hatches big enough to run their recipes.
+
 ## 2026-12-25 04:07 UTC · reload · Chapter 1 fixes
 
 - Handcrafted cupboards now take 6 planks, 2 slabs and a chest, so the 1x1 storage drawer can be crafted again.

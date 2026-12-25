@@ -68,8 +68,8 @@
    "G": "#c:glass_blocks",
    "I": "#modular_machinery_reborn:inputbus",
    "O": "#modular_machinery_reborn:outputbus",
-   "F": "#modular_machinery_reborn:fluidinputhatch",
-   "H": "#modular_machinery_reborn_ars:sourceinputhatch"
+   "F": "#thoughtworks:hatch_fluid_1000",
+   "H": "#thoughtworks:hatch_source_4000"
   }
  }
 }

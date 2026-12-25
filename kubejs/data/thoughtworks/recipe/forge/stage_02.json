@@ -28,6 +28,13 @@
     {
       "kind": "source",
       "per_tick": 2
+    },
+    {
+      "kind": "item",
+      "ingredient": {
+        "item": "create:brass_sheet"
+      },
+      "every": 150
     }
   ],
   "result": {
@@ -39,6 +46,11 @@
     "thoughtworks:lapis",
     "thoughtworks:redstone"
   ],
+  "rate_lock": {
+    "window": 600,
+    "start": 0.9,
+    "hold": 0.75
+  },
   "chapter": 2,
   "next_note": false
 }

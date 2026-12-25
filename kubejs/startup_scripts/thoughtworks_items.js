@@ -55,9 +55,9 @@ StartupEvents.registry('item', e => {
   // Multiblock sketches (Greyson 2026-12-07): found while exploring; each controller recipe needs its sketch, which stays
   // in the grid (keepIngredient on the controller recipe; a self containerItem resolves to air). Text: lore/OUTPOSTS.md. ch1-2 in the lab cache (ch2 moves to Cass's glider shed after release), ch3+ in outpost chests (loot table thoughtworks:outposts/chNN).
   ;[['ring_cradle', 'Sketch: Ring Cradle', ['RING CRADLE, rev. 4. Holds a ring still while the Forge decides whether it likes it.', "Brass frame, shaft in from below, nothing magic near it until it's turning. \u2014 E."]],
-    ['source_still', 'Sketch: Source Still', ["SOURCE STILL. Rowan's maths, my plumbing. Steam in the bottom, source out the top,", "and do NOT let Brann 'improve' the valve. \u2014 Cass.", 'In the margin: "Footnote: the valve is fine." \u2014 R.']],
+    ['source_still', 'Sketch: Source Still', ["SOURCE STILL. Rowan's maths, my plumbing. Steam and source in, crystals and a ring out.", "Do NOT let Brann 'improve' the valve. \u2014 Cass.", 'In the margin: "Footnote: the valve is fine." \u2014 R.']],
     ['quench_forge', 'Sketch: Quench Forge', ["QUENCH FORGE. Finished steel goes in. Current and water go through it.", 'Keep the pool cold. Keep your hands out of the pool. \u2014 Brann.', '(Scorched at one corner.)']],
-    ['assembly_hall', 'Sketch: Assembly Hall', ['ASSEMBLY HALL, final plan. Five stations, one line, nobody waits.', 'Build it bigger than you think. You will want it bigger. \u2014 G. (foreman)']],
+    ['assembly_hall', 'Sketch: Assembly Hall', ['ASSEMBLY HALL, final plan. Arms along the rail, nobody waits.', 'Build it bigger than you think. You will want it bigger. \u2014 G. (foreman)']],
     ['radiation_scrubber', 'Sketch: Radiation Scrubber', ['BLEED TOWER (draft). Air goes in at the bottom, the bad part stays in the tower. Build this BEFORE the second reactor, not after. \u2014 T.', "Filters are Hazel's. Power is yours. A lot of it."]]
   ].forEach(s => {
     var b = e.create('thoughtworks:sketch_' + s[0]).displayName(s[1]).rarity('uncommon').maxStackSize(1)
