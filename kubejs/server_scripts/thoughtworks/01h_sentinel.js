@@ -48,7 +48,7 @@ function twSummonSentinel(player, level, x, y, z) {
   var hp = Math.round(TW_W_HP * Math.min(TW_W_MAXMULT, 1 + 0.5 * others))
   var nbt = '{CustomName:\'{"text":"The Rusted Sentinel","color":"gold"}\',CustomNameVisible:1b,PersistenceRequired:1b,Glowing:1b,' +
     'Tags:["tw_sentinel"],DeathLootTable:"thoughtworks:sentinel_escapement",Health:' + hp + 'f,' +
-    'attributes:[{id:"minecraft:generic.max_health",base:' + hp + '},{id:"minecraft:generic.attack_damage",base:7},' +
+    'attributes:[{id:"minecraft:generic.max_health",base:' + hp + '},{id:"minecraft:generic.attack_damage",base:2},' +
     '{id:"minecraft:generic.armor",base:0},{id:"minecraft:generic.knockback_resistance",base:0.6}],' +
     'active_effects:[{id:"minecraft:speed",amplifier:0,duration:-1,show_particles:0b}],' +
     'ArmorItems:[{id:"minecraft:iron_boots",count:1},{id:"minecraft:iron_leggings",count:1},{id:"minecraft:iron_chestplate",count:1},{id:"minecraft:iron_helmet",count:1}],' +
@@ -111,6 +111,7 @@ PlayerEvents.tick(function (event) {
   if (event.player.age % 1200 == 0) twSyncRingMade(event.player)
 })
 
+// Attack: base is 2 because the iron sword it holds adds 5, for 7 in total (base 7 read as 12; combat test 2026-12-25).
 // Fable ch1 audit N4/N5 (2026-12-21). Armor: base is 0 because the iron set it wears already adds 15 (base 12 read as 27).
 // Water: a husk held under water turns into a plain zombie and loses its tag and loot table, so the tagged one never converts.
 NativeEvents.onEvent('net.neoforged.neoforge.event.entity.living.LivingConversionEvent$Pre', function (event) {

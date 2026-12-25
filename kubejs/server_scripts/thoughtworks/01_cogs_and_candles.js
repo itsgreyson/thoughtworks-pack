@@ -213,7 +213,7 @@ ServerEvents.recipes(event => {
         IN('create:brass_casing', 2), IN('farmersdelight:roast_chicken_block', 1), IN('ironfurnaces:iron_furnace', 1),
         IN('cookingforblockheads:cooking_table', 1), IN('cookingforblockheads:white_oven', 1), IN('hexerei:crystal_ball', 1),
         IN('functionalstorage:storage_controller', 1), IN('hexerei:candelabra', 1), IN('thoughtworks:sentinel_escapement', 1),
-        SPIN(128, 32), OUT(RING1, 1)]
+        IN('thoughtworks:fever_silk', 1), SPIN(128, 32), OUT(RING1, 1)]
     }).id(ID('forge_ring_01'))
   } else {
     // Empty Cortex Shell (Mechanical Crafter)
@@ -240,9 +240,10 @@ ServerEvents.recipes(event => {
         X: { item: 'create:brass_casing' }, D: { item: 'farmersdelight:roast_chicken_block' },
         F: { item: 'ironfurnaces:iron_furnace' }, C: { item: 'cookingforblockheads:cooking_table' }, O: { item: 'cookingforblockheads:white_oven' },
         H: { item: 'hexerei:crystal_ball' }, S: { item: 'functionalstorage:storage_controller' },
-        K: { item: 'sophisticatedbackpacks:backpack' }, N: { item: 'hexerei:candelabra' }
+        K: { item: 'sophisticatedbackpacks:backpack' }, N: { item: 'hexerei:candelabra' },
+        V: { item: 'thoughtworks:fever_silk' }
       },
-      pattern: ['BRDRB', 'FCEOH', 'SXKXN'],
+      pattern: ['BRDRB', 'FCEOH', 'SXKXN', '  V  '],
       result: { count: 1, id: RING1 }
     }).id(ID('forge_ring_01'))
   }

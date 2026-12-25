@@ -178,6 +178,9 @@
 	"quest.6D01000000000051.quest_desc": ["&6Elias's note:&r I knew that tick through all the rust. Poor old guard. Still keeping watch."]
 	"quest.6D01000000000051.quest_subtitle": "Sentinel's Escapement"
 	"quest.6D01000000000051.title": "The Rusted Sentinel"
+	"quest.6D01000000000052.quest_desc": ["&7Brann:&r Something's nesting under us, and it's running a temperature. Bring a light, and keep your feet."]
+	"quest.6D01000000000052.quest_subtitle": "Fever Silk"
+	"quest.6D01000000000052.title": "The Feverwomb"
 	"quest.6D010000000000FF.quest_desc": ["&6Elias's journal:&r The wheel stopped at dusk. I could still feel the Cortex ticking in my palm.", "For a while I sat there and let it. E."]
 	"quest.6D010000000000FF.quest_subtitle": "Kinetic Cortex"
 	"quest.6D010000000000FF.title": "Ring Ready"
