@@ -5,6 +5,11 @@ pack update; "reload" entries are live without one unless they say so. Times are
 
 On every deploy: add the entry here, update ROADMAP.md ("coming next") and FEATURES.md if a headline feature changed, then run `python3 tools/site/build_updates.py` and ship `deploy/site/updates.html` to the website (tw.greyson.cc/updates).
 
+## 2026-12-25 08:35 UTC · restart · core 0.1.108 · A compass for chapter 3
+
+- In chapter 3, once you have read Note 3, the Engineer's Compass points you to the Iron Knight's chamber until your team has the wrought axe.
+- Update your pack and relaunch before joining.
+
 ## 2026-12-25 07:12 UTC · restart · core 0.1.107 · Classes
 
 - Ten classes are here, each with its own weapon skills. You get a Class Sigil after the Rusted Sentinel; right-click it to choose.
