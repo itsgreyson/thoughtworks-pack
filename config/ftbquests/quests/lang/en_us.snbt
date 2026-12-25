@@ -181,6 +181,15 @@
 	"quest.6D01000000000052.quest_desc": ["&7Brann:&r Something's nesting under us, and it's running a temperature. Bring a light, and keep your feet."]
 	"quest.6D01000000000052.quest_subtitle": "Fever Silk"
 	"quest.6D01000000000052.title": "The Feverwomb"
+	"quest.6D01000000000060.quest_desc": ["&9Mira's note:&r It hums when you hold it. I think it wants an answer. &oWhat are you going to be?&r"]
+	"quest.6D01000000000060.quest_subtitle": "Class Sigil"
+	"quest.6D01000000000060.title": "Choose Your Class"
+	"quest.6D01000000000061.quest_desc": ["&6Elias's note:&r I built a proving room. I never said it was a kind one. Go alone."]
+	"quest.6D01000000000061.quest_subtitle": "Your class relic"
+	"quest.6D01000000000061.title": "The Trial"
+	"quest.6D01000000000062.quest_desc": ["&dCass's note:&r If you are going to be something, look like it."]
+	"quest.6D01000000000062.quest_subtitle": "Class regalia"
+	"quest.6D01000000000062.title": "Dress the Part"
 	"quest.6D010000000000FF.quest_desc": ["&6Elias's journal:&r The wheel stopped at dusk. I could still feel the Cortex ticking in my palm.", "For a while I sat there and let it. E."]
 	"quest.6D010000000000FF.quest_subtitle": "Kinetic Cortex"
 	"quest.6D010000000000FF.title": "Ring Ready"

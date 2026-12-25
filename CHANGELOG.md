@@ -5,6 +5,13 @@ pack update; "reload" entries are live without one unless they say so. Times are
 
 On every deploy: add the entry here, update ROADMAP.md ("coming next") and FEATURES.md if a headline feature changed, then run `python3 tools/site/build_updates.py` and ship `deploy/site/updates.html` to the website (tw.greyson.cc/updates).
 
+## 2026-12-25 07:12 UTC · restart · core 0.1.107 · Classes
+
+- Ten classes are here, each with its own weapon skills. You get a Class Sigil after the Rusted Sentinel; right-click it to choose.
+- A solo class trial gives your class's relic. Retries are free and you lose nothing by failing.
+- Craft the relic into your class regalia, which is worn in its own Curios slot.
+- Update your pack and relaunch before joining.
+
 ## 2026-12-25 04:34 UTC · restart · core 0.1.104 · The Feverwomb
 
 - New chapter 1 boss: the Feverwomb, with its own quest. Forge Ring I now needs the fever silk it drops.

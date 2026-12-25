@@ -177,7 +177,7 @@
 			y: -0.25d
 		}
 		{
-			dependencies: ["6D01000000000008", "6D0100000000000F", "6D01000000000011", "6D01000000000009", "6D0100000000000B", "6D01000000000016", "6D01000000000017", "6D0100000000001A", "6D0100000000001B", "6D01000000000030"]
+			dependencies: ["6D01000000000008", "6D0100000000000F", "6D01000000000011", "6D01000000000009", "6D0100000000000B", "6D01000000000016", "6D01000000000017", "6D0100000000001A", "6D0100000000001B", "6D01000000000030", "6D01000000000062"]
 			hide_until_deps_visible: true
 			icon: { count: 1, id: "thoughtworks:cortex_create" }
 			id: "6D010000000000FF"
@@ -379,11 +379,11 @@
 			y: -2.25d
 		}
 		{
-			dependencies: ["6D01000000000050", "6D01000000000013"]
+			dependencies: ["6D01000000000050"]
 			hide_until_deps_visible: true
 			icon: { count: 1, id: "thoughtworks:sentinel_escapement" }
 			id: "6D01000000000051"
-			rewards: [{ id: "6F019CBB3B6AC48E", type: "xp", xp: 120 }, { count: 1, id: "6F011FE07BBE76D4", item: { count: 1, id: "minecraft:golden_apple" }, type: "item" }]
+			rewards: [{ id: "6F019CBB3B6AC48E", type: "xp", xp: 120 }, { count: 1, id: "6F011FE07BBE76D4", item: { count: 1, id: "minecraft:golden_apple" }, type: "item" }, { count: 1, id: "6F01C1A550000051", item: { count: 1, id: "thoughtworks:class_sigil" }, type: "item" }]
 			shape: "diamond"
 			tasks: [{ count: 1L, id: "6E013F8AD825A47B", item: { count: 1, id: "thoughtworks:sentinel_escapement" }, type: "item" }]
 			x: 14.0d
@@ -399,6 +399,39 @@
 			tasks: [{ count: 1L, id: "6E01FEB000520001", item: { count: 1, id: "thoughtworks:fever_silk" }, type: "item" }]
 			x: 17.5d
 			y: -1.75d
+		}
+		{
+			dependencies: ["6D01000000000051"]
+			hide_until_deps_visible: true
+			icon: { count: 1, id: "thoughtworks:class_sigil" }
+			id: "6D01000000000060"
+			rewards: [{ id: "6F01C1A550000060", type: "xp", xp: 40 }]
+			shape: "diamond"
+			tasks: [{ advancement: "thoughtworks:class/chosen", criterion: "", id: "6E01C1A550000060", type: "advancement" }]
+			x: 16.0d
+			y: 0.75d
+		}
+		{
+			dependencies: ["6D01000000000060"]
+			hide_until_deps_visible: true
+			icon: { count: 1, id: "thoughtworks:gunslinger_relic" }
+			id: "6D01000000000061"
+			rewards: [{ id: "6F01C1A550000061", type: "xp", xp: 120 }]
+			shape: "diamond"
+			tasks: [{ count: 1L, icon: { count: 1, id: "thoughtworks:gunslinger_relic" }, id: "6E01C1A550000061", item: { components: { "ftbfiltersystem:filter": "item_tag(thoughtworks:class_relic)" }, count: 1, id: "ftbfiltersystem:smart_filter" }, type: "item" }]
+			x: 18.0d
+			y: 0.75d
+		}
+		{
+			dependencies: ["6D01000000000061"]
+			hide_until_deps_visible: true
+			icon: { count: 1, id: "thoughtworks:gunslinger_regalia_1" }
+			id: "6D01000000000062"
+			rewards: [{ id: "6F01C1A550000062", type: "xp", xp: 80 }]
+			shape: "diamond"
+			tasks: [{ count: 1L, icon: { count: 1, id: "thoughtworks:gunslinger_regalia_1" }, id: "6E01C1A550000062", item: { components: { "ftbfiltersystem:filter": "item_tag(thoughtworks:regalia)" }, count: 1, id: "ftbfiltersystem:smart_filter" }, type: "item" }]
+			x: 20.0d
+			y: 1.75d
 		}
 	]
 	images: [
