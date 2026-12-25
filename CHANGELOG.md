@@ -5,6 +5,11 @@ pack update; "reload" entries are live without one unless they say so. Times are
 
 On every deploy: add the entry here, update ROADMAP.md ("coming next") and FEATURES.md if a headline feature changed, then run `python3 tools/site/build_updates.py` and ship `deploy/site/updates.html` to the website (tw.greyson.cc/updates).
 
+## 2026-12-25 10:45 UTC · restart · core 0.1.111 · Chapter 4 class skills
+
+- All ten classes now have their chapter 4 skills: you pick a path on a new screen, and F4 uses your second skill.
+- Update your pack and relaunch before joining.
+
 ## 2026-12-25 10:21 UTC · reload · Longer chapters 2 to 4
 
 - Forge Rings II and III need many more parts.
