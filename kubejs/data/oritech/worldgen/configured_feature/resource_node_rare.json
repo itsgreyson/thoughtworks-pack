@@ -40,7 +40,7 @@
       "minecraft:deepslate",
       "minecraft:deepslate"
     ],
-    "overlayBlock": "oritech:still_fuel_block",
+    "overlayBlock": "minecraft:air",
     "overlayHeight": 5
   }
 }

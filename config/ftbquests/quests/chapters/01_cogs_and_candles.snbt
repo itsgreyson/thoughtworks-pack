@@ -370,11 +370,11 @@
 		{
 			dependencies: ["6D01000000000003"]
 			hide_until_deps_visible: true
-			icon: { count: 1, id: "thoughtworks:survey_marker" }
+			icon: { count: 1, id: "minecraft:lantern" }
 			id: "6D01000000000050"
 			rewards: [{ id: "6F0102672D630625", type: "xp", xp: 40 }]
 			shape: "diamond"
-			tasks: [{ count: 1L, id: "6E01FDBA8940A00E", item: { count: 1, id: "thoughtworks:survey_marker" }, type: "item" }]
+			tasks: [{ advancement: "thoughtworks:quest/sentinel_found", criterion: "", icon: { count: 1, id: "minecraft:lantern" }, id: "6E01FDBA8940A00E", type: "advancement" }]
 			x: 10.0d
 			y: -2.25d
 		}

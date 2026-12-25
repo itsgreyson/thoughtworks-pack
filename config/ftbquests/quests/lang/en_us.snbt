@@ -172,9 +172,9 @@
 	"quest.6D01000000000043.quest_desc": ["&5Silas's note:&r Brann has taken an extraordinary interest in my dried sage. Metallurgy has broadened considerably."]
 	"quest.6D01000000000043.quest_subtitle": "A bundle for Brann"
 	"quest.6D01000000000043.title": "Dried Herbs"
-	"quest.6D01000000000050.quest_desc": ["&9Mira's note:&r Found Elias's mark on an old mine survey. He's circled the same spot hard enough to tear the paper."]
-	"quest.6D01000000000050.quest_subtitle": "The abandoned mineshaft"
-	"quest.6D01000000000050.title": "Elias's Survey Marker"
+	"quest.6D01000000000050.quest_desc": ["&9Mira's note:&r Elias marked a lone headframe on an old survey, hard enough to tear the paper. There is a ladder down."]
+	"quest.6D01000000000050.quest_subtitle": "The chamber under the headframe"
+	"quest.6D01000000000050.title": "Elias's Old Guard"
 	"quest.6D01000000000051.quest_desc": ["&6Elias's note:&r I knew that tick through all the rust. Poor old guard. Still keeping watch."]
 	"quest.6D01000000000051.quest_subtitle": "Sentinel's Escapement"
 	"quest.6D01000000000051.title": "The Rusted Sentinel"
@@ -426,6 +426,15 @@
 	"quest.6D04000000000030.quest_desc": ["&8Gideon:&r One motor turns. A good drive keeps turning after you stop watching."]
 	"quest.6D04000000000030.quest_subtitle": "Something that turns"
 	"quest.6D04000000000030.title": "Drive Units"
+	"quest.6D04000000000031.quest_desc": ["&bCass:&r Saw a black pond from up high once. Scribbled it on a napkin, then drew it properly."]
+	"quest.6D04000000000031.quest_subtitle": "Somewhere far off"
+	"quest.6D04000000000031.title": "Black Water"
+	"quest.6D04000000000032.quest_desc": ["&3Tobias:&r Note to self. Land nobody keeps hold of dozes off, and a dozing pond fills nothing."]
+	"quest.6D04000000000032.title": "Oil Derrick"
+	"quest.6D04000000000033.quest_desc": ["&8Gideon:&r Let it sit. Anything worth burning wants a quiet minute first."]
+	"quest.6D04000000000033.title": "Settling Tower"
+	"quest.6D04000000000034.quest_desc": ["&7Brann:&r Smells like a boot fire. Grand. That means it worked."]
+	"quest.6D04000000000034.title": "Bottom of the Barrel"
 	"quest.6D040000000000FF.quest_desc": ["&8Gideon:&r Keep a spare Steel Cortex. The Forge uses yours up making the Industrial Cortex. I learnt that the expensive way."]
 	"quest.6D040000000000FF.quest_subtitle": "Industrial Cortex"
 	"quest.6D040000000000FF.title": "Ring Ready"

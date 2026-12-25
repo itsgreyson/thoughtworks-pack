@@ -124,7 +124,7 @@ hash = "5c455a9b78fdc0d7bcf4b457bbe8ffd39549c25c16c177d054bf8ea6526a4209"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/01_cogs_and_candles.snbt"
-hash = "63c71a667424b5db08eb9ee5ca78c7ae1d494880dbdc02cb8428d60278d98eaa"
+hash = "1296d75d014dc711f38db79e7249c562bd7f6f5ac9630724af55279e220c64ad"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/02_arcane_awakening.snbt"
@@ -136,7 +136,7 @@ hash = "f5d6adcccb248bba6ac0430d490907f857b1f5397c8df2e998eb229ed6c610b8"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/04_industrial_revolution.snbt"
-hash = "b6e969057b7f84a540891084f2393108335b372746f485b4870646c0f67af232"
+hash = "852b7e2cc8e903fe3284c81a7d14a45e6902f80ebc042eac1827f02167c72ece"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/s1_kitchen.snbt"
@@ -160,7 +160,7 @@ hash = "4c79be07014b3b3d3384822724bcd1cc6b79cb8fb824a99271187845064101cb"
 
 [[files]]
 file = "config/ftbquests/quests/lang/en_us.snbt"
-hash = "d10e81fed798ef6a9f5adca02587ce2fdc71bde4312c9196f8d36c6e686f0c21"
+hash = "fdb359ea52518a1a392752765609db8455e62562d73ab432e76972f28a302085"
 
 [[files]]
 file = "config/iceandfire/iaf-client.json"
@@ -302,8 +302,40 @@ file = "kubejs/assets/thoughtworks/textures/block/synaptic_alloy_block.png"
 hash = "febba5f3c7005114e43524d7a4c0b4ac3b079b4c0ed131b6b86b04986166c847"
 
 [[files]]
+file = "kubejs/assets/thoughtworks/textures/item/artificer_regalia_1.png"
+hash = "cdfaddce2241dc046bd953245b6b24ac0dfa5cb7a42414a09bc58156c7a71955"
+
+[[files]]
+file = "kubejs/assets/thoughtworks/textures/item/artificer_relic.png"
+hash = "b4a55c0ce1993caecfb695ddaa57f8fb76d0aef35d40d20db4bb17ad3462fc9a"
+
+[[files]]
+file = "kubejs/assets/thoughtworks/textures/item/astronomer_regalia_1.png"
+hash = "0fa7a22ae7c70aea2c25b493ad38b1fadde25dd2d2786ff2d2eb598fdf089e7c"
+
+[[files]]
+file = "kubejs/assets/thoughtworks/textures/item/astronomer_relic.png"
+hash = "d4135d68c643e4361fdd88765f9190497b3eaf0ac0489a726668afb20b99be24"
+
+[[files]]
 file = "kubejs/assets/thoughtworks/textures/item/attuned_gem.png"
 hash = "c203d9573b9e58e7ae2f3755fc90c720021f14e1089fdee86eb6d99842a460e0"
+
+[[files]]
+file = "kubejs/assets/thoughtworks/textures/item/attuner_regalia_1.png"
+hash = "45aed7b1efe6624334cf64fcf35c749b9dc36f61767efe26e132ee71b60d43ce"
+
+[[files]]
+file = "kubejs/assets/thoughtworks/textures/item/attuner_relic.png"
+hash = "9c24bd4e62ff14ddb42c11d15272b7acd9351efa5a7f27476ac0781dfdaffc43"
+
+[[files]]
+file = "kubejs/assets/thoughtworks/textures/item/boneward_regalia_1.png"
+hash = "796aec6f42aba0cc1f5d794b74e0107134e01cd8e1a8db564657bcefaad8657c"
+
+[[files]]
+file = "kubejs/assets/thoughtworks/textures/item/boneward_relic.png"
+hash = "5f9e9740fefb2fa63f28ddf8df050ccca55180513de24a7dfbb529b50941e1ab"
 
 [[files]]
 file = "kubejs/assets/thoughtworks/textures/item/cortex_arcane.png"
@@ -382,6 +414,14 @@ file = "kubejs/assets/thoughtworks/textures/item/grey_matter_fragment.png"
 hash = "1e72f7b6e7b1028db37449e977af9980bedfeda52ec29ce5ab587b63e60c995c"
 
 [[files]]
+file = "kubejs/assets/thoughtworks/textures/item/gunslinger_regalia_1.png"
+hash = "76667ad3e50b5a6b3e3018f235adb7ceff07f60fc8ccb07fc7f973ddafe61cb0"
+
+[[files]]
+file = "kubejs/assets/thoughtworks/textures/item/gunslinger_relic.png"
+hash = "3872b0e4b67df8d08e937ad1cd1908d0897474dfbc533f9e5716fd4a3ac7f362"
+
+[[files]]
 file = "kubejs/assets/thoughtworks/textures/item/imprint_arcane.png"
 hash = "62c1ebc5f7883a587f86085dd73d9494df1b71c01b4e19ebbdc68b389895985c"
 
@@ -446,6 +486,14 @@ file = "kubejs/assets/thoughtworks/textures/item/lost_page.png"
 hash = "caec6727c234420883954c89105a6a5b8cd3cbe18e6703b4e8629c1a4c5a297b"
 
 [[files]]
+file = "kubejs/assets/thoughtworks/textures/item/magnetist_regalia_1.png"
+hash = "ad9efc75a7ca9c7454242effb1359d4effb245544059934b39f5fae5a62a7b36"
+
+[[files]]
+file = "kubejs/assets/thoughtworks/textures/item/magnetist_relic.png"
+hash = "ce9b8cab65aa9f5b0a1bd126d82d7ccc58a7569392a7d77392dc3f8d9e419974"
+
+[[files]]
 file = "kubejs/assets/thoughtworks/textures/item/neural_circuit_advanced.png"
 hash = "3db073de280d7ea24aabc4370a0d95a536a98eab7b77e8530b8d01c1e5676a92"
 
@@ -468,6 +516,34 @@ hash = "faac5ab720ca9a838d3f17215dba33255435217b120f02311436ca53c627a94d"
 [[files]]
 file = "kubejs/assets/thoughtworks/textures/item/neural_dust.png"
 hash = "33fabe815ef566b4464acf43868ed009b8c0fe40f7d0fcb5fd984266caa27e95"
+
+[[files]]
+file = "kubejs/assets/thoughtworks/textures/item/nullkeeper_regalia_1.png"
+hash = "e79c8322c0bc9b671308bf41a4ebf201865f7380f5f28a0a0eebd14b7c638560"
+
+[[files]]
+file = "kubejs/assets/thoughtworks/textures/item/nullkeeper_relic.png"
+hash = "ca9f9baab3f4bbd931f2598c9e1c05aa88385327c783b7e7af5b370c48aa89d2"
+
+[[files]]
+file = "kubejs/assets/thoughtworks/textures/item/plague_doctor_regalia_1.png"
+hash = "8cf91c0dc6c7b5ec889b86f634b30185d8bcd4cffbb5b9293cfe348a7ac356f0"
+
+[[files]]
+file = "kubejs/assets/thoughtworks/textures/item/plague_doctor_relic.png"
+hash = "b9b43874b162fbe1a659a4111d181bc8927590339de1401dd620bdf9dab71ba0"
+
+[[files]]
+file = "kubejs/assets/thoughtworks/textures/item/sentinel_escapement.png"
+hash = "83c72d11604295bb83e1e4b6aab70ae95d2d3c7f8d79f0bc2ca871d385608a96"
+
+[[files]]
+file = "kubejs/assets/thoughtworks/textures/item/skylancer_regalia_1.png"
+hash = "a66ce765995ad6bbd99d2c80ae04f8ac930929af47ff0646a80c19ce00c39aff"
+
+[[files]]
+file = "kubejs/assets/thoughtworks/textures/item/skylancer_relic.png"
+hash = "55249dc5da2adcb5374651fbc0c293fa7ca0080f02671ce1320587b47ace9835"
 
 [[files]]
 file = "kubejs/assets/thoughtworks/textures/item/source_winding.png"
@@ -500,6 +576,14 @@ hash = "c7383435c226611326674ec495c1604d273e60556ed13d61835e1736d5d9f072"
 [[files]]
 file = "kubejs/assets/thoughtworks/textures/item/thought_crystal.png"
 hash = "2c8f3311adf5b2b3cf84409bc564532128cacdfa40f3ed6d24952ac76e9a9141"
+
+[[files]]
+file = "kubejs/assets/thoughtworks/textures/item/trickster_regalia_1.png"
+hash = "32cbb9d7306dd322fce455bfffbd8f9a63e75427feffcedd34d836844eac7a85"
+
+[[files]]
+file = "kubejs/assets/thoughtworks/textures/item/trickster_relic.png"
+hash = "e57149ed04a6ce0f90acd4e54a76f5f09b29f8e9579e881414bf78799379cea7"
 
 [[files]]
 file = "kubejs/assets/thoughtworks/textures/item/wired_tube.png"
@@ -840,6 +924,10 @@ hash = "7404b29b50e7dafbd93e12fbed352b3fb2866c9d6f28d22480250334fa9ed1cd"
 [[files]]
 file = "kubejs/data/ad_astra/loot_table/chests/village/moon/house.json"
 hash = "10811a131921de7553d022ee812195a4602e873807d5676ded938bfd401e5863"
+
+[[files]]
+file = "kubejs/data/ad_astra/tags/worldgen/biome/has_structure/oil_well.json"
+hash = "cee09dec79eaf898a5ecbf50767dd2b9b1f258be79f2a44406b694f555022cd2"
 
 [[files]]
 file = "kubejs/data/ae2/tags/worldgen/biome/has_meteorites.json"
@@ -2347,7 +2435,7 @@ hash = "11cf30e5c364bdb4f3b1fcb780344dbe4fd95668252f6c0756108303fe338295"
 
 [[files]]
 file = "kubejs/data/neoforge/loot_modifiers/global_loot_modifiers.json"
-hash = "e2efd95f2dceeed3cb788d1adef6862b20dcb882dd25997242cc90fbedd6b8ae"
+hash = "f935bbe8401df68817df61405b091f45a60c36d9cf458af991e726b23e839303"
 
 [[files]]
 file = "kubejs/data/neovitae/loot_table/chests/mines/decent_loot.json"
@@ -2882,12 +2970,24 @@ file = "kubejs/data/nutritional/tags/item/nutrient/vegetable.json"
 hash = "a63b44037b13fb010e6a99deeadf141093a72efe1c6a894ca7573b267ed82d07"
 
 [[files]]
+file = "kubejs/data/oritech/neoforge/biome_modifier/oil_spring.json"
+hash = "d47a9327525c734da68f9c5659e4ae15157e8d2cb691c9b910b00e572825cb6e"
+
+[[files]]
+file = "kubejs/data/oritech/neoforge/biome_modifier/oil_spring_desert.json"
+hash = "d47a9327525c734da68f9c5659e4ae15157e8d2cb691c9b910b00e572825cb6e"
+
+[[files]]
+file = "kubejs/data/oritech/worldgen/configured_feature/resource_node_common.json"
+hash = "31be031086bc8707929a3b902ecdd05eacf7838739ee07e6f478bfada682f999"
+
+[[files]]
 file = "kubejs/data/oritech/worldgen/configured_feature/resource_node_other.json"
-hash = "95d379b9a7dad97cb627c61902ad484bd51d7a95f39096d8053c365683d8a6c7"
+hash = "9bbcfaec0154e582ab3811383296afdf1e12ae3378feca7150f390446f5fc3ef"
 
 [[files]]
 file = "kubejs/data/oritech/worldgen/configured_feature/resource_node_rare.json"
-hash = "49d74dc2fc0fd4e8297aaf3ed48ba2464826fb50ecdd5c0e7e8cc04b4eef2e31"
+hash = "7b9590b27bbee1cfaf452cc003a1669e30159e868ce2b5a43d7c46bacb07307f"
 
 [[files]]
 file = "kubejs/data/pneumaticcraft/loot_table/chests/mechanic_house.json"
@@ -2896,6 +2996,14 @@ hash = "6c6a59910f547972a3f921b21badccf907d7fe4cb922c0fd10cf1ef259b30c58"
 [[files]]
 file = "kubejs/data/pneumaticcraft/loot_table/custom/common_dungeon_loot.json"
 hash = "2d203ed0a93dcb4111cf6cbd86af5f67ddfb09c5b77b1420b3b69c25839b8b36"
+
+[[files]]
+file = "kubejs/data/pneumaticcraft/neoforge/biome_modifier/oil_lake_surface.json"
+hash = "d47a9327525c734da68f9c5659e4ae15157e8d2cb691c9b910b00e572825cb6e"
+
+[[files]]
+file = "kubejs/data/pneumaticcraft/neoforge/biome_modifier/oil_lake_underground.json"
+hash = "d47a9327525c734da68f9c5659e4ae15157e8d2cb691c9b910b00e572825cb6e"
 
 [[files]]
 file = "kubejs/data/repurposed_structures/loot_table/chests/ancient_cities/nether.json"
@@ -4170,6 +4278,10 @@ file = "kubejs/data/thoughtworks/advancement/quest/ring1_made.json"
 hash = "b4cec753e9b1c699889d97c6b66c73642c295662c309cb7f24ea9e9f96df9787"
 
 [[files]]
+file = "kubejs/data/thoughtworks/advancement/quest/sentinel_found.json"
+hash = "1c7099447dde3897c351d59ff8ead806d715fe84a0db45250bf5e06f52e16dc7"
+
+[[files]]
 file = "kubejs/data/thoughtworks/advancement/quest/sentinel_slain.json"
 hash = "1c7099447dde3897c351d59ff8ead806d715fe84a0db45250bf5e06f52e16dc7"
 
@@ -4959,7 +5071,7 @@ hash = "646073d9d52e2b21e4e02f48b1de0387d012b067007f23da37c0930858306b82"
 
 [[files]]
 file = "kubejs/server_scripts/thoughtworks/01h_sentinel.js"
-hash = "ea829dfa737c80d5a2725c4fbd9873ff6f4def352ee8c710cac458cc7f6be04c"
+hash = "315bb5e821db07d30cc6d6a2b158f056199c8b099dc58d898599efc0d2890fa2"
 
 [[files]]
 file = "kubejs/server_scripts/thoughtworks/01i_cobble_line.js"
@@ -4971,7 +5083,7 @@ hash = "0af24f4edfaa0675a7ac417ffbb71cdf1e25ab10d8c2e59bcbd09e5d7f1a5d97"
 
 [[files]]
 file = "kubejs/server_scripts/thoughtworks/01k_boss_compass.js"
-hash = "e10c566106520d52dfa0e8939d183d4abfbb8d17241ef9f960a86c224e5c3901"
+hash = "e5389f9bc7731e90e363576e008142c6ecaafe2cb36c1932b28a3f1e2a000cd2"
 
 [[files]]
 file = "kubejs/server_scripts/thoughtworks/02_arcane_awakening.js"
@@ -5060,6 +5172,10 @@ hash = "31ef46405d13d4b4cbdba4ab2c2907853349acd086a3907d67bf9eea5927d1a1"
 [[files]]
 file = "kubejs/server_scripts/thoughtworks/04n_mi_late.js"
 hash = "8d7d0002e1c235e2932c4f7a03b5018b62548e8649ab005c75e8fbac1e341832"
+
+[[files]]
+file = "kubejs/server_scripts/thoughtworks/04o_oil_line.js"
+hash = "cb873094c71abf2364bc9ce534cd535f29d025fd514a571ee4e391b6fb1b8d30"
 
 [[files]]
 file = "kubejs/server_scripts/thoughtworks/05_advanced_table.js"
@@ -5171,7 +5287,7 @@ hash = "0f4e38a1255080cf3447ec1162dc9ed6e3cda52bc081225362029ab6ee1fccef"
 
 [[files]]
 file = "kubejs/startup_scripts/class_items.js"
-hash = "4b6b37003192e79471a3df2cfcf15ee1afa67831f01f49aaba2df7bc01433755"
+hash = "41c3c03b709dc121ed6cc4245c328d7f78609908f598b3df4d7c6576641c4fc3"
 
 [[files]]
 file = "kubejs/startup_scripts/food_tweaks.js"
@@ -5183,7 +5299,7 @@ hash = "0723d2fc78b9ce029df911a7923db6527c526fb6896310c0245046e3de541050"
 
 [[files]]
 file = "kubejs/startup_scripts/thoughtworks_items.js"
-hash = "6f2c9437b5ff9a937fa0a886f3f3c4e95dfc4e76317193dcbd51d74d49a8cb5c"
+hash = "3aa2f7cdc643e3e74879ac4fd795e70cfdca7b036bfe9228a349e417501a6582"
 
 [[files]]
 file = "mods/aces-spell-utils.pw.toml"
@@ -6466,8 +6582,8 @@ hash = "cf08653612ce37b29ebabf07c5dfce80c493927d4cb7760d68a361738fb54d1d"
 metafile = true
 
 [[files]]
-file = "mods/thoughtworks-0.1.113.jar"
-hash = "8f879ebf20c6deefdb09e508d14895b1093c3c5c67d8e26a5b4020a127323b01"
+file = "mods/thoughtworks-0.1.115.jar"
+hash = "f65e739827fa9b8732a1afe983709966a3be91c77e02927dfc7537a81d0f11e0"
 
 [[files]]
 file = "mods/tips.pw.toml"

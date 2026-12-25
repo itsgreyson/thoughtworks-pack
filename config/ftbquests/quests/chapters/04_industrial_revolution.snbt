@@ -274,7 +274,7 @@
 			y: 4.0d
 		}
 		{
-			dependencies: ["6D04000000000009", "6D0400000000000F", "6D04000000000014", "6D04000000000026", "6D04000000000005", "6D0400000000000D", "6D04000000000019", "6D0400000000001B", "6D04000000000024"]
+			dependencies: ["6D04000000000009", "6D0400000000000F", "6D04000000000014", "6D04000000000026", "6D04000000000005", "6D0400000000000D", "6D04000000000019", "6D0400000000001B", "6D04000000000024", "6D04000000000034"]
 			hide_until_deps_visible: true
 			icon: { count: 1, id: "thoughtworks:cortex_industrial" }
 			id: "6D040000000000FF"
@@ -347,6 +347,42 @@
 			tasks: [{ count: 16L, id: "6E04179CCA5AA747", item: { count: 1, id: "thoughtworks:drive_unit" }, type: "item" }]
 			x: 12.5d
 			y: 4.0d
+		}
+		{
+			dependencies: ["6D0400000000000A"]
+			hide_until_deps_visible: true
+			id: "6D04000000000031"
+			rewards: [{ id: "6F04344EDB81D627", type: "xp", xp: 40 }, { command: "/loot give {p} loot thoughtworks:gameplay/seep_map", elevate_perms: true, id: "6F0411EB40960570", permission_level: 2, silent: true, type: "command" }]
+			tasks: [{ count: 2L, id: "6E04190AE2D45517", item: { count: 1, id: "create:portable_fluid_interface" }, type: "item" }]
+			x: 12.5d
+			y: -3.0d
+		}
+		{
+			dependencies: ["6D04000000000031"]
+			hide_until_deps_visible: true
+			id: "6D04000000000032"
+			rewards: [{ id: "6F049B4E29D67E98", type: "xp", xp: 60 }]
+			tasks: [{ count: 1L, id: "6E045C13335E1F71", item: { count: 1, id: "thoughtworks:oil_derrick" }, type: "item" }]
+			x: 15.0d
+			y: -4.0d
+		}
+		{
+			dependencies: ["6D04000000000031"]
+			hide_until_deps_visible: true
+			id: "6D04000000000033"
+			rewards: [{ id: "6F04082CECA4DDA5", type: "xp", xp: 60 }]
+			tasks: [{ count: 1L, id: "6E0477975A0AB763", item: { count: 1, id: "thoughtworks:settling_tower" }, type: "item" }]
+			x: 15.0d
+			y: -2.0d
+		}
+		{
+			dependencies: ["6D04000000000032", "6D04000000000033"]
+			hide_until_deps_visible: true
+			id: "6D04000000000034"
+			rewards: [{ id: "6F04B3F769FAC922", type: "xp", xp: 60 }]
+			tasks: [{ count: 4L, id: "6E04D663FA6A9BE9", item: { count: 1, id: "thoughtworks:tar_cake" }, type: "item" }]
+			x: 17.5d
+			y: -3.0d
 		}
 	]
 	images: [

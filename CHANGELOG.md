@@ -5,6 +5,15 @@ pack update; "reload" entries are live without one unless they say so. Times are
 
 On every deploy: add the entry here, update ROADMAP.md ("coming next") and FEATURES.md if a headline feature changed, then run `python3 tools/site/build_updates.py` and ship `deploy/site/updates.html` to the website (tw.greyson.cc/updates).
 
+## 2026-12-25 14:46 UTC · restart · core 0.1.115 · Oil, boss pedestals and the Sentinel fight
+
+- Chapter 4 has an oil line: find a seep, build a derrick and a settling tower, and make tar cake. Four new quests, and they are required.
+- Bosses are now called at a Boss Pedestal. Your Boss Compass leads you there and is used up. Bosses no longer appear on their own.
+- Boss Compasses no longer need the previous compass.
+- The Rusted Sentinel has a new fight. Sentinel chambers you have already explored keep the old setup.
+- New weapon looks and item art, and the Character button has moved.
+- Arenas and oil generate in new chunks only. Update your pack and relaunch before joining.
+
 ## 2026-12-25 12:56 UTC · restart · core 0.1.113 · Passive tree and a new Source Still
 
 - The passive tree is here: earn points, buy nodes and refund them.
