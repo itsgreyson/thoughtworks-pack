@@ -263,7 +263,7 @@
 	"quest.6D02000000000022.quest_desc": ["&bCass:&r I drew the frame on a napkin. Hazel would like her napkin back."]
 	"quest.6D02000000000022.quest_subtitle": "A glass heart"
 	"quest.6D02000000000022.title": "Frame and Ports"
-	"quest.6D02000000000023.quest_desc": ["&bCass:&r Wilden hunter, stalker, guardian. Lovely names. I'd have liked a little more time to tell them apart."]
+	"quest.6D02000000000023.quest_desc": ["&bCass:&r Wilden hunter, stalker, guardian. Lovely names. They only come out at night once Ring II's run its course."]
 	"quest.6D02000000000023.title": "The Wilden Hunt"
 	"quest.6D02000000000024.quest_desc": ["&bCass:&r Do the Wilden ritual well away from home. The Chimera's quite a sight, but the ritual tears up the ground around the brazier."]
 	"quest.6D02000000000024.title": "The Chimera"
@@ -296,7 +296,7 @@
 	"quest.6D0300000000000B.title": "Stoke the Furnace"
 	"quest.6D0300000000000C.quest_desc": ["&7Brann:&r Made camp in the Nether. Saved me the trouble of lighting a fire. Could do with somewhere cool to sit."]
 	"quest.6D0300000000000C.title": "Into the Nether"
-	"quest.6D0300000000000D.quest_desc": ["&7Brann:&r Left Note 03 in a Nether fortress chest. The Forge won't run Ring III till you've read it."]
+	"quest.6D0300000000000D.quest_desc": ["&7Brann:&r Left Note 03 in a Nether chest, a fortress or a skeleton camp. The Forge won't run Ring III till you've read it."]
 	"quest.6D0300000000000D.title": "Note 03"
 	"quest.6D0300000000000F.quest_desc": ["&7Brann:&r The Ferrous Wroughtnaut's in a wrought chamber underground in the Overworld. Lovely hand with a rivet, whoever made him."]
 	"quest.6D0300000000000F.title": "The Iron Knight"

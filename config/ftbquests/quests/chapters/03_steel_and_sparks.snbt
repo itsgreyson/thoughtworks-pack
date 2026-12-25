@@ -25,7 +25,7 @@
 			hide_until_deps_visible: true
 			id: "6D03000000000002"
 			rewards: [{ id: "6F0349AF0241E805", type: "xp", xp: 40 }, { count: 16, id: "6F03BAFA2F50A6FC", item: { count: 1, id: "minecraft:coal" }, type: "item" }]
-			tasks: [{ count: 16L, id: "6E03EB43711982BA", item: { count: 1, id: "oritech:carbon_fibre_strands" }, type: "item" }]
+			tasks: [{ count: 128L, id: "6E03EB43711982BA", item: { count: 1, id: "oritech:carbon_fibre_strands" }, type: "item" }]
 			x: 5.0d
 			y: -6.0d
 		}
@@ -34,7 +34,7 @@
 			hide_until_deps_visible: true
 			id: "6D03000000000003"
 			rewards: [{ id: "6F03C466135DCB47", type: "xp", xp: 60 }, { count: 16, id: "6F03EFAB6A69F804", item: { count: 1, id: "oritech:carbon_fibre_strands" }, type: "item" }]
-			tasks: [{ count: 1L, id: "6E03ADBA18254D14", item: { count: 1, id: "oritech:foundry_block" }, type: "item" }, { count: 32L, id: "6E03B06EC9493642", item: { count: 1, id: "mekanism:ingot_steel" }, type: "item" }]
+			tasks: [{ count: 1L, id: "6E03ADBA18254D14", item: { count: 1, id: "oritech:foundry_block" }, type: "item" }, { count: 512L, id: "6E03B06EC9493642", item: { count: 1, id: "mekanism:ingot_steel" }, type: "item" }]
 			x: 2.5d
 			y: -6.0d
 		}
@@ -52,7 +52,7 @@
 			hide_until_deps_visible: true
 			id: "6D03000000000005"
 			rewards: [{ id: "6F03A39A58453C8C", type: "xp", xp: 40 }, { count: 16, id: "6F0367FA5DDD634C", item: { count: 1, id: "oritech:energy_pipe" }, type: "item" }]
-			tasks: [{ count: 1L, id: "6E0381CC99CDC208", item: { count: 1, id: "oritech:basic_generator_block" }, type: "item" }, { count: 8L, id: "6E03C4C2A8C28C1B", item: { count: 1, id: "oritech:energy_pipe" }, type: "item" }]
+			tasks: [{ count: 1L, id: "6E0381CC99CDC208", item: { count: 1, id: "oritech:basic_generator_block" }, type: "item" }, { count: 32L, id: "6E03C4C2A8C28C1B", item: { count: 1, id: "oritech:energy_pipe" }, type: "item" }]
 			x: 10.0d
 			y: -6.0d
 		}
@@ -70,7 +70,7 @@
 			hide_until_deps_visible: true
 			id: "6D03000000000007"
 			rewards: [{ id: "6F0324F69F5A81A7", type: "xp", xp: 40 }, { count: 16, id: "6F034012F0E784BC", item: { count: 1, id: "minecraft:redstone" }, type: "item" }]
-			tasks: [{ count: 1L, id: "6E0324BA423C3071", item: { count: 1, id: "enderio:alloy_smelter" }, type: "item" }, { count: 8L, id: "6E0342BA8141A43E", item: { count: 1, id: "enderio:conductive_alloy_ingot" }, type: "item" }]
+			tasks: [{ count: 1L, id: "6E0324BA423C3071", item: { count: 1, id: "enderio:alloy_smelter" }, type: "item" }, { count: 64L, id: "6E0342BA8141A43E", item: { count: 1, id: "enderio:conductive_alloy_ingot" }, type: "item" }]
 			x: 15.0d
 			y: -6.0d
 		}
@@ -79,7 +79,7 @@
 			hide_until_deps_visible: true
 			id: "6D03000000000008"
 			rewards: [{ id: "6F03858ECA6769AB", type: "xp", xp: 40 }]
-			tasks: [{ count: 8L, id: "6E0390A26929BB34", item: { count: 1, id: "thoughtworks:synaptic_alloy_ingot" }, type: "item" }]
+			tasks: [{ count: 64L, id: "6E0390A26929BB34", item: { count: 1, id: "thoughtworks:synaptic_alloy_ingot" }, type: "item" }]
 			x: 17.5d
 			y: -6.0d
 		}
@@ -88,7 +88,7 @@
 			hide_until_deps_visible: true
 			id: "6D03000000000009"
 			rewards: [{ id: "6F038393A0ACE91D", type: "xp", xp: 40 }]
-			tasks: [{ count: 8L, id: "6E031EA05B1C8BA1", item: { count: 1, id: "thoughtworks:synaptic_alloy_plate" }, type: "item" }]
+			tasks: [{ count: 64L, id: "6E031EA05B1C8BA1", item: { count: 1, id: "thoughtworks:synaptic_alloy_plate" }, type: "item" }]
 			x: 20.0d
 			y: -6.0d
 		}
@@ -98,7 +98,7 @@
 			icon: { count: 1, id: "thoughtworks:neural_circuit_basic" }
 			id: "6D0300000000000A"
 			rewards: [{ id: "6F0396CECDB337B6", type: "xp", xp: 40 }, { count: 6, id: "6F0398A22868A256", item: { count: 1, id: "minecraft:experience_bottle" }, type: "item" }]
-			tasks: [{ count: 4L, id: "6E038E7DDE8815E5", item: { count: 1, id: "thoughtworks:neural_circuit_basic" }, type: "item" }]
+			tasks: [{ count: 32L, id: "6E038E7DDE8815E5", item: { count: 1, id: "thoughtworks:neural_circuit_basic" }, type: "item" }]
 			x: 22.5d
 			y: -6.0d
 		}
@@ -194,7 +194,7 @@
 			rewards: [{ id: "6F03294B12EF130F", type: "xp", xp: 80 }]
 			shape: "gear"
 			size: 1.5d
-			tasks: [{ count: 8L, id: "6E0334B4B7C69DD6", item: { count: 1, id: "thoughtworks:steel_frame" }, type: "item" }]
+			tasks: [{ count: 32L, id: "6E0334B4B7C69DD6", item: { count: 1, id: "thoughtworks:steel_frame" }, type: "item" }]
 			x: 20.0d
 			y: 2.0d
 		}
@@ -261,7 +261,7 @@
 			hide_until_deps_visible: true
 			id: "6D0300000000001A"
 			rewards: [{ id: "6F037C6F773F2463", type: "xp", xp: 40 }]
-			tasks: [{ count: 8L, id: "6E03CD2D7763C4BD", item: { count: 1, id: "botania:manasteel_ingot" }, type: "item" }]
+			tasks: [{ count: 32L, id: "6E03CD2D7763C4BD", item: { count: 1, id: "botania:manasteel_ingot" }, type: "item" }]
 			x: 7.5d
 			y: 10.0d
 		}
@@ -272,7 +272,7 @@
 			rewards: [{ id: "6F03560EC65E3FAB", type: "xp", xp: 40 }]
 			shape: "diamond"
 			size: 1.5d
-			tasks: [{ count: 1L, id: "6E0371D96A323CB9", item: { count: 1, id: "thoughtworks:thought_crystal" }, type: "item" }, { count: 4L, id: "6E03B46C98F9C7EF", item: { count: 1, id: "forbidden_arcanus:arcane_crystal_dust" }, type: "item" }, { count: 4L, id: "6E030CC8C65573BF", item: { count: 1, id: "botania:manasteel_ingot" }, type: "item" }, { count: 2L, id: "6E03F77ACFDE7E49", item: { count: 1, id: "thoughtworks:neural_circuit_basic" }, type: "item" }]
+			tasks: [{ count: 1L, id: "6E0371D96A323CB9", item: { count: 1, id: "thoughtworks:thought_crystal" }, type: "item" }, { count: 4L, id: "6E03B46C98F9C7EF", item: { count: 1, id: "forbidden_arcanus:arcane_crystal_dust" }, type: "item" }, { count: 4L, id: "6E030CC8C65573BF", item: { count: 1, id: "botania:manasteel_ingot" }, type: "item" }, { count: 8L, id: "6E03F77ACFDE7E49", item: { count: 1, id: "thoughtworks:neural_circuit_basic" }, type: "item" }]
 			x: 22.5d
 			y: 6.0d
 		}
@@ -281,7 +281,7 @@
 			hide_until_deps_visible: true
 			id: "6D0300000000001C"
 			rewards: [{ id: "6F035D6196232ADF", type: "xp", xp: 40 }, { count: 32, id: "6F03CD24994C12A0", item: { count: 1, id: "minecraft:bone_meal" }, type: "item" }]
-			tasks: [{ count: 32L, id: "6E0358AF22D1407D", item: { count: 1, id: "mysticalagriculture:inferium_essence" }, type: "item" }]
+			tasks: [{ count: 512L, id: "6E0358AF22D1407D", item: { count: 1, id: "mysticalagriculture:inferium_essence" }, type: "item" }]
 			x: 2.5d
 			y: 4.0d
 		}

@@ -41,10 +41,10 @@ ServerEvents.recipes(event => {
       SIN('thoughtworks:synaptic_alloy_plate', 1), FE(128), WATER(250), SOUT('thoughtworks:steel_frame', 1)]
   }).id(ID('steel_frame'))
 
-  // Forge Ring III: 8 Steel Frames (spine, ~70 steel; balance 2026-12-07), 2 Basic Neural Circuits (Create sequenced assembly), 1 Thought Crystal
+  // Forge Ring III: 24 Steel Frames (size pass 2026-12-25), 8 Basic Neural Circuits (Create sequenced assembly), 1 Thought Crystal
   // (ch2 Source Still: the older-chapter method), Forbidden and Arcanus arcane crystal dust + Botania manasteel (ch3
   // magic). 60 s, 256 FE/t, 1,000 mB water. Without Botania the manasteel is left out.
-  var ring = [SIN('thoughtworks:steel_frame', 8), SIN('thoughtworks:neural_circuit_basic', 2), SIN('thoughtworks:thought_crystal', 1),
+  var ring = [SIN('thoughtworks:steel_frame', 24), SIN('thoughtworks:neural_circuit_basic', 8), SIN('thoughtworks:thought_crystal', 1),
     SIN('forbidden_arcanus:arcane_crystal_dust', 4)]
   if (Platform.isLoaded('botania')) ring.push(SIN('botania:manasteel_ingot', 4))
   ring.push(FE(256), WATER(1000), SOUT('thoughtworks:forge_ring_03', 1))

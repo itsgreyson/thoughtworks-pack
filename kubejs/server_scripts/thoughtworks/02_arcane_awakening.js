@@ -164,7 +164,7 @@ ServerEvents.recipes(event => {
     // No cortex inside (F4, 2026-12-05): the stage consumes an empty cortex and a Kinetic Cortex.
     mmrCustom(event, {
       type: 'modular_machinery_reborn:machine_recipe', machine: 'thoughtworks:source_still', time: 1200,
-      requirements: [SIN('create:precision_mechanism', 1), SIN('createaddition:electric_motor', 1), SIN('ars_nouveau:relay', 1),
+      requirements: [SIN('create:precision_mechanism', 48), SIN('createaddition:electric_motor', 8), SIN('ars_nouveau:relay', 8),
         SIN('ars_elemental:advanced_prism', 1), SIN('ars_additions:handy_haversack', 1), SIN('irons_spellbooks:common_ink', 1),
         SIN('ars_nouveau:source_gem_block', 2), SIN('thoughtworks:thought_crystal', 1),
         SOURCE(4500), STEAM(1000), SOUT(RING2, 1)]

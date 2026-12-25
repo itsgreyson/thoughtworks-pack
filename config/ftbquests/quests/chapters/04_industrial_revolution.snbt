@@ -34,7 +34,7 @@
 			hide_until_deps_visible: true
 			id: "6D04000000000003"
 			rewards: [{ id: "6F044873871617A0", type: "xp", xp: 40 }, { count: 6, id: "6F045BCA88E02A2B", item: { count: 1, id: "minecraft:experience_bottle" }, type: "item" }]
-			tasks: [{ count: 32L, id: "6E04E1C8CAFCEB4A", item: { count: 1, id: "mekanism:ingot_osmium" }, type: "item" }, { count: 1L, id: "6E04746E46422246", item: { count: 1, id: "mekanism:enrichment_chamber" }, type: "item" }]
+			tasks: [{ count: 320L, id: "6E04E1C8CAFCEB4A", item: { count: 1, id: "mekanism:ingot_osmium" }, type: "item" }, { count: 1L, id: "6E04746E46422246", item: { count: 1, id: "mekanism:enrichment_chamber" }, type: "item" }]
 			x: 5.0d
 			y: -6.0d
 		}
@@ -43,7 +43,7 @@
 			hide_until_deps_visible: true
 			id: "6D04000000000004"
 			rewards: [{ id: "6F04E4A847BD1176", type: "xp", xp: 40 }]
-			tasks: [{ count: 64L, id: "6E044BE204068D46", item: { count: 1, id: "mekanism:alloy_infused" }, type: "item" }]
+			tasks: [{ count: 640L, id: "6E044BE204068D46", item: { count: 1, id: "mekanism:alloy_infused" }, type: "item" }]
 			x: 7.5d
 			y: -6.0d
 		}
@@ -52,7 +52,7 @@
 			hide_until_deps_visible: true
 			id: "6D04000000000005"
 			rewards: [{ id: "6F04E021F7565E98", type: "xp", xp: 40 }]
-			tasks: [{ count: 8L, id: "6E0426E50584371B", item: { count: 1, id: "mekanism:basic_control_circuit" }, type: "item" }, { count: 2L, id: "6E04DA921E2A0D4B", item: { count: 1, id: "mekanism:advanced_control_circuit" }, type: "item" }]
+			tasks: [{ count: 80L, id: "6E0426E50584371B", item: { count: 1, id: "mekanism:basic_control_circuit" }, type: "item" }, { count: 20L, id: "6E04DA921E2A0D4B", item: { count: 1, id: "mekanism:advanced_control_circuit" }, type: "item" }]
 			x: 10.0d
 			y: -6.0d
 		}
@@ -70,7 +70,7 @@
 			hide_until_deps_visible: true
 			id: "6D04000000000007"
 			rewards: [{ id: "6F0404C91B4CC794", type: "xp", xp: 40 }, { count: 2, id: "6F04C35FF510B4A0", item: { count: 1, id: "oritech:machine_core_2" }, type: "item" }]
-			tasks: [{ count: 8L, id: "6E046BDFC8BC3CA1", item: { count: 1, id: "oritech:motor" }, type: "item" }]
+			tasks: [{ count: 80L, id: "6E046BDFC8BC3CA1", item: { count: 1, id: "oritech:motor" }, type: "item" }]
 			x: 15.0d
 			y: -6.0d
 		}
@@ -80,7 +80,7 @@
 			icon: { count: 1, id: "thoughtworks:neural_circuit_advanced" }
 			id: "6D04000000000008"
 			rewards: [{ id: "6F045C12B1B9EDE6", type: "xp", xp: 40 }]
-			tasks: [{ count: 10L, id: "6E0413047825F47D", item: { count: 1, id: "thoughtworks:neural_circuit_advanced" }, type: "item" }]
+			tasks: [{ count: 100L, id: "6E0413047825F47D", item: { count: 1, id: "thoughtworks:neural_circuit_advanced" }, type: "item" }]
 			x: 17.5d
 			y: -6.0d
 		}
@@ -269,7 +269,7 @@
 			hide_until_deps_visible: true
 			id: "6D0400000000001B"
 			rewards: [{ id: "6F04423A38A055F8", type: "xp", xp: 40 }, { count: 32, id: "6F040DB9070812F7", item: { count: 1, id: "minecraft:bone_meal" }, type: "item" }]
-			tasks: [{ count: 32L, id: "6E043FAB2090DF8C", item: { count: 1, id: "mysticalagriculture:prudentium_essence" }, type: "item" }]
+			tasks: [{ count: 320L, id: "6E043FAB2090DF8C", item: { count: 1, id: "mysticalagriculture:prudentium_essence" }, type: "item" }]
 			x: 2.5d
 			y: 4.0d
 		}

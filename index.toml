@@ -124,15 +124,15 @@ hash = "63c71a667424b5db08eb9ee5ca78c7ae1d494880dbdc02cb8428d60278d98eaa"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/02_arcane_awakening.snbt"
-hash = "44b81ef70cb44c798b3a003107eb31aa74d8845123314debdd8930e1751f4b23"
+hash = "d493b7fb97e163b0bf243b1a38a9c1fc476a404233ad18e0ba9ff295076cfe63"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/03_steel_and_sparks.snbt"
-hash = "d40172c0cb744ae1e521e298bffe6ace0838e23fc39c846ad0811b1bf607cc9b"
+hash = "6004d9a2f41909c9090c990387df1e04d15df19dd334b668c9f47db24a2dd6c0"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/04_industrial_revolution.snbt"
-hash = "b49202a09089077e1dc1200bd84e42d4eb3c106058f86058d362ee84c8db475f"
+hash = "c3490c3cf89db2b44b744eb05db7b10e890d07e162b6cb86cacd4303342470bc"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/s1_kitchen.snbt"
@@ -156,7 +156,7 @@ hash = "4c79be07014b3b3d3384822724bcd1cc6b79cb8fb824a99271187845064101cb"
 
 [[files]]
 file = "config/ftbquests/quests/lang/en_us.snbt"
-hash = "c61b85cf9944a4afd05fbccc12ce582e9b959c778ee12a42e66764b2de64dc49"
+hash = "dc67783a04bb1e11b0a7e3039d635f9d4e52271b9e048bf823a2425eb1a11cee"
 
 [[files]]
 file = "config/iceandfire/iaf-client.json"
@@ -4907,7 +4907,7 @@ hash = "0af24f4edfaa0675a7ac417ffbb71cdf1e25ab10d8c2e59bcbd09e5d7f1a5d97"
 
 [[files]]
 file = "kubejs/server_scripts/thoughtworks/02_arcane_awakening.js"
-hash = "10edbd204ef1b2f768d2330bc9c4ea8472d355877340535bf6c1e9fe2f2c0df4"
+hash = "b46a24073ceb858809d20f828ea632f4783de854b6c81f5f0adf472d6eb0c84e"
 
 [[files]]
 file = "kubejs/server_scripts/thoughtworks/03_mystical_agriculture.js"
@@ -4927,7 +4927,7 @@ hash = "6589402854342f344cfd21b2f1b8ae67a119be310d92d5ada8de43dca6ea9a0b"
 
 [[files]]
 file = "kubejs/server_scripts/thoughtworks/03m_quench_forge.js"
-hash = "6635670a5b1d468e5703d25f8b9c429d6800307a9ef376e5553011646844dd03"
+hash = "0a8b86e2a875c6fd9b38dfc3873f3a1a588c99a8651b0dbabf1d01afcff7d5f8"
 
 [[files]]
 file = "kubejs/server_scripts/thoughtworks/03n_study_lens.js"
