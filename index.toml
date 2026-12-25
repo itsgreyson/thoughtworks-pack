@@ -4631,7 +4631,7 @@ hash = "f341a87964961839f6e14f4e357cd47cb04f7bd2eba8daa6737478319137d1cb"
 
 [[files]]
 file = "kubejs/data/thoughtworks/tags/item/gate/ch03.json"
-hash = "74dded5a8dddf18dd143e0d23bb87537c0c5e1dee43474bb2fc039b07c0834ab"
+hash = "69d25532c356f52b571432b7d12187ef024df38d5b53dabf6c428406f3fa13e3"
 
 [[files]]
 file = "kubejs/data/thoughtworks/tags/item/gate/ch04.json"
@@ -5048,6 +5048,10 @@ hash = "0e05e71de655d562d8e7eea308c19b25de0cf97fa2f6c43a95214e207576996b"
 [[files]]
 file = "kubejs/server_scripts/thoughtworks/94_quest_audit.js"
 hash = "ace634893122672fe08b53c3564e46a3c863d4151a3cc4eb96e9ff95b96da5c7"
+
+[[files]]
+file = "kubejs/server_scripts/thoughtworks/95_ch1_audit.js"
+hash = "888c531e99a59cd0e1a2da2066404a0c542d82f16a5f77c71ec22b2298654ebf"
 
 [[files]]
 file = "kubejs/server_scripts/thoughtworks/99_gate_selftest.js"

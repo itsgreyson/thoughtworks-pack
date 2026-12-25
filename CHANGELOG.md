@@ -5,6 +5,11 @@ pack update; "reload" entries are live without one unless they say so. Times are
 
 On every deploy: add the entry here, update ROADMAP.md ("coming next") and FEATURES.md if a headline feature changed, then run `python3 tools/site/build_updates.py` and ship `deploy/site/updates.html` to the website (tw.greyson.cc/updates).
 
+## 2026-12-25 04:07 UTC · reload · Chapter 1 fixes
+
+- Handcrafted cupboards now take 6 planks, 2 slabs and a chest, so the 1x1 storage drawer can be crafted again.
+- Netherite (including debris, scrap, gear and the upgrade template) no longer turns up before the Nether opens.
+
 ## 2026-12-24 04:40 UTC · update · New main menu and loading screen
 
 No server restart. Relaunch the game to get it.
