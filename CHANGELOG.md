@@ -5,6 +5,27 @@ pack update; "reload" entries are live without one unless they say so. Times are
 
 On every deploy: add the entry here, update ROADMAP.md ("coming next") and FEATURES.md if a headline feature changed, then run `python3 tools/site/build_updates.py` and ship `deploy/site/updates.html` to the website (tw.greyson.cc/updates).
 
+## 2026-12-25 11:15 UTC · restart · core 0.1.112 · New bosses
+
+- New bosses: the Source Glutton and the Thornback in chapter 2, and the Walking Crucible in chapter 3.
+- Forge Ring II now needs a drop from each chapter 2 boss, and Ring III needs the Walking Crucible's Living Slag.
+- Boss Compasses, one for each chapter, lead you to its bosses and let you fight them again.
+- Players who join a team late now get their own credit for stages and quests the team has finished.
+
+## 2026-12-25 11:15 UTC · restart · Longer chapters 2 to 4, again
+
+- Four new parts to build (Attuned Gem, Source Winding, Tempered Plate and Drive Unit), with new quests.
+- The chapter 2 to 4 Forge runs need more feeding, and Forge Ring II needs far more parts.
+
+## 2026-12-25 11:15 UTC · restart · Power, settled
+
+- Endless-power setups no longer work: a motor can't keep its own dynamos running.
+- The furnace engine, the Oritech steam engine and the rainbow furnace are much weaker. Rebuild any power that relied on them.
+- Steel steam burners, boilers, engines and flywheels open in chapter 4. So do the Oritech bio and fuel generators.
+- From chapter 4, steam power pollutes like any other fuel, and sped-up Oritech generators pollute for what they really make.
+- A team can place six windmill bearings.
+- Update your pack and relaunch before joining.
+
 ## 2026-12-25 11:00 UTC · update · New website front page
 
 - tw.greyson.cc now opens on a preview page. The join steps and server status moved to tw.greyson.cc/play. The server is still in testing.

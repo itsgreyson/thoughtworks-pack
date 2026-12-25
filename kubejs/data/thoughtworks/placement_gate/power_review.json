@@ -1,0 +1,11 @@
+{
+ "_doc": "Power review 2026-12-25: gate N opens in chapter N+1. Steel Steam Powered sets (1,012 FE/t each) and the Oritech bio and fuel generators belong to chapter 4.",
+ "gate": {
+  "steampowered:steel_burner": 3,
+  "steampowered:steel_boiler": 3,
+  "steampowered:steel_steam_engine": 3,
+  "steampowered:steel_flywheel": 3,
+  "oritech:bio_generator_block": 3,
+  "oritech:fuel_generator_block": 3
+ }
+}

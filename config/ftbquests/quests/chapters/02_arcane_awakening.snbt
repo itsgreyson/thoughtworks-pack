@@ -101,7 +101,7 @@
 			hide_until_deps_visible: true
 			id: "6D0200000000000A"
 			rewards: [{ count: 8, id: "6F025A1D852631B5", item: { count: 1, id: "ars_nouveau:magebloom_fiber" }, type: "item" }]
-			tasks: [{ count: 256L, id: "6E02B03DE88C95FD", item: { count: 1, id: "ars_nouveau:source_gem" }, type: "item" }]
+			tasks: [{ count: 512L, id: "6E02B03DE88C95FD", item: { count: 1, id: "ars_nouveau:source_gem" }, type: "item" }]
 			x: 7.5d
 			y: 6.0d
 		}
@@ -143,7 +143,7 @@
 			y: 8.0d
 		}
 		{
-			dependencies: ["6D0200000000000D"]
+			dependencies: ["6D0200000000000D", "6D02000000000042"]
 			hide_until_deps_visible: true
 			icon: { count: 1, id: "ars_nouveau:source_jar" }
 			id: "6D0200000000000F"
@@ -245,7 +245,7 @@
 			hide_until_deps_visible: true
 			id: "6D02000000000016"
 			rewards: [{ id: "6F02049175665C62", type: "xp", xp: 25 }]
-			tasks: [{ count: 4L, id: "6E0268D47D73C8BA", item: { count: 1, id: "irons_spellbooks:common_ink" }, type: "item" }]
+			tasks: [{ count: 16L, id: "6E0268D47D73C8BA", item: { count: 1, id: "irons_spellbooks:common_ink" }, type: "item" }]
 			x: 5.0d
 			y: -2.0d
 		}
@@ -335,11 +335,11 @@
 			y: 6.0d
 		}
 		{
-			dependencies: ["6D02000000000007", "6D02000000000016", "6D02000000000011"]
+			dependencies: ["6D02000000000007", "6D02000000000016", "6D02000000000011", "6D02000000000044", "6D02000000000045"]
 			hide_until_deps_visible: true
 			id: "6D02000000000020"
 			rewards: [{ id: "6F02F594974A0534", type: "xp", xp: 60 }]
-			tasks: [{ count: 1L, id: "6E0270C306E5EC87", item: { count: 1, id: "ars_elemental:advanced_prism" }, type: "item" }, { count: 1L, id: "6E02E1AF56FE5021", item: { count: 1, id: "ars_additions:handy_haversack" }, type: "item" }, { count: 32L, id: "6E0232EAF2CB6891", item: { count: 1, id: "ars_nouveau:source_gem_block" }, type: "item" }]
+			tasks: [{ count: 1L, id: "6E0270C306E5EC87", item: { count: 1, id: "ars_elemental:advanced_prism" }, type: "item" }, { count: 1L, id: "6E02E1AF56FE5021", item: { count: 1, id: "ars_additions:handy_haversack" }, type: "item" }, { count: 64L, id: "6E0232EAF2CB6891", item: { count: 1, id: "ars_nouveau:source_gem_block" }, type: "item" }]
 			x: 17.5d
 			y: 0.0d
 		}
@@ -369,6 +369,51 @@
 			tasks: [{ count: 1L, id: "6E02C2A01850A6E6", item: { count: 1, id: "waystones:waystone" }, type: "item" }]
 			x: 20.0d
 			y: 4.0d
+		}
+		{
+			dependencies: ["6D02000000000001"]
+			hide_until_deps_visible: true
+			id: "6D02000000000041"
+			rewards: [{ id: "6F02185FFAC6A670", type: "xp", xp: 40 }]
+			tasks: [{ count: 64L, id: "6E0250BF68D44316", item: { count: 1, id: "ars_nouveau:magebloom_fiber" }, type: "item" }]
+			x: 2.5d
+			y: 2.0d
+		}
+		{
+			dependencies: ["6D0200000000000C"]
+			hide_until_deps_visible: true
+			id: "6D02000000000042"
+			rewards: [{ id: "6F0213069DC80BA0", type: "xp", xp: 40 }]
+			tasks: [{ count: 1L, id: "6E02C0EE82842CDE", item: { count: 1, id: "ars_nouveau:volcanic_sourcelink" }, type: "item" }, { count: 1L, id: "6E0268CF8E15158F", item: { count: 1, id: "ars_nouveau:mycelial_sourcelink" }, type: "item" }]
+			x: 12.5d
+			y: 8.0d
+		}
+		{
+			dependencies: ["6D02000000000041", "6D0200000000001F"]
+			hide_until_deps_visible: true
+			id: "6D02000000000043"
+			rewards: [{ id: "6F02435E8AEB9684", type: "xp", xp: 40 }]
+			tasks: [{ count: 32L, id: "6E02D7E1AAE1F9D4", item: { count: 1, id: "thoughtworks:attuned_gem" }, type: "item" }]
+			x: 5.0d
+			y: 2.0d
+		}
+		{
+			dependencies: ["6D02000000000043", "6D02000000000006"]
+			hide_until_deps_visible: true
+			id: "6D02000000000044"
+			rewards: [{ id: "6F0236914AC2CCAA", type: "xp", xp: 60 }]
+			tasks: [{ count: 64L, id: "6E02937ECCBC9919", item: { count: 1, id: "thoughtworks:source_winding" }, type: "item" }]
+			x: 7.5d
+			y: 0.0d
+		}
+		{
+			dependencies: ["6D02000000000011"]
+			hide_until_deps_visible: true
+			id: "6D02000000000045"
+			rewards: [{ id: "6F02B2EA779A1DF9", type: "xp", xp: 40 }]
+			tasks: [{ count: 16L, id: "6E026927F6FEA2D8", item: { count: 1, id: "thoughtworks:thought_crystal" }, type: "item" }]
+			x: 20.0d
+			y: -2.0d
 		}
 	]
 	images: [

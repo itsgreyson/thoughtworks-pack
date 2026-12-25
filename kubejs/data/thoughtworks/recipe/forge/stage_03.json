@@ -24,7 +24,7 @@
     {
       "kind": "item",
       "ingredient": {
-        "item": "mowziesmobs:wrought_axe"
+        "item": "thoughtworks:living_slag"
       },
       "count": 1,
       "once": true
@@ -46,6 +46,13 @@
         "item": "create:precision_mechanism"
       },
       "every": 80
+    },
+    {
+      "kind": "item",
+      "ingredient": {
+        "item": "thoughtworks:tempered_plate"
+      },
+      "every": 300
     }
   ],
   "result": {

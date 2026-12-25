@@ -35,6 +35,13 @@
         "item": "create:brass_sheet"
       },
       "every": 150
+    },
+    {
+      "kind": "item",
+      "ingredient": {
+        "item": "thoughtworks:source_winding"
+      },
+      "every": 350
     }
   ],
   "result": {

@@ -32,10 +32,20 @@ ServerEvents.recipes(event => {
 
   // Industrial Core: 2 Steel Frames + an Advanced Neural Circuit + infused alloy + an Oritech motor + Create New Age copper circuits.
   // 30 s, 512 FE/t (a normal energy hatch's full rate).
+  // Drive Unit (longer round): an Oritech motor built up on a Create line
+  var INC = 'create:incomplete_precision_mechanism'
+  var DEP = i => ({ type: 'create:deploying', ingredients: [{ item: INC }, { item: i }], results: [{ id: INC }] })
+  event.custom({
+    type: 'create:sequenced_assembly', ingredient: { item: 'oritech:motor' }, loops: 1,
+    results: [{ id: 'thoughtworks:drive_unit' }], transitional_item: { id: INC },
+    sequence: [DEP('mekanism:alloy_infused'), DEP('thoughtworks:tempered_plate'), DEP('thoughtworks:neural_circuit_basic'),
+      { type: 'create:pressing', ingredients: [{ item: INC }], results: [{ id: INC }] }]
+  }).id(ID('drive_unit'))
+
   mmrCustom(event, {
     type: 'modular_machinery_reborn:machine_recipe', machine: 'thoughtworks:assembly_hall', time: 600,
     requirements: [SIN('thoughtworks:steel_frame', 2), SIN('thoughtworks:neural_circuit_advanced', 1), SIN('mekanism:alloy_infused', 4),
-      SIN('oritech:motor', 1), SIN('create_new_age:copper_circuit', 2), FE(512), SOUT('thoughtworks:industrial_core', 1)]
+      SIN('thoughtworks:drive_unit', 2), SIN('create_new_age:copper_circuit', 2), FE(512), SOUT('thoughtworks:industrial_core', 1)]
   }).id(ID('industrial_core'))
 
   // Forge Ring IV: 8 Industrial Cores (spine, 16 frames; balance 2026-12-07), 2 Advanced Neural Circuits, 4 synaptic alloy plates (ch3, older method),
@@ -43,7 +53,7 @@ ServerEvents.recipes(event => {
   // Greyson 2026-12-10). 120 s, 512 FE/t.
   mmrCustom(event, {
     type: 'modular_machinery_reborn:machine_recipe', machine: 'thoughtworks:assembly_hall', time: 2400,
-    requirements: [SIN('thoughtworks:industrial_core', 8), SIN('thoughtworks:neural_circuit_advanced', 2), SIN('thoughtworks:synaptic_alloy_plate', 4),
+    requirements: [SIN('thoughtworks:industrial_core', 16), SIN('thoughtworks:neural_circuit_advanced', 2), SIN('thoughtworks:synaptic_alloy_plate', 4),
       SIN('forbidden_arcanus:deorum_ingot', 4), SIN('irons_spellbooks:uncommon_ink', 1), SIN('hexerei:infused_fabric', 4), FE(512), SOUT('thoughtworks:forge_ring_04', 1)]
   }).id(ID('forge_ring_04'))
 })

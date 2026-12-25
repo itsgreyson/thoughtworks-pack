@@ -3,7 +3,7 @@
  "icon": "ars_nouveau:wilden_tribute",
  "category": "patchouli:bosses",
  "advancement": "thoughtworks:field_guide/the_chimera",
- "sortnum": 87,
+ "sortnum": 88,
  "secret": true,
  "pages": [
   {

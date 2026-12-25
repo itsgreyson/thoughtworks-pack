@@ -37,6 +37,21 @@ ServerEvents.recipes(event => {
       }).id(ID('arcane_essence'))
     }
 
+    // Attuned Gem (ch2 longer round): imbue a source gem with magebloom and amethyst
+    event.custom({
+      type: 'ars_nouveau:imbuement', input: { item: 'ars_nouveau:source_gem' }, output: { count: 1, id: 'thoughtworks:attuned_gem' },
+      pedestalItems: [{ item: 'ars_nouveau:magebloom_fiber' }, { item: 'minecraft:amethyst_shard' }], source: 1000
+    }).id(ID('attuned_gem'))
+    // Source Winding: Create sequenced assembly on a bronze sheet (feeds Ring II and the stage 2 Forge run)
+    var WIND = 'create:incomplete_precision_mechanism'
+    var WD = i => ({ type: 'create:deploying', ingredients: [{ item: WIND }, { item: i }], results: [{ id: WIND }] })
+    event.custom({
+      type: 'create:sequenced_assembly', ingredient: { item: 'steampowered:bronze_sheet' }, loops: 2,
+      results: [{ id: 'thoughtworks:source_winding' }], transitional_item: { id: WIND },
+      sequence: [WD('createaddition:copper_wire'), WD('thoughtworks:attuned_gem'), WD('createaddition:copper_wire'),
+        { type: 'create:pressing', ingredients: [{ item: WIND }], results: [{ id: WIND }] }]
+    }).id(ID('source_winding'))
+
     // Thought Crystal: made in Cass's Source Still (see the Ring II block at the end of this file).
 
     // Mid-tier Ars machines need Create brass
@@ -164,10 +179,12 @@ ServerEvents.recipes(event => {
     // No cortex inside (F4, 2026-12-05): the stage consumes an empty cortex and a Kinetic Cortex.
     mmrCustom(event, {
       type: 'modular_machinery_reborn:machine_recipe', machine: 'thoughtworks:source_still', time: 1200,
-      requirements: [SIN('create:precision_mechanism', 48), SIN('createaddition:electric_motor', 8), SIN('ars_nouveau:relay', 8),
+      requirements: [SIN('create:precision_mechanism', 64), SIN('createaddition:electric_motor', 16), SIN('ars_nouveau:relay', 16), SIN('thoughtworks:source_winding', 64),
         SIN('ars_elemental:advanced_prism', 1), SIN('ars_additions:handy_haversack', 1), SIN('irons_spellbooks:common_ink', 1),
-        SIN('ars_nouveau:source_gem_block', 2), SIN('thoughtworks:thought_crystal', 1),
-        SOURCE(4500), STEAM(1000), SOUT(RING2, 1)]
+        SIN('ars_nouveau:source_gem_block', 2), SIN('thoughtworks:thought_crystal', 16)
+        // chapter 2's two boss drops; skipped by a core jar that has no such item yet, so the ring stays craftable
+        ].concat(['thoughtworks:source_bladder', 'thoughtworks:heartberry'].filter(id => Item.exists(id)).map(id => SIN(id, 1)),
+        [SOURCE(4500), STEAM(1000), SOUT(RING2, 1)])
     }).id(ID('forge_ring_02'))
   } else {
     // Thought Crystal (Greyson 2026-12-05): on the Enchanting Apparatus, which only draws source from jars.
@@ -185,7 +202,7 @@ ServerEvents.recipes(event => {
         { item: 'create:precision_mechanism' }, { item: 'createaddition:electric_motor' }, { item: 'ars_nouveau:relay' },
         { item: 'ars_elemental:advanced_prism' }, { item: 'ars_additions:handy_haversack' }, { item: 'irons_spellbooks:common_ink' },
         { item: 'ars_nouveau:source_gem_block' }, { item: 'ars_nouveau:source_gem_block' }
-      ],
+      ].concat(['thoughtworks:source_bladder', 'thoughtworks:heartberry'].filter(id => Item.exists(id)).map(id => ({ item: id }))),
       reagent: { item: 'thoughtworks:thought_crystal' },
       result: { count: 1, id: RING2 }, sourceCost: 5000
     }).id(ID('forge_ring_02'))

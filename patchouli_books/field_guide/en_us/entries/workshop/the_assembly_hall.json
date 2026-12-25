@@ -3,7 +3,7 @@
  "icon": "modular_machinery_reborn:controller",
  "category": "patchouli:workshop",
  "advancement": "thoughtworks:field_guide/the_assembly_hall",
- "sortnum": 86,
+ "sortnum": 87,
  "secret": true,
  "pages": [
   {

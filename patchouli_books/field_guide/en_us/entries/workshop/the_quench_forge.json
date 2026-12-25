@@ -3,7 +3,7 @@
  "icon": "modular_machinery_reborn:controller",
  "category": "patchouli:workshop",
  "advancement": "thoughtworks:field_guide/the_quench_forge",
- "sortnum": 85,
+ "sortnum": 86,
  "secret": true,
  "pages": [
   {

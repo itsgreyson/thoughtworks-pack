@@ -34,17 +34,29 @@ ServerEvents.recipes(event => {
   event.shaped('modular_machinery_reborn:energyinputhatch_normal', [' W ', 'PCP', ' S '],
     { W: 'oritech:magnetic_coil', P: '#c:plates/steel', C: 'createaddition:capacitor', S: '#c:plates/steel' }).id(ID('energy_hatch'))
 
-  // Steel Frame: 4 plates + 4 rods + a steel component + a synaptic plate, quenched. 20 s, 128 FE/t, 250 mB water.
+  // Tempered Steel Plate (longer round): a steel plate quenched twice on a Create line (spout lava, spout water, press)
+  var INC = 'create:incomplete_precision_mechanism'
+  var FILL = f => ({ type: 'create:filling', ingredients: [{ item: INC }, { type: 'neoforge:single', amount: 250, fluid: f }], results: [{ id: INC }] })
+  event.custom({
+    type: 'create:sequenced_assembly', ingredient: { tag: 'c:plates/steel' }, loops: 2,
+    results: [{ id: 'thoughtworks:tempered_plate' }], transitional_item: { id: INC },
+    sequence: [FILL('minecraft:lava'), FILL('minecraft:water'), { type: 'create:pressing', ingredients: [{ item: INC }], results: [{ id: INC }] }]
+  }).id(ID('tempered_plate'))
+  // Steel rods by machine: without this the only route is Modern Industrialization's hand hammer (MI itself is ch10)
+  event.custom({ type: 'create:cutting', ingredients: [{ tag: 'c:ingots/steel' }], results: [{ id: 'modern_industrialization:steel_rod' }], processing_time: 50 })
+    .id(ID('steel_rod_cutting'))
+
+  // Steel Frame: 4 tempered plates + 4 rods + a steel component + a synaptic plate, quenched. 20 s, 128 FE/t, 250 mB water.
   mmrCustom(event, {
     type: 'modular_machinery_reborn:machine_recipe', machine: 'thoughtworks:quench_forge', time: 400,
-    requirements: [STAG('c:plates/steel', 4), STAG('c:rods/steel', 4), SIN('oritech:magnetic_coil', 1),
+    requirements: [SIN('thoughtworks:tempered_plate', 4), STAG('c:rods/steel', 4), SIN('oritech:magnetic_coil', 1),
       SIN('thoughtworks:synaptic_alloy_plate', 1), FE(128), WATER(250), SOUT('thoughtworks:steel_frame', 1)]
   }).id(ID('steel_frame'))
 
-  // Forge Ring III: 24 Steel Frames (size pass 2026-12-25), 8 Basic Neural Circuits (Create sequenced assembly), 1 Thought Crystal
+  // Forge Ring III: 64 Steel Frames (longer round 2026-12-25), 32 Basic Neural Circuits (Create sequenced assembly), 1 Thought Crystal
   // (ch2 Source Still: the older-chapter method), Forbidden and Arcanus arcane crystal dust + Botania manasteel (ch3
   // magic). 60 s, 256 FE/t, 1,000 mB water. Without Botania the manasteel is left out.
-  var ring = [SIN('thoughtworks:steel_frame', 24), SIN('thoughtworks:neural_circuit_basic', 8), SIN('thoughtworks:thought_crystal', 1),
+  var ring = [SIN('thoughtworks:steel_frame', 64), SIN('thoughtworks:neural_circuit_basic', 32), SIN('thoughtworks:thought_crystal', 16),
     SIN('forbidden_arcanus:arcane_crystal_dust', 4)]
   if (Platform.isLoaded('botania')) ring.push(SIN('botania:manasteel_ingot', 4))
   ring.push(FE(256), WATER(1000), SOUT('thoughtworks:forge_ring_03', 1))

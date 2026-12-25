@@ -269,6 +269,21 @@
 	"quest.6D02000000000024.title": "The Chimera"
 	"quest.6D02000000000040.quest_desc": ["&9Mira:&r I like a waystone with moss on it. Means somebody knew this road before me."]
 	"quest.6D02000000000040.title": "Waystones"
+	"quest.6D02000000000041.quest_desc": ["&bCass:&r It's a flower you can weave. I've been trying to get a coat out of it all week."]
+	"quest.6D02000000000041.quest_subtitle": "A flower you can weave"
+	"quest.6D02000000000041.title": "Magebloom"
+	"quest.6D02000000000042.quest_desc": ["&5Silas:&r One link sings on its own. Three make a chord."]
+	"quest.6D02000000000042.quest_subtitle": "A chord"
+	"quest.6D02000000000042.title": "Two More Source Links"
+	"quest.6D02000000000043.quest_desc": ["&5Silas:&r These ones hum when you pick them up. Try not to hum back."]
+	"quest.6D02000000000043.quest_subtitle": "They hum"
+	"quest.6D02000000000043.title": "Attuned Gems"
+	"quest.6D02000000000044.quest_desc": ["&bCass:&r Round and round and round. Elias calls it restful. Elias isn't the one winding."]
+	"quest.6D02000000000044.quest_subtitle": "Round and round"
+	"quest.6D02000000000044.title": "Windings"
+	"quest.6D02000000000045.quest_desc": ["&5Silas:&r Best keep a few thoughts spare. I seldom do."]
+	"quest.6D02000000000045.quest_subtitle": "Spare thoughts"
+	"quest.6D02000000000045.title": "Crystal Stock"
 	"quest.6D020000000000FF.quest_desc": ["&6Elias:&r The Forge writes the Arcane Cortex over the Kinetic Cortex. Keep a spare. I'd miss that little tick."]
 	"quest.6D020000000000FF.quest_subtitle": "Arcane Cortex"
 	"quest.6D020000000000FF.title": "Ring Ready"
@@ -298,8 +313,8 @@
 	"quest.6D0300000000000C.title": "Into the Nether"
 	"quest.6D0300000000000D.quest_desc": ["&7Brann:&r Left Note 03 in a Nether chest, a fortress or a skeleton camp. The Forge won't run Ring III till you've read it."]
 	"quest.6D0300000000000D.title": "Note 03"
-	"quest.6D0300000000000F.quest_desc": ["&7Brann:&r The Ferrous Wroughtnaut's in a wrought chamber underground in the Overworld. Lovely hand with a rivet, whoever made him."]
-	"quest.6D0300000000000F.title": "The Iron Knight"
+	"quest.6D0300000000000F.quest_desc": ["&7Brann:&r Our last pour in the Nether never cooled. The pot got up. It walks near the fortresses, and it drums."]
+	"quest.6D0300000000000F.title": "The Walking Crucible"
 	"quest.6D03000000000010.quest_desc": ["&7Brann:&r Might find my sketch in a Nether fortress chest. Quite pleased with the hammer. Drew it from the good side.", "{image:thoughtworks:textures/quests/multiblocks/quench_forge.png width:150 height:100 align:center}"]
 	"quest.6D03000000000010.title": "Brann's Quench Forge (sketch)"
 	"quest.6D03000000000011.quest_desc": ["&7Brann:&r Cass, that scorch mark was there when I got it."]
@@ -336,7 +351,10 @@
 	"quest.6D03000000000024.title": "Cultivation Soil"
 	"quest.6D03000000000025.quest_desc": ["&5Silas:&r Hazel has put a little sun hat on the controller. I dare say it suits it."]
 	"quest.6D03000000000025.title": "Cultivation Controller"
-	"quest.6D030000000000FF.quest_desc": ["&7Brann:&r Keep a spare Arcane Cortex. The Forge uses yours up making the Steel Cortex, and it takes the knight's axe too."]
+	"quest.6D03000000000030.quest_desc": ["&7Brann:&r Hot, cold, hot, cold. Same as my mood before breakfast."]
+	"quest.6D03000000000030.quest_subtitle": "Hot, cold, hot, cold"
+	"quest.6D03000000000030.title": "Tempered Plate"
+	"quest.6D030000000000FF.quest_desc": ["&7Brann:&r Keep a spare Arcane Cortex. The Forge uses yours up making the Steel Cortex, and it takes the Crucible's Living Slag too."]
 	"quest.6D030000000000FF.quest_subtitle": "Steel Cortex"
 	"quest.6D030000000000FF.title": "Ring Ready"
 	"quest.6D04000000000001.quest_desc": ["&8Gideon:&r Asked E how much work Ring IV could take on. Wish I'd asked him how much it had already done."]
@@ -405,6 +423,9 @@
 	"quest.6D04000000000025.title": "A Witch's Thread"
 	"quest.6D04000000000026.quest_desc": ["&2Hazel:&r Shepherd's pie's on the table. Somebody fetch Gideon before he decides the Hall needs him more than we do."]
 	"quest.6D04000000000026.title": "A Proper Meal"
+	"quest.6D04000000000030.quest_desc": ["&8Gideon:&r One motor turns. A good drive keeps turning after you stop watching."]
+	"quest.6D04000000000030.quest_subtitle": "Something that turns"
+	"quest.6D04000000000030.title": "Drive Units"
 	"quest.6D040000000000FF.quest_desc": ["&8Gideon:&r Keep a spare Steel Cortex. The Forge uses yours up making the Industrial Cortex. I learnt that the expensive way."]
 	"quest.6D040000000000FF.quest_subtitle": "Industrial Cortex"
 	"quest.6D040000000000FF.title": "Ring Ready"

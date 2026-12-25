@@ -54,6 +54,13 @@
         "item": "create:precision_mechanism"
       },
       "every": 60
+    },
+    {
+      "kind": "item",
+      "ingredient": {
+        "item": "thoughtworks:drive_unit"
+      },
+      "every": 750
     }
   ],
   "result": {

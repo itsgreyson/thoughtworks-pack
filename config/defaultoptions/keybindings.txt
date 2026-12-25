@@ -438,7 +438,7 @@ key_key.create_sa.flying:key.keyboard.space
 key_key.create_sa.increase_reach:key.keyboard.up
 key_key.create_sa.decrease_reach:key.keyboard.down
 key_key.ars_elemental.open_pouch:key.keyboard.j
-key_key.irons_spellbooks.spell_wheel:key.keyboard.r
+key_key.irons_spellbooks.spell_wheel:key.keyboard.caps.lock
 key_key.irons_spellbooks.spell_wheel_toggle:key.keyboard.unknown
 key_key.irons_spellbooks.spellbook_cast:key.keyboard.v
 key_key.irons_spellbooks.spell_bar_modifier:key.keyboard.left.alt

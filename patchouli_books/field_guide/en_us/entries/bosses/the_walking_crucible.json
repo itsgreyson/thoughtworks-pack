@@ -1,0 +1,14 @@
+{
+ "name": "The Walking Crucible",
+ "icon": "thoughtworks:living_slag",
+ "category": "patchouli:bosses",
+ "advancement": "thoughtworks:field_guide/the_walking_crucible",
+ "sortnum": 84,
+ "secret": true,
+ "pages": [
+  {
+   "type": "patchouli:text",
+   "text": "$(o)Brann:$() That pot held our last pour, and it never cooled. Listen to its fists: it keeps time. When the slag is on the floor, be anywhere else, and when it lowers its head, don't be in front of it."
+  }
+ ]
+}

@@ -146,12 +146,12 @@
 		{
 			dependencies: ["6D0300000000000D"]
 			hide_until_deps_visible: true
-			icon: { count: 1, id: "mowziesmobs:wrought_axe" }
+			icon: { count: 1, id: "thoughtworks:living_slag" }
 			id: "6D0300000000000F"
 			rewards: [{ id: "6F03ABBC06CE02D4", type: "xp", xp: 150 }, { count: 4, id: "6F03691D82A0AE03", item: { count: 1, id: "minecraft:diamond" }, type: "item" }]
 			shape: "square"
 			size: 1.5d
-			tasks: [{ entity: "mowziesmobs:ferrous_wroughtnaut", id: "6E0312D2BA80F95A", type: "kill", value: 1L }, { count: 1L, id: "6E03E30E48889B0F", item: { count: 1, id: "mowziesmobs:wrought_axe" }, type: "item" }]
+			tasks: [{ entity: "thoughtworks:walking_crucible", id: "6E0312D2BA80F95A", type: "kill", value: 1L }, { count: 1L, id: "6E03E30E48889B0F", item: { count: 1, id: "thoughtworks:living_slag" }, type: "item" }]
 			x: 22.5d
 			y: -2.0d
 		}
@@ -187,7 +187,7 @@
 			y: 2.0d
 		}
 		{
-			dependencies: ["6D03000000000012"]
+			dependencies: ["6D03000000000012", "6D03000000000030"]
 			hide_until_deps_visible: true
 			icon: { count: 1, id: "thoughtworks:steel_frame" }
 			id: "6D03000000000013"
@@ -332,6 +332,15 @@
 			tasks: [{ count: 1L, id: "6E03FD2177F93EC7", item: { count: 1, id: "thoughtworks:cultivation_controller_1" }, type: "item" }]
 			x: 4.5d
 			y: 0.5d
+		}
+		{
+			dependencies: ["6D03000000000012"]
+			hide_until_deps_visible: true
+			id: "6D03000000000030"
+			rewards: [{ id: "6F037962939C3731", type: "xp", xp: 60 }]
+			tasks: [{ count: 64L, id: "6E0327D7A8886642", item: { count: 1, id: "thoughtworks:tempered_plate" }, type: "item" }]
+			x: 20.0d
+			y: 4.0d
 		}
 	]
 	images: [

@@ -35,7 +35,7 @@
 			energyPerTick = 1024
 		[machineSettings.generators.steamEngineData]
 			# Default 1 (about 320 FE/t per boiler set)
-			steamToRfRatio = 3
+			steamToRfRatio = 1
 	[machineSettings.deepDrillConfig]
 		# Deep Drill (mid-game resource route, Greyson 2026-12-09). Default 20,000 FE buffer, 20 steps/ore, 1,024 FE/step (20,480 FE per ore).
 		# Now 200,000 FE per ore: one drill at 10,000 FE/t gives 1 ore/s; the drill spends whatever power it is given.

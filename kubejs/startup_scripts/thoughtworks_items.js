@@ -49,6 +49,11 @@ StartupEvents.registry('item', e => {
   e.create('thoughtworks:sentinel_escapement').displayName("Sentinel's Escapement").rarity('rare').maxStackSize(16).texture('minecraft:item/gold_nugget')
     .tooltip(Text.gray('Clockwork heart of a rusted guard. Ring I needs one.'))
   // Hub chains (2026-12-19): the Cobble Line binder (Create compacting; the only input of andesite alloy) and the ch4 circuit ladder tube
+  // Chapters 2-4 longer round (2026-12-25): one factory-made part per chapter, each with its own line and Forge feed.
+  e.create('thoughtworks:attuned_gem').displayName('Attuned Gem').rarity('uncommon')
+  e.create('thoughtworks:source_winding').displayName('Source Winding')
+  e.create('thoughtworks:tempered_plate').displayName('Tempered Steel Plate')
+  e.create('thoughtworks:drive_unit').displayName('Drive Unit').rarity('uncommon')
   e.create('thoughtworks:forged_andesite').displayName('Forged Andesite').tooltip(Text.gray('Flint and gravel, pressed hard. Andesite alloy starts here.'))
   e.create('thoughtworks:wired_tube').displayName('Wired Electron Tube').rarity('uncommon').tooltip(Text.gray('An electron tube with its leads on. Ready to take a charge.'))
   e.create('thoughtworks:empty_cortex').displayName('Empty Cortex Shell').maxStackSize(16)

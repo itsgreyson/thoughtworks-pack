@@ -3,7 +3,7 @@
  "icon": "modular_machinery_reborn:controller",
  "category": "patchouli:workshop",
  "advancement": "thoughtworks:field_guide/the_source_still",
- "sortnum": 84,
+ "sortnum": 85,
  "secret": true,
  "pages": [
   {

@@ -1,0 +1,16 @@
+{
+  "do:s_production_power:[1.8~3.0]": 1.8,
+  "in:s_production_rate:[64~256]": 64,
+  "in:1litherite_solar_cell_efficiency:[48~480]": 48,
+  "in:2erodium_solar_cell_efficiency:[64~640]": 64,
+  "in:3kyronite_solar_cell_efficiency:[96~960]": 96,
+  "in:4pladium_solar_cell_efficiency:[128~1280]": 128,
+  "in:5ionite_solar_cell_efficiency:[192~1920]": 192,
+  "in:6aethium_solar_cell_efficiency:[256~2560]": 256,
+  "in:tier_1_solar_array_max_efficiency:[100~1000]": 100,
+  "in:tier_2_solar_array_max_efficiency:[200~2000]": 200,
+  "in:tier_3_solar_array_max_efficiency:[400~4000]": 400,
+  "in:tier_4_solar_array_max_efficiency:[800~8000]": 800,
+  "in:tier_5_solar_array_max_efficiency:[1600~16000]": 1600,
+  "in:tier_6_solar_array_max_efficiency:[3200~32000]": 3200
+}

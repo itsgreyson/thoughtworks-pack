@@ -1,0 +1,12 @@
+{"_doc":"Power review 2026-12-25: fuel-burning rotation pollutes like every other fuel (1.0 per min per 1,000 FE/t it can make through an alternator), and Oritech generators pollute by actual output, so speed add-ons are no longer free.",
+"sources":[
+{"block":"steampowered:bronze_burner","fpm":0.25,"kind":"burn","active":"state:lit"},
+{"block":"steampowered:cast_iron_burner","fpm":0.5,"kind":"burn","active":"state:lit"},
+{"block":"steampowered:steel_burner","fpm":1.0,"kind":"burn","active":"state:lit"},
+{"block":"create:steam_engine","fpm":0,"kind":"burn","active":"getShaft.engineEfficiency","scale":"getShaft.engineEfficiency","per_unit":0.36},
+{"block":"oritech:basic_generator_block","fpm":0,"kind":"burn","active":"isActivelyWorking","scale":"calculateEnergyUsage","per_unit":0.001},
+{"block":"oritech:bio_generator_block","fpm":0,"kind":"burn","active":"isActivelyWorking","scale":"calculateEnergyUsage","per_unit":0.001},
+{"block":"oritech:lava_generator_block","fpm":0,"kind":"burn","active":"progress","scale":"calculateEnergyUsage","per_unit":0.001},
+{"block":"oritech:fuel_generator_block","fpm":0,"kind":"burn","active":"isActivelyWorking","scale":"calculateEnergyUsage","per_unit":0.001}
+,{"block":"oritech:steam_engine_block","fpm":0,"kind":"burn","active":"isActivelyWorking","scale":"clientStats.energyProduced","per_unit":0.0006,"_note":"the boiler pays the rest of the 1.0 per 1,000 FE/t"}
+]}

@@ -1,0 +1,5 @@
+{
+  "limits": [
+    { "id": "windmill", "max": 6, "blocks": ["create:windmill_bearing"], "message": "There is only so much wind on one claim." }
+  ]
+}

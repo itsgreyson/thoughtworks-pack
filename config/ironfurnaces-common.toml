@@ -198,7 +198,7 @@
 		# Default: 50000
 		# Default: 50000
 		# Range: 1 ~ 100000000
-		rainbow_generation = 50000
+		rainbow_generation = 1
 		# How much RF to generate per tick
 		# Default: 2000
 		# Default: 2000
