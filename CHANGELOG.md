@@ -5,6 +5,13 @@ pack update; "reload" entries are live without one unless they say so. Times are
 
 On every deploy: add the entry here, update ROADMAP.md ("coming next") and FEATURES.md if a headline feature changed, then run `python3 tools/site/build_updates.py` and ship `deploy/site/updates.html` to the website (tw.greyson.cc/updates).
 
+## 2026-12-26 19:14 UTC · reload · A signature item for Rings I, II and III
+
+- Forge Ring I now takes 32 Precision Mechanisms (was 2).
+- Forge Ring II no longer takes Precision Mechanisms. It takes 144 Source Windings (was 64), and Electric Motors are now built with a Source Winding.
+- Forge Ring III takes 80 Steel Frames (was 64) and no Thought Crystals.
+- The quest lists match the new parts.
+
 ## 2026-12-26 18:38 UTC · reload · Ars Nouveau loot in chapter 2
 
 - Ars Nouveau and its add-ons now turn up in structure chests from chapter 2, when the mod opens. Before, they waited until chapter 3.

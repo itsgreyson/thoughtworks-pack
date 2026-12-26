@@ -308,7 +308,7 @@
 			hide_until_deps_visible: true
 			id: "6D0100000000001E"
 			rewards: [{ id: "6F016139B68A620B", type: "xp", xp: 60 }]
-			tasks: [{ count: 1L, id: "6E0107857E482CC6", item: { count: 1, id: "farmersdelight:roast_chicken_block" }, type: "item" }, { count: 1L, id: "6E01D0D0C156DD9E", item: { count: 1, id: "cookingforblockheads:white_oven" }, type: "item" }, { count: 1L, id: "6E015418BF5F5C9B", item: { count: 1, id: "hexerei:crystal_ball" }, type: "item" }, { count: 1L, id: "6E0162808CA8535B", item: { count: 1, id: "hexerei:candelabra" }, type: "item" }, { count: 1L, id: "6E015A71910C61D7", item: { count: 1, id: "functionalstorage:storage_controller" }, type: "item" }, { count: 1L, id: "6E01E8E4D7063AD6", item: { count: 1, id: "sophisticatedbackpacks:backpack" }, type: "item" }]
+			tasks: [{ count: 32L, id: "6E01A32C0A000001", item: { count: 1, id: "create:precision_mechanism" }, type: "item" }, { count: 1L, id: "6E0107857E482CC6", item: { count: 1, id: "farmersdelight:roast_chicken_block" }, type: "item" }, { count: 1L, id: "6E01D0D0C156DD9E", item: { count: 1, id: "cookingforblockheads:white_oven" }, type: "item" }, { count: 1L, id: "6E015418BF5F5C9B", item: { count: 1, id: "hexerei:crystal_ball" }, type: "item" }, { count: 1L, id: "6E0162808CA8535B", item: { count: 1, id: "hexerei:candelabra" }, type: "item" }, { count: 1L, id: "6E015A71910C61D7", item: { count: 1, id: "functionalstorage:storage_controller" }, type: "item" }, { count: 1L, id: "6E01E8E4D7063AD6", item: { count: 1, id: "sophisticatedbackpacks:backpack" }, type: "item" }]
 			x: 14.0d
 			y: 1.0d
 		}

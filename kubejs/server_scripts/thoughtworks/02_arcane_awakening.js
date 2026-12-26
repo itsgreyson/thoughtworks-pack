@@ -149,7 +149,7 @@ ServerEvents.recipes(event => {
     event.remove({ id: 'createaddition:mechanical_crafting/electric_motor' })
     event.custom({
       type: 'create:mechanical_crafting', accept_mirrored: true, category: 'misc',
-      key: { A: { item: 'create:precision_mechanism' }, B: { tag: 'c:plates/brass' }, C: { item: 'createaddition:capacitor' }, R: { tag: 'c:rods/iron' }, S: { item: 'createaddition:copper_spool' } },
+      key: { A: { item: 'thoughtworks:source_winding' }, B: { tag: 'c:plates/brass' }, C: { item: 'createaddition:capacitor' }, R: { tag: 'c:rods/iron' }, S: { item: 'createaddition:copper_spool' } },
       pattern: ['  A  ', ' BSB ', 'BSRSB', ' BCB '],
       result: { count: 1, id: 'createaddition:electric_motor' }
     }).id(ID('electric_motor'))
@@ -244,7 +244,7 @@ ServerEvents.recipes(event => {
     // No cortex inside (F4, 2026-12-05): the stage consumes an empty cortex and a Kinetic Cortex.
     mmrCustom(event, {
       type: 'modular_machinery_reborn:machine_recipe', machine: 'thoughtworks:source_still', time: 1200,
-      requirements: [SIN('create:precision_mechanism', 64), SIN('createaddition:electric_motor', 16), SIN('ars_nouveau:relay', 16), SIN('thoughtworks:source_winding', 64),
+      requirements: [SIN('thoughtworks:source_winding', 144), SIN('createaddition:electric_motor', 16), SIN('ars_nouveau:relay', 16),
         SIN('ars_elemental:advanced_prism', 1), SIN('ars_additions:handy_haversack', 1), SIN('irons_spellbooks:common_ink', 1),
         SIN('ars_nouveau:source_gem_block', 2), SIN('thoughtworks:thought_crystal', 16)
         // chapter 2's two boss drops; skipped by a core jar that has no such item yet, so the ring stays craftable
@@ -264,7 +264,7 @@ ServerEvents.recipes(event => {
     event.custom({
       type: 'ars_nouveau:enchanting_apparatus', keepNbtOfReagent: false,
       pedestalItems: [
-        { item: 'create:precision_mechanism' }, { item: 'createaddition:electric_motor' }, { item: 'ars_nouveau:relay' },
+        { item: 'thoughtworks:source_winding' }, { item: 'createaddition:electric_motor' }, { item: 'ars_nouveau:relay' },
         { item: 'ars_elemental:advanced_prism' }, { item: 'ars_additions:handy_haversack' }, { item: 'irons_spellbooks:common_ink' },
         { item: 'ars_nouveau:source_gem_block' }, { item: 'ars_nouveau:source_gem_block' }
       ].concat(['thoughtworks:source_bladder', 'thoughtworks:heartberry'].filter(id => Item.exists(id)).map(id => ({ item: id }))),

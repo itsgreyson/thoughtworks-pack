@@ -303,7 +303,7 @@
 			rewards: [{ id: "6F03560EC65E3FAB", type: "xp", xp: 40 }]
 			shape: "diamond"
 			size: 1.5d
-			tasks: [{ count: 1L, id: "6E0371D96A323CB9", item: { count: 1, id: "thoughtworks:thought_crystal" }, type: "item" }, { count: 4L, id: "6E03B46C98F9C7EF", item: { count: 1, id: "forbidden_arcanus:arcane_crystal_dust" }, type: "item" }, { count: 4L, id: "6E030CC8C65573BF", item: { count: 1, id: "botania:manasteel_ingot" }, type: "item" }, { count: 8L, id: "6E03F77ACFDE7E49", item: { count: 1, id: "thoughtworks:neural_circuit_basic" }, type: "item" }]
+			tasks: [{ count: 4L, id: "6E03B46C98F9C7EF", item: { count: 1, id: "forbidden_arcanus:arcane_crystal_dust" }, type: "item" }, { count: 4L, id: "6E030CC8C65573BF", item: { count: 1, id: "botania:manasteel_ingot" }, type: "item" }, { count: 8L, id: "6E03F77ACFDE7E49", item: { count: 1, id: "thoughtworks:neural_circuit_basic" }, type: "item" }]
 			x: 22.5d
 			y: 6.0d
 		}

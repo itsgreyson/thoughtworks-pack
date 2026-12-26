@@ -124,15 +124,15 @@ hash = "5c455a9b78fdc0d7bcf4b457bbe8ffd39549c25c16c177d054bf8ea6526a4209"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/01_cogs_and_candles.snbt"
-hash = "f55ccf30af8a115783171ce6b90640729967cbdf45b017ad1d51de47356974d3"
+hash = "af3b664c50ab75c34bc0c2a16da9b6d855149ca4d7406ac5332fc7864c7bfcb2"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/02_arcane_awakening.snbt"
-hash = "e850e0ee0efe427a67a936b86438d7b82927098908bf9274c8f74f71ed466161"
+hash = "e00962f44cc462f0a886be50ebd07333b5fe29211170887c6436bd3ee068f0f3"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/03_steel_and_sparks.snbt"
-hash = "3aca0857d90b143ae56a2b54981d8a00d7c9f9268e53973accffce10a021b7d7"
+hash = "87f88f87a9723c65a2bd0ceee35d9f87601b9082b642d64130188444fac1b2ff"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/04_industrial_revolution.snbt"
@@ -5079,7 +5079,7 @@ hash = "3579aec7ab07c49701c066e8240efb8c7da6c83d77cd5c3306a86c961fd65986"
 
 [[files]]
 file = "kubejs/server_scripts/thoughtworks/01_cogs_and_candles.js"
-hash = "845a234ef03003d3c8e4e582599b583c043a1883ac0dfbcdd7565e9ca09f5e97"
+hash = "495a34552ec71a69b1730b3d1997f55eed1143bb032d9c1a7ade70bf94bb4bed"
 
 [[files]]
 file = "kubejs/server_scripts/thoughtworks/01b_basics.js"
@@ -5127,7 +5127,7 @@ hash = "e5389f9bc7731e90e363576e008142c6ecaafe2cb36c1932b28a3f1e2a000cd2"
 
 [[files]]
 file = "kubejs/server_scripts/thoughtworks/02_arcane_awakening.js"
-hash = "155ed3e5287eb6f940261e81250bbf370eafbbb9410afd4f9a60e209503a400d"
+hash = "2bdf694a264aac44c0b18e38970a214c16166145d5b8a9e96a91df26d5177c5e"
 
 [[files]]
 file = "kubejs/server_scripts/thoughtworks/03_mystical_agriculture.js"
@@ -5147,7 +5147,7 @@ hash = "6589402854342f344cfd21b2f1b8ae67a119be310d92d5ada8de43dca6ea9a0b"
 
 [[files]]
 file = "kubejs/server_scripts/thoughtworks/03m_quench_forge.js"
-hash = "544d752f733f81e487eb9f75ec641fc9791387ba98fa78f9f3c47834422900c5"
+hash = "d368287b1979393968ad5e82a97f88308fa40521a4217d0c0b99abb529b4ee7e"
 
 [[files]]
 file = "kubejs/server_scripts/thoughtworks/03n_study_lens.js"

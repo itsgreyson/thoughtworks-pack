@@ -209,7 +209,7 @@ ServerEvents.recipes(event => {
     // (a used one also a storage id), so the Cradle never accepted it. Quest 001E still asks the player to craft one.
     mmrCustom(event, {
       type: 'modular_machinery_reborn:machine_recipe', machine: 'thoughtworks:ring_cradle', time: 1200,
-      requirements: [IN('create:brass_sheet', 2), IN('create:precision_mechanism', 2), IN('create:electron_tube', 1),
+      requirements: [IN('create:brass_sheet', 2), IN('create:precision_mechanism', 32), IN('create:electron_tube', 1),
         IN('create:brass_casing', 2), IN('farmersdelight:roast_chicken_block', 1), IN('ironfurnaces:iron_furnace', 1),
         IN('cookingforblockheads:cooking_table', 1), IN('cookingforblockheads:white_oven', 1), IN('hexerei:crystal_ball', 1),
         IN('functionalstorage:storage_controller', 1), IN('hexerei:candelabra', 1), IN('thoughtworks:sentinel_escapement', 1),
