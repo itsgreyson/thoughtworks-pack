@@ -5,6 +5,12 @@ pack update; "reload" entries are live without one unless they say so. Times are
 
 On every deploy: add the entry here, update ROADMAP.md ("coming next") and FEATURES.md if a headline feature changed, then run `python3 tools/site/build_updates.py` and ship `deploy/site/updates.html` to the website (tw.greyson.cc/updates).
 
+## 2026-12-26 23:38 UTC · reload · The new Armory quest page
+
+- The Armory is rebuilt around the ten classes: each has quests for its weapon, trial relic and class armor, plus a row for ordinary armor.
+- The two diving gear quests moved to the Workshop page. Some old Armory quests are gone.
+- Update your pack and relaunch to see the page art.
+
 ## 2026-12-26 23:13 UTC · reload · A new look for the chapter 2 quest map
 
 - The chapter 2 quest page is restyled as a journal, with sketches and notes. The quests themselves are unchanged.

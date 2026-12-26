@@ -203,5 +203,22 @@
 			x: 7.5d
 			y: 9.0d
 		}
+		{
+			dependencies: ["6DF4000000000001"]
+			id: "6DF2000000000004"
+			rewards: [{ id: "6FF410AAB2ADB7EB", type: "xp", xp: 20 }]
+			tasks: [{ count: 1L, id: "6EF44CAED896C07C", item: { count: 1, id: "create:copper_diving_helmet" }, type: "item" }, { count: 1L, id: "6EF46D4ECE00CC66", item: { count: 1, id: "create:copper_diving_boots" }, type: "item" }]
+			x: 2.5d
+			y: 12.0d
+		}
+		{
+			dependencies: ["6DF2000000000004"]
+			icon: { count: 1, id: "create:copper_backtank" }
+			id: "6DF2000000000005"
+			rewards: [{ id: "6FF451990D49360C", type: "xp", xp: 30 }]
+			tasks: [{ count: 1L, id: "6EF4FBDDC5120791", item: { count: 1, id: "create:copper_backtank" }, type: "item" }]
+			x: 5.0d
+			y: 12.0d
+		}
 	]
 }

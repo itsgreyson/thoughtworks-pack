@@ -11,8 +11,6 @@
 	"chapter.6C04000000000000.title": "4 · Industrial Revolution"
 	"chapter.6CF1000000000000.chapter_subtitle": ["Meals that keep you alive and happy."]
 	"chapter.6CF1000000000000.title": "Kitchen"
-	"chapter.6CF2000000000000.chapter_subtitle": ["Gear for the first chapters."]
-	"chapter.6CF2000000000000.title": "Armory"
 	"chapter.6CF3000000000000.chapter_subtitle": ["The near lands, charted."]
 	"chapter.6CF3000000000000.title": "Atlas"
 	"chapter.6CF4000000000000.chapter_subtitle": ["Cannons, magnets, souls and cells."]
@@ -137,7 +135,7 @@
 	"quest.6D01000000000018.quest_desc": ["&2Hazel's note:&r My kitchen notes are tucked in here. The gravy stain marks the good bit."]
 	"quest.6D01000000000018.quest_subtitle": "Hazel's kitchen pages"
 	"quest.6D01000000000018.title": "Kitchen Chapter"
-	"quest.6D01000000000019.quest_desc": ["&9Mira's note:&r Armor and diving gear have their own pages. The damp corners are my fault."]
+	"quest.6D01000000000019.quest_desc": ["&9Mira's note:&r Armor has its own page. Diving gear went to the Workshop. The damp corners are my fault."]
 	"quest.6D01000000000019.quest_subtitle": "Field equipment"
 	"quest.6D01000000000019.title": "Armory Chapter"
 	"quest.6D0100000000001A.quest_desc": ["The cogs were chattering again tonight. I found myself humming along.", "When I stopped, the Forge finished the tune. E."]
@@ -487,42 +485,6 @@
 	"quest.6DF1000000000012.title": "Dough and Flour"
 	"quest.6DF1000000000013.quest_desc": ["Keep a stack of safe food in a chest by the Forge.", "&2Hazel:&r I sleep better when the pantry shelves creak."]
 	"quest.6DF1000000000013.title": "Stock the Pantry"
-	"quest.6DF2000000000001.quest_desc": ["Chapters 0 and 1 use iron-level gear. Hexerei is utility, not defense.", "Optional. Never needed for the Forge."]
-	"quest.6DF2000000000001.title": "Band A: Iron"
-	"quest.6DF2000000000002.quest_desc": ["Craft the full set.", "&7Brann's armour sketch:&r Left a bit of room round the middle. Hazel's cooking."]
-	"quest.6DF2000000000002.title": "Iron Armor"
-	"quest.6DF2000000000003.quest_desc": ["A shield blocks most melee, until you choose a class. After that an ordinary one won't block for you.", "&dMira:&r The dents in my shield are a better record of my travels than my diary."]
-	"quest.6DF2000000000003.title": "Shield"
-	"quest.6DF2000000000004.quest_desc": ["Create diving gear lets you walk underwater.", "It needs a backtank with air."]
-	"quest.6DF2000000000004.title": "Diving Helmet"
-	"quest.6DF2000000000005.quest_desc": ["The backtank holds compressed air. It is your first air supply.", "&bCass:&r I rather like the weight of the tank. Feels like somebody's got my back."]
-	"quest.6DF2000000000005.title": "Copper Backtank"
-	"quest.6DF2000000000006.quest_desc": ["Hexerei cosmetics with some use.", "&5Silas:&r The hat has opinions about the boots. I prefer to stay out of it."]
-	"quest.6DF2000000000006.title": "Witch's Hat and Boots"
-	"quest.6DF2000000000007.quest_desc": ["You have iron armor and an air supply.", "Chapter 2 starts band B."]
-	"quest.6DF2000000000007.title": "Band A Gear Ready"
-	"quest.6DF2000000000008.quest_desc": ["Chapters 2 and 3 move to mage armor and diamond-level gear.", "Vanilla diamond armor needs steel in Chapter 3."]
-	"quest.6DF2000000000008.title": "Band B: Mage Gear"
-	"quest.6DF2000000000009.quest_desc": ["Ars Nouveau's first set boosts mana and regen.", "&5Silas:&r My novice robes still smell faintly of candle wax and examinations."]
-	"quest.6DF2000000000009.title": "Novice Robes"
-	"quest.6DF200000000000A.quest_desc": ["Slot threads into armor at the Alteration Table.", "&7Brann's note on the sewing table:&r Lost my temper with the needle. Needle won."]
-	"quest.6DF200000000000A.title": "Threads and Table"
-	"quest.6DF200000000000B.quest_desc": ["Iron's Spells' first set boosts spell power.", "&5Silas:&r A travelling magician's pockets are a private matter."]
-	"quest.6DF200000000000B.title": "Wandering Magician"
-	"quest.6DF200000000000C.quest_desc": ["You have mage armor and a thread plan.", "Band C arrives in Chapters 4 and 5."]
-	"quest.6DF200000000000C.title": "Band B Gear Ready"
-	"quest.6DF200000000000D.quest_desc": ["Weapons are a free choice. These are suggestions.", "Optional. Nothing here is required."]
-	"quest.6DF200000000000D.title": "Weapon Picks"
-	"quest.6DF200000000000E.quest_desc": ["Sturdy and cheap.", "&dMira:&r I remember when that blade was bright enough to see my face in."]
-	"quest.6DF200000000000E.title": "Iron Sword"
-	"quest.6DF200000000000F.quest_desc": ["Good against groups from a distance.", "&dMira:&r I still jump at the snap of my own crossbow."]
-	"quest.6DF200000000000F.title": "Crossbow"
-	"quest.6DF2000000000010.quest_desc": ["Ars Nouveau's blade casts as it hits.", "&5Silas:&r The writing on the blade is in a remarkably delicate hand."]
-	"quest.6DF2000000000010.title": "Enchanter's Sword"
-	"quest.6DF2000000000011.quest_desc": ["A mage's staff from Iron's Spells.", "&5Silas:&r I had hoped the staff would lend me a little of its former owner's dignity."]
-	"quest.6DF2000000000011.title": "Graybeard Staff"
-	"quest.6DF2000000000012.quest_desc": ["A fast blade from Iron's Spells.", "&5Silas:&r The rapier rings like fine glass. A disconcerting sound in a sword."]
-	"quest.6DF2000000000012.title": "Amethyst Rapier"
 	"quest.6DF3000000000001.quest_desc": ["Every good map starts with a compass that knows its biomes. The Forge gave you one for your first meal of diamonds.", "&6Elias:&r Mira has drawn a coastline right across my calculations. I think I'll keep it."]
 	"quest.6DF3000000000001.title": "Elias's Map Table"
 	"quest.6DF3000000000002.quest_desc": ["Hunters, fishers and innkeepers all built where the walking is easy.", "&6Elias:&r I had forgotten how good a lit window looks from a dark road."]
@@ -615,4 +577,91 @@
 	"quest.6D02000000000049.title": "The Source Glutton"
 	"quest.6D0200000000004A.quest_desc": ["&2Hazel:&r I know those berries. I planted their grandmothers."]
 	"quest.6D0200000000004A.title": "The Thornback"
+	"chapter.6CF2000000000000.chapter_subtitle": ["I know the crew by the holes in my coat."]
+	"chapter.6CF2000000000000.title": "Armory"
+	"quest.6DF2000000000002.quest_desc": ["Craft the full set.", "&7Brann's armour sketch:&r Left a bit of room round the middle. Hazel's cooking."]
+	"quest.6DF2000000000002.title": "Iron Armor"
+	"quest.6DF2000000000004.quest_desc": ["Create diving gear lets you walk underwater.", "It needs a backtank with air."]
+	"quest.6DF2000000000004.title": "Diving Helmet"
+	"quest.6DF2000000000005.quest_desc": ["The backtank holds compressed air. It is your first air supply.", "&bCass:&r I rather like the weight of the tank. Feels like somebody's got my back."]
+	"quest.6DF2000000000005.title": "Copper Backtank"
+	"quest.6DF2000000000009.quest_desc": ["Ars Nouveau's first set boosts mana and regen.", "&5Silas:&r My novice robes still smell faintly of candle wax and examinations."]
+	"quest.6DF2000000000009.title": "Novice Robes"
+	"quest.6DF200000000000A.quest_desc": ["Slot threads into armor at the Alteration Table.", "&7Brann's note on the sewing table:&r Lost my temper with the needle. Needle won."]
+	"quest.6DF200000000000A.title": "Threads and Table"
+	"quest.6DF200000000000B.quest_desc": ["Iron's Spells' first set boosts spell power.", "&5Silas:&r A travelling magician's pockets are a private matter."]
+	"quest.6DF200000000000B.title": "Wandering Magician"
+	"quest.6DF2000000000020.quest_desc": ["I know the crew by the holes in my coat."]
+	"quest.6DF2000000000020.quest_subtitle": "Ten ways to stay alive"
+	"quest.6DF2000000000020.title": "Class Sigil"
+	"quest.6DF2000000000030.quest_desc": ["Both barrels plead innocent."]
+	"quest.6DF2000000000030.quest_subtitle": "Gunslinger"
+	"quest.6DF2000000000030.title": "Law & Order"
+	"quest.6DF2000000000031.quest_subtitle": "Gunslinger trial relic"
+	"quest.6DF2000000000031.title": "Tarnished Star Badge"
+	"quest.6DF2000000000032.quest_subtitle": "Gunslinger regalia"
+	"quest.6DF2000000000032.title": "Gunslinger's Waistcoat"
+	"quest.6DF2000000000040.quest_desc": ["You missed the punch line."]
+	"quest.6DF2000000000040.quest_subtitle": "Trickster"
+	"quest.6DF2000000000040.title": "Punch and Line"
+	"quest.6DF2000000000041.quest_subtitle": "Trickster trial relic"
+	"quest.6DF2000000000041.title": "Cracked Jester Bell"
+	"quest.6DF2000000000042.quest_subtitle": "Trickster regalia"
+	"quest.6DF2000000000042.title": "Trickster's Doublet"
+	"quest.6DF2000000000050.quest_desc": ["Quiet. Something heard us."]
+	"quest.6DF2000000000050.quest_subtitle": "Nullkeeper"
+	"quest.6DF2000000000050.title": "First Reaping"
+	"quest.6DF2000000000051.quest_subtitle": "Nullkeeper trial relic"
+	"quest.6DF2000000000051.title": "Pale Shroud Thread"
+	"quest.6DF2000000000052.quest_subtitle": "Nullkeeper regalia"
+	"quest.6DF2000000000052.title": "Nullkeeper's Shroud"
+	"quest.6DF2000000000060.quest_desc": ["That cough’s got range."]
+	"quest.6DF2000000000060.quest_subtitle": "Plague Doctor"
+	"quest.6DF2000000000060.title": "Last Remedy"
+	"quest.6DF2000000000061.quest_subtitle": "Plague Doctor trial relic"
+	"quest.6DF2000000000061.title": "Stoppered Vial"
+	"quest.6DF2000000000062.quest_subtitle": "Plague Doctor regalia"
+	"quest.6DF2000000000062.title": "Plague Doctor's Overcoat"
+	"quest.6DF2000000000070.quest_desc": ["Found the sun. Sorry."]
+	"quest.6DF2000000000070.quest_subtitle": "Astronomer"
+	"quest.6DF2000000000070.title": "First Light"
+	"quest.6DF2000000000071.quest_subtitle": "Astronomer trial relic"
+	"quest.6DF2000000000071.title": "Fallen Star Shard"
+	"quest.6DF2000000000072.quest_subtitle": "Astronomer regalia"
+	"quest.6DF2000000000072.title": "Astronomer's Mantle"
+	"quest.6DF2000000000080.quest_desc": ["Elias said it’d hold."]
+	"quest.6DF2000000000080.quest_subtitle": "Artificer"
+	"quest.6DF2000000000080.title": "Elias's Apprentice"
+	"quest.6DF2000000000081.quest_subtitle": "Artificer trial relic"
+	"quest.6DF2000000000081.title": "Brass Governor"
+	"quest.6DF2000000000082.quest_subtitle": "Artificer regalia"
+	"quest.6DF2000000000082.title": "Artificer's Breastplate"
+	"quest.6DF2000000000090.quest_desc": ["These ribs are spares."]
+	"quest.6DF2000000000090.quest_subtitle": "Boneward"
+	"quest.6DF2000000000090.title": "The Clasping Ribs"
+	"quest.6DF2000000000091.quest_subtitle": "Boneward trial relic"
+	"quest.6DF2000000000091.title": "Sculk Rib"
+	"quest.6DF2000000000092.quest_subtitle": "Boneward regalia"
+	"quest.6DF2000000000092.title": "Boneward's Cuirass"
+	"quest.6DF20000000000A0.quest_desc": ["Who’s missing a wrench?"]
+	"quest.6DF20000000000A0.quest_subtitle": "Magnetist"
+	"quest.6DF20000000000A0.title": "Scrap Fist"
+	"quest.6DF20000000000A1.quest_subtitle": "Magnetist trial relic"
+	"quest.6DF20000000000A1.title": "Lodestone Core"
+	"quest.6DF20000000000A2.quest_subtitle": "Magnetist regalia"
+	"quest.6DF20000000000A2.title": "Magnetist's Harness"
+	"quest.6DF20000000000B0.quest_desc": ["Mind the ceiling."]
+	"quest.6DF20000000000B0.quest_subtitle": "Skylancer"
+	"quest.6DF20000000000B0.title": "Morningstar Pike"
+	"quest.6DF20000000000B1.quest_subtitle": "Skylancer trial relic"
+	"quest.6DF20000000000B1.title": "Windworn Pike"
+	"quest.6DF20000000000B2.quest_subtitle": "Skylancer regalia"
+	"quest.6DF20000000000B2.title": "Skylancer's Wingplate"
+	"quest.6DF20000000000C0.quest_desc": ["It hums in my sleep."]
+	"quest.6DF20000000000C0.quest_subtitle": "Attuner"
+	"quest.6DF20000000000C0.title": "Attuner Staff"
+	"quest.6DF20000000000C1.quest_subtitle": "Attuner trial relic"
+	"quest.6DF20000000000C1.title": "Prism Sliver"
+	"quest.6DF20000000000C2.quest_subtitle": "Attuner regalia"
+	"quest.6DF20000000000C2.title": "Attuner's Vestments"
 }

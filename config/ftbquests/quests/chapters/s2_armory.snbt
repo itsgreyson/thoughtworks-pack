@@ -1,165 +1,407 @@
 {
-	default_hide_dependency_lines: false
+	default_hide_dependency_lines: true
 	default_quest_shape: ""
 	filename: "s2_armory"
 	group: "6B00000000000011"
-	icon: { count: 1, id: "minecraft:iron_chestplate" }
+	icon: { count: 1, id: "thoughtworks:class_sigil" }
 	id: "6CF2000000000000"
 	order_index: 242
 	quest_links: [ ]
 	quests: [
 		{
-			icon: { count: 1, id: "minecraft:iron_chestplate" }
-			id: "6DF2000000000001"
-			rewards: [{ id: "6FF2EAE4D2100179", type: "xp", xp: 10 }]
-			tasks: [{ id: "6EF2BD5E7277B72E", type: "checkmark" }]
-			x: 0.0d
-			y: 0.0d
+			icon: { count: 1, id: "thoughtworks:class_sigil" }
+			id: "6DF2000000000020"
+			rewards: [{ id: "6FF2928A56669E9A", type: "xp", xp: 10 }]
+			optional: true
+			shape: "journal_hex"
+			size: 1.5d
+			tasks: [{ advancement: "thoughtworks:class/chosen", criterion: "", icon: { count: 1, id: "thoughtworks:class_sigil" }, id: "6EF2C5A344606F00", type: "advancement" }]
+			x: -0.018d
+			y: -0.164d
 		}
 		{
-			dependencies: ["6DF2000000000001"]
+			dependencies: ["6DF2000000000020"]
+			icon: { count: 1, id: "thoughtworks:law_and_order" }
+			id: "6DF2000000000030"
+			rewards: [{ id: "6FF2E026C98546E4", type: "xp", xp: 10 }]
+			optional: true
+			shape: "journal"
+			size: 1.0d
+			tasks: [{ advancement: "thoughtworks:class/gunslinger", criterion: "", icon: { count: 1, id: "thoughtworks:law_and_order" }, id: "6EF2D06FEE5C0EE7", type: "advancement" }]
+			x: -12.091d
+			y: -1.491d
+		}
+		{
+			dependencies: ["6DF2000000000030"]
+			id: "6DF2000000000031"
+			rewards: [{ id: "6FF2E2D7E460D799", type: "xp", xp: 10 }]
+			optional: true
+			shape: "journal_diamond"
+			size: 1.15d
+			tasks: [{ count: 1L, id: "6EF29EC34C60EEEE", item: { count: 1, id: "thoughtworks:gunslinger_relic" }, type: "item" }]
+			x: -10.673d
+			y: -1.491d
+		}
+		{
+			dependencies: ["6DF2000000000031"]
+			id: "6DF2000000000032"
+			rewards: [{ id: "6FF2F5ADE6E7842E", type: "xp", xp: 10 }]
+			optional: true
+			shape: "journal"
+			size: 1.0d
+			tasks: [{ count: 1L, id: "6EF247CF0B9F977B", item: { count: 1, id: "thoughtworks:gunslinger_regalia_1" }, type: "item" }]
+			x: -9.327d
+			y: -1.491d
+		}
+		{
+			dependencies: ["6DF2000000000020"]
+			icon: { count: 1, id: "thoughtworks:punch_and_line" }
+			id: "6DF2000000000040"
+			rewards: [{ id: "6FF29CB9B945B83B", type: "xp", xp: 10 }]
+			optional: true
+			shape: "journal"
+			size: 1.0d
+			tasks: [{ advancement: "thoughtworks:class/trickster", criterion: "", icon: { count: 1, id: "thoughtworks:punch_and_line" }, id: "6EF2FED59E6069E6", type: "advancement" }]
+			x: -6.636d
+			y: -1.491d
+		}
+		{
+			dependencies: ["6DF2000000000040"]
+			id: "6DF2000000000041"
+			rewards: [{ id: "6FF260B069911B15", type: "xp", xp: 10 }]
+			optional: true
+			shape: "journal_diamond"
+			size: 1.15d
+			tasks: [{ count: 1L, id: "6EF28562712DC61F", item: { count: 1, id: "thoughtworks:trickster_relic" }, type: "item" }]
+			x: -5.218d
+			y: -1.491d
+		}
+		{
+			dependencies: ["6DF2000000000041"]
+			id: "6DF2000000000042"
+			rewards: [{ id: "6FF2CC70E3FB9905", type: "xp", xp: 10 }]
+			optional: true
+			shape: "journal"
+			size: 1.0d
+			tasks: [{ count: 1L, id: "6EF2FE1487450931", item: { count: 1, id: "thoughtworks:trickster_regalia_1" }, type: "item" }]
+			x: -3.909d
+			y: -1.491d
+		}
+		{
+			dependencies: ["6DF2000000000020"]
+			icon: { count: 1, id: "thoughtworks:first_reaping" }
+			id: "6DF2000000000050"
+			rewards: [{ id: "6FF2529B3D04101C", type: "xp", xp: 10 }]
+			optional: true
+			shape: "journal"
+			size: 1.0d
+			tasks: [{ advancement: "thoughtworks:class/nullkeeper", criterion: "", icon: { count: 1, id: "thoughtworks:first_reaping" }, id: "6EF26F79AC3DCF25", type: "advancement" }]
+			x: -1.473d
+			y: -1.491d
+		}
+		{
+			dependencies: ["6DF2000000000050"]
+			id: "6DF2000000000051"
+			rewards: [{ id: "6FF2267333B8F0EF", type: "xp", xp: 10 }]
+			optional: true
+			shape: "journal_diamond"
+			size: 1.15d
+			tasks: [{ count: 1L, id: "6EF24D9830EA43FC", item: { count: 1, id: "thoughtworks:nullkeeper_relic" }, type: "item" }]
+			x: -0.036d
+			y: -1.491d
+		}
+		{
+			dependencies: ["6DF2000000000051"]
+			id: "6DF2000000000052"
+			rewards: [{ id: "6FF24EFB6E765D68", type: "xp", xp: 10 }]
+			optional: true
+			shape: "journal"
+			size: 1.0d
+			tasks: [{ count: 1L, id: "6EF26408D62D1A4A", item: { count: 1, id: "thoughtworks:nullkeeper_regalia_1" }, type: "item" }]
+			x: 1.364d
+			y: -1.491d
+		}
+		{
+			dependencies: ["6DF2000000000020"]
+			icon: { count: 1, id: "thoughtworks:last_remedy" }
+			id: "6DF2000000000060"
+			rewards: [{ id: "6FF2856CF3BA0358", type: "xp", xp: 10 }]
+			optional: true
+			shape: "journal"
+			size: 1.0d
+			tasks: [{ advancement: "thoughtworks:class/plague_doctor", criterion: "", icon: { count: 1, id: "thoughtworks:last_remedy" }, id: "6EF28DD43EF48CCB", type: "advancement" }]
+			x: 3.909d
+			y: -1.491d
+		}
+		{
+			dependencies: ["6DF2000000000060"]
+			id: "6DF2000000000061"
+			rewards: [{ id: "6FF2129A0C0404FC", type: "xp", xp: 10 }]
+			optional: true
+			shape: "journal_diamond"
+			size: 1.15d
+			tasks: [{ count: 1L, id: "6EF28F89365E98F2", item: { count: 1, id: "thoughtworks:plague_doctor_relic" }, type: "item" }]
+			x: 5.273d
+			y: -1.491d
+		}
+		{
+			dependencies: ["6DF2000000000061"]
+			id: "6DF2000000000062"
+			rewards: [{ id: "6FF2E6640DBD397D", type: "xp", xp: 10 }]
+			optional: true
+			shape: "journal"
+			size: 1.0d
+			tasks: [{ count: 1L, id: "6EF2CB4DA56BA6B2", item: { count: 1, id: "thoughtworks:plague_doctor_regalia_1" }, type: "item" }]
+			x: 6.655d
+			y: -1.491d
+		}
+		{
+			dependencies: ["6DF2000000000020"]
+			icon: { count: 1, id: "thoughtworks:first_light" }
+			id: "6DF2000000000070"
+			rewards: [{ id: "6FF2DB8C00CF246C", type: "xp", xp: 10 }]
+			optional: true
+			shape: "journal"
+			size: 1.0d
+			tasks: [{ advancement: "thoughtworks:class/astronomer", criterion: "", icon: { count: 1, id: "thoughtworks:first_light" }, id: "6EF269D95511CB69", type: "advancement" }]
+			x: 9.255d
+			y: -1.491d
+		}
+		{
+			dependencies: ["6DF2000000000070"]
+			id: "6DF2000000000071"
+			rewards: [{ id: "6FF276C47BFC14FD", type: "xp", xp: 10 }]
+			optional: true
+			shape: "journal_diamond"
+			size: 1.15d
+			tasks: [{ count: 1L, id: "6EF2C1AB414F9363", item: { count: 1, id: "thoughtworks:astronomer_relic" }, type: "item" }]
+			x: 10.691d
+			y: -1.491d
+		}
+		{
+			dependencies: ["6DF2000000000071"]
+			id: "6DF2000000000072"
+			rewards: [{ id: "6FF247E878735FF3", type: "xp", xp: 10 }]
+			optional: true
+			shape: "journal"
+			size: 1.0d
+			tasks: [{ count: 1L, id: "6EF274644D7B5E34", item: { count: 1, id: "thoughtworks:astronomer_regalia_1" }, type: "item" }]
+			x: 12.091d
+			y: -1.491d
+		}
+		{
+			dependencies: ["6DF2000000000020"]
+			icon: { count: 1, id: "thoughtworks:eliases_apprentice" }
+			id: "6DF2000000000080"
+			rewards: [{ id: "6FF226A1B960B91A", type: "xp", xp: 10 }]
+			optional: true
+			shape: "journal"
+			size: 1.0d
+			tasks: [{ advancement: "thoughtworks:class/artificer", criterion: "", icon: { count: 1, id: "thoughtworks:eliases_apprentice" }, id: "6EF214D6420BFE89", type: "advancement" }]
+			x: -11.8d
+			y: 1.382d
+		}
+		{
+			dependencies: ["6DF2000000000080"]
+			id: "6DF2000000000081"
+			rewards: [{ id: "6FF2D46FCE6C025F", type: "xp", xp: 10 }]
+			optional: true
+			shape: "journal_diamond"
+			size: 1.15d
+			tasks: [{ count: 1L, id: "6EF29A44034570CA", item: { count: 1, id: "thoughtworks:artificer_relic" }, type: "item" }]
+			x: -10.509d
+			y: 1.382d
+		}
+		{
+			dependencies: ["6DF2000000000081"]
+			id: "6DF2000000000082"
+			rewards: [{ id: "6FF26884A452B279", type: "xp", xp: 10 }]
+			optional: true
+			shape: "journal"
+			size: 1.0d
+			tasks: [{ count: 1L, id: "6EF2E4D50A1C4859", item: { count: 1, id: "thoughtworks:artificer_regalia_1" }, type: "item" }]
+			x: -9.2d
+			y: 1.382d
+		}
+		{
+			dependencies: ["6DF2000000000020"]
+			icon: { count: 1, id: "thoughtworks:clasping_ribs" }
+			id: "6DF2000000000090"
+			rewards: [{ id: "6FF25E0C5017A196", type: "xp", xp: 10 }]
+			optional: true
+			shape: "journal"
+			size: 1.0d
+			tasks: [{ advancement: "thoughtworks:class/boneward", criterion: "", icon: { count: 1, id: "thoughtworks:clasping_ribs" }, id: "6EF231E6F32CD1A2", type: "advancement" }]
+			x: -6.418d
+			y: 1.382d
+		}
+		{
+			dependencies: ["6DF2000000000090"]
+			id: "6DF2000000000091"
+			rewards: [{ id: "6FF2E4356640744E", type: "xp", xp: 10 }]
+			optional: true
+			shape: "journal_diamond"
+			size: 1.15d
+			tasks: [{ count: 1L, id: "6EF28306A66CF1BA", item: { count: 1, id: "thoughtworks:boneward_relic" }, type: "item" }]
+			x: -5.145d
+			y: 1.382d
+		}
+		{
+			dependencies: ["6DF2000000000091"]
+			id: "6DF2000000000092"
+			rewards: [{ id: "6FF2F7DB4F861A64", type: "xp", xp: 10 }]
+			optional: true
+			shape: "journal"
+			size: 1.0d
+			tasks: [{ count: 1L, id: "6EF2426E485AFD8A", item: { count: 1, id: "thoughtworks:boneward_regalia_1" }, type: "item" }]
+			x: -3.836d
+			y: 1.382d
+		}
+		{
+			dependencies: ["6DF2000000000020"]
+			icon: { count: 1, id: "thoughtworks:scrap_fist" }
+			id: "6DF20000000000A0"
+			rewards: [{ id: "6FF2434A09190730", type: "xp", xp: 10 }]
+			optional: true
+			shape: "journal"
+			size: 1.0d
+			tasks: [{ advancement: "thoughtworks:class/magnetist", criterion: "", icon: { count: 1, id: "thoughtworks:scrap_fist" }, id: "6EF23FB16BDDCAC4", type: "advancement" }]
+			x: -1.382d
+			y: 1.382d
+		}
+		{
+			dependencies: ["6DF20000000000A0"]
+			id: "6DF20000000000A1"
+			rewards: [{ id: "6FF21406414F1DED", type: "xp", xp: 10 }]
+			optional: true
+			shape: "journal_diamond"
+			size: 1.15d
+			tasks: [{ count: 1L, id: "6EF21669AB0896DF", item: { count: 1, id: "thoughtworks:magnetist_relic" }, type: "item" }]
+			x: -0.055d
+			y: 1.382d
+		}
+		{
+			dependencies: ["6DF20000000000A1"]
+			id: "6DF20000000000A2"
+			rewards: [{ id: "6FF2F660D6470848", type: "xp", xp: 10 }]
+			optional: true
+			shape: "journal"
+			size: 1.0d
+			tasks: [{ count: 1L, id: "6EF2CF63C4C50E6B", item: { count: 1, id: "thoughtworks:magnetist_regalia_1" }, type: "item" }]
+			x: 1.382d
+			y: 1.382d
+		}
+		{
+			dependencies: ["6DF2000000000020"]
+			icon: { count: 1, id: "thoughtworks:morningstar_pike" }
+			id: "6DF20000000000B0"
+			rewards: [{ id: "6FF2A3E3E4FA226A", type: "xp", xp: 10 }]
+			optional: true
+			shape: "journal"
+			size: 1.0d
+			tasks: [{ advancement: "thoughtworks:class/skylancer", criterion: "", icon: { count: 1, id: "thoughtworks:morningstar_pike" }, id: "6EF24CD46ABD033A", type: "advancement" }]
+			x: 3.909d
+			y: 1.382d
+		}
+		{
+			dependencies: ["6DF20000000000B0"]
+			id: "6DF20000000000B1"
+			rewards: [{ id: "6FF20B58DC6EA956", type: "xp", xp: 10 }]
+			optional: true
+			shape: "journal_diamond"
+			size: 1.15d
+			tasks: [{ count: 1L, id: "6EF2B4C63912335B", item: { count: 1, id: "thoughtworks:skylancer_relic" }, type: "item" }]
+			x: 5.273d
+			y: 1.382d
+		}
+		{
+			dependencies: ["6DF20000000000B1"]
+			id: "6DF20000000000B2"
+			rewards: [{ id: "6FF26C39488F9C9B", type: "xp", xp: 10 }]
+			optional: true
+			shape: "journal"
+			size: 1.0d
+			tasks: [{ count: 1L, id: "6EF28525297B67E0", item: { count: 1, id: "thoughtworks:skylancer_regalia_1" }, type: "item" }]
+			x: 6.691d
+			y: 1.382d
+		}
+		{
+			dependencies: ["6DF2000000000020"]
+			icon: { count: 1, id: "thoughtworks:attuner_staff" }
+			id: "6DF20000000000C0"
+			rewards: [{ id: "6FF23F0B3983E945", type: "xp", xp: 10 }]
+			optional: true
+			shape: "journal"
+			size: 1.0d
+			tasks: [{ advancement: "thoughtworks:class/attuner", criterion: "", icon: { count: 1, id: "thoughtworks:attuner_staff" }, id: "6EF2ACBFECCD0D98", type: "advancement" }]
+			x: 9.236d
+			y: 1.382d
+		}
+		{
+			dependencies: ["6DF20000000000C0"]
+			id: "6DF20000000000C1"
+			rewards: [{ id: "6FF2CE414337C533", type: "xp", xp: 10 }]
+			optional: true
+			shape: "journal_diamond"
+			size: 1.15d
+			tasks: [{ count: 1L, id: "6EF21A092A6F11C4", item: { count: 1, id: "thoughtworks:attuner_relic" }, type: "item" }]
+			x: 10.6d
+			y: 1.382d
+		}
+		{
+			dependencies: ["6DF20000000000C1"]
+			id: "6DF20000000000C2"
+			rewards: [{ id: "6FF2A1A18366092C", type: "xp", xp: 10 }]
+			optional: true
+			shape: "journal"
+			size: 1.0d
+			tasks: [{ count: 1L, id: "6EF2AA493B5A7404", item: { count: 1, id: "thoughtworks:attuner_regalia_1" }, type: "item" }]
+			x: 11.945d
+			y: 1.382d
+		}
+		{
 			id: "6DF2000000000002"
 			rewards: [{ count: 8, id: "6FF228522B034405", item: { count: 1, id: "minecraft:iron_ingot" }, type: "item" }]
+			optional: true
+			shape: "journal"
+			size: 1.0d
 			tasks: [{ count: 1L, id: "6EF29C6F7D4942B9", item: { count: 1, id: "minecraft:iron_helmet" }, type: "item" }, { count: 1L, id: "6EF2961792A8B491", item: { count: 1, id: "minecraft:iron_chestplate" }, type: "item" }, { count: 1L, id: "6EF294B1EBF045D3", item: { count: 1, id: "minecraft:iron_leggings" }, type: "item" }, { count: 1L, id: "6EF23FB98CF10D08", item: { count: 1, id: "minecraft:iron_boots" }, type: "item" }]
-			x: 2.0d
-			y: -3.0d
+			x: -6.364d
+			y: 8.364d
 		}
 		{
-			dependencies: ["6DF2000000000002"]
-			id: "6DF2000000000003"
-			rewards: [{ id: "6FF20F807A5E6181", type: "xp", xp: 15 }]
-			tasks: [{ count: 1L, id: "6EF2CD97590A3F98", item: { count: 1, id: "minecraft:shield" }, type: "item" }]
-			x: 4.0d
-			y: -3.0d
-		}
-		{
-			dependencies: ["6DF2000000000001"]
-			id: "6DF2000000000004"
-			rewards: [{ id: "6FF210AAB2ADB7EB", type: "xp", xp: 20 }]
-			tasks: [{ count: 1L, id: "6EF24CAED896C07C", item: { count: 1, id: "create:copper_diving_helmet" }, type: "item" }, { count: 1L, id: "6EF26D4ECE00CC66", item: { count: 1, id: "create:copper_diving_boots" }, type: "item" }]
-			x: 2.0d
-			y: 3.0d
-		}
-		{
-			dependencies: ["6DF2000000000004"]
-			icon: { count: 1, id: "create:copper_backtank" }
-			id: "6DF2000000000005"
-			rewards: [{ id: "6FF251990D49360C", type: "xp", xp: 30 }]
-			tasks: [{ count: 1L, id: "6EF2FBDDC5120791", item: { count: 1, id: "create:copper_backtank" }, type: "item" }]
-			x: 4.0d
-			y: 3.0d
-		}
-		{
-			dependencies: ["6DF2000000000001"]
-			id: "6DF2000000000006"
-			rewards: [{ id: "6FF2BDF9213BA792", type: "xp", xp: 15 }]
-			tasks: [{ count: 1L, id: "6EF2ADA2BE34E229", item: { count: 1, id: "hexerei:mushroom_witch_hat" }, type: "item" }, { count: 1L, id: "6EF212077A8A1B79", item: { count: 1, id: "hexerei:witch_boots" }, type: "item" }]
-			x: 6.0d
-			y: 0.0d
-		}
-		{
-			dependencies: ["6DF2000000000003", "6DF2000000000005"]
-			icon: { count: 1, id: "minecraft:iron_helmet" }
-			id: "6DF2000000000007"
-			rewards: [{ id: "6FF2AC7A864E5C0A", type: "xp", xp: 40 }]
-			shape: "hexagon"
-			size: 1.5d
-			tasks: [{ id: "6EF2B527EFA7F6CB", type: "checkmark" }]
-			x: 8.0d
-			y: 0.0d
-		}
-		{
-			dependencies: ["6DF2000000000007"]
-			icon: { count: 1, id: "irons_spellbooks:wandering_magician_chestplate" }
-			id: "6DF2000000000008"
-			rewards: [{ id: "6FF2AD396B07B7DE", type: "xp", xp: 10 }]
-			tasks: [{ id: "6EF23DFCDC961295", type: "checkmark" }]
-			x: 11.0d
-			y: 0.0d
-		}
-		{
-			dependencies: ["6DF2000000000008"]
 			id: "6DF2000000000009"
 			rewards: [{ count: 2, id: "6FF29CF1CE30A0E6", item: { count: 1, id: "ars_nouveau:blank_thread" }, type: "item" }]
+			optional: true
+			shape: "journal"
+			size: 1.0d
 			tasks: [{ count: 1L, id: "6EF298E7E6D4214E", item: { count: 1, id: "ars_nouveau:sorcerer_hood" }, type: "item" }, { count: 1L, id: "6EF20F7D9C526027", item: { count: 1, id: "ars_nouveau:sorcerer_robes" }, type: "item" }, { count: 1L, id: "6EF244B041F079A3", item: { count: 1, id: "ars_nouveau:sorcerer_leggings" }, type: "item" }, { count: 1L, id: "6EF275C13DD712BE", item: { count: 1, id: "ars_nouveau:sorcerer_boots" }, type: "item" }]
-			x: 13.0d
-			y: -3.0d
+			x: -1.964d
+			y: 8.364d
 		}
 		{
 			dependencies: ["6DF2000000000009"]
 			id: "6DF200000000000A"
 			rewards: [{ id: "6FF2E5CE14F582C0", type: "xp", xp: 30 }]
+			optional: true
+			shape: "journal"
+			size: 1.0d
 			tasks: [{ count: 1L, id: "6EF2D70A294A99DE", item: { count: 1, id: "ars_nouveau:alteration_table" }, type: "item" }, { count: 1L, id: "6EF2B534E873DDB9", item: { count: 1, id: "ars_nouveau:thread_spellpower" }, type: "item" }]
-			x: 15.0d
-			y: -3.0d
+			x: 3.055d
+			y: 8.364d
 		}
 		{
-			dependencies: ["6DF2000000000008"]
 			id: "6DF200000000000B"
 			rewards: [{ count: 2, id: "6FF2E07252D57753", item: { count: 1, id: "irons_spellbooks:common_ink" }, type: "item" }]
+			optional: true
+			shape: "journal"
+			size: 1.0d
 			tasks: [{ count: 1L, id: "6EF2042F85E894CB", item: { count: 1, id: "irons_spellbooks:wandering_magician_helmet" }, type: "item" }, { count: 1L, id: "6EF214072DCA96C8", item: { count: 1, id: "irons_spellbooks:wandering_magician_chestplate" }, type: "item" }, { count: 1L, id: "6EF296C9E667B424", item: { count: 1, id: "irons_spellbooks:wandering_magician_leggings" }, type: "item" }, { count: 1L, id: "6EF2B86FD541ECF9", item: { count: 1, id: "irons_spellbooks:wandering_magician_boots" }, type: "item" }]
-			x: 13.0d
-			y: 3.0d
+			x: 7.836d
+			y: 8.364d
 		}
-		{
-			dependencies: ["6DF200000000000A", "6DF200000000000B"]
-			icon: { count: 1, id: "ars_nouveau:sorcerer_robes" }
-			id: "6DF200000000000C"
-			rewards: [{ id: "6FF28892B37E16AA", type: "xp", xp: 50 }]
-			shape: "hexagon"
-			size: 1.5d
-			tasks: [{ id: "6EF27CC1298250FD", type: "checkmark" }]
-			x: 17.0d
-			y: 0.0d
-		}
-		{
-			dependencies: ["6DF2000000000001"]
-			icon: { count: 1, id: "minecraft:iron_sword" }
-			id: "6DF200000000000D"
-			rewards: [{ id: "6FF25FAD3D91B37B", type: "xp", xp: 10 }]
-			tasks: [{ id: "6EF2CABF5B1A3832", type: "checkmark" }]
-			x: 0.0d
-			y: 7.5d
-		}
-		{
-			dependencies: ["6DF200000000000D"]
-			id: "6DF200000000000E"
-			rewards: [{ id: "6FF23C9C052CECB9", type: "xp", xp: 10 }]
-			tasks: [{ count: 1L, id: "6EF22E3CFE8F0FAC", item: { count: 1, id: "minecraft:iron_sword" }, type: "item" }]
-			x: 3.0d
-			y: 4.5d
-		}
-		{
-			dependencies: ["6DF200000000000D"]
-			id: "6DF200000000000F"
-			rewards: [{ id: "6FF21B44A10E59FD", type: "xp", xp: 10 }]
-			tasks: [{ count: 1L, id: "6EF29132770F2395", item: { count: 1, id: "minecraft:crossbow" }, type: "item" }]
-			x: 3.0d
-			y: 6.0d
-		}
-		{
-			dependencies: ["6DF200000000000D"]
-			id: "6DF2000000000010"
-			rewards: [{ id: "6FF2C5323A566B35", type: "xp", xp: 15 }]
-			tasks: [{ count: 1L, id: "6EF2548308DFDEBD", item: { count: 1, id: "ars_nouveau:enchanters_sword" }, type: "item" }]
-			x: 3.0d
-			y: 7.5d
-		}
-		{
-			dependencies: ["6DF200000000000D"]
-			id: "6DF2000000000011"
-			rewards: [{ id: "6FF2C6D7F4D3E197", type: "xp", xp: 15 }]
-			tasks: [{ count: 1L, id: "6EF20B72AE6514E4", item: { count: 1, id: "irons_spellbooks:graybeard_staff" }, type: "item" }]
-			x: 3.0d
-			y: 9.0d
-		}
-		{
-			dependencies: ["6DF200000000000D"]
-			id: "6DF2000000000012"
-			rewards: [{ id: "6FF288702E34DD45", type: "xp", xp: 15 }]
-			tasks: [{ count: 1L, id: "6EF28D77B4F020C1", item: { count: 1, id: "irons_spellbooks:amethyst_rapier" }, type: "item" }]
-			x: 3.0d
-			y: 10.5d
-		}
+	]
+	images: [
+		{ height: 21.721d, id: "6AF2000000000100", image: "thoughtworks:textures/quests/s2/page.png", rotation: 0.0d, width: 32.582d, x: 0.0d, y: 0.0d, order: -10 }
 	]
 }

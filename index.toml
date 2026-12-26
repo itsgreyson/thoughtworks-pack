@@ -144,7 +144,7 @@ hash = "378f6871c870d9471550b01b5d10e29ec5e483ad92dbde65bcfd9e65a2843da1"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/s2_armory.snbt"
-hash = "fca58a57705abb3767eb4f179f91be24e22691f8e1602c650ca7e52bd9ad2f15"
+hash = "b008cddecf1eb94aadd8655bb0935355874de0a6a5f1cb704447ac26f2c83333"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/s3_atlas.snbt"
@@ -152,7 +152,7 @@ hash = "03e0e0947d1a96be8719fc7abc4dbf9c93e2fb1c0044e7eb713eabffb5663638"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/s4_workshop.snbt"
-hash = "8a48ce1eb1de7242acfc01fec9cda949ce070f62f6ea4c0ec3f12ce1366016ba"
+hash = "406a4fd2140cd1d36f0890c23dae7f775b94a2b2c9995a3e3a31063fbbec411b"
 
 [[files]]
 file = "config/ftbquests/quests/data.snbt"
@@ -160,7 +160,7 @@ hash = "4c79be07014b3b3d3384822724bcd1cc6b79cb8fb824a99271187845064101cb"
 
 [[files]]
 file = "config/ftbquests/quests/lang/en_us.snbt"
-hash = "257e974ee3d681bc37c9810ca516c0e34a4df67ff68849fff56bed7eeb27d579"
+hash = "db05b8f872ccab6481f8e3f97c7003ba8409fa50948a77da08158138e3a7931e"
 
 [[files]]
 file = "config/iceandfire/iaf-client.json"
@@ -235,7 +235,7 @@ hash = "a4780f3377dee881bcc3e27fd1b9f1c2d5e750ede3c8e69b0f2961b4424507cc"
 
 [[files]]
 file = "kubejs/assets/ftbquests/ftb_quests_theme.txt"
-hash = "a786be9233a6a29acbc100127e304d3a1ddfec481a58c466d34c8b023d55be79"
+hash = "d1e3f1685cc7babba5d5c0613f50354c19dcb2ea2fe723f18ac592c5486249e0"
 
 [[files]]
 file = "kubejs/assets/ftbquests/textures/shapes/journal/background.png"
@@ -680,6 +680,10 @@ hash = "1636005c1ee60a37b26a8eda3a6e230aa906e203d738b6b4f64360f7621648ad"
 [[files]]
 file = "kubejs/assets/thoughtworks/textures/quests/multiblocks/steel_press.png"
 hash = "90cf2d27f416492409fff2bf93385f25fcee0d7689ef2ce89f86a327522bbdb9"
+
+[[files]]
+file = "kubejs/assets/thoughtworks/textures/quests/s2/page.png"
+hash = "23f5b8900e9235b40d72a9bdd07ae17dd03409046081dc846a508d7aea92ebbe"
 
 [[files]]
 file = "kubejs/assets/thoughtworks/textures/quests/team_notes/ch00_crew_rota.png"
