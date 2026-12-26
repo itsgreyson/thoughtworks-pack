@@ -5,6 +5,12 @@ pack update; "reload" entries are live without one unless they say so. Times are
 
 On every deploy: add the entry here, update ROADMAP.md ("coming next") and FEATURES.md if a headline feature changed, then run `python3 tools/site/build_updates.py` and ship `deploy/site/updates.html` to the website (tw.greyson.cc/updates).
 
+## 2026-12-26 17:14 UTC · reload · Chapter 2: an Ars Nouveau workshop built with brass
+
+- Chapter 2's Ars Nouveau blocks now need Create brass.
+- Relays and arcane pedestals are built on new Create lines.
+- Two new chapter 2 quests. No restart or relaunch needed.
+
 ## 2026-12-26 17:06 UTC · restart · core 0.1.122 · Class shield rule and new machine looks
 
 - Once you pick a class, ordinary shields (vanilla or modded) no longer block. The Boneward's own shield still works, and players without a class can still block.

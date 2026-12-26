@@ -59,18 +59,78 @@ ServerEvents.recipes(event => {
     event.shaped('ars_nouveau:enchanting_apparatus', ['NSN', 'BDB', 'NPN'], {
       N: '#c:nuggets/gold', S: 'ars_nouveau:sourcestone', B: '#c:ingots/brass', D: '#c:gems/diamond', P: 'create:precision_mechanism'
     }).id(ID('enchanting_apparatus'))
-    event.remove({ id: 'ars_nouveau:arcane_core' })
-    event.shaped('ars_nouveau:arcane_core', ['XCX', 'BGB', 'XCX'], {
-      X: 'ars_nouveau:sourcestone', C: 'create:brass_casing', B: '#c:ingots/brass', G: '#c:gems/source'
-    }).id(ID('arcane_core'))
-    event.remove({ id: 'ars_nouveau:relay' })
-    event.shaped('ars_nouveau:relay', ['B B', 'BMB', 'BEB'], { B: '#c:ingots/brass', M: '#c:storage_blocks/source', E: 'create:electron_tube' }).id(ID('relay'))
+
+    // Ars costs on the ch2 Create tier (Greyson 2026-12-26): brass sheets first, then brass casings, then Source Windings.
+    // The parts a base needs in numbers (relays, pedestals) come off Create lines; arcane core and prism off Mechanical Crafters.
+    var shaped = (name, out, pattern, key) => {
+      event.remove({ id: name })
+      event.shaped(out, pattern, key).id(ID(out.split(':')[1]))
+    }
+    var apparatus = (name, out, reagent, pedestals, keep) => {
+      event.remove({ id: name })
+      event.custom({ type: 'ars_nouveau:enchanting_apparatus', keepNbtOfReagent: !!keep, pedestalItems: pedestals,
+        reagent: reagent, result: { count: 1, id: out }, sourceCost: 0 }).id(ID(out.split(':')[1]))
+    }
+    var PL = '#c:plates/brass', CAS = 'create:brass_casing', WIND_ITEM = 'thoughtworks:source_winding'
+    // tier 1: brass sheet, ingot, nugget
+    shaped('ars_nouveau:imbuement_chamber', 'ars_nouveau:imbuement_chamber', ['XYX', 'X X', 'XYX'], { X: 'ars_nouveau:archwood_planks', Y: PL })
+    shaped('ars_nouveau:source_jar', 'ars_nouveau:source_jar', ['YYY', 'GBG', 'YYY'], { Y: 'ars_nouveau:archwood_slab', G: '#c:glass_blocks', B: PL })
+    shaped('ars_nouveau:agronomic_sourcelink', 'ars_nouveau:agronomic_sourcelink', [' S ', 'BWB', ' S '], { S: '#c:gems/source', B: PL, W: 'minecraft:wheat' })
+    shaped('ars_nouveau:scribes_table', 'ars_nouveau:scribes_table', ['XXX', 'Y Y', 'Z Z'], { X: 'ars_nouveau:archwood_slab', Y: '#c:nuggets/brass', Z: '#c:logs/archwood' })
+    apparatus('ars_nouveau:dominion_wand', 'ars_nouveau:dominion_wand', { item: 'minecraft:stick' },
+      [{ tag: 'c:gems/source' }, { tag: 'c:gems/source' }, { tag: 'c:ingots/brass' }])
+    // tier 2: brass casing
+    shaped('ars_nouveau:volcanic_sourcelink', 'ars_nouveau:volcanic_sourcelink', [' S ', 'CLC', ' S '], { S: '#c:gems/source', C: CAS, L: 'minecraft:lava_bucket' })
+    shaped('ars_nouveau:mycelial_sourcelink', 'ars_nouveau:mycelial_sourcelink', [' S ', 'CMC', ' S '], { S: '#c:gems/source', C: CAS, M: 'minecraft:mushroom_stew' })
+    shaped('ars_nouveau:spell_prism', 'ars_nouveau:spell_prism', ['CXC', 'XQX', 'CXC'], { C: CAS, X: 'ars_nouveau:archwood_planks', Q: '#c:storage_blocks/quartz' })
+    shaped('ars_nouveau:blank_thread', 'ars_nouveau:blank_thread', ['MMM', 'NCN', 'MMM'], { M: 'ars_nouveau:magebloom_fiber', N: '#c:nuggets/brass', C: CAS })
+    // tier 3: Source Winding
+    apparatus('ars_nouveau:wand', 'ars_nouveau:wand', { tag: 'c:logs/archwood' },
+      [{ tag: 'c:gems/source' }, { tag: 'c:gems/source' }, { tag: 'c:gems/source' }, { tag: 'c:gems/source' }, { item: WIND_ITEM }, { item: WIND_ITEM },
+        { item: 'ars_nouveau:air_essence' }, { item: 'ars_nouveau:manipulation_essence' }])
+    apparatus('ars_nouveau:enchanters_sword', 'ars_nouveau:enchanters_sword', { item: 'minecraft:diamond_sword' },
+      [{ tag: 'c:gems/diamond' }, { item: WIND_ITEM }, { item: WIND_ITEM }, { tag: 'c:storage_blocks/source' }, { tag: 'c:storage_blocks/source' }], true)
+
+    // Arcane Core: Mechanical Crafters
+    var mech = (name, out, pattern, key) => {
+      event.remove({ id: name })
+      event.custom({ type: 'create:mechanical_crafting', accept_mirrored: true, category: 'misc', key: key, pattern: pattern,
+        result: { count: 1, id: out } }).id(ID(out.split(':')[1]))
+    }
+    mech('ars_nouveau:arcane_core', 'ars_nouveau:arcane_core', ['XCX', 'BGB', 'XCX'],
+      { X: { item: 'ars_nouveau:sourcestone' }, C: { item: CAS }, B: { tag: 'c:ingots/brass' }, G: { tag: 'c:gems/source' } })
+
+    // Relay and Arcane Pedestal: Create sequenced assembly lines
+    var PART = 'create:incomplete_precision_mechanism'
+    var deploy = ing => ({ type: 'create:deploying', ingredients: [{ item: PART }, ing], results: [{ id: PART }] })
+    var press = () => ({ type: 'create:pressing', ingredients: [{ item: PART }], results: [{ id: PART }] })
+    var line = (name, out, base, steps) => {
+      event.remove({ id: name })
+      event.custom({ type: 'create:sequenced_assembly', ingredient: base, loops: 1, results: [{ id: out }],
+        transitional_item: { id: PART }, sequence: steps.map(deploy).concat([press()]) }).id(ID(out.split(':')[1]))
+    }
+    var sheet = { tag: 'c:plates/brass' }, stone = { item: 'ars_nouveau:sourcestone' }
+    line('ars_nouveau:relay', 'ars_nouveau:relay', { item: CAS },
+      [{ item: 'ars_nouveau:source_gem_block' }, { item: 'create:electron_tube' }, sheet, sheet, sheet, sheet, sheet])
+    line('ars_nouveau:arcane_pedestal', 'ars_nouveau:arcane_pedestal', stone, [stone, stone, stone, { tag: 'c:gems/source' }, sheet])
   }
 
   if (Platform.isLoaded('ars_elemental')) {
-    // Advanced Prism: brass plate instead of nether quartz
+    // Advanced Prism: brass plate instead of nether quartz, on Mechanical Crafters
     event.remove({ id: 'ars_elemental:advanced_prism' })
-    event.shaped('ars_elemental:advanced_prism', ['QSQ', 'SPS', 'QSQ'], { Q: '#c:plates/brass', S: '#c:gems/source', P: 'ars_nouveau:spell_prism' }).id(ID('advanced_prism'))
+    event.custom({
+      type: 'create:mechanical_crafting', accept_mirrored: true, category: 'misc',
+      key: { Q: { tag: 'c:plates/brass' }, S: { tag: 'c:gems/source' }, P: { item: 'ars_nouveau:spell_prism' } }, pattern: ['QSQ', 'SPS', 'QSQ'],
+      result: { count: 1, id: 'ars_elemental:advanced_prism' }
+    }).id(ID('advanced_prism'))
+  }
+
+  if (Platform.isLoaded('ars_additions')) {
+    // Handy Haversack (a Ring II input): brass casing instead of gold
+    event.remove({ id: 'ars_additions:handy_haversack' })
+    event.shaped('ars_additions:handy_haversack', ['SCS', 'WEW', 'WWW'], {
+      S: 'minecraft:string', C: 'create:brass_casing', W: 'minecraft:purple_wool', E: 'minecraft:ender_pearl'
+    }).id(ID('handy_haversack'))
   }
 
   // Create Crafts & Additions: first FE. Motor and alternator need brass-age parts.
@@ -165,8 +225,9 @@ ServerEvents.recipes(event => {
     ).id(ID('source_still_controller'))
     event.shaped('modular_machinery_reborn:fluidinputhatch_normal', [' B ', 'PTP', ' A '],
       { B: '#c:plates/bronze', P: 'create:fluid_pipe', T: 'create:fluid_tank', A: 'create:andesite_casing' }).id(ID('still_fluid_hatch'))
-    event.shaped('modular_machinery_reborn_ars:sourceinputhatch_big', [' R ', 'SJS', ' C '],
-      { R: 'ars_nouveau:relay', S: 'ars_nouveau:sourcestone', J: 'ars_nouveau:source_jar', C: 'create:brass_casing' }).id(ID('still_source_hatch'))
+    event.shaped('modular_machinery_reborn_ars:sourceinputhatch_big', ['WRW', 'SJS', 'W W'], {
+      R: 'ars_nouveau:relay', J: 'ars_nouveau:source_jar', S: 'ars_nouveau:sourcestone', W: 'thoughtworks:source_winding'
+    }).id(ID('still_source_hatch'))
 
     // Thought Crystal: 4,000 source + 500 steam, 20 s.
     mmrCustom(event, {

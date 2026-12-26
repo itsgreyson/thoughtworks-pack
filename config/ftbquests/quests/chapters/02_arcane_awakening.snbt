@@ -124,11 +124,11 @@
 			y: 6.0d
 		}
 		{
-			dependencies: ["6D0200000000000C"]
+			dependencies: ["6D0200000000000C", "6D02000000000046"]
 			hide_until_deps_visible: true
 			id: "6D0200000000000D"
 			rewards: [{ count: 16, id: "6F026856A33C03AE", item: { count: 1, id: "ars_nouveau:archwood_planks" }, type: "item" }]
-			tasks: [{ count: 16L, id: "6E02E3D548F54071", item: { count: 1, id: "ars_nouveau:relay" }, type: "item" }]
+			tasks: [{ count: 32L, id: "6E02E3D548F54071", item: { count: 1, id: "ars_nouveau:relay" }, type: "item" }]
 			x: 15.0d
 			y: 6.0d
 		}
@@ -155,7 +155,7 @@
 			y: 6.0d
 		}
 		{
-			dependencies: ["6D0200000000000B"]
+			dependencies: ["6D0200000000000B", "6D02000000000044"]
 			hide_until_deps_visible: true
 			icon: { count: 1, id: "modular_machinery_reborn:controller" }
 			id: "6D02000000000010"
@@ -371,7 +371,7 @@
 			y: 4.0d
 		}
 		{
-			dependencies: ["6D02000000000001"]
+			dependencies: ["6D02000000000046"]
 			hide_until_deps_visible: true
 			id: "6D02000000000041"
 			rewards: [{ id: "6F02185FFAC6A670", type: "xp", xp: 40 }]
@@ -380,7 +380,7 @@
 			y: 2.0d
 		}
 		{
-			dependencies: ["6D0200000000000C"]
+			dependencies: ["6D02000000000044"]
 			hide_until_deps_visible: true
 			id: "6D02000000000042"
 			rewards: [{ id: "6F0213069DC80BA0", type: "xp", xp: 40 }]
@@ -389,7 +389,7 @@
 			y: 8.0d
 		}
 		{
-			dependencies: ["6D02000000000041", "6D0200000000001F"]
+			dependencies: ["6D02000000000041", "6D0200000000001F", "6D0200000000000D"]
 			hide_until_deps_visible: true
 			id: "6D02000000000043"
 			rewards: [{ id: "6F02435E8AEB9684", type: "xp", xp: 40 }]
@@ -414,6 +414,24 @@
 			tasks: [{ count: 16L, id: "6E026927F6FEA2D8", item: { count: 1, id: "thoughtworks:thought_crystal" }, type: "item" }]
 			x: 20.0d
 			y: -2.0d
+		}
+		{
+			dependencies: ["6D0200000000000C"]
+			hide_until_deps_visible: true
+			id: "6D02000000000047"
+			rewards: [{ id: "6F02B7DDF852B9CA", type: "xp", xp: 60 }]
+			tasks: [{ count: 10L, id: "6E021BFD524C3B9C", item: { count: 1, id: "ars_nouveau:arcane_pedestal" }, type: "item" }]
+			x: 0.0d
+			y: 4.0d
+		}
+		{
+			dependencies: ["6D02000000000047"]
+			hide_until_deps_visible: true
+			id: "6D02000000000046"
+			rewards: [{ id: "6F02D7FEDF6BD84D", type: "xp", xp: 60 }]
+			tasks: [{ count: 1L, id: "6E02050E1E046450", item: { count: 1, id: "ars_nouveau:enchanting_apparatus" }, type: "item" }]
+			x: 0.0d
+			y: 2.0d
 		}
 	]
 	images: [

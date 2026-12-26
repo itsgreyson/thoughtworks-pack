@@ -128,7 +128,7 @@ hash = "f55ccf30af8a115783171ce6b90640729967cbdf45b017ad1d51de47356974d3"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/02_arcane_awakening.snbt"
-hash = "1f3406b327143333bf6bdfc0b046815c4a853fe3eb689128977996ef601dbb48"
+hash = "40808561e39e2050677b6d520317c478da5983b49dbf28e24c9c46faa865a7e6"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/03_steel_and_sparks.snbt"
@@ -160,7 +160,7 @@ hash = "4c79be07014b3b3d3384822724bcd1cc6b79cb8fb824a99271187845064101cb"
 
 [[files]]
 file = "config/ftbquests/quests/lang/en_us.snbt"
-hash = "d356b68cb04b0f39f78fcaba549e890320fdaecbf675736590ad3ad2b850cc0c"
+hash = "14326b145c6fdc9f7dc87ffdf3cf689c1e6e7f7ba4ae2b02021c8e77c22c089c"
 
 [[files]]
 file = "config/iceandfire/iaf-client.json"
@@ -5115,7 +5115,7 @@ hash = "e5389f9bc7731e90e363576e008142c6ecaafe2cb36c1932b28a3f1e2a000cd2"
 
 [[files]]
 file = "kubejs/server_scripts/thoughtworks/02_arcane_awakening.js"
-hash = "25c2354ba79815d68af727f9f774504f336a1f8f95aba4f12a830849e7b31b22"
+hash = "35c7b60213db7116fcc68d96ee6ccdb7519ee5f79a7ced93b6dd614f345f62c7"
 
 [[files]]
 file = "kubejs/server_scripts/thoughtworks/03_mystical_agriculture.js"

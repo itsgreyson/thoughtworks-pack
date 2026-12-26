@@ -220,8 +220,8 @@
 	"quest.6D0200000000000B.title": "Source Jar"
 	"quest.6D0200000000000C.quest_desc": ["&3Tobias:&r Silas calls it a link. I would dearly like to know where it ends."]
 	"quest.6D0200000000000C.title": "A Source Link"
-	"quest.6D0200000000000D.quest_desc": ["&5Silas:&r The relays remind me of children whispering down a pew."]
-	"quest.6D0200000000000D.title": "Relays"
+	"quest.6D0200000000000D.quest_desc": ["&bCass:&r Brass, gem, tube, brass, brass... I sang it to keep my place. Then the line learned the song."]
+	"quest.6D0200000000000D.title": "Relay Line"
 	"quest.6D0200000000000E.quest_desc": ["&bCass:&r That little fellow looks considerably happier in his wheel than I do at my crank."]
 	"quest.6D0200000000000E.title": "Ars Creo Bridge (optional)"
 	"quest.6D0200000000000F.quest_desc": ["&2Hazel:&r The source line runs past my kitchen window. Lovely light to wash up by."]
@@ -605,4 +605,8 @@
 	"task.6E02B996EBB8EB44.title": "Read Note 02"
 	"task.6E037E6F0AC37B7F.title": "Read Note 03"
 	"task.6E0425AF6F0352FD.title": "Read Note 04"
+	"quest.6D02000000000046.quest_desc": ["&5Silas:&r A workbench for people who have stopped trusting workbenches."]
+	"quest.6D02000000000046.title": "Enchanting Apparatus"
+	"quest.6D02000000000047.quest_desc": ["&3Tobias:&r I carved the first one by hand and it leaned. The rest I left to something with a steadier wrist."]
+	"quest.6D02000000000047.title": "Pedestal Line"
 }
