@@ -5,6 +5,13 @@ pack update; "reload" entries are live without one unless they say so. Times are
 
 On every deploy: add the entry here, update ROADMAP.md ("coming next") and FEATURES.md if a headline feature changed, then run `python3 tools/site/build_updates.py` and ship `deploy/site/updates.html` to the website (tw.greyson.cc/updates).
 
+## 2026-12-26 00:13 UTC · restart · core 0.1.117 · The Dynamo
+
+- New chapter 4 boss, the Dynamo, in its own power hall. Its Dynamo Coil replaces the Elder Scale at the Forge and in the chapter 4 boss quest, so you no longer need to fight the Elder Guardian.
+- The Conductor's arena has a low rim.
+- Arenas generate in new chunks only, so explored land gets no Dynamo hall.
+- Update your pack and relaunch before joining.
+
 ## 2026-12-25 23:29 UTC · restart · core 0.1.116 · Class armor, livelier bosses and the Conductor
 
 - Your class armor now shows on you, using the approved chapter 1 looks.

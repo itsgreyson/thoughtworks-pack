@@ -136,7 +136,7 @@ hash = "18e7ee9274b20e269235dfcacda48570dfd4fc70e18bdcbe5dee6fb74fb49418"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/04_industrial_revolution.snbt"
-hash = "852b7e2cc8e903fe3284c81a7d14a45e6902f80ebc042eac1827f02167c72ece"
+hash = "2b90fe5841a60bbf665bf9bd2c6acfff4d8b12342f14d654ab3f13b4193833c8"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/s1_kitchen.snbt"
@@ -160,7 +160,7 @@ hash = "4c79be07014b3b3d3384822724bcd1cc6b79cb8fb824a99271187845064101cb"
 
 [[files]]
 file = "config/ftbquests/quests/lang/en_us.snbt"
-hash = "1999789206a8d8c4822b5f2495308f33ee177c78b83348108275ec62d8c94d5c"
+hash = "fa5fab6c6ce55f1d4a148ff0918d9485a8dd63e33a02595f14c3e6fb58c4464f"
 
 [[files]]
 file = "config/iceandfire/iaf-client.json"
@@ -287,7 +287,7 @@ hash = "bb13378bc84c65035f780dfdeb987339960e3b71fc6634c12e745003ea1b5bb9"
 
 [[files]]
 file = "kubejs/assets/thoughtworks/lang/en_us.json"
-hash = "b3ff7dff2fe5788be37e9433f0ccf6872d80104980d72683983b43b7cac02cb4"
+hash = "b8c7403c6845a1e8e5c377abedc88e9778c0599e428c09bb3f75709afdd5bedf"
 
 [[files]]
 file = "kubejs/assets/thoughtworks/models/item/engineer_compass.json"
@@ -4723,7 +4723,7 @@ hash = "ba9e5622f9ad378ccdb36e1ff4e2f21275f2a9d5a4e743ed2c2fbc95e046e541"
 
 [[files]]
 file = "kubejs/data/thoughtworks/recipe/forge/stage_04.json"
-hash = "0f03ae3c2db964136bf0dd8a12e700ed2a50ffcdc46b030a14631f7be8ea2ae5"
+hash = "3266bd6705c158462dab47f3a0e1ee3e465977ea5375093639059808a7a16d67"
 
 [[files]]
 file = "kubejs/data/thoughtworks/spawn_gate/early_hazards.json"
@@ -5311,7 +5311,7 @@ hash = "0723d2fc78b9ce029df911a7923db6527c526fb6896310c0245046e3de541050"
 
 [[files]]
 file = "kubejs/startup_scripts/thoughtworks_items.js"
-hash = "3aa2f7cdc643e3e74879ac4fd795e70cfdca7b036bfe9228a349e417501a6582"
+hash = "ed8c62db945bd5d35f607e95b6ae973705ecb9bc1ea4311eea471e9f17144fa9"
 
 [[files]]
 file = "mods/aces-spell-utils.pw.toml"
@@ -6594,8 +6594,8 @@ hash = "cf08653612ce37b29ebabf07c5dfce80c493927d4cb7760d68a361738fb54d1d"
 metafile = true
 
 [[files]]
-file = "mods/thoughtworks-0.1.116.jar"
-hash = "134b3846547936bc2987c3bf19d2dbcc51ad8c3db2f57e474a88a7fac48427e8"
+file = "mods/thoughtworks-0.1.117.jar"
+hash = "1efce818a6254bd671cfe4aba756f24f545dea7838164163fc0decc5790696fb"
 
 [[files]]
 file = "mods/tips.pw.toml"

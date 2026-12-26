@@ -24,7 +24,7 @@
     {
       "kind": "item",
       "ingredient": {
-        "item": "thoughtworks:elder_scale"
+        "item": "thoughtworks:dynamo_coil"
       },
       "count": 1,
       "once": true

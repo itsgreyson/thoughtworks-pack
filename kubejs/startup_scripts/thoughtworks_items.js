@@ -40,8 +40,8 @@ StartupEvents.registry('item', e => {
   e.create('thoughtworks:thought_crystal').displayName('Thought Crystal').rarity('uncommon').tag('c:gems/thought').tag('c:gems')
   // Spine tier parts (DESIGN_DEPTH.md): made only in that chapter's multiblock; each ring from 3 on needs them
   e.create('thoughtworks:steel_frame').displayName('Steel Frame').rarity('common').tooltip(Text.gray('Tier part, ch3. Tempered in the Quench Forge.'))
-  // Boss trophy (review M2): only the Elder Guardian drops it (loot modifier elder_scale); Forge stage 04 takes one
-  e.create('thoughtworks:elder_scale').displayName('Elder Scale').rarity('rare').maxStackSize(16).tooltip(Text.gray('Torn from an Elder Guardian. The Forge wants proof.'))
+  // Trophy of the Elder Guardian (loot modifier elder_scale). Forge stage 04 takes the Dynamo's coil instead.
+  e.create('thoughtworks:elder_scale').displayName('Elder Scale').rarity('rare').maxStackSize(16).tooltip(Text.gray('Torn from an Elder Guardian.'))
   e.create('thoughtworks:industrial_core').displayName('Industrial Core').rarity('uncommon').tooltip(Text.gray('Tier part, ch4. Built on the Assembly Hall line.'))
   // Ch1 exploration item and boss drop (2026-12-17): the marker comes from abandoned mineshaft chests, the escapement from the Rusted Sentinel (core boss since 0.1.112; the marker is retired); Ring I in the Ring Cradle needs one escapement.
   e.create('thoughtworks:survey_marker').displayName("Elias's Survey Marker").rarity('uncommon').maxStackSize(1).texture('minecraft:item/paper')

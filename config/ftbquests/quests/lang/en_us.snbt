@@ -387,8 +387,8 @@
 	"quest.6D0400000000000D.title": "Jetpack"
 	"quest.6D0400000000000E.quest_desc": ["&8Gideon:&r Lost the depot. Look for Note 04 in mineshaft chests, chest minecarts or train ruins. The Forge won't run Ring IV till you've read it."]
 	"quest.6D0400000000000E.title": "Note 04"
-	"quest.6D0400000000000F.quest_desc": ["&9Mira:&r The Elder Guardian's deep inside an ocean monument. You'll have to kill it yourself for the Elder Scale."]
-	"quest.6D0400000000000F.title": "The Old Guardian"
+	"quest.6D0400000000000F.quest_desc": ["&9Mira:&r The old power hall's still humming. Take a Boss Compass, and don't stand still for it."]
+	"quest.6D0400000000000F.title": "The Dynamo"
 	"quest.6D04000000000010.quest_desc": ["&8Gideon:&r My Hall sketch might still be in the depot, out in the mineshafts or train ruins. I wore the folds through.", "{image:thoughtworks:textures/quests/multiblocks/assembly_hall.png width:150 height:100 align:center}"]
 	"quest.6D04000000000010.title": "Gideon's Assembly Hall (sketch)"
 	"quest.6D04000000000011.quest_desc": ["&8Gideon:&r Wore the paint off the controller where my thumb rests. Could find that spot in the dark."]
