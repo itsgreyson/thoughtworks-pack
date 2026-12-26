@@ -5,6 +5,13 @@ pack update; "reload" entries are live without one unless they say so. Times are
 
 On every deploy: add the entry here, update ROADMAP.md ("coming next") and FEATURES.md if a headline feature changed, then run `python3 tools/site/build_updates.py` and ship `deploy/site/updates.html` to the website (tw.greyson.cc/updates).
 
+## 2026-12-26 03:08 UTC · restart · core 0.1.119 · The big Forge and a bigger lab
+
+- The Cortex Forge now grows into a great gear wheel with turning orrery rings. The wheel only appears where its whole space is free; it never replaces your blocks.
+- In the existing lab, or any tight room, you see small low rings instead. Your Forge keeps its rings, progress and items.
+- The ruined lab is bigger in new worlds. The current world keeps its old lab.
+- Update your pack and relaunch before joining.
+
 ## 2026-12-26 02:50 UTC · restart · core 0.1.118 · Iron Jaw
 
 - New chapter 4 boss, Iron Jaw, in an old rail yard, with a new quest. Its Iron Fang is now needed at the Forge, along with the Dynamo Coil, to finish chapter 4.
