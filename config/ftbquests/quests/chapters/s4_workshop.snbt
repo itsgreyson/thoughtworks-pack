@@ -23,7 +23,7 @@
 			hide_until_deps_complete: true
 			id: "6DF4000000000002"
 			rewards: [{ id: "6FF48A405988E71C", type: "xp", xp: 30 }]
-			tasks: [{ count: 4L, id: "6EF405D8CB950D5C", item: { count: 1, id: "createbigcannons:cast_iron_ingot" }, type: "item" }]
+			tasks: [{ count: 1L, id: "6EF405D8CB950D5C", item: { count: 1, id: "createbigcannons:cast_iron_ingot" }, type: "item" }]
 			x: 2.5d
 			y: -6.0d
 		}
@@ -152,7 +152,7 @@
 			hide_until_deps_visible: true
 			id: "6DF4000000000010"
 			rewards: [{ id: "6FF499973BB6F518", type: "xp", xp: 40 }]
-			tasks: [{ count: 8L, id: "6EF41B5946548A89", item: { count: 1, id: "enderio:conduit" }, type: "item" }]
+			tasks: [{ count: 1L, id: "6EF41B5946548A89", item: { count: 1, id: "enderio:conduit" }, type: "item" }]
 			x: 5.0d
 			y: 6.0d
 		}

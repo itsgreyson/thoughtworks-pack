@@ -5,6 +5,10 @@ pack update; "reload" entries are live without one unless they say so. Times are
 
 On every deploy: add the entry here, update ROADMAP.md ("coming next") and FEATURES.md if a headline feature changed, then run `python3 tools/site/build_updates.py` and ship `deploy/site/updates.html` to the website (tw.greyson.cc/updates).
 
+## 2026-12-26 20:52 UTC · reload · Kitchen and Workshop quests
+
+- Kitchen and Workshop quests ask for one of each too, and the Darkstone Pedestal quest now sits in chapter 4.
+
 ## 2026-12-26 20:47 UTC · reload · Chapter 1 to 4 quests: make it once, in a better order
 
 - Quests in chapters 1 to 4 now ask you to make an item once instead of collecting a pile of it.

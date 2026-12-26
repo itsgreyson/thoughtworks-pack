@@ -132,15 +132,15 @@ hash = "7e9e8b2a11c31b4488c2095f127a3c91e4fee82cedff3fece28470966e5b08c8"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/03_steel_and_sparks.snbt"
-hash = "1cdd95e83b748948f4a53c93f0a5c53826b6939abc4c31c01389668ad1061877"
+hash = "b7ab36186d8b715c22397c6ad4bf806017fa89b66ad16a1375e48380e7eab04d"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/04_industrial_revolution.snbt"
-hash = "48d372937b398729b7d9e0f33a0e0336607d5358bd2962078115e21027530ab2"
+hash = "0c058da458a52a4eb84b0fdaf2d5d161cf6f3afe5e0373f55c03cabd3b15154d"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/s1_kitchen.snbt"
-hash = "d938f15a9cfa596c35c2a1e19f74fabc4330196de7b67688f7ed945274165e34"
+hash = "378f6871c870d9471550b01b5d10e29ec5e483ad92dbde65bcfd9e65a2843da1"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/s2_armory.snbt"
@@ -152,7 +152,7 @@ hash = "03e0e0947d1a96be8719fc7abc4dbf9c93e2fb1c0044e7eb713eabffb5663638"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/s4_workshop.snbt"
-hash = "e15d205877f86e75dfa8b14cce266f4f0323c51b839bdaecf8e18ec23edba96b"
+hash = "8a48ce1eb1de7242acfc01fec9cda949ce070f62f6ea4c0ec3f12ce1366016ba"
 
 [[files]]
 file = "config/ftbquests/quests/data.snbt"

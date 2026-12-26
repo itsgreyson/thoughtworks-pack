@@ -241,6 +241,16 @@
 		{
 			dependencies: ["6D04000000000016"]
 			hide_until_deps_visible: true
+			id: "6D03000000000017"
+			rewards: [{ id: "6F03C7B9591E7E12", type: "xp", xp: 40 }]
+			optional: true
+			tasks: [{ count: 1L, id: "6E030BAF5797D34E", item: { count: 1, id: "forbidden_arcanus:darkstone_pedestal" }, type: "item" }]
+			x: 7.5d
+			y: 8.0d
+		}
+		{
+			dependencies: ["6D04000000000016"]
+			hide_until_deps_visible: true
 			id: "6D04000000000017"
 			rewards: [{ id: "6F04F82EEBFC3512", type: "xp", xp: 40 }, { count: 16, id: "6F04A6A4EFDAC94C", item: { count: 1, id: "minecraft:lapis_lazuli" }, type: "item" }]
 			tasks: [{ count: 1L, id: "6E04B80536E6A904", item: { count: 1, id: "forbidden_arcanus:deorum_ingot" }, type: "item" }]

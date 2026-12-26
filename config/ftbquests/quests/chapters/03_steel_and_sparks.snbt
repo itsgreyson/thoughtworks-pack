@@ -260,16 +260,6 @@
 			y: 6.0d
 		}
 		{
-			dependencies: ["6D03000000000016"]
-			hide_until_deps_visible: true
-			id: "6D03000000000017"
-			rewards: [{ id: "6F03C7B9591E7E12", type: "xp", xp: 40 }]
-			optional: true
-			tasks: [{ count: 1L, id: "6E030BAF5797D34E", item: { count: 1, id: "forbidden_arcanus:darkstone_pedestal" }, type: "item" }]
-			x: 7.5d
-			y: 8.0d
-		}
-		{
 			dependencies: ["6D03000000000001"]
 			hide_until_deps_visible: true
 			id: "6D03000000000018"
