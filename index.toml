@@ -4490,6 +4490,10 @@ file = "kubejs/data/thoughtworks/loot_modifiers/survey_marker.json"
 hash = "4da1c7ee98b676402190911ad989ad60e10ce425d7df4f13dcd3f2d3383c17b3"
 
 [[files]]
+file = "kubejs/data/thoughtworks/loot_normalize/default.json"
+hash = "0c5769e9b493668c7153d85fbfe20d35df953031509af34966a1080480124e1d"
+
+[[files]]
 file = "kubejs/data/thoughtworks/loot_table/elder_scale.json"
 hash = "5de6bc6dd9149fe7136cb6be208cf9f2b1c6aa3bba3f1b13c5fc342d8a94ab98"
 

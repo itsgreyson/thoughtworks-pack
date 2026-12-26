@@ -1,0 +1,143 @@
+{
+ "_doc": "Pack copy of core's loot_normalize/default.json (same id, so it replaces it: edit both). open_chapter is compared with the team's finished chapters, so 1 = while playing chapter 2 (Greyson 2026-12-26: Ars Nouveau chest loot opens in chapter 2). Structure loot normalizer (Greyson 2026-12-10). One rule for every container roll, vanilla and modded. Order: protected stacks skip everything; count_scale; item_caps; rarity_caps; stack cap. Pack data can replace this file (same id) or add more files (lists concatenate, scalars: last file by id wins).",
+ "count_scale": 0.5,
+ "count_scale_min_count": 2,
+ "open_chapter": {
+  "ars_nouveau": 1,
+  "ars_additions": 1,
+  "ars_elemental": 1,
+  "ars_creo": 1,
+  "ars_technica": 1,
+  "ars_controle": 1,
+  "ars_n_spells": 2,
+  "starbunclemania": 1,
+  "irons_spellbooks": 2,
+  "irons_jewelry": 2,
+  "cataclysm_spellbooks": 2
+ },
+ "stacks": {
+  "base": 7,
+  "per_chapter": 0.4,
+  "rich_bonus": 4,
+  "max": 16
+ },
+ "rarity_caps": {
+  "rare": 2,
+  "epic": 1
+ },
+ "rich_tables": [
+  "treasure",
+  "vault",
+  "reward",
+  "boss",
+  "ominous",
+  "end_city",
+  "ancient_city",
+  "library"
+ ],
+ "exempt_namespaces": [
+  "thoughtworks"
+ ],
+ "exempt_tables": [],
+ "protected_items": [
+  "(^|[:_/])(key|keys|map|note|tablet|compass|trophy)([_/]|$)",
+  "(^|_)map$"
+ ],
+ "protected_ids": [
+  "aether:blue_moa_egg",
+  "aether:chainmail_gloves",
+  "aether:skyroot_poison_bucket",
+  "aether:swet_cape",
+  "aether:white_moa_egg",
+  "ars_nouveau:scryer_scroll",
+  "cataclysm:vitality_ankh",
+  "cataclysm_spellbooks:crystallized_manuscript",
+  "cataclysm_spellbooks:frozen_knowledge_fragment",
+  "eidolon_repraised:soul_shard",
+  "farmersdelight:ham",
+  "hexerei:belladonna_berries",
+  "hexerei:belladonna_flowers",
+  "hexerei:mandrake_flowers",
+  "hexerei:mandrake_root",
+  "hexerei:mugwort_flowers",
+  "hexerei:mugwort_leaves",
+  "hexerei:yellow_dock_flowers",
+  "hexerei:yellow_dock_leaves",
+  "irons_spellbooks:ancient_knowledge_fragment",
+  "irons_spellbooks:disc_fragment_flame_still_burns",
+  "irons_spellbooks:keeper_flamberge",
+  "irons_spellbooks:permafrost_shard",
+  "irons_spellbooks:rotten_spell_book",
+  "irons_spellbooks:ruined_book",
+  "neovitae:hellforged_dust",
+  "neovitae:hellforged_parts",
+  "nuclearcraft:calcium_sulfate_dust",
+  "nuclearcraft:neutronium_ingot",
+  "spectrum:aether_vestiges",
+  "spectrum:downstone_fragments",
+  "spectrum:glass_peach",
+  "twilightforest:crown_splinter"
+ ],
+ "item_caps": [
+  {
+   "items": [
+    "minecraft:diamond",
+    "#c:gems/diamond"
+   ],
+   "max": 2
+  },
+  {
+   "items": [
+    "minecraft:emerald",
+    "#c:gems/emerald"
+   ],
+   "max": 4
+  },
+  {
+   "items": [
+    "minecraft:netherite_scrap",
+    "minecraft:netherite_ingot",
+    "minecraft:ancient_debris",
+    "#c:ingots/netherite",
+    "#c:scraps/netherite"
+   ],
+   "max": 1
+  },
+  {
+   "items": [
+    "minecraft:golden_apple",
+    "minecraft:enchanted_golden_apple"
+   ],
+   "max": 2
+  },
+  {
+   "items": [
+    "minecraft:totem_of_undying",
+    "minecraft:elytra",
+    "minecraft:heart_of_the_sea",
+    "minecraft:nether_star",
+    "minecraft:trident",
+    "minecraft:beacon"
+   ],
+   "max": 1
+  },
+  {
+   "items": [
+    "minecraft:enchanted_book"
+   ],
+   "max": 2
+  },
+  {
+   "items": [
+    "minecraft:experience_bottle"
+   ],
+   "max": 3
+  },
+  {
+   "items": [
+    "apotheosis:gem"
+   ],
+   "max": 2
+  }
+ ]
+}
