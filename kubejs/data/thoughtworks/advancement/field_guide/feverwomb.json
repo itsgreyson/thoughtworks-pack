@@ -1,0 +1,26 @@
+{
+ "parent": "thoughtworks:field_guide/root",
+ "display": {
+  "icon": {
+   "id": "thoughtworks:fever_silk"
+  },
+  "title": {
+   "translate": "entity.thoughtworks.feverwomb"
+  },
+  "description": "Field Guide: Bosses",
+  "frame": "task",
+  "show_toast": true,
+  "announce_to_chat": false,
+  "hidden": true
+ },
+ "criteria": {
+  "met": {
+   "trigger": "minecraft:player_hurt_entity",
+   "conditions": {
+    "entity": {
+     "type": "thoughtworks:feverwomb"
+    }
+   }
+  }
+ }
+}

@@ -8,6 +8,8 @@ ServerEvents.recipes(function (event) {
       R: 'thoughtworks:' + c + '_relic'
     }).id('thoughtworks:regalia_1/' + c)
   })
+  // A lost Class Sigil can be made again. It takes the Sentinel's own drop, so it cannot exist before that fight is won.
+  event.shapeless('thoughtworks:class_sigil', ['thoughtworks:sentinel_escapement', 'create:brass_sheet', 'minecraft:amethyst_shard']).id('thoughtworks:class_sigil')
 })
 
 // The core mod grants thoughtworks:class/<id>; the quest book needs one "any class" advancement.

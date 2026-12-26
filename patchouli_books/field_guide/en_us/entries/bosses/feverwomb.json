@@ -1,0 +1,14 @@
+{
+ "name": "entity.thoughtworks.feverwomb",
+ "icon": "thoughtworks:fever_silk",
+ "category": "patchouli:bosses",
+ "advancement": "thoughtworks:field_guide/feverwomb",
+ "sortnum": 43,
+ "secret": true,
+ "pages": [
+  {
+   "type": "patchouli:text",
+   "text": "$(o)Brann:$() Big, hot and full of young. She jumps, so keep moving, and don't let the webbing hold you."
+  }
+ ]
+}

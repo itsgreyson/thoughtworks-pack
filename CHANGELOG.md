@@ -5,6 +5,13 @@ pack update; "reload" entries are live without one unless they say so. Times are
 
 On every deploy: add the entry here, update ROADMAP.md ("coming next") and FEATURES.md if a headline feature changed, then run `python3 tools/site/build_updates.py` and ship `deploy/site/updates.html` to the website (tw.greyson.cc/updates).
 
+## 2026-12-26 00:24 UTC · restart · Chapter 1 quest and guide fixes
+
+- New chapter 1 quest for the Boss Compass.
+- A lost Class Sigil can be crafted again (Sentinel's Escapement, brass sheet, amethyst shard).
+- New Field Guide pages for the Rusted Sentinel and the Feverwomb, and a tidied Ring Cradle page and quest map.
+- Update your pack and relaunch before joining.
+
 ## 2026-12-26 00:13 UTC · restart · core 0.1.117 · The Dynamo
 
 - New chapter 4 boss, the Dynamo, in its own power hall. Its Dynamo Coil replaces the Elder Scale at the Forge and in the chapter 4 boss quest, so you no longer need to fight the Elder Guardian.

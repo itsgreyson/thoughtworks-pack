@@ -1,0 +1,14 @@
+{
+ "name": "entity.thoughtworks.rusted_sentinel",
+ "icon": "thoughtworks:sentinel_escapement",
+ "category": "patchouli:bosses",
+ "advancement": "thoughtworks:field_guide/rusted_sentinel",
+ "sortnum": 42,
+ "secret": true,
+ "pages": [
+  {
+   "type": "patchouli:text",
+   "text": "$(o)Elias:$() I built it to stand guard and never taught it to stop. Watch it wind up, and don't stand there trading blows."
+  }
+ ]
+}

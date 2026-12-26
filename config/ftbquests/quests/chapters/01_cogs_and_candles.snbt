@@ -381,6 +381,17 @@
 		{
 			dependencies: ["6D01000000000050"]
 			hide_until_deps_visible: true
+			icon: { count: 1, id: "thoughtworks:boss_compass_1" }
+			id: "6D01000000000053"
+			rewards: [{ id: "6F01B055C0000053", type: "xp", xp: 80 }]
+			shape: "diamond"
+			tasks: [{ count: 1L, id: "6E01B055C0000053", item: { count: 1, id: "thoughtworks:boss_compass_1" }, type: "item" }]
+			x: 12.0d
+			y: -1.25d
+		}
+		{
+			dependencies: ["6D01000000000053"]
+			hide_until_deps_visible: true
 			icon: { count: 1, id: "thoughtworks:sentinel_escapement" }
 			id: "6D01000000000051"
 			rewards: [{ id: "6F019CBB3B6AC48E", type: "xp", xp: 120 }, { count: 1, id: "6F011FE07BBE76D4", item: { count: 1, id: "minecraft:golden_apple" }, type: "item" }, { count: 1, id: "6F01C1A550000051", item: { count: 1, id: "thoughtworks:class_sigil" }, type: "item" }]
@@ -397,8 +408,8 @@
 			rewards: [{ id: "6F01FEB0005200A1", type: "xp", xp: 150 }, { count: 2, id: "6F01FEB0005200A2", item: { count: 1, id: "minecraft:golden_apple" }, type: "item" }]
 			shape: "diamond"
 			tasks: [{ count: 1L, id: "6E01FEB000520001", item: { count: 1, id: "thoughtworks:fever_silk" }, type: "item" }]
-			x: 17.5d
-			y: -1.75d
+			x: 16.0d
+			y: -0.5d
 		}
 		{
 			dependencies: ["6D01000000000051"]

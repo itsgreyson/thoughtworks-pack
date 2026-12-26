@@ -124,7 +124,7 @@ hash = "5c455a9b78fdc0d7bcf4b457bbe8ffd39549c25c16c177d054bf8ea6526a4209"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/01_cogs_and_candles.snbt"
-hash = "1296d75d014dc711f38db79e7249c562bd7f6f5ac9630724af55279e220c64ad"
+hash = "f55ccf30af8a115783171ce6b90640729967cbdf45b017ad1d51de47356974d3"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/02_arcane_awakening.snbt"
@@ -160,7 +160,7 @@ hash = "4c79be07014b3b3d3384822724bcd1cc6b79cb8fb824a99271187845064101cb"
 
 [[files]]
 file = "config/ftbquests/quests/lang/en_us.snbt"
-hash = "fa5fab6c6ce55f1d4a148ff0918d9485a8dd63e33a02595f14c3e6fb58c4464f"
+hash = "aeaea5266b3d6ee369f3616826548711da5a6a13c95f671bd3c88c16c56b98e7"
 
 [[files]]
 file = "config/iceandfire/iaf-client.json"
@@ -3874,6 +3874,10 @@ file = "kubejs/data/thoughtworks/advancement/field_guide/endermen.json"
 hash = "b9e2088dad22b33e3ef6c071bc75e089f842265d222eeff173aad2ce953c0188"
 
 [[files]]
+file = "kubejs/data/thoughtworks/advancement/field_guide/feverwomb.json"
+hash = "3e2f064be141058cb57100c5d5aa8b350ebb84b29cacd42bb4d2df4cdb4a3c18"
+
+[[files]]
 file = "kubejs/data/thoughtworks/advancement/field_guide/forests.json"
 hash = "a88988bd709783fd521d77e4b52dcd7a8a9a1d10f64d725ed866451137aa5327"
 
@@ -3928,6 +3932,10 @@ hash = "de9c0276ab65039d9dfbd08b65625279df9751097bcb7d8dd3e2f6e93d0a48b6"
 [[files]]
 file = "kubejs/data/thoughtworks/advancement/field_guide/root.json"
 hash = "1f8fa1d45a3ba800eefa9d6991da04bdcbc55b377914c03e593d11e63b0ae7de"
+
+[[files]]
+file = "kubejs/data/thoughtworks/advancement/field_guide/rusted_sentinel.json"
+hash = "35683d7ffe776629f739bfdb40f52e7c13d5365f6cf3f8d95c17ac7da6241891"
 
 [[files]]
 file = "kubejs/data/thoughtworks/advancement/field_guide/skeletons.json"
@@ -5087,7 +5095,7 @@ hash = "0344fe94e97e2e005df9a78d8562fd3e25deca73d5f904e5c51be94b171e96e5"
 
 [[files]]
 file = "kubejs/server_scripts/thoughtworks/01j_class_gear.js"
-hash = "0af24f4edfaa0675a7ac417ffbb71cdf1e25ab10d8c2e59bcbd09e5d7f1a5d97"
+hash = "d611532a8ae5cb9444fa67f9cccad8d1758f5cb18ad58bb9c57ba8d6d21d91b0"
 
 [[files]]
 file = "kubejs/server_scripts/thoughtworks/01k_boss_compass.js"
@@ -5311,7 +5319,7 @@ hash = "0723d2fc78b9ce029df911a7923db6527c526fb6896310c0245046e3de541050"
 
 [[files]]
 file = "kubejs/startup_scripts/thoughtworks_items.js"
-hash = "ed8c62db945bd5d35f607e95b6ae973705ecb9bc1ea4311eea471e9f17144fa9"
+hash = "bb5a7c5f19c6f6a85670d3d81c029e3d3e3ed02d587e3605534faada397a50b9"
 
 [[files]]
 file = "mods/aces-spell-utils.pw.toml"
@@ -6792,8 +6800,16 @@ file = "patchouli_books/field_guide/en_us/categories/workshop.json"
 hash = "5be821d695b89f4279a7b8ba311217713d52f9bc845737079bd36f8e4e10e758"
 
 [[files]]
+file = "patchouli_books/field_guide/en_us/entries/bosses/feverwomb.json"
+hash = "99aab3817ded74efef8764ca393e98a7f8529567ab75818d664466df1d60a20d"
+
+[[files]]
 file = "patchouli_books/field_guide/en_us/entries/bosses/ignis.json"
 hash = "f46223e3376227369959a6b7490527ce122d584ac2a5f9de71bfe79fd9d9c0b9"
+
+[[files]]
+file = "patchouli_books/field_guide/en_us/entries/bosses/rusted_sentinel.json"
+hash = "25643ff8f0f592da709854dcbf0d49f81af57ec5cf48f4e59b84ef55d7648c9c"
 
 [[files]]
 file = "patchouli_books/field_guide/en_us/entries/bosses/the_ancient_remnant.json"
@@ -7257,7 +7273,7 @@ hash = "d861466abdec159db987f189e277e56b2c4fceaeda6536787c19ce693050c373"
 
 [[files]]
 file = "patchouli_books/field_guide/en_us/entries/workshop/ring_cradle.json"
-hash = "4e638a70c2c390c72e777a881d1415786c107d77c9fa4e9f87d24f8948f90119"
+hash = "94b60759b6a8a2e78b286b39609710cc8eece6719ae05e07f180ba7a6bd975f1"
 
 [[files]]
 file = "patchouli_books/field_guide/en_us/entries/workshop/the_assembly_hall.json"

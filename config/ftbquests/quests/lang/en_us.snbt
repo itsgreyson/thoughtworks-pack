@@ -178,7 +178,10 @@
 	"quest.6D01000000000051.quest_desc": ["&6Elias's note:&r I knew that tick through all the rust. Poor old guard. Still keeping watch."]
 	"quest.6D01000000000051.quest_subtitle": "Sentinel's Escapement"
 	"quest.6D01000000000051.title": "The Rusted Sentinel"
-	"quest.6D01000000000052.quest_desc": ["&7Brann:&r Something's nesting under us, and it's running a temperature. Bring a light, and keep your feet."]
+	"quest.6D01000000000053.quest_desc": ["&7Brann:&r The big ones won't come to us. Build the compass, find their stone and knock. It only knocks once."]
+	"quest.6D01000000000053.quest_subtitle": "Boss Compass I"
+	"quest.6D01000000000053.title": "Knock First"
+	"quest.6D01000000000052.quest_desc": ["&7Brann:&r Something's nesting out there, and it's running a temperature. Bring a light, and keep your feet."]
 	"quest.6D01000000000052.quest_subtitle": "Fever Silk"
 	"quest.6D01000000000052.title": "The Feverwomb"
 	"quest.6D01000000000060.quest_desc": ["&9Mira's note:&r It hums when you hold it. I think it wants an answer. &oWhat are you going to be?&r"]

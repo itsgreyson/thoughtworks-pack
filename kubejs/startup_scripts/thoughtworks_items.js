@@ -45,7 +45,7 @@ StartupEvents.registry('item', e => {
   e.create('thoughtworks:industrial_core').displayName('Industrial Core').rarity('uncommon').tooltip(Text.gray('Tier part, ch4. Built on the Assembly Hall line.'))
   // Ch1 exploration item and boss drop (2026-12-17): the marker comes from abandoned mineshaft chests, the escapement from the Rusted Sentinel (core boss since 0.1.112; the marker is retired); Ring I in the Ring Cradle needs one escapement.
   e.create('thoughtworks:survey_marker').displayName("Elias's Survey Marker").rarity('uncommon').maxStackSize(1).texture('minecraft:item/paper')
-    .tooltip(Text.gray("A faded survey in Elias's hand.").italic()).tooltip(Text.gray("\"I'll relieve you at dawn. E.\""))
+    .tooltip(Text.gray("A faded survey in Elias's hand.").italic()).tooltip(Text.gray("\"I'll relieve you at dawn. E.\"")).tooltip(Text.darkGray('Nothing answers it now.'))
   e.create('thoughtworks:sentinel_escapement').displayName("Sentinel's Escapement").rarity('rare').maxStackSize(16).texture('thoughtworks:item/sentinel_escapement')
     .tooltip(Text.gray('Clockwork heart of a rusted guard. Ring I needs one.'))
   // Hub chains (2026-12-19): the Cobble Line binder (Create compacting; the only input of andesite alloy) and the ch4 circuit ladder tube
