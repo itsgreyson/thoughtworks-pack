@@ -136,7 +136,7 @@ hash = "18e7ee9274b20e269235dfcacda48570dfd4fc70e18bdcbe5dee6fb74fb49418"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/04_industrial_revolution.snbt"
-hash = "2b90fe5841a60bbf665bf9bd2c6acfff4d8b12342f14d654ab3f13b4193833c8"
+hash = "6d6f0ff436058e41518aa328ad4899e54465b9aac0100bf05a97cab275f26274"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/s1_kitchen.snbt"
@@ -160,7 +160,7 @@ hash = "4c79be07014b3b3d3384822724bcd1cc6b79cb8fb824a99271187845064101cb"
 
 [[files]]
 file = "config/ftbquests/quests/lang/en_us.snbt"
-hash = "aeaea5266b3d6ee369f3616826548711da5a6a13c95f671bd3c88c16c56b98e7"
+hash = "4ab9f4edb99b8afe3a097330ce454df2625e00ca96044f6d603bf486ad7c39e2"
 
 [[files]]
 file = "config/iceandfire/iaf-client.json"
@@ -287,7 +287,7 @@ hash = "bb13378bc84c65035f780dfdeb987339960e3b71fc6634c12e745003ea1b5bb9"
 
 [[files]]
 file = "kubejs/assets/thoughtworks/lang/en_us.json"
-hash = "b8c7403c6845a1e8e5c377abedc88e9778c0599e428c09bb3f75709afdd5bedf"
+hash = "fe7ad1b89078b8922ea6cc1c6056483e6715a11bdc21a58d8f0b8099b1066948"
 
 [[files]]
 file = "kubejs/assets/thoughtworks/models/item/engineer_compass.json"
@@ -4731,7 +4731,7 @@ hash = "ba9e5622f9ad378ccdb36e1ff4e2f21275f2a9d5a4e743ed2c2fbc95e046e541"
 
 [[files]]
 file = "kubejs/data/thoughtworks/recipe/forge/stage_04.json"
-hash = "3266bd6705c158462dab47f3a0e1ee3e465977ea5375093639059808a7a16d67"
+hash = "0ab93b1fdd4d353e0850e1fe40a9c73dd5e9b24593f6fa860105c817a33094f8"
 
 [[files]]
 file = "kubejs/data/thoughtworks/spawn_gate/early_hazards.json"
@@ -6602,8 +6602,8 @@ hash = "cf08653612ce37b29ebabf07c5dfce80c493927d4cb7760d68a361738fb54d1d"
 metafile = true
 
 [[files]]
-file = "mods/thoughtworks-0.1.117.jar"
-hash = "1efce818a6254bd671cfe4aba756f24f545dea7838164163fc0decc5790696fb"
+file = "mods/thoughtworks-0.1.118.jar"
+hash = "8cac3f2bafcc943377e6d11546ad2c20b53e2339968d2aa3b3f25f8457c2d4fa"
 
 [[files]]
 file = "mods/tips.pw.toml"

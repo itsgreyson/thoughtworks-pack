@@ -30,6 +30,14 @@
       "once": true
     },
     {
+      "kind": "item",
+      "ingredient": {
+        "item": "thoughtworks:iron_fang"
+      },
+      "count": 1,
+      "once": true
+    },
+    {
       "kind": "energy",
       "per_tick": 4800
     },
