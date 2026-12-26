@@ -5,6 +5,11 @@ pack update; "reload" entries are live without one unless they say so. Times are
 
 On every deploy: add the entry here, update ROADMAP.md ("coming next") and FEATURES.md if a headline feature changed, then run `python3 tools/site/build_updates.py` and ship `deploy/site/updates.html` to the website (tw.greyson.cc/updates).
 
+## 2026-12-26 23:13 UTC · reload · A new look for the chapter 2 quest map
+
+- The chapter 2 quest page is restyled as a journal, with sketches and notes. The quests themselves are unchanged.
+- Update your pack and relaunch to see the new art.
+
 ## 2026-12-26 21:00 UTC · restart · core 0.1.124 · The Shearwing
 
 - The chapter 1 class trial has a new champion, the Shearwing.

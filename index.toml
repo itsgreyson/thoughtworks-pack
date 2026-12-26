@@ -128,7 +128,7 @@ hash = "5cfdda3ba3bad24510ee4579b4281b8e3e048ded79e7ff0403a4ff9d37a65061"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/02_arcane_awakening.snbt"
-hash = "7e9e8b2a11c31b4488c2095f127a3c91e4fee82cedff3fece28470966e5b08c8"
+hash = "60e86077606b5444195a9c322454629fcc9c3c4b482678cea3eee2b3a09f9480"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/03_steel_and_sparks.snbt"
@@ -624,6 +624,42 @@ hash = "1eca1edbe362e1998333ddea306757f79c780ec2aed51fe10c51092b09546795"
 [[files]]
 file = "kubejs/assets/thoughtworks/textures/quests/ch01/water_wheel_sketch.png"
 hash = "7f256b57c9bd2eeb84aa3def9a2d23b3b68709d2dfe05e7c4152f8adaf18c652"
+
+[[files]]
+file = "kubejs/assets/thoughtworks/textures/quests/ch02/bosses_heading.png"
+hash = "725c37ee96882c586d3c385c53a382fdb5a0bb7ae554a2f42409f73e2efd540f"
+
+[[files]]
+file = "kubejs/assets/thoughtworks/textures/quests/ch02/chapter_heading.png"
+hash = "1e9756b74bfea4fa203fa0993a4519902eaaaa8a52879185abfecc403ccbd991"
+
+[[files]]
+file = "kubejs/assets/thoughtworks/textures/quests/ch02/glutton_quip.png"
+hash = "734aaba3ddcbb56c4131727f52c01b689396c0c033883f8d56d63aebeae569a7"
+
+[[files]]
+file = "kubejs/assets/thoughtworks/textures/quests/ch02/margin_note.png"
+hash = "3b16526387ec2048e314757755d7b83c862792430905e5b871f41d877fb5c329"
+
+[[files]]
+file = "kubejs/assets/thoughtworks/textures/quests/ch02/source_glutton_sketch.png"
+hash = "46120148a9380ead528828fa2967ecde299c5c3f91591dc8fdb0c16ad6528ac5"
+
+[[files]]
+file = "kubejs/assets/thoughtworks/textures/quests/ch02/source_jar_sketch.png"
+hash = "7153dfd1e9f82b531edf2926213d6604a32c67c35c6e063b1f7547add9474875"
+
+[[files]]
+file = "kubejs/assets/thoughtworks/textures/quests/ch02/source_still_sketch.png"
+hash = "990b038756916178e9b644c39df73ebf8f0a40630f3668dea1a6bccbdb7eb83c"
+
+[[files]]
+file = "kubejs/assets/thoughtworks/textures/quests/ch02/thornback_quip.png"
+hash = "4c5123a91ce95036660a6a8db9d3ac9faf9eaa3351e3514b68268f7e78d7f125"
+
+[[files]]
+file = "kubejs/assets/thoughtworks/textures/quests/ch02/thornback_sketch.png"
+hash = "114680e485124210b0d493bf4a9d7ee0a27f2921c3b263d1e5683b225868444d"
 
 [[files]]
 file = "kubejs/assets/thoughtworks/textures/quests/multiblocks/assembly_hall.png"
