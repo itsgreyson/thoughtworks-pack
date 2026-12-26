@@ -491,7 +491,7 @@
 	"quest.6DF2000000000001.title": "Band A: Iron"
 	"quest.6DF2000000000002.quest_desc": ["Craft the full set.", "&7Brann's armour sketch:&r Left a bit of room round the middle. Hazel's cooking."]
 	"quest.6DF2000000000002.title": "Iron Armor"
-	"quest.6DF2000000000003.quest_desc": ["A shield blocks most melee. Raise it before a creeper blast.", "&dMira:&r The dents in my shield are a better record of my travels than my diary."]
+	"quest.6DF2000000000003.quest_desc": ["A shield blocks most melee, until you choose a class. After that an ordinary one won't block for you.", "&dMira:&r The dents in my shield are a better record of my travels than my diary."]
 	"quest.6DF2000000000003.title": "Shield"
 	"quest.6DF2000000000004.quest_desc": ["Create diving gear lets you walk underwater.", "It needs a backtank with air."]
 	"quest.6DF2000000000004.title": "Diving Helmet"

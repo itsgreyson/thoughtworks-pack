@@ -160,7 +160,7 @@ hash = "4c79be07014b3b3d3384822724bcd1cc6b79cb8fb824a99271187845064101cb"
 
 [[files]]
 file = "config/ftbquests/quests/lang/en_us.snbt"
-hash = "97bd9d15837b67e780782d7a1d666fa4f928aa33cd857d0fe4aac98498c8550b"
+hash = "d356b68cb04b0f39f78fcaba549e890320fdaecbf675736590ad3ad2b850cc0c"
 
 [[files]]
 file = "config/iceandfire/iaf-client.json"
@@ -635,11 +635,11 @@ hash = "e9cd8f797c9d49bd8cb7e5e4e81f41f1233ada8691e5de10eb9e356bc11410ea"
 
 [[files]]
 file = "kubejs/assets/thoughtworks/textures/quests/multiblocks/ring_cradle.png"
-hash = "395d7d8a1752682c9b46c5f5105a62b0ff1b89f54d8b65c01d0c2455b20ac579"
+hash = "549cdfb0274b7549e7db62d3ea179d2d0f26074e34bb13932fcaa3d0471d400c"
 
 [[files]]
 file = "kubejs/assets/thoughtworks/textures/quests/multiblocks/source_still.png"
-hash = "385f6ad1f4456629a234a2170e2411c73f61362eeb3ee1d48531b4e721f03c80"
+hash = "1636005c1ee60a37b26a8eda3a6e230aa906e203d738b6b4f64360f7621648ad"
 
 [[files]]
 file = "kubejs/assets/thoughtworks/textures/quests/multiblocks/steel_press.png"
@@ -6614,8 +6614,8 @@ hash = "cf08653612ce37b29ebabf07c5dfce80c493927d4cb7760d68a361738fb54d1d"
 metafile = true
 
 [[files]]
-file = "mods/thoughtworks-0.1.121.jar"
-hash = "f53708d8ad065555aa94afa1564f340bc7de9b0864951ca28d40451426241673"
+file = "mods/thoughtworks-0.1.122.jar"
+hash = "6dec458584593207dbce78ae4a259b0eff0fee6f8037417389be3fb051cd1252"
 
 [[files]]
 file = "mods/tips.pw.toml"
