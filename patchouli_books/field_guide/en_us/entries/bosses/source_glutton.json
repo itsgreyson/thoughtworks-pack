@@ -1,0 +1,14 @@
+{
+ "name": "entity.thoughtworks.source_glutton",
+ "icon": "thoughtworks:source_bladder",
+ "category": "patchouli:bosses",
+ "advancement": "thoughtworks:field_guide/source_glutton",
+ "sortnum": 44,
+ "secret": true,
+ "pages": [
+  {
+   "type": "patchouli:text",
+   "text": "$(o)Silas:$() The first sign of a leak was a violet light among the reeds. I went out with a jar to collect it. The light blinked, swallowed a dragonfly and moved to the other bank."
+  }
+ ]
+}

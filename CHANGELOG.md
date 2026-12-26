@@ -5,6 +5,16 @@ pack update; "reload" entries are live without one unless they say so. Times are
 
 On every deploy: add the entry here, update ROADMAP.md ("coming next") and FEATURES.md if a headline feature changed, then run `python3 tools/site/build_updates.py` and ship `deploy/site/updates.html` to the website (tw.greyson.cc/updates).
 
+## 2026-12-26 18:13 UTC · restart · core 0.1.123 · Chapter 2 fixes
+
+- The Source Still now starts when Source is the last thing to arrive. Other idle multiblock machines recheck every 2 seconds too.
+- Three new chapter 2 quests: a second Boss Compass, the Source Glutton and the Thornback, with Field Guide pages for both bosses. Ring II needs their drops.
+- Make the Source Jar and source link before the 512 Source Gems. The Chimera and the two Engineer's Journals are now optional.
+- "Ring II Parts" lists everything the craft takes. Capacitor and Motor, Power Line and Source Line ask for more.
+- Brass no longer stands in for bronze in steam machine recipes, and bronze plates no longer smelt back into ingots.
+- Half-made windings, relays and pedestals have their own names.
+- Update your pack and relaunch before joining.
+
 ## 2026-12-26 17:14 UTC · reload · Chapter 2: an Ars Nouveau workshop built with brass
 
 - Chapter 2's Ars Nouveau blocks now need Create brass.

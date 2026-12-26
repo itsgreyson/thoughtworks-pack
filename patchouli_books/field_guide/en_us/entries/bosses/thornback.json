@@ -1,0 +1,14 @@
+{
+ "name": "entity.thoughtworks.thornback",
+ "icon": "thoughtworks:heartberry",
+ "category": "patchouli:bosses",
+ "advancement": "thoughtworks:field_guide/thornback",
+ "sortnum": 45,
+ "secret": true,
+ "pages": [
+  {
+   "type": "patchouli:text",
+   "text": "$(o)Hazel:$() A bear used to help himself to my sourceberries every autumn. I could tell him by the nick in his ear. Saw that same nick yesterday, poking through a hedge that was breathing."
+  }
+ ]
+}

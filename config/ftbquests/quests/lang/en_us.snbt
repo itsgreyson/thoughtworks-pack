@@ -269,7 +269,7 @@
 	"quest.6D02000000000023.quest_desc": ["&bCass:&r Wilden hunter, stalker, guardian. Lovely names. They only come out at night once Ring II's run its course."]
 	"quest.6D02000000000023.title": "The Wilden Hunt"
 	"quest.6D02000000000024.quest_desc": ["&bCass:&r Do the Wilden ritual well away from home. The Chimera's quite a sight, but the ritual tears up the ground around the brazier."]
-	"quest.6D02000000000024.title": "The Chimera"
+	"quest.6D02000000000024.title": "The Chimera (optional)"
 	"quest.6D02000000000040.quest_desc": ["&9Mira:&r I like a waystone with moss on it. Means somebody knew this road before me."]
 	"quest.6D02000000000040.title": "Waystones"
 	"quest.6D02000000000041.quest_desc": ["&bCass:&r It's a flower you can weave. I've been trying to get a coat out of it all week."]
@@ -609,4 +609,10 @@
 	"quest.6D02000000000046.title": "Enchanting Apparatus"
 	"quest.6D02000000000047.quest_desc": ["&3Tobias:&r I carved the first one by hand and it leaned. The rest I left to something with a steadier wrist."]
 	"quest.6D02000000000047.title": "Pedestal Line"
+	"quest.6D02000000000048.quest_desc": ["&7Brann:&r Same trick, better compass. Two doors to knock on this time."]
+	"quest.6D02000000000048.title": "Knock Again"
+	"quest.6D02000000000049.quest_desc": ["&5Silas:&r I wondered where all that missing Source had gone. Then the pond burped."]
+	"quest.6D02000000000049.title": "The Source Glutton"
+	"quest.6D0200000000004A.quest_desc": ["&2Hazel:&r I know those berries. I planted their grandmothers."]
+	"quest.6D0200000000004A.title": "The Thornback"
 }

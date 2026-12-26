@@ -128,7 +128,7 @@ hash = "f55ccf30af8a115783171ce6b90640729967cbdf45b017ad1d51de47356974d3"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/02_arcane_awakening.snbt"
-hash = "40808561e39e2050677b6d520317c478da5983b49dbf28e24c9c46faa865a7e6"
+hash = "e850e0ee0efe427a67a936b86438d7b82927098908bf9274c8f74f71ed466161"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/03_steel_and_sparks.snbt"
@@ -160,7 +160,7 @@ hash = "4c79be07014b3b3d3384822724bcd1cc6b79cb8fb824a99271187845064101cb"
 
 [[files]]
 file = "config/ftbquests/quests/lang/en_us.snbt"
-hash = "14326b145c6fdc9f7dc87ffdf3cf689c1e6e7f7ba4ae2b02021c8e77c22c089c"
+hash = "257e974ee3d681bc37c9810ca516c0e34a4df67ff68849fff56bed7eeb27d579"
 
 [[files]]
 file = "config/iceandfire/iaf-client.json"
@@ -3954,6 +3954,10 @@ file = "kubejs/data/thoughtworks/advancement/field_guide/snowy_lands.json"
 hash = "f270d78f615af24d2c778515dbc65eb58be53f4ba75a7ba0d405221ef7d34804"
 
 [[files]]
+file = "kubejs/data/thoughtworks/advancement/field_guide/source_glutton.json"
+hash = "ce237b4fac4e17a4057a95d1ecffd78bbce5849fc03417fc824ad920b31bef6b"
+
+[[files]]
 file = "kubejs/data/thoughtworks/advancement/field_guide/spiders.json"
 hash = "59b46b0b9e0a8f5b295f7a7256a9c55d8d633d3f08d4d91c5667e8f97b745cbd"
 
@@ -4072,6 +4076,10 @@ hash = "09f5272ba2895c245479752de9a28261adcf249daedaa71c6db8764eb23c8aa4"
 [[files]]
 file = "kubejs/data/thoughtworks/advancement/field_guide/the_wroughtnaut.json"
 hash = "6ad33437df463c96a51fd8858471e41e376000017ecf88b3c757b1f56861bac5"
+
+[[files]]
+file = "kubejs/data/thoughtworks/advancement/field_guide/thornback.json"
+hash = "57dd647920f9c08c73107472e3449092f945ba30d774b0853b95a29d94ffda71"
 
 [[files]]
 file = "kubejs/data/thoughtworks/advancement/field_guide/venus.json"
@@ -5115,7 +5123,7 @@ hash = "e5389f9bc7731e90e363576e008142c6ecaafe2cb36c1932b28a3f1e2a000cd2"
 
 [[files]]
 file = "kubejs/server_scripts/thoughtworks/02_arcane_awakening.js"
-hash = "35c7b60213db7116fcc68d96ee6ccdb7519ee5f79a7ced93b6dd614f345f62c7"
+hash = "155ed3e5287eb6f940261e81250bbf370eafbbb9410afd4f9a60e209503a400d"
 
 [[files]]
 file = "kubejs/server_scripts/thoughtworks/03_mystical_agriculture.js"
@@ -5331,7 +5339,7 @@ hash = "0723d2fc78b9ce029df911a7923db6527c526fb6896310c0245046e3de541050"
 
 [[files]]
 file = "kubejs/startup_scripts/thoughtworks_items.js"
-hash = "4525955d11774f59df1817a48bf80b8483e4814f80af8239cc798d77be901766"
+hash = "666f852e1634923a2472c06d98727423dd1714d905a8ccda7fed0c2963144fea"
 
 [[files]]
 file = "mods/aces-spell-utils.pw.toml"
@@ -6614,8 +6622,8 @@ hash = "cf08653612ce37b29ebabf07c5dfce80c493927d4cb7760d68a361738fb54d1d"
 metafile = true
 
 [[files]]
-file = "mods/thoughtworks-0.1.122.jar"
-hash = "6dec458584593207dbce78ae4a259b0eff0fee6f8037417389be3fb051cd1252"
+file = "mods/thoughtworks-0.1.123.jar"
+hash = "d37794044c746b167fb25ea6c2a555b66b0ae66fb186bbe7589081f4d18c595d"
 
 [[files]]
 file = "mods/tips.pw.toml"
@@ -6824,6 +6832,10 @@ file = "patchouli_books/field_guide/en_us/entries/bosses/rusted_sentinel.json"
 hash = "25643ff8f0f592da709854dcbf0d49f81af57ec5cf48f4e59b84ef55d7648c9c"
 
 [[files]]
+file = "patchouli_books/field_guide/en_us/entries/bosses/source_glutton.json"
+hash = "fa95576f9aa96b9e955385c074198f88951dc48f24644a3e6301a805b61e2e11"
+
+[[files]]
 file = "patchouli_books/field_guide/en_us/entries/bosses/the_ancient_remnant.json"
 hash = "21d91a38d19b71f148b3bedabcd1b48a4b7e53902c05530afba206086e2425ee"
 
@@ -6878,6 +6890,10 @@ hash = "06dada7260c76cef9c7d3aa7f9c70d5c2a66a8da0e98fe57b14b740ba2d6e752"
 [[files]]
 file = "patchouli_books/field_guide/en_us/entries/bosses/the_wroughtnaut.json"
 hash = "7dbfbbaf3d77a994c2fd2560ec71ace0fd1ab77803e659cfd7c300e5aad7d9cf"
+
+[[files]]
+file = "patchouli_books/field_guide/en_us/entries/bosses/thornback.json"
+hash = "9912188c747fce9a8fc9259e4feb9d4f669bda0a26327e19dc1c881ffb0a3f1e"
 
 [[files]]
 file = "patchouli_books/field_guide/en_us/entries/creatures/bees.json"

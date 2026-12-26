@@ -18,6 +18,10 @@ ServerEvents.recipes(event => {
       .id('thoughtworks:ch02/bronze_sheet_pressing')
   }
 
+  // Bronze sheet -> furnace gave the ingot back plus XP, forever (chapter 2 review 2026-12-26)
+  event.remove({ id: 'nuclearcraft:smelting/bronze_plate' })
+  event.remove({ id: 'nuclearcraft:blasting/bronze_plate' })
+
   // Common ink (the only ink source): ink sac + glass bottle + source gem. Loot and trader ink above common is removed.
   if (Platform.isLoaded('irons_spellbooks')) {
     event.shapeless('irons_spellbooks:common_ink', ['minecraft:ink_sac', 'minecraft:glass_bottle', '#c:gems/source']).id(ID('common_ink'))
@@ -43,7 +47,7 @@ ServerEvents.recipes(event => {
       pedestalItems: [{ item: 'ars_nouveau:magebloom_fiber' }, { item: 'minecraft:amethyst_shard' }], source: 1000
     }).id(ID('attuned_gem'))
     // Source Winding: Create sequenced assembly on a bronze sheet (feeds Ring II and the stage 2 Forge run)
-    var WIND = 'create:incomplete_precision_mechanism'
+    var WIND = 'thoughtworks:incomplete_source_winding'
     var WD = i => ({ type: 'create:deploying', ingredients: [{ item: WIND }, { item: i }], results: [{ id: WIND }] })
     event.custom({
       type: 'create:sequenced_assembly', ingredient: { item: 'steampowered:bronze_sheet' }, loops: 2,
@@ -101,13 +105,13 @@ ServerEvents.recipes(event => {
       { X: { item: 'ars_nouveau:sourcestone' }, C: { item: CAS }, B: { tag: 'c:ingots/brass' }, G: { tag: 'c:gems/source' } })
 
     // Relay and Arcane Pedestal: Create sequenced assembly lines
-    var PART = 'create:incomplete_precision_mechanism'
-    var deploy = ing => ({ type: 'create:deploying', ingredients: [{ item: PART }, ing], results: [{ id: PART }] })
-    var press = () => ({ type: 'create:pressing', ingredients: [{ item: PART }], results: [{ id: PART }] })
+    var deploy = (part, ing) => ({ type: 'create:deploying', ingredients: [{ item: part }, ing], results: [{ id: part }] })
+    var press = part => ({ type: 'create:pressing', ingredients: [{ item: part }], results: [{ id: part }] })
     var line = (name, out, base, steps) => {
+      var part = 'thoughtworks:incomplete_' + out.split(':')[1]
       event.remove({ id: name })
       event.custom({ type: 'create:sequenced_assembly', ingredient: base, loops: 1, results: [{ id: out }],
-        transitional_item: { id: PART }, sequence: steps.map(deploy).concat([press()]) }).id(ID(out.split(':')[1]))
+        transitional_item: { id: part }, sequence: steps.map(ing => deploy(part, ing)).concat([press(part)]) }).id(ID(out.split(':')[1]))
     }
     var sheet = { tag: 'c:plates/brass' }, stone = { item: 'ars_nouveau:sourcestone' }
     line('ars_nouveau:relay', 'ars_nouveau:relay', { item: CAS },
@@ -271,7 +275,12 @@ ServerEvents.recipes(event => {
 })
 
 ServerEvents.tags('item', event => {
-  if (Platform.isLoaded('steampowered')) event.add('c:plates/bronze', 'steampowered:bronze_sheet')
+  if (Platform.isLoaded('steampowered')) {
+    event.add('c:plates/bronze', 'steampowered:bronze_sheet')
+    // Steam Powered accepts brass as "bronze", which skipped the ch2 bronze and tin step
+    event.remove('steampowered:bronze', '#c:ingots/brass')
+    event.remove('steampowered:bronzeplate', '#c:plates/brass')
+  }
 })
 
 ServerEvents.tags('fluid', event => {
