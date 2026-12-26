@@ -4807,7 +4807,7 @@ hash = "22c28863bf45710a2c6362bcef4caf13a9a0fc7b64bd3401a7c2d1216f697a8d"
 
 [[files]]
 file = "kubejs/data/thoughtworks/structure/ruined_lab.nbt"
-hash = "a13bf8411c50de39313db49897821895e1a49fe1849e8adb325e716113865381"
+hash = "c11b40db9325b2f36c0ed6e799127bef7289067a095863646c5a8c2125745bde"
 
 [[files]]
 file = "kubejs/data/thoughtworks/study_cost/default.json"
@@ -6666,8 +6666,8 @@ hash = "cf08653612ce37b29ebabf07c5dfce80c493927d4cb7760d68a361738fb54d1d"
 metafile = true
 
 [[files]]
-file = "mods/thoughtworks-0.1.124.jar"
-hash = "ed024bd06eaadece3a68485bcf9828566bba53e1cdeab595b6006e0ad0fbe101"
+file = "mods/thoughtworks-0.1.126.jar"
+hash = "65f296406f84c6a900dccb93580af4dfdde81df960ed4611bad9e45bc89e755a"
 
 [[files]]
 file = "mods/tips.pw.toml"

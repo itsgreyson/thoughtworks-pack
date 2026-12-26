@@ -5,6 +5,12 @@ pack update; "reload" entries are live without one unless they say so. Times are
 
 On every deploy: add the entry here, update ROADMAP.md ("coming next") and FEATURES.md if a headline feature changed, then run `python3 tools/site/build_updates.py` and ship `deploy/site/updates.html` to the website (tw.greyson.cc/updates).
 
+## 2026-12-26 23:55 UTC · restart · core 0.1.126 · The engineer's cache gets its own look
+
+- The engineer's cache in the ruined lab is now a copper strongbox and sits in front of the Forge (newly placed labs only).
+- Ice and Fire's text no longer shows over the main menu.
+- Update your pack and relaunch for both.
+
 ## 2026-12-26 23:38 UTC · reload · The new Armory quest page
 
 - The Armory is rebuilt around the ten classes: each has quests for its weapon, trial relic and class armor, plus a row for ordinary armor.
