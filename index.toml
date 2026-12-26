@@ -124,19 +124,19 @@ hash = "5c455a9b78fdc0d7bcf4b457bbe8ffd39549c25c16c177d054bf8ea6526a4209"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/01_cogs_and_candles.snbt"
-hash = "af3b664c50ab75c34bc0c2a16da9b6d855149ca4d7406ac5332fc7864c7bfcb2"
+hash = "5cfdda3ba3bad24510ee4579b4281b8e3e048ded79e7ff0403a4ff9d37a65061"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/02_arcane_awakening.snbt"
-hash = "e00962f44cc462f0a886be50ebd07333b5fe29211170887c6436bd3ee068f0f3"
+hash = "7e9e8b2a11c31b4488c2095f127a3c91e4fee82cedff3fece28470966e5b08c8"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/03_steel_and_sparks.snbt"
-hash = "87f88f87a9723c65a2bd0ceee35d9f87601b9082b642d64130188444fac1b2ff"
+hash = "1cdd95e83b748948f4a53c93f0a5c53826b6939abc4c31c01389668ad1061877"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/04_industrial_revolution.snbt"
-hash = "dd5d4edf31c1125b2db72e47a8277557ee2c0746c6cab94132342cbb81202d2c"
+hash = "48d372937b398729b7d9e0f33a0e0336607d5358bd2962078115e21027530ab2"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/s1_kitchen.snbt"
