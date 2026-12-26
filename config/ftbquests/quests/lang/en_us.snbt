@@ -362,6 +362,10 @@
 	"quest.6D030000000000FF.quest_desc": ["&7Brann:&r Keep a spare Arcane Cortex. The Forge uses yours up making the Steel Cortex, and takes the Living Slag and the Storm Core too."]
 	"quest.6D030000000000FF.quest_subtitle": "Steel Cortex"
 	"quest.6D030000000000FF.title": "Ring Ready"
+	"quest.6D03000000000031.quest_desc": ["&7Brann:&r Put the press controller where I can reach it with either hand. Quite pleased with that."]
+	"quest.6D03000000000031.title": "Press Controller"
+	"quest.6D03000000000032.quest_desc": ["&7Brann:&r Ports are in. Can see my spanner on the bottom of the trough."]
+	"quest.6D03000000000032.title": "Press Frame and Ports"
 	"quest.6D04000000000001.quest_desc": ["&8Gideon:&r Asked E how much work Ring IV could take on. Wish I'd asked him how much it had already done."]
 	"quest.6D04000000000001.title": "Forge Brief: Ring IV"
 	"quest.6D04000000000002.quest_desc": ["&8Gideon:&r Infuser's running. Brann's pulled up a stool to watch the colour change."]
@@ -438,7 +442,7 @@
 	"quest.6D04000000000031.title": "Black Water"
 	"quest.6D04000000000032.quest_desc": ["&3Tobias:&r Note to self. Land nobody keeps hold of dozes off, and a dozing pond fills nothing."]
 	"quest.6D04000000000032.title": "Oil Derrick"
-	"quest.6D04000000000033.quest_desc": ["&8Gideon:&r Let it sit. Anything worth burning wants a quiet minute first."]
+	"quest.6D04000000000033.quest_desc": ["&8Gideon:&r Took us all morning to get the glass up. Still had the copper pipe to wind round it."]
 	"quest.6D04000000000033.title": "Settling Tower"
 	"quest.6D04000000000034.quest_desc": ["&7Brann:&r Smells like a boot fire. Grand. That means it worked."]
 	"quest.6D04000000000034.title": "Bottom of the Barrel"

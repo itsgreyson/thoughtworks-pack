@@ -5,58 +5,49 @@
  "structure": {
   "pattern": [
    [
-    "ZZZZZZZZZZZZZ",
-    "KKKKKKKKKKKKK",
-    "KKKKKKKKKKKKK",
-    "LLLLLLLLLLLLL",
-    "KKKKKKKKKKKKK",
-    "KKKKKKKKKKKKK",
-    "ZZZZZZZZZZZZZ"
+    " mOP  L  PKEI",
+    "PPPP LLL KKKK",
+    "PPPP  L  KKKK"
    ],
    [
-    "P IIE m O   P",
-    "   H  H  H   ",
-    "             ",
-    "rrrrrrrrrrrrr",
-    "             ",
-    "   H  H  H   ",
-    "P     P     P"
+    "ZZZZ  L  ZZ I",
+    "ZZKK LLL KK K",
+    "ZZKK  K  KK K"
    ],
    [
-    "P           P",
-    "   Q  Q  Q   ",
-    "             ",
-    "             ",
-    "             ",
-    "   Q  Q  Q   ",
-    "P     P     P"
+    "ZLKK     KK  ",
+    "LLKK  L  KK Z",
+    "  KK     KK Z"
    ],
    [
-    "P           P",
-    "   F  F  F   ",
-    "             ",
-    "             ",
-    "             ",
-    "   F  F  F   ",
-    "P     P     P"
+    "  KK     KK  ",
+    "  KK  Z  KK  ",
+    "  KK     KK  "
    ],
    [
-    "P           P",
-    "             ",
-    "             ",
-    "             ",
-    "             ",
-    "             ",
-    "P     P     P"
+    "  SK FFP KK  ",
+    "  SK QFF KK  ",
+    "  SK FFP KK  "
    ],
    [
-    "SSSSSSSSSSSSS",
-    "S     S     S",
-    "S     S     S",
-    "S     S     S",
-    "S     S     S",
-    "S     S     S",
-    "SSSSSSSSSSSSS"
+    "  SS HQQ SS  ",
+    "  SSPHHHPSS  ",
+    "  SS QQQ SS  "
+   ],
+   [
+    "  SS  P  SS  ",
+    "  SS PHP SS  ",
+    "  SS  P  SS  "
+   ],
+   [
+    "  SSKZPZKSS  ",
+    "  SSKZHZKSS  ",
+    "  SSKZPZKSS  "
+   ],
+   [
+    "    KZKZ     ",
+    "   SKZKZKS   ",
+    "     ZKZ     "
    ]
   ],
   "keys": {
@@ -68,7 +59,6 @@
    "H": "oritech:machine_frame_block",
    "Q": "oritech:carbon_plating_block",
    "F": "oritech:metal_beam_block",
-   "r": "minecraft:rail",
    "I": "#modular_machinery_reborn:inputbus",
    "O": "#modular_machinery_reborn:outputbus",
    "E": "#modular_machinery_reborn:energyinputhatch"

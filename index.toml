@@ -132,11 +132,11 @@ hash = "1f3406b327143333bf6bdfc0b046815c4a853fe3eb689128977996ef601dbb48"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/03_steel_and_sparks.snbt"
-hash = "18e7ee9274b20e269235dfcacda48570dfd4fc70e18bdcbe5dee6fb74fb49418"
+hash = "3aca0857d90b143ae56a2b54981d8a00d7c9f9268e53973accffce10a021b7d7"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/04_industrial_revolution.snbt"
-hash = "6d6f0ff436058e41518aa328ad4899e54465b9aac0100bf05a97cab275f26274"
+hash = "dd5d4edf31c1125b2db72e47a8277557ee2c0746c6cab94132342cbb81202d2c"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/s1_kitchen.snbt"
@@ -160,7 +160,7 @@ hash = "4c79be07014b3b3d3384822724bcd1cc6b79cb8fb824a99271187845064101cb"
 
 [[files]]
 file = "config/ftbquests/quests/lang/en_us.snbt"
-hash = "4ab9f4edb99b8afe3a097330ce454df2625e00ca96044f6d603bf486ad7c39e2"
+hash = "97bd9d15837b67e780782d7a1d666fa4f928aa33cd857d0fe4aac98498c8550b"
 
 [[files]]
 file = "config/iceandfire/iaf-client.json"
@@ -287,7 +287,7 @@ hash = "bb13378bc84c65035f780dfdeb987339960e3b71fc6634c12e745003ea1b5bb9"
 
 [[files]]
 file = "kubejs/assets/thoughtworks/lang/en_us.json"
-hash = "fe7ad1b89078b8922ea6cc1c6056483e6715a11bdc21a58d8f0b8099b1066948"
+hash = "26582d8da976a2f9bf742ea8665c756dba7ad55b95377b0a9479622db51934b2"
 
 [[files]]
 file = "kubejs/assets/thoughtworks/models/item/engineer_compass.json"
@@ -627,11 +627,11 @@ hash = "7f256b57c9bd2eeb84aa3def9a2d23b3b68709d2dfe05e7c4152f8adaf18c652"
 
 [[files]]
 file = "kubejs/assets/thoughtworks/textures/quests/multiblocks/assembly_hall.png"
-hash = "55dc58bf697d16f36bd10cf57acd682de37598c33772588ea19c1b01e29482cf"
+hash = "27a4e98f0017795f8f85d48de944213a568ed0d4215cfb67f140135d23240516"
 
 [[files]]
 file = "kubejs/assets/thoughtworks/textures/quests/multiblocks/quench_forge.png"
-hash = "40473241a1e7caf1c5a54815370816593c929d9c528fbe3bd066ef92d9bed8ac"
+hash = "e9cd8f797c9d49bd8cb7e5e4e81f41f1233ada8691e5de10eb9e356bc11410ea"
 
 [[files]]
 file = "kubejs/assets/thoughtworks/textures/quests/multiblocks/ring_cradle.png"
@@ -640,6 +640,10 @@ hash = "395d7d8a1752682c9b46c5f5105a62b0ff1b89f54d8b65c01d0c2455b20ac579"
 [[files]]
 file = "kubejs/assets/thoughtworks/textures/quests/multiblocks/source_still.png"
 hash = "385f6ad1f4456629a234a2170e2411c73f61362eeb3ee1d48531b4e721f03c80"
+
+[[files]]
+file = "kubejs/assets/thoughtworks/textures/quests/multiblocks/steel_press.png"
+hash = "90cf2d27f416492409fff2bf93385f25fcee0d7689ef2ce89f86a327522bbdb9"
 
 [[files]]
 file = "kubejs/assets/thoughtworks/textures/quests/team_notes/ch00_crew_rota.png"
@@ -4042,6 +4046,10 @@ file = "kubejs/data/thoughtworks/advancement/field_guide/the_source_still.json"
 hash = "9d7eb8042858ebb41ed1e973e3ac66110ac88bd4c5283a61f4afac78ecb4c392"
 
 [[files]]
+file = "kubejs/data/thoughtworks/advancement/field_guide/the_steel_frame_press.json"
+hash = "3bb81eb507e55c73e6f8f51d4b4564e0edbd612da5630db939c9f2a2e2659955"
+
+[[files]]
 file = "kubejs/data/thoughtworks/advancement/field_guide/the_twilight_forest.json"
 hash = "f31a77ace6e76b4f955f03e8d61c3a5c18f60f2325feea769d4eee327e55525a"
 
@@ -4571,11 +4579,11 @@ hash = "86b661a5bac96437b995a4e9caa05e1bd81a483de13371390621c154f510443c"
 
 [[files]]
 file = "kubejs/data/thoughtworks/machines/assembly_hall.json"
-hash = "7d46f921cda6517fc027fe330d2b37f7abcabcba8dc098191e464355b6d15c7e"
+hash = "4c7189829bcf2bb667b949d22557cad2470ff1abec61bc68a1ec5158afb66260"
 
 [[files]]
 file = "kubejs/data/thoughtworks/machines/quench_forge.json"
-hash = "34a1495b8abc192c107df57c098a1ac5ce893bbaaf15a8cb1ef94e55d44e58e9"
+hash = "6b8ab2339964e8f12f495adacf9bc126cce675fb8570d18eb7510522df55ce2e"
 
 [[files]]
 file = "kubejs/data/thoughtworks/machines/ring_cradle.json"
@@ -4584,6 +4592,10 @@ hash = "11c2e0f5167f3529e870c602c25ad1ae47be6fb5f1b8cbb045282c20fcc6092b"
 [[files]]
 file = "kubejs/data/thoughtworks/machines/source_still.json"
 hash = "cbf54b72cd3ec3ec3b9ae2cf395c8f407b6f9dbbf2ef1d2dd391a1ca3d6e40aa"
+
+[[files]]
+file = "kubejs/data/thoughtworks/machines/steel_press.json"
+hash = "35cf7c32864188bef533642d7d429bc596ede20a22692a85218bec821a1f04d2"
 
 [[files]]
 file = "kubejs/data/thoughtworks/neoforge/biome_modifier/add_livestock_gaps.json"
@@ -5123,7 +5135,7 @@ hash = "6589402854342f344cfd21b2f1b8ae67a119be310d92d5ada8de43dca6ea9a0b"
 
 [[files]]
 file = "kubejs/server_scripts/thoughtworks/03m_quench_forge.js"
-hash = "2f8485ec6b6f1ef426d6c056aadb260d71ae374c95360cf9c99d7e57984dd9e2"
+hash = "544d752f733f81e487eb9f75ec641fc9791387ba98fa78f9f3c47834422900c5"
 
 [[files]]
 file = "kubejs/server_scripts/thoughtworks/03n_study_lens.js"
@@ -5191,7 +5203,7 @@ hash = "8d7d0002e1c235e2932c4f7a03b5018b62548e8649ab005c75e8fbac1e341832"
 
 [[files]]
 file = "kubejs/server_scripts/thoughtworks/04o_oil_line.js"
-hash = "cb873094c71abf2364bc9ce534cd535f29d025fd514a571ee4e391b6fb1b8d30"
+hash = "75e6f70861bd35494f75a9a58ec9fffb545e205d88a8793eb8cae7ed57fc0620"
 
 [[files]]
 file = "kubejs/server_scripts/thoughtworks/04p_item_loops.js"
@@ -5199,7 +5211,7 @@ hash = "51906012995b352cd8ed06939aa25b42cfb6e94e591188e3beb8cdbdd0d67ef9"
 
 [[files]]
 file = "kubejs/server_scripts/thoughtworks/05_advanced_table.js"
-hash = "7fc6c9e22a13bb0e959a3cb1d4425c9a5eebebcfb36bc71829aebab22c6cacb5"
+hash = "6df63e2f2c80e22b92247d901245f8a9fd2eb58da3c200b638fbe6d1692ce68a"
 
 [[files]]
 file = "kubejs/server_scripts/thoughtworks/05_cortex_imprints.js"
@@ -5319,7 +5331,7 @@ hash = "0723d2fc78b9ce029df911a7923db6527c526fb6896310c0245046e3de541050"
 
 [[files]]
 file = "kubejs/startup_scripts/thoughtworks_items.js"
-hash = "bb5a7c5f19c6f6a85670d3d81c029e3d3e3ed02d587e3605534faada397a50b9"
+hash = "4525955d11774f59df1817a48bf80b8483e4814f80af8239cc798d77be901766"
 
 [[files]]
 file = "mods/aces-spell-utils.pw.toml"
@@ -6602,8 +6614,8 @@ hash = "cf08653612ce37b29ebabf07c5dfce80c493927d4cb7760d68a361738fb54d1d"
 metafile = true
 
 [[files]]
-file = "mods/thoughtworks-0.1.120.jar"
-hash = "2124945fa8fe0e2503ec9b7f5f94a44d3333d50e04752a11be411f65531f05a6"
+file = "mods/thoughtworks-0.1.121.jar"
+hash = "f53708d8ad065555aa94afa1564f340bc7de9b0864951ca28d40451426241673"
 
 [[files]]
 file = "mods/tips.pw.toml"
@@ -7277,15 +7289,19 @@ hash = "94b60759b6a8a2e78b286b39609710cc8eece6719ae05e07f180ba7a6bd975f1"
 
 [[files]]
 file = "patchouli_books/field_guide/en_us/entries/workshop/the_assembly_hall.json"
-hash = "5eea4be945afda1a686a6962191299cb39ec23028526c4588533a4c3f83ffc6d"
+hash = "83271bc49d0d3245c5500926df6ae28e2553f504e1e30e428d7b4aed60872455"
 
 [[files]]
 file = "patchouli_books/field_guide/en_us/entries/workshop/the_quench_forge.json"
-hash = "440f4ba60dcbfd3d6ab858d3db3dd9adf61aca844785cbb96a005e19e0d1bc2e"
+hash = "17b943d685c5ce54ada2ccc516ad6007c4b364d511374a125fa1691ed63504ef"
 
 [[files]]
 file = "patchouli_books/field_guide/en_us/entries/workshop/the_source_still.json"
 hash = "8d1049c911c9b05cf3dbf1fe3dde9ff1946df023c7840dd6eee40cfd3757d37b"
+
+[[files]]
+file = "patchouli_books/field_guide/en_us/entries/workshop/the_steel_frame_press.json"
+hash = "1621a54e1fb8f93f46cd169422086ea2109bb90bc591abc660c31340492379d2"
 
 [[files]]
 file = "servers.dat"

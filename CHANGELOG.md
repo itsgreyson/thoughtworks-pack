@@ -5,6 +5,14 @@ pack update; "reload" entries are live without one unless they say so. Times are
 
 On every deploy: add the entry here, update ROADMAP.md ("coming next") and FEATURES.md if a headline feature changed, then run `python3 tools/site/build_updates.py` and ship `deploy/site/updates.html` to the website (tw.greyson.cc/updates).
 
+## 2026-12-26 11:04 UTC · restart · core 0.1.121 · New machine looks and the Steel Frame Press
+
+- **Rebuild needed:** any Quench Forge, Assembly Hall or Settling Tower you built will show unformed. They have new block layouts (see the quest pictures and Field Guide).
+- New chapter 3 machine, the Steel Frame Press. It is now the only maker of Steel Frames; the Quench Forge keeps Forge Ring III.
+- The Settling Tower is now a multiblock with Tower Outlet blocks.
+- The Cortex Forge shows bigger chapter rings without the gold wheel.
+- Update your pack and relaunch before joining.
+
 ## 2026-12-26 04:26 UTC · restart · core 0.1.120 · Two-player boss fixes
 
 - A teammate who joins a fight now raises the boss's health (it never goes down).

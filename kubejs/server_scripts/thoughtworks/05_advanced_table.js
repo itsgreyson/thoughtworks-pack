@@ -23,6 +23,12 @@ ServerEvents.recipes(event => {
     { P: '#c:plates/steel', B: 'minecraft:nether_bricks', H: 'oritech:machine_frame_block', C: 'oritech:magnetic_coil' },
     'modular_machinery_reborn:controller', 1, { 'modular_machinery_reborn:machine': 'thoughtworks:quench_forge' })
 
+  // The press comes before the Forge and needs no Steel Frames.
+  tbl(A3 + 'steel_press_controller', A3 + 'adv_steel_press_controller',
+    ['PPPPP', 'D   D', 'DCHCD', 'D   D', 'PPPPP'],
+    { P: '#c:plates/steel', D: 'minecraft:polished_deepslate', H: 'oritech:machine_frame_block', C: 'oritech:magnetic_coil' },
+    'modular_machinery_reborn:controller', 1, { 'modular_machinery_reborn:machine': 'thoughtworks:steel_press' })
+
   tbl(A3 + 'octadic_capacitor', A3 + 'adv_octadic_capacitor',
     ['  I  ', 'ICNCI', 'P   P', 'ICNCI', '  I  '],
     { I: '#c:ingots/vibrant_alloy', C: 'enderio:double_layer_capacitor', N: 'thoughtworks:neural_circuit_basic', P: 'create:precision_mechanism' },

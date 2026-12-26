@@ -8,11 +8,11 @@
  "pages": [
   {
    "type": "patchouli:text",
-   "text": "$(o)Brann:$() Laid the hearth at camp out of good red brick and the black stuff they make down here. Hung my hammer off the girder to keep the handle cool. Didn't work. There's a place on the copper under the rod where you can still see the grain of the wood."
+   "text": "$(o)Brann:$() Built a good big round tub out of blackstone bricks. Waxed the copper myself. Hung Forge Ring III on chains under the arch. Lovely glow off it. You can see the whole ring in the water if you stand where I do."
   },
   {
    "type": "patchouli:text",
-   "text": "Steel's finished by the time it comes to me. Ask any smith and he'll tell you so. I put the current through it in the quench anyway. There's a difference in the way it rings once it's felt lightning. I could hear it in the Steel Frames. Heard it in the Forge ring long after I'd put the hammer down."
+   "text": "Steel's finished by the time it comes to me. Ask any smith and he'll tell you so. I put the current through it in the quench anyway. There's a difference in the way it rings once it's felt lightning. Heard it plain as a bell in Forge Ring III. Could still hear it long after I'd put the hammer down."
   }
  ]
 }

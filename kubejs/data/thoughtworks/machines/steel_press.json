@@ -1,0 +1,67 @@
+{
+ "registry_name": "thoughtworks:steel_press",
+ "name": "Steel Frame Press",
+ "color": "#FFB4552D",
+ "structure": {
+  "pattern": [
+   [
+    "         ",
+    "DDDDDDDDD",
+    " D     D ",
+    " D     D ",
+    " D     D ",
+    " D     D ",
+    " D     D ",
+    "DDDDDDDDD",
+    "         "
+   ],
+   [
+    "         ",
+    " BDCmCDB ",
+    " DDDDDDD ",
+    " CDDDDDC ",
+    " IDDDDDO ",
+    " CDDDDDC ",
+    " DDDDDDD ",
+    " BWCCCEB ",
+    "         "
+   ],
+   [
+    "         ",
+    " CJSSSJC ",
+    " JJHHHJJ ",
+    " SHAAAHS ",
+    " SHAAAHS ",
+    " SHAAAHS ",
+    " JJHHHJJ ",
+    " CJSSSJC ",
+    "         "
+   ],
+   [
+    "         ",
+    " K     K ",
+    "         ",
+    "         ",
+    "         ",
+    "         ",
+    "         ",
+    " K     K ",
+    "         "
+   ]
+  ],
+  "keys": {
+   "D": "minecraft:polished_deepslate",
+   "S": "minecraft:polished_deepslate_slab",
+   "C": "minecraft:waxed_cut_copper",
+   "K": "minecraft:waxed_cut_copper_slab",
+   "B": "create:brass_block",
+   "J": "minecraft:smooth_stone",
+   "H": "minecraft:shroomlight",
+   "A": "minecraft:water",
+   "I": "#modular_machinery_reborn:inputbus",
+   "O": "#modular_machinery_reborn:outputbus",
+   "W": "#thoughtworks:hatch_fluid_1000",
+   "E": "#modular_machinery_reborn:energyinputhatch"
+  }
+ }
+}

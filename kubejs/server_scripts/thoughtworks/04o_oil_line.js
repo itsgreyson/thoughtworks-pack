@@ -13,4 +13,9 @@ ServerEvents.recipes(event => {
     P: '#c:plates/steel', T: 'create:fluid_tank', M: 'oritech:motor',
     I: 'create:portable_fluid_interface', B: '#c:storage_blocks/steel'
   }).id('thoughtworks:oil/settling_tower')
+
+  // The Coil Tank's two front outlets (balance to confirm the cost).
+  event.shaped('2x thoughtworks:tower_outlet', [' P ', 'PTP', ' P '], {
+    P: '#c:plates/copper', T: 'create:fluid_pipe'
+  }).id('thoughtworks:oil/tower_outlet')
 })

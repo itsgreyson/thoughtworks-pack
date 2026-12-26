@@ -39,7 +39,7 @@ StartupEvents.registry('item', e => {
   e.create('thoughtworks:grey_matter_fragment').displayName('Grey Matter Fragment').rarity('uncommon')
   e.create('thoughtworks:thought_crystal').displayName('Thought Crystal').rarity('uncommon').tag('c:gems/thought').tag('c:gems')
   // Spine tier parts (DESIGN_DEPTH.md): made only in that chapter's multiblock; each ring from 3 on needs them
-  e.create('thoughtworks:steel_frame').displayName('Steel Frame').rarity('common').tooltip(Text.gray('Tier part, ch3. Tempered in the Quench Forge.'))
+  e.create('thoughtworks:steel_frame').displayName('Steel Frame').rarity('common').tooltip(Text.gray('Tier part, ch3. Made in the Steel Frame Press.'))
   // Trophy of the Elder Guardian (loot modifier elder_scale). Forge stage 04 takes the Dynamo's coil instead.
   e.create('thoughtworks:elder_scale').displayName('Elder Scale').rarity('rare').maxStackSize(16).tooltip(Text.gray('Torn from an Elder Guardian.'))
   e.create('thoughtworks:industrial_core').displayName('Industrial Core').rarity('uncommon').tooltip(Text.gray('Tier part, ch4. Built on the Assembly Hall line.'))

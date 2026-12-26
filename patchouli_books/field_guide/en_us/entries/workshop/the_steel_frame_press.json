@@ -1,0 +1,18 @@
+{
+ "name": "Steel Frame Press",
+ "icon": "modular_machinery_reborn:controller",
+ "category": "patchouli:workshop",
+ "advancement": "thoughtworks:field_guide/the_steel_frame_press",
+ "sortnum": 84,
+ "secret": true,
+ "pages": [
+  {
+   "type": "patchouli:text",
+   "text": "$(o)Brann:$() Used to get one corner of a Steel Frame square and lose the one opposite. Had Cass hold it for me once. She had a fair bit to say about how close I came to her thumb."
+  },
+  {
+   "type": "patchouli:text",
+   "text": "Put a clamp at each corner of the water trough. First frame off the press I laid flat on the bench and it rocked a bit. Took a shaving off the short leg of the bench. Lovely fit."
+  }
+ ]
+}

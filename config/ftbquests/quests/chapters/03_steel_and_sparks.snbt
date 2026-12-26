@@ -182,24 +182,43 @@
 		{
 			dependencies: ["6D03000000000022"]
 			hide_until_deps_visible: true
+			id: "6D03000000000031"
+			rewards: [{ id: "6F03C1A7E5500031", type: "xp", xp: 40 }]
+			tasks: [{ count: 1L, id: "6E03C1A7E5500031", item: { components: { "modular_machinery_reborn:machine": "thoughtworks:steel_press" }, count: 1, id: "modular_machinery_reborn:controller" }, match_components: "fuzzy", type: "item" }]
+			x: 15.0d
+			y: 2.0d
+		}
+		{
+			dependencies: ["6D03000000000031"]
+			hide_until_deps_visible: true
+			icon: { count: 1, id: "create:brass_block" }
+			id: "6D03000000000032"
+			rewards: [{ id: "6F03C1A7E5500032", type: "xp", xp: 80 }]
+			tasks: [{ count: 59L, id: "6E03C1A7E53200000000", item: { count: 1, id: "minecraft:polished_deepslate" }, type: "item" }, { count: 13L, id: "6E03C1A7E53200000001", item: { count: 1, id: "minecraft:waxed_cut_copper" }, type: "item" }, { count: 12L, id: "6E03C1A7E53200000002", item: { count: 1, id: "minecraft:smooth_stone" }, type: "item" }, { count: 12L, id: "6E03C1A7E53200000003", item: { count: 1, id: "minecraft:polished_deepslate_slab" }, type: "item" }, { count: 12L, id: "6E03C1A7E53200000004", item: { count: 1, id: "minecraft:shroomlight" }, type: "item" }, { count: 4L, id: "6E03C1A7E53200000005", item: { count: 1, id: "create:brass_block" }, type: "item" }, { count: 4L, id: "6E03C1A7E53200000006", item: { count: 1, id: "minecraft:waxed_cut_copper_slab" }, type: "item" }, { count: 1L, id: "6E03C1A7E53200000007", item: { count: 1, id: "modular_machinery_reborn:inputbus_normal" }, type: "item" }, { count: 1L, id: "6E03C1A7E53200000008", item: { count: 1, id: "modular_machinery_reborn:outputbus_normal" }, type: "item" }, { count: 1L, id: "6E03C1A7E53200000009", item: { count: 1, id: "modular_machinery_reborn:fluidinputhatch_normal" }, type: "item" }, { count: 1L, id: "6E03C1A7E5320000000A", item: { count: 1, id: "modular_machinery_reborn:energyinputhatch_normal" }, type: "item" }]
+			x: 17.5d
+			y: 2.0d
+		}
+		{
+			dependencies: ["6D03000000000013"]
+			hide_until_deps_visible: true
 			id: "6D03000000000011"
 			rewards: [{ id: "6F037202FF85FBD9", type: "xp", xp: 40 }]
 			tasks: [{ count: 1L, id: "6E039F20E4BD766D", item: { components: { "modular_machinery_reborn:machine": "thoughtworks:quench_forge" }, count: 1, id: "modular_machinery_reborn:controller" }, match_components: "fuzzy", type: "item" }]
-			x: 15.0d
+			x: 22.5d
 			y: 2.0d
 		}
 		{
 			dependencies: ["6D03000000000011"]
 			hide_until_deps_visible: true
-			icon: { count: 1, id: "oritech:machine_frame_block" }
+			icon: { count: 1, id: "create:brass_block" }
 			id: "6D03000000000012"
 			rewards: [{ id: "6F03F08BABAE3A98", type: "xp", xp: 80 }]
-			tasks: [{ count: 28L, id: "6E03358D80B9EF9D", item: { count: 1, id: "oritech:iron_plating_block" }, type: "item" }, { count: 33L, id: "6E03F6F1B0FC4FA8", item: { count: 1, id: "minecraft:bricks" }, type: "item" }, { count: 9L, id: "6E03C26D3108F393", item: { count: 1, id: "minecraft:nether_bricks" }, type: "item" }, { count: 20L, id: "6E03F38A80925AF7", item: { count: 1, id: "oritech:machine_plating_block" }, type: "item" }, { count: 33L, id: "6E03A2C792DD04B7", item: { count: 1, id: "oritech:metal_girder_block" }, type: "item" }, { count: 3L, id: "6E03E068E8AFC71C", item: { count: 1, id: "create:copper_casing" }, type: "item" }, { count: 1L, id: "6E03D5BE0FF1862A", item: { count: 1, id: "modular_machinery_reborn:energyinputhatch_normal" }, type: "item" }, { count: 1L, id: "6E0300989E4A3C4D", item: { count: 1, id: "modular_machinery_reborn:fluidinputhatch_normal" }, type: "item" }, { count: 1L, id: "6E03F95EDC241F78", item: { count: 1, id: "modular_machinery_reborn:inputbus_normal" }, type: "item" }, { count: 1L, id: "6E03AE9BD230ADF8", item: { count: 1, id: "modular_machinery_reborn:outputbus_normal" }, type: "item" }, { count: 1L, id: "6E0363ABA8C0F5C3", item: { count: 1, id: "oritech:machine_frame_block" }, type: "item" }, { count: 1L, id: "6E03529035180017", item: { count: 1, id: "oritech:metal_beam_block" }, type: "item" }, { count: 1L, id: "6E0389DAD5A8DF93", item: { count: 1, id: "minecraft:lightning_rod" }, type: "item" }]
-			x: 17.5d
+			tasks: [{ count: 99L, id: "6E03C1A7E51200000000", item: { count: 1, id: "minecraft:polished_blackstone_bricks" }, type: "item" }, { count: 71L, id: "6E03C1A7E51200000001", item: { count: 1, id: "minecraft:waxed_cut_copper" }, type: "item" }, { count: 35L, id: "6E03C1A7E51200000002", item: { count: 1, id: "create:brass_block" }, type: "item" }, { count: 16L, id: "6E03C1A7E51200000003", item: { count: 1, id: "minecraft:shroomlight" }, type: "item" }, { count: 4L, id: "6E03C1A7E51200000004", item: { count: 1, id: "minecraft:campfire" }, type: "item" }, { count: 4L, id: "6E03C1A7E51200000005", item: { count: 1, id: "minecraft:chain" }, type: "item" }, { count: 1L, id: "6E03C1A7E51200000006", item: { count: 1, id: "modular_machinery_reborn:inputbus_normal" }, type: "item" }, { count: 1L, id: "6E03C1A7E51200000007", item: { count: 1, id: "modular_machinery_reborn:fluidinputhatch_normal" }, type: "item" }, { count: 1L, id: "6E03C1A7E51200000008", item: { count: 1, id: "modular_machinery_reborn:energyinputhatch_normal" }, type: "item" }, { count: 1L, id: "6E03C1A7E51200000009", item: { count: 1, id: "modular_machinery_reborn:outputbus_normal" }, type: "item" }]
+			x: 25.0d
 			y: 2.0d
 		}
 		{
-			dependencies: ["6D03000000000012", "6D03000000000030"]
+			dependencies: ["6D03000000000032", "6D03000000000030"]
 			hide_until_deps_visible: true
 			icon: { count: 1, id: "thoughtworks:steel_frame" }
 			id: "6D03000000000013"
@@ -211,7 +230,7 @@
 			y: 2.0d
 		}
 		{
-			dependencies: ["6D03000000000013"]
+			dependencies: ["6D03000000000012"]
 			hide_until_deps_visible: true
 			icon: { count: 1, id: "thoughtworks:forge_ring_03" }
 			id: "6D03000000000014"
@@ -219,7 +238,7 @@
 			shape: "gear"
 			size: 1.5d
 			tasks: [{ count: 1L, id: "6E034FC88D080FAF", item: { count: 1, id: "thoughtworks:forge_ring_03" }, type: "item" }]
-			x: 22.5d
+			x: 27.5d
 			y: 2.0d
 		}
 		{
@@ -346,7 +365,7 @@
 			y: 0.5d
 		}
 		{
-			dependencies: ["6D03000000000012"]
+			dependencies: ["6D03000000000032"]
 			hide_until_deps_visible: true
 			id: "6D03000000000030"
 			rewards: [{ id: "6F037962939C3731", type: "xp", xp: 60 }]
@@ -356,7 +375,8 @@
 		}
 	]
 	images: [
-		{ height: 2.4d, id: "6A030000000000B1", image: "thoughtworks:textures/quests/multiblocks/quench_forge.png", rotation: 0.0d, width: 3.6d, x: 17.5d, y: 0.0d, hover: ["Brann's Quench Forge"] }
+		{ height: 2.4d, id: "6A030000000000B2", image: "thoughtworks:textures/quests/multiblocks/steel_press.png", rotation: 0.0d, width: 3.6d, x: 17.5d, y: 0.0d, hover: ["Steel Frame Press"] }
+		{ height: 2.4d, id: "6A030000000000B1", image: "thoughtworks:textures/quests/multiblocks/quench_forge.png", rotation: 0.0d, width: 3.6d, x: 25.0d, y: 4.5d, hover: ["Brann's Quench Forge"] }
 		{ height: 3.0d, id: "6A03000000000001", image: "thoughtworks:textures/quests/team_notes/ch03_brann_last.png", rotation: 4.0d, width: 4.0d, x: 6.5d, y: 3.5d, hover: ["Steel's nearly right. The heat down here doesn't burn, it drinks. If I don't come back up, the ratio's in my head and nowhere else, sorry. Tell Hazel she owes me a pie.", "— B."] }
 	]
 }

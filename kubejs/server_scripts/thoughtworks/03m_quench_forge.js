@@ -1,6 +1,6 @@
-// Brann's Quench Forge (ch3 multiblock, DESIGN_MULTIBLOCKS_EARLY.md): the only maker of Steel Frames (ch3 tier part,
-// DESIGN_DEPTH.md spine) and of Forge Ring III. Runs on FE (energy input hatch) + water (fluid input hatch).
-// Machine: kubejs/data/thoughtworks/machines/quench_forge.json. Owns thoughtworks:steel_frame and forge_ring_03.
+// Brann's two ch3 multiblocks: the Steel Frame Press (only maker of Steel Frames, the ch3 tier part in DESIGN_DEPTH.md,
+// built first) and the Quench Forge (only maker of Forge Ring III). Both run on FE + water.
+// Machines: kubejs/data/thoughtworks/machines/steel_press.json and quench_forge.json. Owns thoughtworks:steel_frame and forge_ring_03.
 // Design lane file; chapter tokens (neural dust, synaptic alloy, basic circuit) live in balance's 03 script.
 ServerEvents.recipes(event => {
   var ID = n => 'thoughtworks:' + 'ch03/' + n
@@ -46,9 +46,9 @@ ServerEvents.recipes(event => {
   event.custom({ type: 'create:cutting', ingredients: [{ tag: 'c:ingots/steel' }], results: [{ id: 'modern_industrialization:steel_rod' }], processing_time: 50 })
     .id(ID('steel_rod_cutting'))
 
-  // Steel Frame: 4 tempered plates + 4 rods + a steel component + a synaptic plate, quenched. 20 s, 128 FE/t, 250 mB water.
+  // Steel Frame: 4 tempered plates + 4 rods + a steel component + a synaptic plate, pressed and quenched in the Steel Frame Press. 20 s, 128 FE/t, 250 mB water.
   mmrCustom(event, {
-    type: 'modular_machinery_reborn:machine_recipe', machine: 'thoughtworks:quench_forge', time: 400,
+    type: 'modular_machinery_reborn:machine_recipe', machine: 'thoughtworks:steel_press', time: 400,
     requirements: [SIN('thoughtworks:tempered_plate', 4), STAG('c:rods/steel', 4), SIN('oritech:magnetic_coil', 1),
       SIN('thoughtworks:synaptic_alloy_plate', 1), FE(128), WATER(250), SOUT('thoughtworks:steel_frame', 1)]
   }).id(ID('steel_frame'))
