@@ -5,6 +5,13 @@ pack update; "reload" entries are live without one unless they say so. Times are
 
 On every deploy: add the entry here, update ROADMAP.md ("coming next") and FEATURES.md if a headline feature changed, then run `python3 tools/site/build_updates.py` and ship `deploy/site/updates.html` to the website (tw.greyson.cc/updates).
 
+## 2026-12-26 04:26 UTC · restart · core 0.1.120 · Two-player boss fixes
+
+- A teammate who joins a fight now raises the boss's health (it never goes down).
+- Long-range boss attacks stay on the player they picked, and the Feverwomb, Source Glutton and Thornback can reach a player who stands farther away.
+- The Boneward's Sanctuary dome now heals teammates only.
+- Update your pack and relaunch before joining.
+
 ## 2026-12-26 03:08 UTC · restart · core 0.1.119 · The big Forge and a bigger lab
 
 - The Cortex Forge now grows into a great gear wheel with turning orrery rings. The wheel only appears where its whole space is free; it never replaces your blocks.
