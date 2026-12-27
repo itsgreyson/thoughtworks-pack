@@ -51,16 +51,16 @@
     {
       "kind": "item",
       "ingredient": {
-        "item": "create:precision_mechanism"
+        "item": "thoughtworks:neural_circuit_basic"
       },
-      "every": 80
+      "every": 57
     },
     {
       "kind": "item",
       "ingredient": {
         "item": "thoughtworks:tempered_plate"
       },
-      "every": 300
+      "every": 46
     }
   ],
   "result": {

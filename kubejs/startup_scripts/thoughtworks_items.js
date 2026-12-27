@@ -52,10 +52,10 @@ StartupEvents.registry('item', e => {
   // Chapters 2-4 longer round (2026-12-25): one factory-made part per chapter, each with its own line and Forge feed.
   e.create('thoughtworks:attuned_gem').displayName('Attuned Gem').rarity('uncommon')
   e.create('thoughtworks:source_winding').displayName('Source Winding')
-  // Half-made parts on the ch2 and ch3 Create lines, so they no longer show as Create's incomplete precision mechanism
+  // Half-made parts on the ch2 and ch3 Create lines, so they no longer show as Create's incomplete precision mechanism (icons: work/item_art_1227)
   ;['source_winding', 'relay', 'arcane_pedestal', 'tempered_plate', 'neural_circuit_basic'].forEach(id => e.create(`thoughtworks:incomplete_${id}`)
     .displayName(`Incomplete ${id.split('_').map(w => w[0].toUpperCase() + w.substring(1)).join(' ')}`)
-    .texture('create:item/incomplete_precision_mechanism'))
+    .texture(`thoughtworks:item/incomplete_${id}`))
   e.create('thoughtworks:tempered_plate').displayName('Tempered Steel Plate')
   e.create('thoughtworks:drive_unit').displayName('Drive Unit').rarity('uncommon')
   e.create('thoughtworks:forged_andesite').displayName('Forged Andesite').tooltip(Text.gray('Flint and gravel, pressed hard. Andesite alloy starts here.'))

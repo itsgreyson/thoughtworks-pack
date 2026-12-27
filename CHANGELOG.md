@@ -5,6 +5,12 @@ pack update; "reload" entries are live without one unless they say so. Times are
 
 On every deploy: add the entry here, update ROADMAP.md ("coming next") and FEATURES.md if a headline feature changed, then run `python3 tools/site/build_updates.py` and ship `deploy/site/updates.html` to the website (tw.greyson.cc/updates).
 
+## 2026-12-27 15:26 UTC · restart · New item icons and a new chapter 3 Forge run
+
+- New art for the pack's own items, including the Forge rings, filters, study lens, cortex items and half-made parts.
+- Update your pack and relaunch to see it.
+- Chapter 3's Forge run now takes chapter 3's own parts: about 240 Tempered Steel Plates and 192 Basic Neural Circuits. It no longer takes Precision Mechanisms.
+
 ## 2026-12-27 07:36 UTC · restart · Chapter 3 tidy-up
 
 - A new quest teaches Boss Compass III before the two bosses.
