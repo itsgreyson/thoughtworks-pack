@@ -5,6 +5,14 @@ pack update; "reload" entries are live without one unless they say so. Times are
 
 On every deploy: add the entry here, update ROADMAP.md ("coming next") and FEATURES.md if a headline feature changed, then run `python3 tools/site/build_updates.py` and ship `deploy/site/updates.html` to the website (tw.greyson.cc/updates).
 
+## 2026-12-27 03:03 UTC · restart · core 0.1.128 · Weapon pace and the Boneward mace
+
+- Every class weapon now attacks at its own pace, and left click on a block only mines it.
+- Boneward gets the Warden's Crown mace, with weaker held-shield thorns and a taller Eruption.
+- Trickster's Bleed pops at five and then drains.
+- Astronomer picks the star sign with the scroll wheel while scoped, and Reap flies from the scythe to your crosshair.
+- You must update your pack and relaunch before joining: the server and your game need the same version.
+
 ## 2026-12-27 01:22 UTC · restart · core 0.1.127 · Class playtest build
 
 - Class skills got a round of fixes and tuning. A skills page opens with the semicolon key.
