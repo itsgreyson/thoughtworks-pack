@@ -5,6 +5,12 @@ pack update; "reload" entries are live without one unless they say so. Times are
 
 On every deploy: add the entry here, update ROADMAP.md ("coming next") and FEATURES.md if a headline feature changed, then run `python3 tools/site/build_updates.py` and ship `deploy/site/updates.html` to the website (tw.greyson.cc/updates).
 
+## 2026-12-27 19:41 UTC · restart · core 0.1.131 · The Magnetist's new combo
+
+- The Magnetist has a new four-punch combo: three hits of 9, then a slam for 14.5.
+- Magnetism lasts 5 seconds, long enough for a whole combo, and the right-click throw now spreads in a cone.
+- Update your pack and relaunch before joining: the server and your game need the same version.
+
 ## 2026-12-27 19:28 UTC · restart · Chapter 4 tidy-up
 
 - Osmium now comes before the Metallurgic Infuser.
