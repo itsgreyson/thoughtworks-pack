@@ -80,7 +80,7 @@ hash = "56f4b99e8145fde0b576808c0886f0b218976faf590700810c3cb860b36ab188"
 
 [[files]]
 file = "config/fancymenu/assets/thoughtworks/loading_bg.png"
-hash = "ddc69006b58a69a62595312cf8de7a92cc7db08b772f566a894170f2d9a53922"
+hash = "1ba3a40bfd5ebc666a05f39d14ba55290cd3cc3335d2a5bc19000b8e091900f5"
 
 [[files]]
 file = "config/fancymenu/assets/thoughtworks/logo.png"
@@ -88,7 +88,7 @@ hash = "4ecb1cb97723dec6256afd93ba3c790aecb98965bd6244ee01dea14e31a2364b"
 
 [[files]]
 file = "config/fancymenu/assets/thoughtworks/menu_bg.png"
-hash = "a531c9af5839e41aa84341dd7be80e13e96eea8a059aaea130ca2211e5754abb"
+hash = "1ba3a40bfd5ebc666a05f39d14ba55290cd3cc3335d2a5bc19000b8e091900f5"
 
 [[files]]
 file = "config/fancymenu/customizablemenus.txt"
