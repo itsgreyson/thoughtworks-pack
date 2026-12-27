@@ -5,6 +5,14 @@ pack update; "reload" entries are live without one unless they say so. Times are
 
 On every deploy: add the entry here, update ROADMAP.md ("coming next") and FEATURES.md if a headline feature changed, then run `python3 tools/site/build_updates.py` and ship `deploy/site/updates.html` to the website (tw.greyson.cc/updates).
 
+## 2026-12-27 01:22 UTC · restart · core 0.1.127 · Class playtest build
+
+- Class skills got a round of fixes and tuning. A skills page opens with the semicolon key.
+- You can now change class from the Character screen for 16 Thought Crystals.
+- The Shearwing has 200 health while it is being playtested.
+- Class trials keep a fight log, have clearer waves, and add the /twwatch command.
+- Update your pack and relaunch.
+
 ## 2026-12-27 00:46 UTC · reload · New quest page art for chapters 1, 3 and 4
 
 - Chapters 1, 3 and 4 now have the journal look, with boss and machine sketches. Quests moved around but none changed.
