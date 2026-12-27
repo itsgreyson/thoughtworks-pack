@@ -5,6 +5,12 @@ pack update; "reload" entries are live without one unless they say so. Times are
 
 On every deploy: add the entry here, update ROADMAP.md ("coming next") and FEATURES.md if a headline feature changed, then run `python3 tools/site/build_updates.py` and ship `deploy/site/updates.html` to the website (tw.greyson.cc/updates).
 
+## 2026-12-27 07:22 UTC · restart · core 0.1.129 · Scythe and dagger combos
+
+- The scythe and daggers have new first-person attack combos.
+- The daggers now swing only as fast as their cuts count, so every hit that lands stacks Bleed.
+- Update your pack and relaunch before joining: the server and your game need the same version.
+
 ## 2026-12-27 03:03 UTC · restart · core 0.1.128 · Weapon pace and the Boneward mace
 
 - Every class weapon now attacks at its own pace, and left click on a block only mines it.
