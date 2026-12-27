@@ -11,7 +11,7 @@
 ServerEvents.recipes(event => {
   var P = 'thoughtworks:' + 'ch03/'
   var TOKEN = 'thoughtworks:cortex_arcane'
-  var INC = 'create:incomplete_precision_mechanism'
+  var INC = 'thoughtworks:incomplete_neural_circuit_basic'
 
   // ================================================================ Grey Matter materials
   // ---- Neural Dust: crushed Thought Crystals (Oritech Pulverizer or EnderIO SAG Mill)
@@ -218,7 +218,7 @@ ServerEvents.recipes(event => {
     // Alloy Smelter: steel + precision mechanism
     event.remove({ id: 'enderio:alloy_smelter' })
     event.shaped('enderio:alloy_smelter', ['GFG', 'FVF', 'SPS'], {
-      G: '#c:gears/iron',
+      G: 'enderio:iron_gear',
       F: 'minecraft:furnace',
       V: 'enderio:void_chassis',
       S: '#c:ingots/steel',
@@ -228,7 +228,7 @@ ServerEvents.recipes(event => {
     // SAG Mill: Create millstone + steel
     event.remove({ id: 'enderio:sag_mill' })
     event.shaped('enderio:sag_mill', ['GFG', 'SVS', 'OMO'], {
-      G: '#c:gears/iron',
+      G: 'enderio:iron_gear',
       F: 'minecraft:flint',
       S: '#c:ingots/steel',
       V: 'enderio:void_chassis',
@@ -239,7 +239,7 @@ ServerEvents.recipes(event => {
     // Stirling Generator: steel + andesite casing
     event.remove({ id: 'enderio:stirling_generator' })
     event.shaped('enderio:stirling_generator', ['GFG', 'SVS', 'OAO'], {
-      G: '#c:gears/iron',
+      G: 'enderio:iron_gear',
       F: 'minecraft:furnace',
       S: '#c:ingots/steel',
       V: 'enderio:void_chassis',

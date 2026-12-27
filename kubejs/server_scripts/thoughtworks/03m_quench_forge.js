@@ -35,7 +35,7 @@ ServerEvents.recipes(event => {
     { W: 'oritech:magnetic_coil', P: '#c:plates/steel', C: 'createaddition:capacitor', S: '#c:plates/steel' }).id(ID('energy_hatch'))
 
   // Tempered Steel Plate (longer round): a steel plate quenched twice on a Create line (spout lava, spout water, press)
-  var INC = 'create:incomplete_precision_mechanism'
+  var INC = 'thoughtworks:incomplete_tempered_plate'
   var FILL = f => ({ type: 'create:filling', ingredients: [{ item: INC }, { type: 'neoforge:single', amount: 250, fluid: f }], results: [{ id: INC }] })
   event.custom({
     type: 'create:sequenced_assembly', ingredient: { tag: 'c:plates/steel' }, loops: 2,

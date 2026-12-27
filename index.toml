@@ -132,7 +132,7 @@ hash = "60e86077606b5444195a9c322454629fcc9c3c4b482678cea3eee2b3a09f9480"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/03_steel_and_sparks.snbt"
-hash = "495aaae4158300a813c70f4f8dd777f6ef847164373a3d2f98744d60ec232cfb"
+hash = "03232f4db03890e523fcd6cb3ca1bbb1fdb67b0e875bd8a7f47b96145e3e2eb7"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/04_industrial_revolution.snbt"
@@ -160,7 +160,7 @@ hash = "4c79be07014b3b3d3384822724bcd1cc6b79cb8fb824a99271187845064101cb"
 
 [[files]]
 file = "config/ftbquests/quests/lang/en_us.snbt"
-hash = "db05b8f872ccab6481f8e3f97c7003ba8409fa50948a77da08158138e3a7931e"
+hash = "98594494fd6e262a8f466ff8d4ba258bb49d715a37f4fa8491fa2fce1975af02"
 
 [[files]]
 file = "config/iceandfire/iaf-client.json"
@@ -907,7 +907,7 @@ hash = "9e847786175a4804fc3eab60b5fb91736c9021a862bec552f14b10fdf601cf73"
 
 [[files]]
 file = "kubejs/assets/thoughtworks/tips/fabric.json"
-hash = "cc2cf7caf6d19d0ca1a3b0da3eefc4533655ea1cf9a4cb81babfb3bc5a4397de"
+hash = "3047f77c1566e99a231e69314b81be774402692572e82df2081d351026cb9b71"
 
 [[files]]
 file = "kubejs/assets/thoughtworks/tips/flares.json"
@@ -5271,7 +5271,7 @@ hash = "a3ff7f61c969dc5f022062f08c03b2d2ae720203507727e71616beae9488e3ef"
 
 [[files]]
 file = "kubejs/server_scripts/thoughtworks/03_steel_and_sparks.js"
-hash = "8ce866e16c49a97c6c61967328e1ee3a6104dfab33be44e490e8d7b128a31a2c"
+hash = "6eb6bdaacd6989c11b0693164db83a0f52deeda2534043b74a44bb9bdfcff3b0"
 
 [[files]]
 file = "kubejs/server_scripts/thoughtworks/03b_botania.js"
@@ -5283,7 +5283,7 @@ hash = "6589402854342f344cfd21b2f1b8ae67a119be310d92d5ada8de43dca6ea9a0b"
 
 [[files]]
 file = "kubejs/server_scripts/thoughtworks/03m_quench_forge.js"
-hash = "d368287b1979393968ad5e82a97f88308fa40521a4217d0c0b99abb529b4ee7e"
+hash = "f835c0cc8a6c1703b000712d48430112c2079d093f17a7369333c74a9877776d"
 
 [[files]]
 file = "kubejs/server_scripts/thoughtworks/03n_study_lens.js"
@@ -5479,7 +5479,7 @@ hash = "0723d2fc78b9ce029df911a7923db6527c526fb6896310c0245046e3de541050"
 
 [[files]]
 file = "kubejs/startup_scripts/thoughtworks_items.js"
-hash = "666f852e1634923a2472c06d98727423dd1714d905a8ccda7fed0c2963144fea"
+hash = "994a0f91c86d34039f468b7d7ddd274307f7a16b50912bdfe90ae7cfa8e25fe3"
 
 [[files]]
 file = "mods/aces-spell-utils.pw.toml"

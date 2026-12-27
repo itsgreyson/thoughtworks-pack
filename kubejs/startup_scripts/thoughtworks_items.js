@@ -52,8 +52,8 @@ StartupEvents.registry('item', e => {
   // Chapters 2-4 longer round (2026-12-25): one factory-made part per chapter, each with its own line and Forge feed.
   e.create('thoughtworks:attuned_gem').displayName('Attuned Gem').rarity('uncommon')
   e.create('thoughtworks:source_winding').displayName('Source Winding')
-  // Half-made parts on the ch2 Create lines, so they no longer show as Create's incomplete precision mechanism
-  ;['source_winding', 'relay', 'arcane_pedestal'].forEach(id => e.create(`thoughtworks:incomplete_${id}`)
+  // Half-made parts on the ch2 and ch3 Create lines, so they no longer show as Create's incomplete precision mechanism
+  ;['source_winding', 'relay', 'arcane_pedestal', 'tempered_plate', 'neural_circuit_basic'].forEach(id => e.create(`thoughtworks:incomplete_${id}`)
     .displayName(`Incomplete ${id.split('_').map(w => w[0].toUpperCase() + w.substring(1)).join(' ')}`)
     .texture('create:item/incomplete_precision_mechanism'))
   e.create('thoughtworks:tempered_plate').displayName('Tempered Steel Plate')

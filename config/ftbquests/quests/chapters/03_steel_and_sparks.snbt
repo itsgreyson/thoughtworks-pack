@@ -21,29 +21,29 @@
 			y: 2.0d
 		}
 		{
-			dependencies: ["6D03000000000003"]
+			dependencies: ["6D03000000000007"]
 			hide_until_deps_visible: true
 			id: "6D03000000000002"
 			rewards: [{ id: "6F0349AF0241E805", type: "xp", xp: 40 }, { count: 16, id: "6F03BAFA2F50A6FC", item: { count: 1, id: "minecraft:coal" }, type: "item" }]
 			tasks: [{ count: 1L, id: "6E03EB43711982BA", item: { count: 1, id: "oritech:carbon_fibre_strands" }, type: "item" }]
+			x: 14.0d
+			y: 1.0d
+		}
+		{
+			dependencies: ["6D03000000000034"]
+			hide_until_deps_visible: true
+			id: "6D03000000000003"
+			rewards: [{ id: "6F03C466135DCB47", type: "xp", xp: 60 }, { count: 16, id: "6F03EFAB6A69F804", item: { count: 1, id: "minecraft:copper_ingot" }, type: "item" }]
+			tasks: [{ count: 1L, id: "6E03ADBA18254D14", item: { count: 1, id: "oritech:foundry_block" }, type: "item" }, { count: 1L, id: "6E03B06EC9493642", item: { count: 1, id: "mekanism:ingot_steel" }, type: "item" }]
 			x: 6.0d
 			y: 1.0d
 		}
 		{
-			dependencies: ["6D0300000000000C"]
-			hide_until_deps_visible: true
-			id: "6D03000000000003"
-			rewards: [{ id: "6F03C466135DCB47", type: "xp", xp: 60 }, { count: 16, id: "6F03EFAB6A69F804", item: { count: 1, id: "oritech:carbon_fibre_strands" }, type: "item" }]
-			tasks: [{ count: 1L, id: "6E03ADBA18254D14", item: { count: 1, id: "oritech:foundry_block" }, type: "item" }, { count: 1L, id: "6E03B06EC9493642", item: { count: 1, id: "mekanism:ingot_steel" }, type: "item" }]
-			x: 4.0d
-			y: 1.0d
-		}
-		{
-			dependencies: ["6D03000000000002"]
+			dependencies: ["6D03000000000003"]
 			hide_until_deps_visible: true
 			id: "6D03000000000004"
-			rewards: [{ id: "6F03D84D2C8DA434", type: "xp", xp: 40 }, { count: 2, id: "6F0320FAC8C67C3A", item: { count: 1, id: "oritech:machine_core_1" }, type: "item" }]
-			tasks: [{ count: 1L, id: "6E03AFF2E9EAAA40", item: { count: 1, id: "oritech:wrench" }, type: "item" }, { count: 1L, id: "6E03B3500A372B7C", item: { count: 1, id: "oritech:machine_core_1" }, type: "item" }]
+			rewards: [{ id: "6F03D84D2C8DA434", type: "xp", xp: 40 }]
+			tasks: [{ count: 1L, id: "6E03AFF2E9EAAA40", item: { count: 1, id: "oritech:wrench" }, type: "item" }]
 			x: 8.0d
 			y: 1.0d
 		}
@@ -57,30 +57,30 @@
 			y: 1.0d
 		}
 		{
-			dependencies: ["6D03000000000005"]
+			dependencies: ["6D03000000000002"]
 			hide_until_deps_visible: true
 			id: "6D03000000000006"
 			rewards: [{ id: "6F039A5A17161E3D", type: "xp", xp: 40 }]
 			tasks: [{ count: 1L, id: "6E03D8A2F9DC052A", item: { count: 1, id: "thoughtworks:neural_dust" }, type: "item" }]
+			x: 16.0d
+			y: 1.0d
+		}
+		{
+			dependencies: ["6D03000000000005"]
+			hide_until_deps_visible: true
+			id: "6D03000000000007"
+			rewards: [{ id: "6F0324F69F5A81A7", type: "xp", xp: 40 }, { count: 16, id: "6F034012F0E784BC", item: { count: 1, id: "minecraft:redstone" }, type: "item" }]
+			tasks: [{ count: 1L, id: "6E0324BA423C3071", item: { count: 1, id: "enderio:alloy_smelter" }, type: "item" }, { count: 1L, id: "6E0342BA8141A43E", item: { count: 1, id: "enderio:conductive_alloy_ingot" }, type: "item" }]
 			x: 12.0d
 			y: 1.0d
 		}
 		{
 			dependencies: ["6D03000000000006"]
 			hide_until_deps_visible: true
-			id: "6D03000000000007"
-			rewards: [{ id: "6F0324F69F5A81A7", type: "xp", xp: 40 }, { count: 16, id: "6F034012F0E784BC", item: { count: 1, id: "minecraft:redstone" }, type: "item" }]
-			tasks: [{ count: 1L, id: "6E0324BA423C3071", item: { count: 1, id: "enderio:alloy_smelter" }, type: "item" }, { count: 1L, id: "6E0342BA8141A43E", item: { count: 1, id: "enderio:conductive_alloy_ingot" }, type: "item" }]
-			x: 14.0d
-			y: 1.0d
-		}
-		{
-			dependencies: ["6D03000000000007"]
-			hide_until_deps_visible: true
 			id: "6D03000000000008"
 			rewards: [{ id: "6F03858ECA6769AB", type: "xp", xp: 40 }]
 			tasks: [{ count: 1L, id: "6E0390A26929BB34", item: { count: 1, id: "thoughtworks:synaptic_alloy_ingot" }, type: "item" }]
-			x: 16.0d
+			x: 18.0d
 			y: 1.0d
 		}
 		{
@@ -89,7 +89,7 @@
 			id: "6D03000000000009"
 			rewards: [{ id: "6F038393A0ACE91D", type: "xp", xp: 40 }]
 			tasks: [{ count: 1L, id: "6E031EA05B1C8BA1", item: { count: 1, id: "thoughtworks:synaptic_alloy_plate" }, type: "item" }]
-			x: 20.0d
+			x: 20.5d
 			y: 1.0d
 		}
 		{
@@ -120,7 +120,7 @@
 			rewards: [{ id: "6F039AF0393DA769", type: "xp", xp: 40 }]
 			optional: true
 			tasks: [{ count: 1L, id: "6E03E1E4F36E669C", item: { count: 1, id: "create:track_station" }, type: "item" }, { count: 1L, id: "6E03819F61E94290", item: { count: 1, id: "create:controls" }, type: "item" }]
-			x: 5.0d
+			x: 7.0d
 			y: 3.0d
 		}
 		{
@@ -144,7 +144,7 @@
 			y: -5.0d
 		}
 		{
-			dependencies: ["6D0300000000000D"]
+			dependencies: ["6D03000000000033"]
 			hide_until_deps_visible: true
 			icon: { count: 1, id: "thoughtworks:living_slag" }
 			id: "6D0300000000000F"
@@ -156,7 +156,7 @@
 			y: -8.0d
 		}
 		{
-			dependencies: ["6D0300000000000D"]
+			dependencies: ["6D03000000000033"]
 			hide_until_deps_visible: true
 			icon: { count: 1, id: "thoughtworks:rod_boss_core" }
 			id: "6D03000000000026"
@@ -226,11 +226,11 @@
 			shape: "gear"
 			size: 1.5d
 			tasks: [{ count: 1L, id: "6E0334B4B7C69DD6", item: { count: 1, id: "thoughtworks:steel_frame" }, type: "item" }]
-			x: 20.0d
+			x: 19.0d
 			y: -3.0d
 		}
 		{
-			dependencies: ["6D03000000000012", "6D0300000000000A", "6D03000000000016"]
+			dependencies: ["6D03000000000012", "6D0300000000001B"]
 			hide_until_deps_visible: true
 			icon: { count: 1, id: "thoughtworks:forge_ring_03" }
 			id: "6D03000000000014"
@@ -287,15 +287,15 @@
 			y: 12.0d
 		}
 		{
-			dependencies: ["6D0300000000001A", "6D03000000000016", "6D03000000000009"]
+			dependencies: ["6D03000000000013", "6D0300000000000A", "6D03000000000016", "6D0300000000001A"]
 			hide_until_deps_visible: true
 			id: "6D0300000000001B"
 			rewards: [{ id: "6F03560EC65E3FAB", type: "xp", xp: 40 }]
 			shape: "diamond"
 			size: 1.5d
-			tasks: [{ count: 1L, id: "6E03B46C98F9C7EF", item: { count: 1, id: "forbidden_arcanus:arcane_crystal_dust" }, type: "item" }, { count: 1L, id: "6E030CC8C65573BF", item: { count: 1, id: "botania:manasteel_ingot" }, type: "item" }, { count: 1L, id: "6E03F77ACFDE7E49", item: { count: 1, id: "thoughtworks:neural_circuit_basic" }, type: "item" }]
-			x: 27.5d
-			y: 11.5d
+			tasks: [{ count: 1L, id: "6E03C1A7E51B00000000", item: { count: 1, id: "thoughtworks:steel_frame" }, type: "item" }, { count: 1L, id: "6E03B46C98F9C7EF", item: { count: 1, id: "forbidden_arcanus:arcane_crystal_dust" }, type: "item" }, { count: 1L, id: "6E030CC8C65573BF", item: { count: 1, id: "botania:manasteel_ingot" }, type: "item" }, { count: 1L, id: "6E03F77ACFDE7E49", item: { count: 1, id: "thoughtworks:neural_circuit_basic" }, type: "item" }]
+			x: 23.5d
+			y: 6.0d
 		}
 		{
 			dependencies: ["6D03000000000001"]
@@ -307,7 +307,7 @@
 			y: 5.0d
 		}
 		{
-			dependencies: ["6D03000000000014", "6D0300000000000B", "6D0300000000000F", "6D03000000000026", "6D0300000000001B", "6D03000000000023", "6D03000000000025"]
+			dependencies: ["6D03000000000014", "6D0300000000000B", "6D0300000000000F", "6D03000000000026", "6D03000000000023", "6D03000000000025"]
 			hide_until_deps_visible: true
 			icon: { count: 1, id: "thoughtworks:cortex_steel" }
 			id: "6D030000000000FF"
@@ -360,8 +360,26 @@
 			id: "6D03000000000030"
 			rewards: [{ id: "6F037962939C3731", type: "xp", xp: 60 }]
 			tasks: [{ count: 1L, id: "6E0327D7A8886642", item: { count: 1, id: "thoughtworks:tempered_plate" }, type: "item" }]
-			x: 18.0d
+			x: 17.5d
 			y: -4.5d
+		}
+		{
+			dependencies: ["6D0300000000000A"]
+			hide_until_deps_visible: true
+			id: "6D03000000000033"
+			rewards: [{ id: "6F03C1A7E5500033", type: "xp", xp: 80 }]
+			tasks: [{ count: 1L, id: "6E03C1A7E5500033", item: { count: 1, id: "thoughtworks:boss_compass_3" }, type: "item" }]
+			x: 18.5d
+			y: -6.4d
+		}
+		{
+			dependencies: ["6D0300000000000C"]
+			hide_until_deps_visible: true
+			id: "6D03000000000034"
+			rewards: [{ id: "6F03C1A7E5500034", type: "xp", xp: 40 }, { count: 2, id: "6F0320FAC8C67C3A", item: { count: 1, id: "oritech:machine_core_1" }, type: "item" }]
+			tasks: [{ count: 1L, id: "6E03B3500A372B7C", item: { count: 1, id: "oritech:machine_core_1" }, type: "item" }]
+			x: 4.0d
+			y: 1.0d
 		}
 	]
 	images: [

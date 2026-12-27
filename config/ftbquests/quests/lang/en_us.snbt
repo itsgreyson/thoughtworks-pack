@@ -295,7 +295,6 @@
 	"quest.6D03000000000003.quest_desc": ["&7Brann:&r That's the colour I was after. Knew I'd know it when I saw it."]
 	"quest.6D03000000000003.title": "Steel"
 	"quest.6D03000000000004.quest_desc": ["&7Brann:&r E calls the core the heart of the machine. Reckon that makes me the doctor with the wrench."]
-	"quest.6D03000000000004.title": "Wrench and Cores"
 	"quest.6D03000000000005.quest_desc": ["&3Tobias:&r Brann asked if I could measure lightning. I thought he was joking."]
 	"quest.6D03000000000005.title": "First Current"
 	"quest.6D03000000000006.quest_desc": ["&7Brann:&r Got neural dust in my beard. E's asked me to be careful what I think about."]
@@ -338,8 +337,6 @@
 	"quest.6D03000000000019.title": "Mana Pool"
 	"quest.6D0300000000001A.quest_desc": ["&7Brann:&r Steel the colour of a clear morning. I'll give the flowers their due."]
 	"quest.6D0300000000001A.title": "Manasteel"
-	"quest.6D0300000000001B.quest_desc": ["&5Silas:&r I recognise the marks on that bench. My teacher scratched them out of my books."]
-	"quest.6D0300000000001B.title": "Old Magic"
 	"quest.6D0300000000001C.quest_desc": ["&5Silas:&r Hazel asked what sort of magic grows in rows. A very civilised sort, I think."]
 	"quest.6D0300000000001C.title": "Mystical Agriculture"
 	"quest.6D0300000000001E.quest_desc": ["&7Brann:&r Cass has been practising her train whistle. The train's coming along, too."]
@@ -364,6 +361,13 @@
 	"quest.6D03000000000031.title": "Press Controller"
 	"quest.6D03000000000032.quest_desc": ["&7Brann:&r Ports are in. Can see my spanner on the bottom of the trough."]
 	"quest.6D03000000000032.title": "Press Frame and Ports"
+	"quest.6D03000000000004.title": "The Wrench"
+	"quest.6D0300000000001B.quest_desc": ["&5Silas:&r Brann laid the parts out by weight. I had them by colour. We have agreed not to discuss it."]
+	"quest.6D0300000000001B.title": "Ring III Parts"
+	"quest.6D03000000000033.quest_desc": ["&7Brann:&r Third compass. Points at things that already know my name. One knock each, so make a spare."]
+	"quest.6D03000000000033.title": "Knock Louder"
+	"quest.6D03000000000034.quest_desc": ["&7Brann:&r Foundry won't stand up without a few of these in its belly. Know the feeling."]
+	"quest.6D03000000000034.title": "Machine Cores"
 	"quest.6D04000000000001.quest_desc": ["&8Gideon:&r Asked E how much work Ring IV could take on. Wish I'd asked him how much it had already done."]
 	"quest.6D04000000000001.title": "Forge Brief: Ring IV"
 	"quest.6D04000000000002.quest_desc": ["&8Gideon:&r Infuser's running. Brann's pulled up a stool to watch the colour change."]
