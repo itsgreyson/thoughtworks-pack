@@ -121,13 +121,13 @@
 			y: 1.5d
 		}
 		{
-			dependencies: ["6D04000000000008"]
+			dependencies: ["6D04000000000008", "6D04000000000030"]
 			hide_until_deps_visible: true
 			id: "6D04000000000009"
 			rewards: [{ id: "6F04E2D95336C844", type: "xp", xp: 40 }]
 			shape: "diamond"
 			size: 1.5d
-			tasks: [{ count: 1L, id: "6E04128E99D9AB87", item: { count: 1, id: "mekanism:alloy_infused" }, type: "item" }, { count: 1L, id: "6E047DCE95DDD8B7", item: { count: 1, id: "thoughtworks:empty_cortex" }, type: "item" }, { count: 1L, id: "6E04A1C36816546B", item: { count: 1, id: "thoughtworks:cortex_steel" }, type: "item" }]
+			tasks: [{ count: 1L, id: "6E04000000009001", item: { count: 1, id: "thoughtworks:drive_unit" }, type: "item" }, { count: 1L, id: "6E04000000009002", item: { count: 1, id: "thoughtworks:neural_circuit_advanced" }, type: "item" }, { count: 1L, id: "6E047DCE95DDD8B7", item: { count: 1, id: "thoughtworks:empty_cortex" }, type: "item" }, { count: 1L, id: "6E04A1C36816546B", item: { count: 1, id: "thoughtworks:cortex_steel" }, type: "item" }]
 			x: 25.5d
 			y: 2.0d
 		}

@@ -136,7 +136,7 @@ hash = "03232f4db03890e523fcd6cb3ca1bbb1fdb67b0e875bd8a7f47b96145e3e2eb7"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/04_industrial_revolution.snbt"
-hash = "8b44e475cf4495304779593806be3b5bface6d57e1ba66cda9ca9761715cf763"
+hash = "0fca0eea8197af77223534950543edde4942cb1845f07c131363a7e25e54bfc6"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/s1_kitchen.snbt"
@@ -4963,7 +4963,7 @@ hash = "074cc77f9551079a3de6d70309d68d13b13c1e11a96a404ad38c0a90779a2bed"
 
 [[files]]
 file = "kubejs/data/thoughtworks/recipe/forge/stage_04.json"
-hash = "0ab93b1fdd4d353e0850e1fe40a9c73dd5e9b24593f6fa860105c817a33094f8"
+hash = "7e9d2f4805d0f201f24827fd513c5ab6a20dea35e8ff2490a468653452bb687d"
 
 [[files]]
 file = "kubejs/data/thoughtworks/spawn_gate/early_hazards.json"

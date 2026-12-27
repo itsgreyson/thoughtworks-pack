@@ -44,13 +44,6 @@
     {
       "kind": "item",
       "ingredient": {
-        "item": "mekanism:alloy_infused"
-      },
-      "every": 600
-    },
-    {
-      "kind": "item",
-      "ingredient": {
         "item": "farmersdelight:shepherds_pie_block"
       },
       "count": 1,
@@ -59,16 +52,16 @@
     {
       "kind": "item",
       "ingredient": {
-        "item": "create:precision_mechanism"
+        "item": "thoughtworks:neural_circuit_advanced"
       },
-      "every": 60
+      "every": 70
     },
     {
       "kind": "item",
       "ingredient": {
         "item": "thoughtworks:drive_unit"
       },
-      "every": 750
+      "every": 139
     }
   ],
   "result": {
