@@ -24,6 +24,13 @@
         "item": "hexerei:infused_fabric"
       },
       "every": 200
+    },
+    {
+      "kind": "item",
+      "ingredient": {
+        "item": "create:precision_mechanism"
+      },
+      "every": 94
     }
   ],
   "result": {

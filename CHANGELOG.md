@@ -5,6 +5,12 @@ pack update; "reload" entries are live without one unless they say so. Times are
 
 On every deploy: add the entry here, update ROADMAP.md ("coming next") and FEATURES.md if a headline feature changed, then run `python3 tools/site/build_updates.py` and ship `deploy/site/updates.html` to the website (tw.greyson.cc/updates).
 
+## 2026-12-27 07:28 UTC · reload · The Forge asks for more
+
+- Ring 1 now also takes 64 Precision Mechanisms, and Ring 2 takes about 222 Brass Sheets and 191 Source Windings (plus some during spin-up).
+- A run already under way keeps its progress and needs the new items for the rest.
+- Update your pack and relaunch to see the new line in Engineer's Note 1.
+
 ## 2026-12-27 07:22 UTC · restart · core 0.1.129 · Scythe and dagger combos
 
 - The scythe and daggers have new first-person attack combos.
