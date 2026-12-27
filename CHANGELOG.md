@@ -5,6 +5,13 @@ pack update; "reload" entries are live without one unless they say so. Times are
 
 On every deploy: add the entry here, update ROADMAP.md ("coming next") and FEATURES.md if a headline feature changed, then run `python3 tools/site/build_updates.py` and ship `deploy/site/updates.html` to the website (tw.greyson.cc/updates).
 
+## 2026-12-27 16:13 UTC · restart · core 0.1.130 · Pike sweeps and area damage
+
+- The pike has a new three-move combo, and its sweeps hit everything in their arc.
+- Area attacks now do the same damage to every enemy they hit.
+- The Magnetist can pull in as many enemies as are in range.
+- Update your pack and relaunch before joining: the server and your game need the same version.
+
 ## 2026-12-27 15:38 UTC · pack · Art for the later chapters
 
 - New icons for the chapter 5 to 14 cortexes and imprints, and a new look for the Grey Matter.
