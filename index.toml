@@ -136,7 +136,7 @@ hash = "03232f4db03890e523fcd6cb3ca1bbb1fdb67b0e875bd8a7f47b96145e3e2eb7"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/04_industrial_revolution.snbt"
-hash = "4463e7fe63db7c0b4dc795cc7412d2f4545d9303df4d51dde57b1e22d09b43f4"
+hash = "8b44e475cf4495304779593806be3b5bface6d57e1ba66cda9ca9761715cf763"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/s1_kitchen.snbt"
@@ -160,7 +160,7 @@ hash = "4c79be07014b3b3d3384822724bcd1cc6b79cb8fb824a99271187845064101cb"
 
 [[files]]
 file = "config/ftbquests/quests/lang/en_us.snbt"
-hash = "98594494fd6e262a8f466ff8d4ba258bb49d715a37f4fa8491fa2fce1975af02"
+hash = "706fe776a283c9cb1d70df42a0c33eee5ce91b6f09de5b062e5b54f08fd2a857"
 
 [[files]]
 file = "config/iceandfire/iaf-client.json"
@@ -510,6 +510,14 @@ file = "kubejs/assets/thoughtworks/textures/item/incomplete_arcane_pedestal.png"
 hash = "139fc724f8ee29e196f35d96d7983899d746d67385c093ad7f0126f787895855"
 
 [[files]]
+file = "kubejs/assets/thoughtworks/textures/item/incomplete_drive_unit.png"
+hash = "962cae9bae8f7a56a363272e11a42593cc3b987f5913036872dfa7b4e28c8eb7"
+
+[[files]]
+file = "kubejs/assets/thoughtworks/textures/item/incomplete_neural_circuit_advanced.png"
+hash = "29d297af566bd3ee5bb5ad7cbdeb163708973d37b42484ff716e35c6172ddebb"
+
+[[files]]
 file = "kubejs/assets/thoughtworks/textures/item/incomplete_neural_circuit_basic.png"
 hash = "0baf57d855b8f5d1603656aa9bdced6e84b3d574789876200d7faf1bca885262"
 
@@ -524,6 +532,10 @@ hash = "150af921172a8de2fa74a7cb3d4548100993df32d48ae25b46cedcdb5ee47235"
 [[files]]
 file = "kubejs/assets/thoughtworks/textures/item/incomplete_tempered_plate.png"
 hash = "f3171fa4ea9c8c35b7b5458790d7a25ea434f8fb6a1eb343a221331d0f71a1a3"
+
+[[files]]
+file = "kubejs/assets/thoughtworks/textures/item/incomplete_wired_tube.png"
+hash = "53a72584b701ab799eef00efd1320e1173d1717d89db29d910201afc82db0884"
 
 [[files]]
 file = "kubejs/assets/thoughtworks/textures/item/industrial_core.png"
@@ -5363,7 +5375,7 @@ hash = "56d07739261edc9b305bc2bb1cddabdbef73ad5d2283d346e1e971f2911558eb"
 
 [[files]]
 file = "kubejs/server_scripts/thoughtworks/04_industrial_revolution.js"
-hash = "d2a2591a77bc7f3b31f32f034f128891334ff604a5014001dca0c8305e677e9a"
+hash = "99f16e3d43f180c7acd90fee2617464629ed5fe0dde87394d345059f87a45d25"
 
 [[files]]
 file = "kubejs/server_scripts/thoughtworks/04b_recall_scroll.js"
@@ -5403,7 +5415,7 @@ hash = "5bb834daa3a4d3f58de4a4da923705860c9f9ae42de29159d56409cc8c4207b6"
 
 [[files]]
 file = "kubejs/server_scripts/thoughtworks/04m_assembly_hall.js"
-hash = "31ef46405d13d4b4cbdba4ab2c2907853349acd086a3907d67bf9eea5927d1a1"
+hash = "4d9810828bee3e347f4f2e93602c50c44f883efb9ed8f3bd3e539fe464b70bb5"
 
 [[files]]
 file = "kubejs/server_scripts/thoughtworks/04n_mi_late.js"
@@ -5539,7 +5551,7 @@ hash = "0723d2fc78b9ce029df911a7923db6527c526fb6896310c0245046e3de541050"
 
 [[files]]
 file = "kubejs/startup_scripts/thoughtworks_items.js"
-hash = "d75c8ec2f4ae738dcf16bc83b161c892cf83afc06e8b558ce69f5180ba3c7d89"
+hash = "482764710ab9f1bb05d04d8f2a13ad1f7af0afe970fb29ee1594b08353e0f112"
 
 [[files]]
 file = "mods/aces-spell-utils.pw.toml"

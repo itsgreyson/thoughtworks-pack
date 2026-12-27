@@ -25,7 +25,7 @@ ServerEvents.recipes(event => {
   // the MI assembler recipe before). Still machine-only: the sequence needs deployers and a press. Deployers can be fed by hand
   // or by automation. Two circuits come out of each run.
   if (Platform.isLoaded('create')) {
-    var INC4 = 'create:incomplete_precision_mechanism'
+    var INC4 = 'thoughtworks:incomplete_neural_circuit_advanced'
     var dep4 = function (it) { return { type: 'create:deploying', ingredients: [{ item: INC4 }, it], results: [{ id: INC4 }] } }
     event.custom({
       type: 'create:sequenced_assembly',
@@ -73,11 +73,11 @@ ServerEvents.recipes(event => {
       loops: 1,
       results: [{ id: 'thoughtworks:wired_tube', chance: 90 }, { id: 'create:electron_tube', chance: 10 }],
       sequence: [
-        { type: 'create:deploying', ingredients: [{ item: 'create:incomplete_precision_mechanism' }, { tag: 'c:wires/copper' }], results: [{ id: 'create:incomplete_precision_mechanism' }] },
-        { type: 'create:deploying', ingredients: [{ item: 'create:incomplete_precision_mechanism' }, { tag: 'c:wires/copper' }], results: [{ id: 'create:incomplete_precision_mechanism' }] },
-        { type: 'create:pressing', ingredients: [{ item: 'create:incomplete_precision_mechanism' }], results: [{ id: 'create:incomplete_precision_mechanism' }] }
+        { type: 'create:deploying', ingredients: [{ item: 'thoughtworks:incomplete_wired_tube' }, { tag: 'c:wires/copper' }], results: [{ id: 'thoughtworks:incomplete_wired_tube' }] },
+        { type: 'create:deploying', ingredients: [{ item: 'thoughtworks:incomplete_wired_tube' }, { tag: 'c:wires/copper' }], results: [{ id: 'thoughtworks:incomplete_wired_tube' }] },
+        { type: 'create:pressing', ingredients: [{ item: 'thoughtworks:incomplete_wired_tube' }], results: [{ id: 'thoughtworks:incomplete_wired_tube' }] }
       ],
-      transitional_item: { id: 'create:incomplete_precision_mechanism' }
+      transitional_item: { id: 'thoughtworks:incomplete_wired_tube' }
     }).id(pid + 'wired_tube')
 
     // Elite Control Circuit needs the Advanced Neural Circuit

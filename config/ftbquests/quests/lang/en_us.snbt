@@ -400,6 +400,14 @@
 	"quest.6D0400000000000F.title": "The Dynamo"
 	"quest.6D04000000000040.quest_desc": ["&8Gideon:&r Something took over the old rail yard. Bring a Boss Compass. Last I checked, trains didn't have teeth."]
 	"quest.6D04000000000040.title": "Iron Jaw"
+	"quest.6D04000000000041.quest_desc": ["&7Brann:&r Stacked the casings by the door. Gideon has sat on two of them already."]
+	"quest.6D04000000000041.title": "Steel Casing"
+	"quest.6D04000000000042.quest_desc": ["&8Gideon:&r Tube's got its leads on. Cass tried to wear it as an earring."]
+	"quest.6D04000000000042.title": "Wired Tube"
+	"quest.6D04000000000043.quest_desc": ["&9Mira:&r Needle's stopped pointing at lunch. Mind what it points at now."]
+	"quest.6D04000000000043.title": "Boss Compass IV"
+	"quest.6D04000000000044.quest_desc": ["&bCass:&r Laid the first length of track crooked. Tobias has entered it in the ledger."]
+	"quest.6D04000000000044.title": "Rails to the Field"
 	"quest.6D04000000000010.quest_desc": ["&8Gideon:&r My Hall sketch might still be in the depot, out in the mineshafts or train ruins. I wore the folds through.", "{image:thoughtworks:textures/quests/multiblocks/assembly_hall.png width:150 height:100 align:center}"]
 	"quest.6D04000000000010.title": "Gideon's Assembly Hall (sketch)"
 	"quest.6D04000000000011.quest_desc": ["&8Gideon:&r Wore the paint off the controller where my thumb rests. Could find that spot in the dark."]

@@ -33,7 +33,7 @@ ServerEvents.recipes(event => {
   // Industrial Core: 2 Steel Frames + an Advanced Neural Circuit + infused alloy + an Oritech motor + Create New Age copper circuits.
   // 30 s, 512 FE/t (a normal energy hatch's full rate).
   // Drive Unit (longer round): an Oritech motor built up on a Create line
-  var INC = 'create:incomplete_precision_mechanism'
+  var INC = 'thoughtworks:incomplete_drive_unit'
   var DEP = i => ({ type: 'create:deploying', ingredients: [{ item: INC }, { item: i }], results: [{ id: INC }] })
   event.custom({
     type: 'create:sequenced_assembly', ingredient: { item: 'oritech:motor' }, loops: 1,

@@ -5,6 +5,13 @@ pack update; "reload" entries are live without one unless they say so. Times are
 
 On every deploy: add the entry here, update ROADMAP.md ("coming next") and FEATURES.md if a headline feature changed, then run `python3 tools/site/build_updates.py` and ship `deploy/site/updates.html` to the website (tw.greyson.cc/updates).
 
+## 2026-12-27 19:28 UTC · restart · Chapter 4 tidy-up
+
+- Osmium now comes before the Metallurgic Infuser.
+- New quests teach Steel Casing, Wired Tube, Boss Compass IV and laying rails to the oil field.
+- Half-made chapter 4 parts show their own names.
+- Update your pack and relaunch.
+
 ## 2026-12-27 18:42 UTC · pack · The full Forge on the menu and loading screen
 
 - The main menu, loading screen and website teaser now show the finished Forge with every ring.
