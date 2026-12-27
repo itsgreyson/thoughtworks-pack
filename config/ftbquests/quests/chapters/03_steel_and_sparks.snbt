@@ -18,7 +18,7 @@
 			size: 1.5d
 			tasks: [{ id: "6E0311253C184448", type: "checkmark" }]
 			x: 0.0d
-			y: 0.0d
+			y: 2.0d
 		}
 		{
 			dependencies: ["6D03000000000003"]
@@ -26,8 +26,8 @@
 			id: "6D03000000000002"
 			rewards: [{ id: "6F0349AF0241E805", type: "xp", xp: 40 }, { count: 16, id: "6F03BAFA2F50A6FC", item: { count: 1, id: "minecraft:coal" }, type: "item" }]
 			tasks: [{ count: 1L, id: "6E03EB43711982BA", item: { count: 1, id: "oritech:carbon_fibre_strands" }, type: "item" }]
-			x: 5.0d
-			y: -6.0d
+			x: 6.0d
+			y: 1.0d
 		}
 		{
 			dependencies: ["6D0300000000000C"]
@@ -35,8 +35,8 @@
 			id: "6D03000000000003"
 			rewards: [{ id: "6F03C466135DCB47", type: "xp", xp: 60 }, { count: 16, id: "6F03EFAB6A69F804", item: { count: 1, id: "oritech:carbon_fibre_strands" }, type: "item" }]
 			tasks: [{ count: 1L, id: "6E03ADBA18254D14", item: { count: 1, id: "oritech:foundry_block" }, type: "item" }, { count: 1L, id: "6E03B06EC9493642", item: { count: 1, id: "mekanism:ingot_steel" }, type: "item" }]
-			x: 2.5d
-			y: -6.0d
+			x: 4.0d
+			y: 1.0d
 		}
 		{
 			dependencies: ["6D03000000000002"]
@@ -44,8 +44,8 @@
 			id: "6D03000000000004"
 			rewards: [{ id: "6F03D84D2C8DA434", type: "xp", xp: 40 }, { count: 2, id: "6F0320FAC8C67C3A", item: { count: 1, id: "oritech:machine_core_1" }, type: "item" }]
 			tasks: [{ count: 1L, id: "6E03AFF2E9EAAA40", item: { count: 1, id: "oritech:wrench" }, type: "item" }, { count: 1L, id: "6E03B3500A372B7C", item: { count: 1, id: "oritech:machine_core_1" }, type: "item" }]
-			x: 7.5d
-			y: -6.0d
+			x: 8.0d
+			y: 1.0d
 		}
 		{
 			dependencies: ["6D03000000000004"]
@@ -54,7 +54,7 @@
 			rewards: [{ id: "6F03A39A58453C8C", type: "xp", xp: 40 }, { count: 16, id: "6F0367FA5DDD634C", item: { count: 1, id: "oritech:energy_pipe" }, type: "item" }]
 			tasks: [{ count: 1L, id: "6E0381CC99CDC208", item: { count: 1, id: "oritech:basic_generator_block" }, type: "item" }, { count: 1L, id: "6E03C4C2A8C28C1B", item: { count: 1, id: "oritech:energy_pipe" }, type: "item" }]
 			x: 10.0d
-			y: -6.0d
+			y: 1.0d
 		}
 		{
 			dependencies: ["6D03000000000005"]
@@ -62,8 +62,8 @@
 			id: "6D03000000000006"
 			rewards: [{ id: "6F039A5A17161E3D", type: "xp", xp: 40 }]
 			tasks: [{ count: 1L, id: "6E03D8A2F9DC052A", item: { count: 1, id: "thoughtworks:neural_dust" }, type: "item" }]
-			x: 12.5d
-			y: -6.0d
+			x: 12.0d
+			y: 1.0d
 		}
 		{
 			dependencies: ["6D03000000000006"]
@@ -71,8 +71,8 @@
 			id: "6D03000000000007"
 			rewards: [{ id: "6F0324F69F5A81A7", type: "xp", xp: 40 }, { count: 16, id: "6F034012F0E784BC", item: { count: 1, id: "minecraft:redstone" }, type: "item" }]
 			tasks: [{ count: 1L, id: "6E0324BA423C3071", item: { count: 1, id: "enderio:alloy_smelter" }, type: "item" }, { count: 1L, id: "6E0342BA8141A43E", item: { count: 1, id: "enderio:conductive_alloy_ingot" }, type: "item" }]
-			x: 15.0d
-			y: -6.0d
+			x: 14.0d
+			y: 1.0d
 		}
 		{
 			dependencies: ["6D03000000000007"]
@@ -80,8 +80,8 @@
 			id: "6D03000000000008"
 			rewards: [{ id: "6F03858ECA6769AB", type: "xp", xp: 40 }]
 			tasks: [{ count: 1L, id: "6E0390A26929BB34", item: { count: 1, id: "thoughtworks:synaptic_alloy_ingot" }, type: "item" }]
-			x: 17.5d
-			y: -6.0d
+			x: 16.0d
+			y: 1.0d
 		}
 		{
 			dependencies: ["6D03000000000008"]
@@ -90,7 +90,7 @@
 			rewards: [{ id: "6F038393A0ACE91D", type: "xp", xp: 40 }]
 			tasks: [{ count: 1L, id: "6E031EA05B1C8BA1", item: { count: 1, id: "thoughtworks:synaptic_alloy_plate" }, type: "item" }]
 			x: 20.0d
-			y: -6.0d
+			y: 1.0d
 		}
 		{
 			dependencies: ["6D03000000000009"]
@@ -99,8 +99,8 @@
 			id: "6D0300000000000A"
 			rewards: [{ id: "6F0396CECDB337B6", type: "xp", xp: 40 }, { count: 6, id: "6F0398A22868A256", item: { count: 1, id: "minecraft:experience_bottle" }, type: "item" }]
 			tasks: [{ count: 1L, id: "6E038E7DDE8815E5", item: { count: 1, id: "thoughtworks:neural_circuit_basic" }, type: "item" }]
-			x: 22.5d
-			y: -6.0d
+			x: 23.0d
+			y: 1.0d
 		}
 		{
 			dependencies: ["6D0300000000000A"]
@@ -110,8 +110,8 @@
 			shape: "diamond"
 			size: 1.5d
 			tasks: [{ count: 1L, id: "6E03EDE2005D4728", item: { count: 1, id: "oritech:carbon_fibre_strands" }, type: "item" }, { count: 1L, id: "6E037FDF2F007277", item: { count: 1, id: "thoughtworks:empty_cortex" }, type: "item" }, { count: 1L, id: "6E03AC8C3B7DDA6D", item: { count: 1, id: "thoughtworks:cortex_arcane" }, type: "item" }]
-			x: 25.0d
-			y: -6.0d
+			x: 27.0d
+			y: 2.0d
 		}
 		{
 			dependencies: ["6D03000000000003"]
@@ -121,7 +121,7 @@
 			optional: true
 			tasks: [{ count: 1L, id: "6E03E1E4F36E669C", item: { count: 1, id: "create:track_station" }, type: "item" }, { count: 1L, id: "6E03819F61E94290", item: { count: 1, id: "create:controls" }, type: "item" }]
 			x: 5.0d
-			y: -8.0d
+			y: 3.0d
 		}
 		{
 			dependencies: ["6D03000000000001"]
@@ -130,8 +130,8 @@
 			id: "6D0300000000000C"
 			rewards: [{ id: "6F03D7E389878A36", type: "xp", xp: 40 }, { count: 2, id: "6F03B0F18E225862", item: { count: 1, id: "minecraft:golden_apple" }, type: "item" }]
 			tasks: [{ dimension: "minecraft:the_nether", id: "6E03CEABCD964D94", type: "dimension" }]
-			x: 2.5d
-			y: -2.0d
+			x: 2.0d
+			y: -1.0d
 		}
 		{
 			dependencies: ["6D0300000000000C"]
@@ -141,7 +141,7 @@
 			rewards: [{ id: "6F03CE1456B9E1B2", type: "xp", xp: 60 }]
 			tasks: [{ advancement: "thoughtworks:quest/read_note_03", criterion: "", icon: { count: 1, id: "thoughtworks:engineer_note_03" }, id: "6E037E6F0AC37B7F", type: "advancement" }]
 			x: 5.0d
-			y: -2.0d
+			y: -5.0d
 		}
 		{
 			dependencies: ["6D0300000000000D"]
@@ -152,8 +152,8 @@
 			shape: "square"
 			size: 1.5d
 			tasks: [{ entity: "thoughtworks:walking_crucible", id: "6E0312D2BA80F95A", type: "kill", value: 1L }, { count: 1L, id: "6E03E30E48889B0F", item: { count: 1, id: "thoughtworks:living_slag" }, type: "item" }]
-			x: 22.5d
-			y: -2.0d
+			x: 15.0d
+			y: -8.0d
 		}
 		{
 			dependencies: ["6D0300000000000D"]
@@ -164,8 +164,8 @@
 			shape: "square"
 			size: 1.5d
 			tasks: [{ entity: "thoughtworks:rod_boss", id: "6E0312D2BA802601", type: "kill", value: 1L }, { count: 1L, id: "6E03E30E48882602", item: { count: 1, id: "thoughtworks:rod_boss_core" }, type: "item" }]
-			x: 22.5d
-			y: -4.0d
+			x: 22.0d
+			y: -8.0d
 		}
 		{
 			dependencies: ["6D0300000000000D"]
@@ -176,8 +176,8 @@
 			optional: true
 			shape: "diamond"
 			tasks: [{ count: 1L, id: "6E03BB17149FF02D", item: { count: 1, id: "thoughtworks:sketch_quench_forge" }, type: "item" }]
-			x: 12.5d
-			y: 4.0d
+			x: 3.0d
+			y: -6.0d
 		}
 		{
 			dependencies: ["6D03000000000022"]
@@ -185,8 +185,8 @@
 			id: "6D03000000000031"
 			rewards: [{ id: "6F03C1A7E5500031", type: "xp", xp: 40 }]
 			tasks: [{ count: 1L, id: "6E03C1A7E5500031", item: { components: { "modular_machinery_reborn:machine": "thoughtworks:steel_press" }, count: 1, id: "modular_machinery_reborn:controller" }, match_components: "fuzzy", type: "item" }]
-			x: 15.0d
-			y: 2.0d
+			x: 13.0d
+			y: -3.0d
 		}
 		{
 			dependencies: ["6D03000000000031"]
@@ -195,8 +195,8 @@
 			id: "6D03000000000032"
 			rewards: [{ id: "6F03C1A7E5500032", type: "xp", xp: 80 }]
 			tasks: [{ count: 59L, id: "6E03C1A7E53200000000", item: { count: 1, id: "minecraft:polished_deepslate" }, type: "item" }, { count: 13L, id: "6E03C1A7E53200000001", item: { count: 1, id: "minecraft:waxed_cut_copper" }, type: "item" }, { count: 12L, id: "6E03C1A7E53200000002", item: { count: 1, id: "minecraft:smooth_stone" }, type: "item" }, { count: 12L, id: "6E03C1A7E53200000003", item: { count: 1, id: "minecraft:polished_deepslate_slab" }, type: "item" }, { count: 12L, id: "6E03C1A7E53200000004", item: { count: 1, id: "minecraft:shroomlight" }, type: "item" }, { count: 4L, id: "6E03C1A7E53200000005", item: { count: 1, id: "create:brass_block" }, type: "item" }, { count: 4L, id: "6E03C1A7E53200000006", item: { count: 1, id: "minecraft:waxed_cut_copper_slab" }, type: "item" }, { count: 1L, id: "6E03C1A7E53200000007", item: { count: 1, id: "modular_machinery_reborn:inputbus_normal" }, type: "item" }, { count: 1L, id: "6E03C1A7E53200000008", item: { count: 1, id: "modular_machinery_reborn:outputbus_normal" }, type: "item" }, { count: 1L, id: "6E03C1A7E53200000009", item: { count: 1, id: "modular_machinery_reborn:fluidinputhatch_normal" }, type: "item" }, { count: 1L, id: "6E03C1A7E5320000000A", item: { count: 1, id: "modular_machinery_reborn:energyinputhatch_normal" }, type: "item" }]
-			x: 17.5d
-			y: 2.0d
+			x: 16.0d
+			y: -3.0d
 		}
 		{
 			dependencies: ["6D03000000000013"]
@@ -205,7 +205,7 @@
 			rewards: [{ id: "6F037202FF85FBD9", type: "xp", xp: 40 }]
 			tasks: [{ count: 1L, id: "6E039F20E4BD766D", item: { components: { "modular_machinery_reborn:machine": "thoughtworks:quench_forge" }, count: 1, id: "modular_machinery_reborn:controller" }, match_components: "fuzzy", type: "item" }]
 			x: 22.5d
-			y: 2.0d
+			y: -3.0d
 		}
 		{
 			dependencies: ["6D03000000000011"]
@@ -214,8 +214,8 @@
 			id: "6D03000000000012"
 			rewards: [{ id: "6F03F08BABAE3A98", type: "xp", xp: 80 }]
 			tasks: [{ count: 99L, id: "6E03C1A7E51200000000", item: { count: 1, id: "minecraft:polished_blackstone_bricks" }, type: "item" }, { count: 71L, id: "6E03C1A7E51200000001", item: { count: 1, id: "minecraft:waxed_cut_copper" }, type: "item" }, { count: 35L, id: "6E03C1A7E51200000002", item: { count: 1, id: "create:brass_block" }, type: "item" }, { count: 16L, id: "6E03C1A7E51200000003", item: { count: 1, id: "minecraft:shroomlight" }, type: "item" }, { count: 4L, id: "6E03C1A7E51200000004", item: { count: 1, id: "minecraft:campfire" }, type: "item" }, { count: 4L, id: "6E03C1A7E51200000005", item: { count: 1, id: "minecraft:chain" }, type: "item" }, { count: 1L, id: "6E03C1A7E51200000006", item: { count: 1, id: "modular_machinery_reborn:inputbus_normal" }, type: "item" }, { count: 1L, id: "6E03C1A7E51200000007", item: { count: 1, id: "modular_machinery_reborn:fluidinputhatch_normal" }, type: "item" }, { count: 1L, id: "6E03C1A7E51200000008", item: { count: 1, id: "modular_machinery_reborn:energyinputhatch_normal" }, type: "item" }, { count: 1L, id: "6E03C1A7E51200000009", item: { count: 1, id: "modular_machinery_reborn:outputbus_normal" }, type: "item" }]
-			x: 25.0d
-			y: 2.0d
+			x: 24.5d
+			y: -3.0d
 		}
 		{
 			dependencies: ["6D03000000000032", "6D03000000000030", "6D03000000000009"]
@@ -227,7 +227,7 @@
 			size: 1.5d
 			tasks: [{ count: 1L, id: "6E0334B4B7C69DD6", item: { count: 1, id: "thoughtworks:steel_frame" }, type: "item" }]
 			x: 20.0d
-			y: 2.0d
+			y: -3.0d
 		}
 		{
 			dependencies: ["6D03000000000012", "6D0300000000000A", "6D03000000000016"]
@@ -238,8 +238,8 @@
 			shape: "gear"
 			size: 1.5d
 			tasks: [{ count: 1L, id: "6E034FC88D080FAF", item: { count: 1, id: "thoughtworks:forge_ring_03" }, type: "item" }]
-			x: 27.5d
-			y: 2.0d
+			x: 26.5d
+			y: -2.5d
 		}
 		{
 			dependencies: ["6D03000000000001"]
@@ -247,8 +247,8 @@
 			id: "6D03000000000015"
 			rewards: [{ id: "6F03D614BD0724C9", type: "xp", xp: 40 }, { count: 16, id: "6F03D3231219F118", item: { count: 1, id: "minecraft:lapis_lazuli" }, type: "item" }]
 			tasks: [{ count: 1L, id: "6E032420D53F381D", item: { count: 1, id: "forbidden_arcanus:arcane_crystal" }, type: "item" }]
-			x: 2.5d
-			y: 6.0d
+			x: 3.0d
+			y: 9.0d
 		}
 		{
 			dependencies: ["6D03000000000015"]
@@ -256,8 +256,8 @@
 			id: "6D03000000000016"
 			rewards: [{ id: "6F03E2F481D00D6C", type: "xp", xp: 40 }]
 			tasks: [{ count: 1L, id: "6E0351B5DFC24A3E", item: { count: 1, id: "forbidden_arcanus:arcane_crystal_dust" }, type: "item" }]
-			x: 5.0d
-			y: 6.0d
+			x: 25.0d
+			y: 10.0d
 		}
 		{
 			dependencies: ["6D03000000000001"]
@@ -265,8 +265,8 @@
 			id: "6D03000000000018"
 			rewards: [{ id: "6F03537A8509EFBB", type: "xp", xp: 40 }]
 			tasks: [{ count: 1L, id: "6E03A50AFDA91DC0", item: { count: 1, id: "botania:pure_daisy" }, type: "item" }]
-			x: 2.5d
-			y: 10.0d
+			x: 2.0d
+			y: 11.5d
 		}
 		{
 			dependencies: ["6D03000000000018"]
@@ -274,8 +274,8 @@
 			id: "6D03000000000019"
 			rewards: [{ id: "6F03C2B003C2880F", type: "xp", xp: 40 }]
 			tasks: [{ count: 1L, id: "6E0393D03F9F0737", item: { count: 1, id: "botania:mana_pool" }, type: "item" }]
-			x: 5.0d
-			y: 10.0d
+			x: 6.0d
+			y: 12.0d
 		}
 		{
 			dependencies: ["6D03000000000019"]
@@ -283,8 +283,8 @@
 			id: "6D0300000000001A"
 			rewards: [{ id: "6F037C6F773F2463", type: "xp", xp: 40 }]
 			tasks: [{ count: 1L, id: "6E03CD2D7763C4BD", item: { count: 1, id: "botania:manasteel_ingot" }, type: "item" }]
-			x: 7.5d
-			y: 10.0d
+			x: 11.0d
+			y: 12.0d
 		}
 		{
 			dependencies: ["6D0300000000001A", "6D03000000000016", "6D03000000000009"]
@@ -294,8 +294,8 @@
 			shape: "diamond"
 			size: 1.5d
 			tasks: [{ count: 1L, id: "6E03B46C98F9C7EF", item: { count: 1, id: "forbidden_arcanus:arcane_crystal_dust" }, type: "item" }, { count: 1L, id: "6E030CC8C65573BF", item: { count: 1, id: "botania:manasteel_ingot" }, type: "item" }, { count: 1L, id: "6E03F77ACFDE7E49", item: { count: 1, id: "thoughtworks:neural_circuit_basic" }, type: "item" }]
-			x: 22.5d
-			y: 6.0d
+			x: 27.5d
+			y: 11.5d
 		}
 		{
 			dependencies: ["6D03000000000001"]
@@ -303,8 +303,8 @@
 			id: "6D0300000000001C"
 			rewards: [{ id: "6F035D6196232ADF", type: "xp", xp: 40 }, { count: 32, id: "6F03CD24994C12A0", item: { count: 1, id: "minecraft:bone_meal" }, type: "item" }]
 			tasks: [{ count: 1L, id: "6E0358AF22D1407D", item: { count: 1, id: "mysticalagriculture:inferium_essence" }, type: "item" }]
-			x: 2.5d
-			y: 4.0d
+			x: 5.5d
+			y: 5.0d
 		}
 		{
 			dependencies: ["6D03000000000014", "6D0300000000000B", "6D0300000000000F", "6D03000000000026", "6D0300000000001B", "6D03000000000023", "6D03000000000025"]
@@ -315,8 +315,8 @@
 			shape: "gear"
 			size: 1.5d
 			tasks: [{ count: 1L, id: "6E03989C8F704755", item: { count: 1, id: "thoughtworks:cortex_steel" }, type: "item" }]
-			x: 25.0d
-			y: 0.0d
+			x: 32.0d
+			y: -5.0d
 		}
 		{
 			dependencies: ["6D0300000000000D"]
@@ -325,7 +325,7 @@
 			rewards: [{ id: "6F030F48658512D7", type: "xp", xp: 60 }]
 			tasks: [{ count: 1L, id: "6E03BE0975EE3B8E", item: { count: 1, id: "extendedcrafting:advanced_table" }, type: "item" }]
 			x: 10.0d
-			y: 0.0d
+			y: -3.0d
 		}
 		{
 			dependencies: ["6D0300000000001C"]
@@ -333,8 +333,8 @@
 			id: "6D03000000000023"
 			rewards: [{ id: "6F037DAD70650D37", type: "xp", xp: 40 }]
 			tasks: [{ count: 1L, id: "6E037750FB5087CE", item: { count: 1, id: "thoughtworks:study_lens" }, type: "item" }]
-			x: 3.0d
-			y: 3.0d
+			x: 27.0d
+			y: 7.5d
 		}
 		{
 			dependencies: ["6D0300000000001C"]
@@ -342,8 +342,8 @@
 			id: "6D03000000000024"
 			rewards: [{ id: "6F0308D717E37CD1", type: "xp", xp: 40 }]
 			tasks: [{ count: 1L, id: "6E035A7D34A758E6", item: { count: 1, id: "thoughtworks:cultivation_soil" }, type: "item" }]
-			x: 3.0d
-			y: 5.0d
+			x: 10.0d
+			y: 7.0d
 		}
 		{
 			dependencies: ["6D03000000000024", "6D03000000000009", "6D0300000000000A"]
@@ -351,8 +351,8 @@
 			id: "6D03000000000025"
 			rewards: [{ id: "6F037846F2E61FF9", type: "xp", xp: 60 }]
 			tasks: [{ count: 1L, id: "6E03FD2177F93EC7", item: { count: 1, id: "thoughtworks:cultivation_controller_1" }, type: "item" }]
-			x: 4.5d
-			y: 0.5d
+			x: 19.5d
+			y: 5.5d
 		}
 		{
 			dependencies: ["6D03000000000032"]
@@ -360,13 +360,40 @@
 			id: "6D03000000000030"
 			rewards: [{ id: "6F037962939C3731", type: "xp", xp: 60 }]
 			tasks: [{ count: 1L, id: "6E0327D7A8886642", item: { count: 1, id: "thoughtworks:tempered_plate" }, type: "item" }]
-			x: 20.0d
-			y: 4.0d
+			x: 18.0d
+			y: -4.5d
 		}
 	]
 	images: [
-		{ height: 2.4d, id: "6A030000000000B2", image: "thoughtworks:textures/quests/multiblocks/steel_press.png", rotation: 0.0d, width: 3.6d, x: 17.5d, y: 0.0d, hover: ["Steel Frame Press"] }
-		{ height: 2.4d, id: "6A030000000000B1", image: "thoughtworks:textures/quests/multiblocks/quench_forge.png", rotation: 0.0d, width: 3.6d, x: 25.0d, y: 4.5d, hover: ["Brann's Quench Forge"] }
-		{ height: 3.0d, id: "6A03000000000001", image: "thoughtworks:textures/quests/team_notes/ch03_brann_last.png", rotation: 4.0d, width: 4.0d, x: 6.5d, y: 3.5d, hover: ["Steel's nearly right. The heat down here doesn't burn, it drinks. If I don't come back up, the ratio's in my head and nowhere else, sorry. Tell Hazel she owes me a pie.", "— B."] }
+		{ height: 9.333d, id: "6A03000000000100", image: "thoughtworks:textures/quests/ch00/journal_grid.png", rotation: 0.0d, width: 9.333d, x: 1.0d, y: -12.0d, order: -10 }
+		{ height: 9.333d, id: "6A03000000000101", image: "thoughtworks:textures/quests/ch00/journal_grid.png", rotation: 0.0d, width: 9.333d, x: 1.0d, y: -4.0d, order: -10 }
+		{ height: 9.333d, id: "6A03000000000102", image: "thoughtworks:textures/quests/ch00/journal_grid.png", rotation: 0.0d, width: 9.333d, x: 1.0d, y: 4.0d, order: -10 }
+		{ height: 9.333d, id: "6A03000000000103", image: "thoughtworks:textures/quests/ch00/journal_grid.png", rotation: 0.0d, width: 9.333d, x: 1.0d, y: 12.0d, order: -10 }
+		{ height: 9.333d, id: "6A03000000000104", image: "thoughtworks:textures/quests/ch00/journal_grid.png", rotation: 0.0d, width: 9.333d, x: 9.0d, y: -12.0d, order: -10 }
+		{ height: 9.333d, id: "6A03000000000105", image: "thoughtworks:textures/quests/ch00/journal_grid.png", rotation: 0.0d, width: 9.333d, x: 9.0d, y: -4.0d, order: -10 }
+		{ height: 9.333d, id: "6A03000000000106", image: "thoughtworks:textures/quests/ch00/journal_grid.png", rotation: 0.0d, width: 9.333d, x: 9.0d, y: 4.0d, order: -10 }
+		{ height: 9.333d, id: "6A03000000000107", image: "thoughtworks:textures/quests/ch00/journal_grid.png", rotation: 0.0d, width: 9.333d, x: 9.0d, y: 12.0d, order: -10 }
+		{ height: 9.333d, id: "6A03000000000108", image: "thoughtworks:textures/quests/ch00/journal_grid.png", rotation: 0.0d, width: 9.333d, x: 17.0d, y: -12.0d, order: -10 }
+		{ height: 9.333d, id: "6A03000000000109", image: "thoughtworks:textures/quests/ch00/journal_grid.png", rotation: 0.0d, width: 9.333d, x: 17.0d, y: -4.0d, order: -10 }
+		{ height: 9.333d, id: "6A0300000000010A", image: "thoughtworks:textures/quests/ch00/journal_grid.png", rotation: 0.0d, width: 9.333d, x: 17.0d, y: 4.0d, order: -10 }
+		{ height: 9.333d, id: "6A0300000000010B", image: "thoughtworks:textures/quests/ch00/journal_grid.png", rotation: 0.0d, width: 9.333d, x: 17.0d, y: 12.0d, order: -10 }
+		{ height: 9.333d, id: "6A0300000000010C", image: "thoughtworks:textures/quests/ch00/journal_grid.png", rotation: 0.0d, width: 9.333d, x: 25.0d, y: -12.0d, order: -10 }
+		{ height: 9.333d, id: "6A0300000000010D", image: "thoughtworks:textures/quests/ch00/journal_grid.png", rotation: 0.0d, width: 9.333d, x: 25.0d, y: -4.0d, order: -10 }
+		{ height: 9.333d, id: "6A0300000000010E", image: "thoughtworks:textures/quests/ch00/journal_grid.png", rotation: 0.0d, width: 9.333d, x: 25.0d, y: 4.0d, order: -10 }
+		{ height: 9.333d, id: "6A0300000000010F", image: "thoughtworks:textures/quests/ch00/journal_grid.png", rotation: 0.0d, width: 9.333d, x: 25.0d, y: 12.0d, order: -10 }
+		{ height: 9.333d, id: "6A03000000000110", image: "thoughtworks:textures/quests/ch00/journal_grid.png", rotation: 0.0d, width: 9.333d, x: 33.0d, y: -12.0d, order: -10 }
+		{ height: 9.333d, id: "6A03000000000111", image: "thoughtworks:textures/quests/ch00/journal_grid.png", rotation: 0.0d, width: 9.333d, x: 33.0d, y: -4.0d, order: -10 }
+		{ height: 9.333d, id: "6A03000000000112", image: "thoughtworks:textures/quests/ch00/journal_grid.png", rotation: 0.0d, width: 9.333d, x: 33.0d, y: 4.0d, order: -10 }
+		{ height: 9.333d, id: "6A03000000000113", image: "thoughtworks:textures/quests/ch00/journal_grid.png", rotation: 0.0d, width: 9.333d, x: 33.0d, y: 12.0d, order: -10 }
+		{ height: 5.724d, id: "6A03000000000142", image: "thoughtworks:textures/quests/ch03/walking_crucible_sketch.png", rotation: 0.0d, width: 5.133d, x: 15.0d, y: -10.5d, order: -2 }
+		{ height: 6.08d, id: "6A03000000000144", image: "thoughtworks:textures/quests/ch03/conductor_sketch.png", rotation: 0.0d, width: 5.133d, x: 22.0d, y: -10.5d, order: -2 }
+		{ height: 7.405d, id: "6A03000000000146", image: "thoughtworks:textures/quests/ch03/quench_forge_sketch.png", rotation: 0.0d, width: 6.581d, x: 2.5d, y: -10.153d, order: -2 }
+		{ height: 3.287d, id: "6A03000000000147", image: "thoughtworks:textures/quests/ch03/steel_press_sketch.png", rotation: 0.0d, width: 3.987d, x: 14.5d, y: -1.153d, order: -2 }
+		{ height: 2.679d, id: "6A03000000000140", image: "thoughtworks:textures/quests/ch03/chapter_heading.png", rotation: 0.0d, width: 14.0d, x: 3.0d, y: -15.0d, order: -1 }
+		{ height: 1.712d, id: "6A03000000000141", image: "thoughtworks:textures/quests/ch03/bosses_heading.png", rotation: 0.0d, width: 7.0d, x: 18.5d, y: -14.5d, order: -1 }
+		{ height: 1.684d, id: "6A03000000000143", image: "thoughtworks:textures/quests/ch03/walking_crucible_quip.png", rotation: 0.0d, width: 6.533d, x: 15.0d, y: -6.1d, order: -1 }
+		{ height: 1.684d, id: "6A03000000000145", image: "thoughtworks:textures/quests/ch03/conductor_quip.png", rotation: 0.0d, width: 6.533d, x: 22.0d, y: -6.1d, order: -1 }
+		{ height: 2.141d, id: "6A03000000000148", image: "thoughtworks:textures/quests/ch03/margin_note.png", rotation: -3.0d, width: 8.167d, x: 29.0d, y: -12.0d, order: -1 }
+		{ height: 3.0d, id: "6A03000000000001", image: "thoughtworks:textures/quests/team_notes/ch03_brann_last.png", rotation: 4.0d, width: 4.0d, x: 9.0d, y: -10.0d, hover: ["Steel's nearly right. The heat down here doesn't burn, it drinks. If I don't come back up, the ratio's in my head and nowhere else, sorry. Tell Hazel she owes me a pie.", "— B."], order: 1 }
 	]
 }

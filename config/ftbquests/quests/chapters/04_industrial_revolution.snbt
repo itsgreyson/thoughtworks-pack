@@ -18,7 +18,7 @@
 			size: 1.5d
 			tasks: [{ id: "6E0472A978B0F1D6", type: "checkmark" }]
 			x: 0.0d
-			y: 0.0d
+			y: 2.0d
 		}
 		{
 			dependencies: ["6D04000000000001"]
@@ -26,8 +26,8 @@
 			id: "6D04000000000002"
 			rewards: [{ id: "6F04C77855D9DA2C", type: "xp", xp: 40 }, { count: 16, id: "6F0457278CF667FB", item: { count: 1, id: "minecraft:redstone" }, type: "item" }]
 			tasks: [{ count: 1L, id: "6E04A4D35B518E6C", item: { count: 1, id: "mekanism:metallurgic_infuser" }, type: "item" }]
-			x: 2.5d
-			y: -6.0d
+			x: 3.5d
+			y: 3.5d
 		}
 		{
 			dependencies: ["6D04000000000002"]
@@ -35,8 +35,8 @@
 			id: "6D04000000000003"
 			rewards: [{ id: "6F044873871617A0", type: "xp", xp: 40 }, { count: 6, id: "6F045BCA88E02A2B", item: { count: 1, id: "minecraft:experience_bottle" }, type: "item" }]
 			tasks: [{ count: 1L, id: "6E04E1C8CAFCEB4A", item: { count: 1, id: "mekanism:ingot_osmium" }, type: "item" }]
-			x: 5.0d
-			y: -6.0d
+			x: 6.5d
+			y: 1.5d
 		}
 		{
 			dependencies: ["6D04000000000003"]
@@ -44,8 +44,8 @@
 			id: "6D04000000000004"
 			rewards: [{ id: "6F04E4A847BD1176", type: "xp", xp: 40 }]
 			tasks: [{ count: 1L, id: "6E044BE204068D46", item: { count: 1, id: "mekanism:alloy_infused" }, type: "item" }]
-			x: 7.5d
-			y: -6.0d
+			x: 12.5d
+			y: 1.5d
 		}
 		{
 			dependencies: ["6D04000000000004"]
@@ -53,8 +53,8 @@
 			id: "6D04000000000005"
 			rewards: [{ id: "6F04E021F7565E98", type: "xp", xp: 40 }]
 			tasks: [{ count: 1L, id: "6E0426E50584371B", item: { count: 1, id: "mekanism:basic_control_circuit" }, type: "item" }, { count: 1L, id: "6E04DA921E2A0D4B", item: { count: 1, id: "mekanism:advanced_control_circuit" }, type: "item" }, { count: 1L, id: "6E04746E46422246", item: { count: 1, id: "mekanism:enrichment_chamber" }, type: "item" }]
-			x: 10.0d
-			y: -6.0d
+			x: 16.5d
+			y: 3.0d
 		}
 		{
 			dependencies: ["6D0400000000001E"]
@@ -63,7 +63,7 @@
 			rewards: [{ id: "6F0478540510EB3F", type: "xp", xp: 40 }, { count: 8, id: "6F042464F0CC514A", item: { count: 1, id: "modern_industrialization:rubber_sheet" }, type: "item" }]
 			tasks: [{ count: 1L, id: "6E047378E07DFCDF", item: { count: 1, id: "create_new_age:copper_circuit" }, type: "item" }]
 			x: 12.5d
-			y: -6.0d
+			y: -1.5d
 		}
 		{
 			dependencies: ["6D04000000000006"]
@@ -71,8 +71,8 @@
 			id: "6D04000000000007"
 			rewards: [{ id: "6F0404C91B4CC794", type: "xp", xp: 40 }, { count: 2, id: "6F04C35FF510B4A0", item: { count: 1, id: "oritech:machine_core_2" }, type: "item" }]
 			tasks: [{ count: 1L, id: "6E046BDFC8BC3CA1", item: { count: 1, id: "oritech:motor" }, type: "item" }]
-			x: 15.0d
-			y: -6.0d
+			x: 17.0d
+			y: -1.0d
 		}
 		{
 			dependencies: ["6D04000000000007", "6D04000000000005"]
@@ -81,8 +81,8 @@
 			id: "6D04000000000008"
 			rewards: [{ id: "6F045C12B1B9EDE6", type: "xp", xp: 40 }]
 			tasks: [{ count: 1L, id: "6E0413047825F47D", item: { count: 1, id: "thoughtworks:neural_circuit_advanced" }, type: "item" }]
-			x: 17.5d
-			y: -6.0d
+			x: 20.5d
+			y: 1.5d
 		}
 		{
 			dependencies: ["6D04000000000008"]
@@ -92,8 +92,8 @@
 			shape: "diamond"
 			size: 1.5d
 			tasks: [{ count: 1L, id: "6E04128E99D9AB87", item: { count: 1, id: "mekanism:alloy_infused" }, type: "item" }, { count: 1L, id: "6E047DCE95DDD8B7", item: { count: 1, id: "thoughtworks:empty_cortex" }, type: "item" }, { count: 1L, id: "6E04A1C36816546B", item: { count: 1, id: "thoughtworks:cortex_steel" }, type: "item" }]
-			x: 25.0d
-			y: -6.0d
+			x: 25.5d
+			y: 2.0d
 		}
 		{
 			dependencies: ["6D04000000000001"]
@@ -101,8 +101,8 @@
 			id: "6D0400000000000A"
 			rewards: [{ id: "6F0464F5C61A6E9C", type: "xp", xp: 40 }, { count: 4, id: "6F044E7C4224711A", item: { count: 1, id: "powah:dielectric_paste" }, type: "item" }]
 			tasks: [{ count: 1L, id: "6E0492DF0C9796E9", item: { count: 1, id: "oritech:fuel_generator_block" }, type: "item" }]
-			x: 2.5d
-			y: -4.0d
+			x: 3.0d
+			y: 8.5d
 		}
 		{
 			dependencies: ["6D0400000000000A", "6D04000000000005"]
@@ -110,8 +110,8 @@
 			id: "6D0400000000000B"
 			rewards: [{ id: "6F0408EF79D62FE8", type: "xp", xp: 40 }, { count: 8, id: "6F047CD4826D9323", item: { count: 1, id: "minecraft:quartz" }, type: "item" }]
 			tasks: [{ count: 1L, id: "6E0409B2156EB6B6", item: { count: 1, id: "envirotech_legacy:solar_cont_1" }, type: "item" }]
-			x: 5.0d
-			y: -4.0d
+			x: 12.5d
+			y: 8.0d
 		}
 		{
 			dependencies: ["6D0400000000000B"]
@@ -119,8 +119,8 @@
 			id: "6D0400000000000C"
 			rewards: [{ id: "6F04DFB821362848", type: "xp", xp: 40 }]
 			tasks: [{ count: 1L, id: "6E0419A5C55E201E", item: { count: 1, id: "thoughtworks:scrubber_controller" }, type: "item" }]
-			x: 7.5d
-			y: -4.0d
+			x: 14.5d
+			y: 9.0d
 		}
 		{
 			dependencies: ["6D0400000000000C"]
@@ -128,8 +128,8 @@
 			id: "6D0400000000000D"
 			rewards: [{ id: "6F0486B187C70BD4", type: "xp", xp: 40 }]
 			tasks: [{ count: 1L, id: "6E041C5E6B97B77E", item: { count: 1, id: "ironjetpacks:jetpack" }, type: "item" }]
-			x: 10.0d
-			y: -4.0d
+			x: 16.0d
+			y: 7.5d
 		}
 		{
 			dependencies: ["6D04000000000001"]
@@ -138,8 +138,8 @@
 			id: "6D0400000000000E"
 			rewards: [{ id: "6F04BC48FEB9FD00", type: "xp", xp: 60 }]
 			tasks: [{ advancement: "thoughtworks:quest/read_note_04", criterion: "", icon: { count: 1, id: "thoughtworks:engineer_note_04" }, id: "6E0425AF6F0352FD", type: "advancement" }]
-			x: 2.5d
-			y: -2.0d
+			x: 3.0d
+			y: -6.0d
 		}
 		{
 			dependencies: ["6D0400000000000E"]
@@ -150,8 +150,8 @@
 			shape: "square"
 			size: 1.5d
 			tasks: [{ entity: "thoughtworks:dynamo", id: "6E049C0E21364EE8", type: "kill", value: 1L }, { count: 1L, id: "6E040101CDE4CF71", item: { count: 1, id: "thoughtworks:dynamo_coil" }, type: "item" }]
-			x: 22.5d
-			y: -2.0d
+			x: 13.0d
+			y: -11.0d
 		}
 		{
 			dependencies: ["6D0400000000000E"]
@@ -162,8 +162,8 @@
 			shape: "square"
 			size: 1.5d
 			tasks: [{ entity: "thoughtworks:iron_jaw", id: "6E040A1B2C3D4E52", type: "kill", value: 1L }, { count: 1L, id: "6E040A1B2C3D4E53", item: { count: 1, id: "thoughtworks:iron_fang" }, type: "item" }]
-			x: 25.0d
-			y: -2.0d
+			x: 21.0d
+			y: -11.0d
 		}
 		{
 			dependencies: ["6D0400000000000E"]
@@ -175,7 +175,7 @@
 			shape: "diamond"
 			tasks: [{ count: 1L, id: "6E041456479932FD", item: { count: 1, id: "thoughtworks:sketch_assembly_hall" }, type: "item" }]
 			x: 5.0d
-			y: 4.5d
+			y: -8.0d
 		}
 		{
 			dependencies: ["6D0400000000000E"]
@@ -183,8 +183,8 @@
 			id: "6D04000000000011"
 			rewards: [{ id: "6F04239FA21788AE", type: "xp", xp: 40 }]
 			tasks: [{ count: 1L, id: "6E044E232848F713", item: { components: { "modular_machinery_reborn:machine": "thoughtworks:assembly_hall" }, count: 1, id: "modular_machinery_reborn:controller" }, match_components: "fuzzy", type: "item" }]
-			x: 7.5d
-			y: 2.0d
+			x: 10.5d
+			y: -6.0d
 		}
 		{
 			dependencies: ["6D04000000000011"]
@@ -193,8 +193,8 @@
 			id: "6D04000000000012"
 			rewards: [{ id: "6F047EBEF59D29A3", type: "xp", xp: 80 }]
 			tasks: [{ count: 20L, id: "6E04FACC3292CE7A", item: { count: 1, id: "mekanism:steel_casing" }, type: "item" }, { count: 65L, id: "6E04DDAF6815DC75", item: { count: 1, id: "minecraft:gray_concrete" }, type: "item" }, { count: 26L, id: "6E040DA8E6BF6B69", item: { count: 1, id: "chipped:hazard_yellow_concrete" }, type: "item" }, { count: 13L, id: "6E0433FC1A426AFC", item: { count: 1, id: "oritech:iron_plating_block" }, type: "item" }, { count: 41L, id: "6E04537953F0EA8F", item: { count: 1, id: "oritech:metal_girder_block" }, type: "item" }, { count: 6L, id: "6E0427A37207584B", item: { count: 1, id: "oritech:machine_frame_block" }, type: "item" }, { count: 6L, id: "6E0458EE26BB8FBD", item: { count: 1, id: "oritech:carbon_plating_block" }, type: "item" }, { count: 6L, id: "6E043B0BE25670E9", item: { count: 1, id: "oritech:metal_beam_block" }, type: "item" }, { count: 2L, id: "6E04F088E83C74E9", item: { count: 1, id: "modular_machinery_reborn:inputbus_normal" }, type: "item" }, { count: 1L, id: "6E0446EC55DF4ED6", item: { count: 1, id: "modular_machinery_reborn:outputbus_normal" }, type: "item" }, { count: 1L, id: "6E04FED3D18A252E", item: { count: 1, id: "modular_machinery_reborn:energyinputhatch_normal" }, type: "item" }]
-			x: 10.0d
-			y: 2.0d
+			x: 14.0d
+			y: -6.0d
 		}
 		{
 			dependencies: ["6D04000000000012", "6D04000000000030", "6D04000000000008"]
@@ -205,8 +205,8 @@
 			shape: "gear"
 			size: 1.5d
 			tasks: [{ count: 1L, id: "6E04AC965CFEB755", item: { count: 1, id: "thoughtworks:industrial_core" }, type: "item" }]
-			x: 12.5d
-			y: 2.0d
+			x: 20.5d
+			y: -4.5d
 		}
 		{
 			dependencies: ["6D04000000000025", "6D04000000000018"]
@@ -217,8 +217,8 @@
 			shape: "gear"
 			size: 1.5d
 			tasks: [{ count: 1L, id: "6E04DF84D5DAD119", item: { count: 1, id: "thoughtworks:forge_ring_04" }, type: "item" }]
-			x: 22.5d
-			y: 2.0d
+			x: 28.5d
+			y: -6.5d
 		}
 		{
 			dependencies: ["6D04000000000001"]
@@ -226,8 +226,8 @@
 			id: "6D04000000000015"
 			rewards: [{ id: "6F0413B9029659CC", type: "xp", xp: 40 }]
 			tasks: [{ count: 1L, id: "6E04C6234CA88DE6", item: { count: 1, id: "forbidden_arcanus:arcane_crystal" }, type: "item" }]
-			x: 2.5d
-			y: 6.0d
+			x: 4.5d
+			y: -2.5d
 		}
 		{
 			dependencies: ["6D04000000000015"]
@@ -235,8 +235,8 @@
 			id: "6D04000000000016"
 			rewards: [{ id: "6F04ADFA73AE4349", type: "xp", xp: 40 }]
 			tasks: [{ count: 1L, id: "6E041E4D921D1D1A", item: { count: 1, id: "forbidden_arcanus:mundabitur_dust" }, type: "item" }]
-			x: 5.0d
-			y: 6.0d
+			x: 7.5d
+			y: -3.0d
 		}
 		{
 			dependencies: ["6D04000000000016"]
@@ -245,8 +245,8 @@
 			rewards: [{ id: "6F03C7B9591E7E12", type: "xp", xp: 40 }]
 			optional: true
 			tasks: [{ count: 1L, id: "6E030BAF5797D34E", item: { count: 1, id: "forbidden_arcanus:darkstone_pedestal" }, type: "item" }]
-			x: 7.5d
-			y: 8.0d
+			x: 9.5d
+			y: -4.0d
 		}
 		{
 			dependencies: ["6D04000000000016"]
@@ -254,8 +254,8 @@
 			id: "6D04000000000017"
 			rewards: [{ id: "6F04F82EEBFC3512", type: "xp", xp: 40 }, { count: 16, id: "6F04A6A4EFDAC94C", item: { count: 1, id: "minecraft:lapis_lazuli" }, type: "item" }]
 			tasks: [{ count: 1L, id: "6E04B80536E6A904", item: { count: 1, id: "forbidden_arcanus:deorum_ingot" }, type: "item" }]
-			x: 7.5d
-			y: 6.0d
+			x: 14.5d
+			y: -3.0d
 		}
 		{
 			dependencies: ["6D04000000000017", "6D04000000000008"]
@@ -263,8 +263,8 @@
 			id: "6D04000000000018"
 			rewards: [{ id: "6F04B640F8BC3B1E", type: "xp", xp: 40 }]
 			tasks: [{ count: 1L, id: "6E04650997F914F5", item: { count: 1, id: "irons_spellbooks:uncommon_ink" }, type: "item" }]
-			x: 10.0d
-			y: 6.0d
+			x: 24.5d
+			y: -2.0d
 		}
 		{
 			dependencies: ["6D04000000000018"]
@@ -272,8 +272,8 @@
 			id: "6D04000000000019"
 			rewards: [{ id: "6F048CEC76E1FEEB", type: "xp", xp: 40 }]
 			tasks: [{ advancement: "thoughtworks:quest/recall_scroll", criterion: "reached", id: "6E0418A8D8697848", type: "advancement" }]
-			x: 10.0d
-			y: 8.0d
+			x: 26.0d
+			y: -0.5d
 		}
 		{
 			dependencies: ["6D04000000000018"]
@@ -283,8 +283,8 @@
 			shape: "diamond"
 			size: 1.5d
 			tasks: [{ count: 1L, id: "6E04EC9E891EC654", item: { count: 1, id: "forbidden_arcanus:deorum_ingot" }, type: "item" }, { count: 1L, id: "6E045A58C830A345", item: { count: 1, id: "irons_spellbooks:uncommon_ink" }, type: "item" }, { count: 1L, id: "6E048C6F780F6BBD", item: { count: 1, id: "thoughtworks:synaptic_alloy_plate" }, type: "item" }, { count: 1L, id: "6E0403BBE6F5E44C", item: { count: 1, id: "thoughtworks:neural_circuit_advanced" }, type: "item" }]
-			x: 22.5d
-			y: 6.0d
+			x: 28.5d
+			y: -4.5d
 		}
 		{
 			dependencies: ["6D04000000000001"]
@@ -292,8 +292,8 @@
 			id: "6D0400000000001B"
 			rewards: [{ id: "6F04423A38A055F8", type: "xp", xp: 40 }, { count: 32, id: "6F040DB9070812F7", item: { count: 1, id: "minecraft:bone_meal" }, type: "item" }]
 			tasks: [{ count: 1L, id: "6E043FAB2090DF8C", item: { count: 1, id: "mysticalagriculture:prudentium_essence" }, type: "item" }]
-			x: 2.5d
-			y: 4.0d
+			x: 8.5d
+			y: 12.5d
 		}
 		{
 			dependencies: ["6D04000000000009", "6D0400000000000F", "6D04000000000040", "6D04000000000014", "6D04000000000026", "6D04000000000005", "6D0400000000000D", "6D04000000000019", "6D0400000000001B", "6D04000000000024", "6D04000000000034"]
@@ -304,8 +304,8 @@
 			shape: "gear"
 			size: 1.5d
 			tasks: [{ count: 1L, id: "6E04B7EA20D38AAF", item: { count: 1, id: "thoughtworks:cortex_industrial" }, type: "item" }]
-			x: 25.0d
-			y: 0.0d
+			x: 34.0d
+			y: 3.0d
 		}
 		{
 			dependencies: ["6D04000000000003"]
@@ -313,8 +313,8 @@
 			id: "6D0400000000001C"
 			rewards: [{ id: "6F0486A23C03E157", type: "xp", xp: 40 }]
 			tasks: [{ count: 1L, id: "6E049560D7A2A8C5", item: { count: 1, id: "create_new_age:blank_circuit" }, type: "item" }]
-			x: 5.0d
-			y: -8.0d
+			x: 6.5d
+			y: -0.5d
 		}
 		{
 			dependencies: ["6D0400000000001C"]
@@ -322,8 +322,8 @@
 			id: "6D0400000000001D"
 			rewards: [{ id: "6F04D7DC5B24E130", type: "xp", xp: 40 }]
 			tasks: [{ count: 1L, id: "6E0439BC5BF4333F", item: { count: 1, id: "oritech:silicon" }, type: "item" }]
-			x: 7.5d
-			y: -8.0d
+			x: 8.5d
+			y: -0.5d
 		}
 		{
 			dependencies: ["6D0400000000001D"]
@@ -331,8 +331,8 @@
 			id: "6D0400000000001E"
 			rewards: [{ id: "6F04E818A363AC9B", type: "xp", xp: 40 }]
 			tasks: [{ count: 1L, id: "6E044B85CA8C2C1B", item: { count: 1, id: "create_new_age:copper_wire" }, type: "item" }]
-			x: 10.0d
-			y: -8.0d
+			x: 10.5d
+			y: -1.0d
 		}
 		{
 			dependencies: ["6D04000000000001", "6D04000000000008"]
@@ -340,8 +340,8 @@
 			id: "6D04000000000024"
 			rewards: [{ id: "6F04C456BBAD1816", type: "xp", xp: 60 }]
 			tasks: [{ count: 1L, id: "6E04653B1D218B78", item: { count: 1, id: "thoughtworks:cultivation_controller_2" }, type: "item" }]
-			x: 1.5d
-			y: 0.0d
+			x: 20.5d
+			y: 4.5d
 		}
 		{
 			dependencies: ["6D04000000000013"]
@@ -349,8 +349,8 @@
 			id: "6D04000000000025"
 			rewards: [{ id: "6F04753C4B7B1511", type: "xp", xp: 50 }]
 			tasks: [{ count: 1L, id: "6E04937E39EEC984", item: { count: 1, id: "hexerei:infused_fabric" }, type: "item" }]
-			x: 15.0d
-			y: 2.0d
+			x: 24.0d
+			y: -6.0d
 		}
 		{
 			dependencies: ["6D0400000000001A"]
@@ -358,8 +358,8 @@
 			id: "6D04000000000026"
 			rewards: [{ id: "6F04F76F3CE3B01E", type: "xp", xp: 50 }, { count: 8, id: "6F04A4CAA4AD1878", item: { count: 1, id: "minecraft:cooked_porkchop" }, type: "item" }]
 			tasks: [{ count: 1L, id: "6E045DFA4EDCB48B", item: { count: 1, id: "farmersdelight:shepherds_pie_block" }, type: "item" }]
-			x: 22.5d
-			y: 4.0d
+			x: 32.0d
+			y: -2.5d
 		}
 		{
 			dependencies: ["6D04000000000012", "6D04000000000007", "6D04000000000004"]
@@ -367,8 +367,8 @@
 			id: "6D04000000000030"
 			rewards: [{ id: "6F04773D4C87A803", type: "xp", xp: 60 }]
 			tasks: [{ count: 1L, id: "6E04179CCA5AA747", item: { count: 1, id: "thoughtworks:drive_unit" }, type: "item" }]
-			x: 12.5d
-			y: 4.0d
+			x: 17.0d
+			y: -4.0d
 		}
 		{
 			dependencies: ["6D0400000000000A"]
@@ -376,8 +376,8 @@
 			id: "6D04000000000031"
 			rewards: [{ id: "6F04344EDB81D627", type: "xp", xp: 40 }, { command: "/loot give {p} loot thoughtworks:gameplay/seep_map", elevate_perms: true, id: "6F0411EB40960570", permission_level: 2, silent: true, type: "command" }]
 			tasks: [{ count: 2L, id: "6E04190AE2D45517", item: { count: 1, id: "create:portable_fluid_interface" }, type: "item" }]
-			x: 12.5d
-			y: -3.0d
+			x: 7.0d
+			y: 14.0d
 		}
 		{
 			dependencies: ["6D04000000000031", "6D04000000000007"]
@@ -385,8 +385,8 @@
 			id: "6D04000000000032"
 			rewards: [{ id: "6F049B4E29D67E98", type: "xp", xp: 60 }]
 			tasks: [{ count: 1L, id: "6E045C13335E1F71", item: { count: 1, id: "thoughtworks:oil_derrick" }, type: "item" }]
-			x: 15.0d
-			y: -4.0d
+			x: 20.0d
+			y: 14.0d
 		}
 		{
 			dependencies: ["6D04000000000031"]
@@ -395,7 +395,7 @@
 			rewards: [{ id: "6F04082CECA4DDA5", type: "xp", xp: 60 }]
 			tasks: [{ count: 1L, id: "6E0477975A0AB763", item: { count: 1, id: "thoughtworks:settling_tower" }, type: "item" }, { count: 2L, id: "6E04C1A7E5330000", item: { count: 1, id: "thoughtworks:tower_outlet" }, type: "item" }, { count: 13L, id: "6E04C1A7E5330001", item: { count: 1, id: "minecraft:deepslate_bricks" }, type: "item" }, { count: 20L, id: "6E04C1A7E5330002", item: { count: 1, id: "minecraft:cut_copper" }, type: "item" }, { count: 24L, id: "6E04C1A7E5330003", item: { count: 1, id: "minecraft:glass" }, type: "item" }, { count: 4L, id: "6E04C1A7E5330004", item: { count: 1, id: "minecraft:yellow_terracotta" }, type: "item" }]
 			x: 15.0d
-			y: -2.0d
+			y: 17.0d
 		}
 		{
 			dependencies: ["6D04000000000032", "6D04000000000033"]
@@ -403,12 +403,46 @@
 			id: "6D04000000000034"
 			rewards: [{ id: "6F04B3F769FAC922", type: "xp", xp: 60 }]
 			tasks: [{ count: 1L, id: "6E04D663FA6A9BE9", item: { count: 1, id: "thoughtworks:tar_cake" }, type: "item" }]
-			x: 17.5d
-			y: -3.0d
+			x: 29.5d
+			y: 14.0d
 		}
 	]
 	images: [
-		{ height: 2.4d, id: "6A040000000000B1", image: "thoughtworks:textures/quests/multiblocks/assembly_hall.png", rotation: 0.0d, width: 3.6d, x: 11.5d, y: 0.0d, hover: ["Gideon's Assembly Hall"] }
-		{ height: 3.0d, id: "6A04000000000001", image: "thoughtworks:textures/quests/team_notes/ch04_cass_preflight.png", rotation: -4.0d, width: 4.0d, x: 14.5d, y: -8.5d, hover: ["PRE-FLIGHT (no rocket yet, details). [ ] fuel [ ] air [ ] convince E [x] jetpack works (mostly) [x] eyebrows (regrown) [ ] dragon (E says no)", "— C."] }
+		{ height: 9.333d, id: "6A04000000000100", image: "thoughtworks:textures/quests/ch00/journal_grid.png", rotation: 0.0d, width: 9.333d, x: 1.0d, y: -14.0d, order: -10 }
+		{ height: 9.333d, id: "6A04000000000101", image: "thoughtworks:textures/quests/ch00/journal_grid.png", rotation: 0.0d, width: 9.333d, x: 1.0d, y: -6.0d, order: -10 }
+		{ height: 9.333d, id: "6A04000000000102", image: "thoughtworks:textures/quests/ch00/journal_grid.png", rotation: 0.0d, width: 9.333d, x: 1.0d, y: 2.0d, order: -10 }
+		{ height: 9.333d, id: "6A04000000000103", image: "thoughtworks:textures/quests/ch00/journal_grid.png", rotation: 0.0d, width: 9.333d, x: 1.0d, y: 10.0d, order: -10 }
+		{ height: 9.333d, id: "6A04000000000104", image: "thoughtworks:textures/quests/ch00/journal_grid.png", rotation: 0.0d, width: 9.333d, x: 1.0d, y: 18.0d, order: -10 }
+		{ height: 9.333d, id: "6A04000000000105", image: "thoughtworks:textures/quests/ch00/journal_grid.png", rotation: 0.0d, width: 9.333d, x: 9.0d, y: -14.0d, order: -10 }
+		{ height: 9.333d, id: "6A04000000000106", image: "thoughtworks:textures/quests/ch00/journal_grid.png", rotation: 0.0d, width: 9.333d, x: 9.0d, y: -6.0d, order: -10 }
+		{ height: 9.333d, id: "6A04000000000107", image: "thoughtworks:textures/quests/ch00/journal_grid.png", rotation: 0.0d, width: 9.333d, x: 9.0d, y: 2.0d, order: -10 }
+		{ height: 9.333d, id: "6A04000000000108", image: "thoughtworks:textures/quests/ch00/journal_grid.png", rotation: 0.0d, width: 9.333d, x: 9.0d, y: 10.0d, order: -10 }
+		{ height: 9.333d, id: "6A04000000000109", image: "thoughtworks:textures/quests/ch00/journal_grid.png", rotation: 0.0d, width: 9.333d, x: 9.0d, y: 18.0d, order: -10 }
+		{ height: 9.333d, id: "6A0400000000010A", image: "thoughtworks:textures/quests/ch00/journal_grid.png", rotation: 0.0d, width: 9.333d, x: 17.0d, y: -14.0d, order: -10 }
+		{ height: 9.333d, id: "6A0400000000010B", image: "thoughtworks:textures/quests/ch00/journal_grid.png", rotation: 0.0d, width: 9.333d, x: 17.0d, y: -6.0d, order: -10 }
+		{ height: 9.333d, id: "6A0400000000010C", image: "thoughtworks:textures/quests/ch00/journal_grid.png", rotation: 0.0d, width: 9.333d, x: 17.0d, y: 2.0d, order: -10 }
+		{ height: 9.333d, id: "6A0400000000010D", image: "thoughtworks:textures/quests/ch00/journal_grid.png", rotation: 0.0d, width: 9.333d, x: 17.0d, y: 10.0d, order: -10 }
+		{ height: 9.333d, id: "6A0400000000010E", image: "thoughtworks:textures/quests/ch00/journal_grid.png", rotation: 0.0d, width: 9.333d, x: 17.0d, y: 18.0d, order: -10 }
+		{ height: 9.333d, id: "6A0400000000010F", image: "thoughtworks:textures/quests/ch00/journal_grid.png", rotation: 0.0d, width: 9.333d, x: 25.0d, y: -14.0d, order: -10 }
+		{ height: 9.333d, id: "6A04000000000110", image: "thoughtworks:textures/quests/ch00/journal_grid.png", rotation: 0.0d, width: 9.333d, x: 25.0d, y: -6.0d, order: -10 }
+		{ height: 9.333d, id: "6A04000000000111", image: "thoughtworks:textures/quests/ch00/journal_grid.png", rotation: 0.0d, width: 9.333d, x: 25.0d, y: 2.0d, order: -10 }
+		{ height: 9.333d, id: "6A04000000000112", image: "thoughtworks:textures/quests/ch00/journal_grid.png", rotation: 0.0d, width: 9.333d, x: 25.0d, y: 10.0d, order: -10 }
+		{ height: 9.333d, id: "6A04000000000113", image: "thoughtworks:textures/quests/ch00/journal_grid.png", rotation: 0.0d, width: 9.333d, x: 25.0d, y: 18.0d, order: -10 }
+		{ height: 9.333d, id: "6A04000000000114", image: "thoughtworks:textures/quests/ch00/journal_grid.png", rotation: 0.0d, width: 9.333d, x: 33.0d, y: -14.0d, order: -10 }
+		{ height: 9.333d, id: "6A04000000000115", image: "thoughtworks:textures/quests/ch00/journal_grid.png", rotation: 0.0d, width: 9.333d, x: 33.0d, y: -6.0d, order: -10 }
+		{ height: 9.333d, id: "6A04000000000116", image: "thoughtworks:textures/quests/ch00/journal_grid.png", rotation: 0.0d, width: 9.333d, x: 33.0d, y: 2.0d, order: -10 }
+		{ height: 9.333d, id: "6A04000000000117", image: "thoughtworks:textures/quests/ch00/journal_grid.png", rotation: 0.0d, width: 9.333d, x: 33.0d, y: 10.0d, order: -10 }
+		{ height: 9.333d, id: "6A04000000000118", image: "thoughtworks:textures/quests/ch00/journal_grid.png", rotation: 0.0d, width: 9.333d, x: 33.0d, y: 18.0d, order: -10 }
+		{ height: 5.099d, id: "6A04000000000142", image: "thoughtworks:textures/quests/ch04/dynamo_sketch.png", rotation: 0.0d, width: 6.067d, x: 13.0d, y: -13.2d, order: -2 }
+		{ height: 4.516d, id: "6A04000000000144", image: "thoughtworks:textures/quests/ch04/iron_jaw_sketch.png", rotation: 0.0d, width: 7.933d, x: 21.0d, y: -13.05d, order: -2 }
+		{ height: 6.238d, id: "6A04000000000146", image: "thoughtworks:textures/quests/ch04/assembly_hall_sketch.png", rotation: 0.0d, width: 6.417d, x: 3.0d, y: -11.253d, order: -2 }
+		{ height: 6.664d, id: "6A04000000000147", image: "thoughtworks:textures/quests/ch04/coil_tank_sketch.png", rotation: 0.0d, width: 3.96d, x: 10.5d, y: 18.247d, order: -2 }
+		{ height: 4.625d, id: "6A04000000000148", image: "thoughtworks:textures/quests/ch04/scrubber_sketch.png", rotation: 0.0d, width: 4.529d, x: 14.5d, y: 11.747d, order: -2 }
+		{ height: 2.679d, id: "6A04000000000140", image: "thoughtworks:textures/quests/ch04/chapter_heading.png", rotation: 0.0d, width: 14.0d, x: 3.0d, y: -16.5d, order: -1 }
+		{ height: 1.712d, id: "6A04000000000141", image: "thoughtworks:textures/quests/ch04/bosses_heading.png", rotation: 0.0d, width: 7.0d, x: 17.0d, y: -17.0d, order: -1 }
+		{ height: 1.684d, id: "6A04000000000143", image: "thoughtworks:textures/quests/ch04/dynamo_quip.png", rotation: 0.0d, width: 6.533d, x: 13.0d, y: -9.1d, order: -1 }
+		{ height: 1.684d, id: "6A04000000000145", image: "thoughtworks:textures/quests/ch04/iron_jaw_quip.png", rotation: 0.0d, width: 6.533d, x: 21.0d, y: -9.1d, order: -1 }
+		{ height: 2.141d, id: "6A04000000000149", image: "thoughtworks:textures/quests/ch04/margin_note.png", rotation: -3.0d, width: 8.167d, x: 30.0d, y: -13.5d, order: -1 }
+		{ height: 3.0d, id: "6A04000000000001", image: "thoughtworks:textures/quests/team_notes/ch04_cass_preflight.png", rotation: -4.0d, width: 4.0d, x: 26.0d, y: 10.5d, hover: ["PRE-FLIGHT (no rocket yet, details). [ ] fuel [ ] air [ ] convince E [x] jetpack works (mostly) [x] eyebrows (regrown) [ ] dragon (E says no)", "— C."], order: 1 }
 	]
 }

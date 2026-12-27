@@ -124,7 +124,7 @@ hash = "5c455a9b78fdc0d7bcf4b457bbe8ffd39549c25c16c177d054bf8ea6526a4209"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/01_cogs_and_candles.snbt"
-hash = "5cfdda3ba3bad24510ee4579b4281b8e3e048ded79e7ff0403a4ff9d37a65061"
+hash = "897ab09e074f0afe5cdf65339fea448ac142d760bc82b06723dcba539b1ff3c6"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/02_arcane_awakening.snbt"
@@ -132,11 +132,11 @@ hash = "60e86077606b5444195a9c322454629fcc9c3c4b482678cea3eee2b3a09f9480"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/03_steel_and_sparks.snbt"
-hash = "b7ab36186d8b715c22397c6ad4bf806017fa89b66ad16a1375e48380e7eab04d"
+hash = "495aaae4158300a813c70f4f8dd777f6ef847164373a3d2f98744d60ec232cfb"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/04_industrial_revolution.snbt"
-hash = "0c058da458a52a4eb84b0fdaf2d5d161cf6f3afe5e0373f55c03cabd3b15154d"
+hash = "4463e7fe63db7c0b4dc795cc7412d2f4545d9303df4d51dde57b1e22d09b43f4"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/s1_kitchen.snbt"
@@ -606,6 +606,10 @@ file = "kubejs/assets/thoughtworks/textures/quests/ch00/line.png"
 hash = "8cce60052e08828a3bafc5a74665510101e25ccfd1544950762385a0c94ce9dc"
 
 [[files]]
+file = "kubejs/assets/thoughtworks/textures/quests/ch01/bosses_heading.png"
+hash = "725c37ee96882c586d3c385c53a382fdb5a0bb7ae554a2f42409f73e2efd540f"
+
+[[files]]
 file = "kubejs/assets/thoughtworks/textures/quests/ch01/cauldron_sketch.png"
 hash = "d02225b5e7be28719ad3919164b51eb0ef908a21ff72da0b8babbd32ba1737c3"
 
@@ -614,12 +618,28 @@ file = "kubejs/assets/thoughtworks/textures/quests/ch01/chapter_heading.png"
 hash = "88419e165e577ae4297e35d5067e9a01aeea8d50af90fc06fa272296b751990d"
 
 [[files]]
+file = "kubejs/assets/thoughtworks/textures/quests/ch01/feverwomb_quip.png"
+hash = "1972c9f014b9cc662b7e56222f585daf9056ac13140d810428798d0338ead1a5"
+
+[[files]]
+file = "kubejs/assets/thoughtworks/textures/quests/ch01/feverwomb_sketch.png"
+hash = "18422e588f95bef8cada08e6b24891eb0e99a445a812d8df102d646d8ddcc8e3"
+
+[[files]]
 file = "kubejs/assets/thoughtworks/textures/quests/ch01/margin_note.png"
 hash = "f903080d60dce8d4838267f11f77ad1001aa7c7eb19f7b189e310bac41dc7843"
 
 [[files]]
 file = "kubejs/assets/thoughtworks/textures/quests/ch01/ring_cradle_sketch.png"
 hash = "1eca1edbe362e1998333ddea306757f79c780ec2aed51fe10c51092b09546795"
+
+[[files]]
+file = "kubejs/assets/thoughtworks/textures/quests/ch01/sentinel_quip.png"
+hash = "7870257c517bb717c8bd313a92ae88a61a6cef44d2ca0484c69eb9d87efef896"
+
+[[files]]
+file = "kubejs/assets/thoughtworks/textures/quests/ch01/sentinel_sketch.png"
+hash = "64b772a2eaf11ca40745bade5a1322beffcb8b075b4ecd8e7773c16ae299672b"
 
 [[files]]
 file = "kubejs/assets/thoughtworks/textures/quests/ch01/water_wheel_sketch.png"
@@ -660,6 +680,82 @@ hash = "4c5123a91ce95036660a6a8db9d3ac9faf9eaa3351e3514b68268f7e78d7f125"
 [[files]]
 file = "kubejs/assets/thoughtworks/textures/quests/ch02/thornback_sketch.png"
 hash = "114680e485124210b0d493bf4a9d7ee0a27f2921c3b263d1e5683b225868444d"
+
+[[files]]
+file = "kubejs/assets/thoughtworks/textures/quests/ch03/bosses_heading.png"
+hash = "725c37ee96882c586d3c385c53a382fdb5a0bb7ae554a2f42409f73e2efd540f"
+
+[[files]]
+file = "kubejs/assets/thoughtworks/textures/quests/ch03/chapter_heading.png"
+hash = "17e1135b5128cc4c9f48d42ceab7d33fb15c6271bafba885a3dac7cf39cb5285"
+
+[[files]]
+file = "kubejs/assets/thoughtworks/textures/quests/ch03/conductor_quip.png"
+hash = "40eb7c67da89b2b6439689b8b2b8dd92156ba5e9fe19857261d6e91323530b5b"
+
+[[files]]
+file = "kubejs/assets/thoughtworks/textures/quests/ch03/conductor_sketch.png"
+hash = "bb9ecbe0296c16bfc133b6480c2f409a48d27a4dbabcdd903a8bf78b339f1c00"
+
+[[files]]
+file = "kubejs/assets/thoughtworks/textures/quests/ch03/margin_note.png"
+hash = "da016a0e88310a5c9e0ef355513b47f047e47d91f3efeac3ce05cc2a24f640c4"
+
+[[files]]
+file = "kubejs/assets/thoughtworks/textures/quests/ch03/quench_forge_sketch.png"
+hash = "d9bd864f85e65ae7b2d242d7411ed8a22fc6a4d2d25bb8be15dd4623e9c383f0"
+
+[[files]]
+file = "kubejs/assets/thoughtworks/textures/quests/ch03/steel_press_sketch.png"
+hash = "7bfa62efbead37992ff866fb79f5269b01f37e32861f4958baf24257634fcabf"
+
+[[files]]
+file = "kubejs/assets/thoughtworks/textures/quests/ch03/walking_crucible_quip.png"
+hash = "ad2ff8949126a07bd5eb5889c31d4033f1c567fa49c59e190b868e573d15d0a0"
+
+[[files]]
+file = "kubejs/assets/thoughtworks/textures/quests/ch03/walking_crucible_sketch.png"
+hash = "9dc850f63274068cc054ac680fc56d0cf1c86ee3c9c404a13c41034505c9ea18"
+
+[[files]]
+file = "kubejs/assets/thoughtworks/textures/quests/ch04/assembly_hall_sketch.png"
+hash = "db1dacc3f38515461214080c7e1d862290743e0d15f5a35e6213f86200d87a11"
+
+[[files]]
+file = "kubejs/assets/thoughtworks/textures/quests/ch04/bosses_heading.png"
+hash = "725c37ee96882c586d3c385c53a382fdb5a0bb7ae554a2f42409f73e2efd540f"
+
+[[files]]
+file = "kubejs/assets/thoughtworks/textures/quests/ch04/chapter_heading.png"
+hash = "cff46f3245517882638e715d76f7143e2e65a0b26e43fc3f937f418990fa73d7"
+
+[[files]]
+file = "kubejs/assets/thoughtworks/textures/quests/ch04/coil_tank_sketch.png"
+hash = "c56792cb02880d0d5fb2b37adc61a280ec511b0c140143983682397804d8ad28"
+
+[[files]]
+file = "kubejs/assets/thoughtworks/textures/quests/ch04/dynamo_quip.png"
+hash = "09d260b4ac0df2d180f4968e6464471bdcb1ad97fc0800a2c38f538e0de90509"
+
+[[files]]
+file = "kubejs/assets/thoughtworks/textures/quests/ch04/dynamo_sketch.png"
+hash = "bd76357af76a46c48122da990a82dd2dd78e26bc3f450cf5c8ebc9dbff291cbc"
+
+[[files]]
+file = "kubejs/assets/thoughtworks/textures/quests/ch04/iron_jaw_quip.png"
+hash = "6553976eaf6e368ba76683f8666ba297632acedf6eb3c42973a49a4eb3cf0878"
+
+[[files]]
+file = "kubejs/assets/thoughtworks/textures/quests/ch04/iron_jaw_sketch.png"
+hash = "ac3262367ce459d605c47280fe6653ea308a9367a402af1b0920a8ce4c5c245f"
+
+[[files]]
+file = "kubejs/assets/thoughtworks/textures/quests/ch04/margin_note.png"
+hash = "ef66ba21a8537860ec4651c3f046c639e024b67125201d33f0acd00ce56d9890"
+
+[[files]]
+file = "kubejs/assets/thoughtworks/textures/quests/ch04/scrubber_sketch.png"
+hash = "2c3ae82e491ebc43431fd66c6931888ea603151bf4c14d538a1ebb58e7e7d97a"
 
 [[files]]
 file = "kubejs/assets/thoughtworks/textures/quests/multiblocks/assembly_hall.png"

@@ -5,6 +5,11 @@ pack update; "reload" entries are live without one unless they say so. Times are
 
 On every deploy: add the entry here, update ROADMAP.md ("coming next") and FEATURES.md if a headline feature changed, then run `python3 tools/site/build_updates.py` and ship `deploy/site/updates.html` to the website (tw.greyson.cc/updates).
 
+## 2026-12-27 00:46 UTC · reload · New quest page art for chapters 1, 3 and 4
+
+- Chapters 1, 3 and 4 now have the journal look, with boss and machine sketches. Quests moved around but none changed.
+- Update your pack and relaunch to see the art.
+
 ## 2026-12-26 23:55 UTC · restart · core 0.1.126 · The engineer's cache gets its own look
 
 - The engineer's cache in the ruined lab is now a copper strongbox and sits in front of the Forge (newly placed labs only).
