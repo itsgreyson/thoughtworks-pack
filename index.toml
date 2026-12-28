@@ -136,7 +136,7 @@ hash = "03232f4db03890e523fcd6cb3ca1bbb1fdb67b0e875bd8a7f47b96145e3e2eb7"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/04_industrial_revolution.snbt"
-hash = "0fca0eea8197af77223534950543edde4942cb1845f07c131363a7e25e54bfc6"
+hash = "fa5e0cc4f99a52e2d5793769cb16509afc525ead43bb4cf51b2fd079affba28a"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/s1_kitchen.snbt"
@@ -160,7 +160,7 @@ hash = "4c79be07014b3b3d3384822724bcd1cc6b79cb8fb824a99271187845064101cb"
 
 [[files]]
 file = "config/ftbquests/quests/lang/en_us.snbt"
-hash = "706fe776a283c9cb1d70df42a0c33eee5ce91b6f09de5b062e5b54f08fd2a857"
+hash = "71654482a5a1e94647957de67538fa1528213ab583d0ffd8b8c11937b8fe0a95"
 
 [[files]]
 file = "config/iceandfire/iaf-client.json"
@@ -824,6 +824,22 @@ hash = "ac3262367ce459d605c47280fe6653ea308a9367a402af1b0920a8ce4c5c245f"
 [[files]]
 file = "kubejs/assets/thoughtworks/textures/quests/ch04/margin_note.png"
 hash = "ef66ba21a8537860ec4651c3f046c639e024b67125201d33f0acd00ce56d9890"
+
+[[files]]
+file = "kubejs/assets/thoughtworks/textures/quests/ch04/quest_boss_compass.png"
+hash = "73bedfa03ac1e16ab0d8db6d5e406165c1232635b38b608fe5d2673a9bc6a46a"
+
+[[files]]
+file = "kubejs/assets/thoughtworks/textures/quests/ch04/quest_rails.png"
+hash = "5b1c550ef7efbed34a092891b33aaab8df38c0ff684a194d294e867e038165e2"
+
+[[files]]
+file = "kubejs/assets/thoughtworks/textures/quests/ch04/quest_steel_casing.png"
+hash = "6d78ef01ae9e8298e1d09724d3e29cce37acfe304b70c9126731d4dda31e9d67"
+
+[[files]]
+file = "kubejs/assets/thoughtworks/textures/quests/ch04/quest_wired_tube.png"
+hash = "3546bc10a08d79cf63661e36066c54c6666df0cb80ec31cef9c6c32c3a1c98e6"
 
 [[files]]
 file = "kubejs/assets/thoughtworks/textures/quests/ch04/scrubber_sketch.png"

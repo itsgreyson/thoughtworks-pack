@@ -5,6 +5,10 @@ pack update; "reload" entries are live without one unless they say so. Times are
 
 On every deploy: add the entry here, update ROADMAP.md ("coming next") and FEATURES.md if a headline feature changed, then run `python3 tools/site/build_updates.py` and ship `deploy/site/updates.html` to the website (tw.greyson.cc/updates).
 
+## 2026-12-28 16:36 UTC · reload · Chapter 4 quest icons
+
+- The four new chapter 4 quests have their own icons, and two crew lines were rewritten. Restart your game to see the icons.
+
 ## 2026-12-28 15:37 UTC · restart · core 0.1.133 · The Attuner's crystals
 
 - The Attuner's staff is now a set of crystals, with new spell looks and sounds. Hand gestures are still placeholders.

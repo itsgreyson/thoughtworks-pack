@@ -11,6 +11,7 @@
 		{
 			dependencies: ["6D04000000000003"]
 			hide_until_deps_visible: true
+			icon: { components: { "ftbquests:icon": "thoughtworks:textures/quests/ch04/quest_steel_casing.png" }, count: 1, id: "ftbquests:custom_icon" }
 			id: "6D04000000000041"
 			rewards: [{ id: "6F04000000000041", type: "xp", xp: 40 }]
 			tasks: [{ count: 1L, id: "6E04000000000410", item: { count: 1, id: "mekanism:steel_casing" }, type: "item" }]
@@ -20,6 +21,7 @@
 		{
 			dependencies: ["6D04000000000002"]
 			hide_until_deps_visible: true
+			icon: { components: { "ftbquests:icon": "thoughtworks:textures/quests/ch04/quest_wired_tube.png" }, count: 1, id: "ftbquests:custom_icon" }
 			id: "6D04000000000042"
 			rewards: [{ id: "6F04000000000042", type: "xp", xp: 40 }]
 			tasks: [{ count: 1L, id: "6E04000000000420", item: { count: 1, id: "thoughtworks:wired_tube" }, type: "item" }]
@@ -29,6 +31,7 @@
 		{
 			dependencies: ["6D04000000000008", "6D0400000000000E"]
 			hide_until_deps_visible: true
+			icon: { components: { "ftbquests:icon": "thoughtworks:textures/quests/ch04/quest_boss_compass.png" }, count: 1, id: "ftbquests:custom_icon" }
 			id: "6D04000000000043"
 			rewards: [{ id: "6F04000000000043", type: "xp", xp: 40 }]
 			tasks: [{ count: 1L, id: "6E04000000000430", item: { count: 1, id: "thoughtworks:boss_compass_4" }, type: "item" }]
@@ -38,6 +41,7 @@
 		{
 			dependencies: ["6D04000000000031"]
 			hide_until_deps_visible: true
+			icon: { components: { "ftbquests:icon": "thoughtworks:textures/quests/ch04/quest_rails.png" }, count: 1, id: "ftbquests:custom_icon" }
 			id: "6D04000000000044"
 			rewards: [{ id: "6F04000000000044", type: "xp", xp: 40 }]
 			tasks: [{ count: 1L, id: "6E04000000000440", item: { count: 1, id: "create:track" }, type: "item" }, { count: 1L, id: "6E04000000000441", item: { count: 1, id: "create:track_station" }, type: "item" }, { count: 1L, id: "6E04000000000442", item: { count: 1, id: "create:controls" }, type: "item" }]
