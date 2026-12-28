@@ -5,6 +5,11 @@ pack update; "reload" entries are live without one unless they say so. Times are
 
 On every deploy: add the entry here, update ROADMAP.md ("coming next") and FEATURES.md if a headline feature changed, then run `python3 tools/site/build_updates.py` and ship `deploy/site/updates.html` to the website (tw.greyson.cc/updates).
 
+## 2026-12-28 09:18 UTC · restart · core 0.1.132 · Hippocampus crash fix
+
+- A wild hippocampus in cramped water could crash the server. It can't any more.
+- Restart your game before joining so you have the new version.
+
 ## 2026-12-28 05:16 UTC · reload · Build orders in JEI
 
 - JEI now lists the build order for the Advanced Neural Circuit and Source Relay. NuclearCraft can no longer make Infused Alloy.
