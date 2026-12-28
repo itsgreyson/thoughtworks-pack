@@ -5,6 +5,12 @@ pack update; "reload" entries are live without one unless they say so. Times are
 
 On every deploy: add the entry here, update ROADMAP.md ("coming next") and FEATURES.md if a headline feature changed, then run `python3 tools/site/build_updates.py` and ship `deploy/site/updates.html` to the website (tw.greyson.cc/updates).
 
+## 2026-12-28 15:37 UTC · restart · core 0.1.133 · The Attuner's crystals
+
+- The Attuner's staff is now a set of crystals, with new spell looks and sounds. Hand gestures are still placeholders.
+- Spells now leave your hands partway through the gesture, and the fireball flies slower.
+- Restart your game before joining so you have the new version.
+
 ## 2026-12-28 14:57 UTC · reload · Harder chapter 4 bosses
 
 - The Dynamo and Iron Jaw hit much harder. Bring your class gear.
