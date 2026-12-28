@@ -1,0 +1,9 @@
+{
+  "_doc": "Iron Jaw's own numbers: the fight was tested at 480 HP. Its damage is set in thoughtworks-ironjaw.toml; the damage value here multiplies every hit on top of that (Greyson 2026-12-28: iron armor should not win).",
+  "entities": {
+    "thoughtworks:iron_jaw": {
+      "hp": 480,
+      "damage": 3.5
+    }
+  }
+}

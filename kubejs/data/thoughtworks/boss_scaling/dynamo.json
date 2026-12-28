@@ -1,0 +1,9 @@
+{
+  "_doc": "The Dynamo's own numbers. An entity entry wins over the chapter's, whatever order the files load in. Its damage is set in thoughtworks-dynamo.toml; the damage value here multiplies every hit on top of that (Greyson 2026-12-28: iron armor should not win).",
+  "entities": {
+    "thoughtworks:dynamo": {
+      "hp": 400,
+      "damage": 2.5
+    }
+  }
+}

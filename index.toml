@@ -4530,6 +4530,14 @@ file = "kubejs/data/thoughtworks/boss_scaling/default.json"
 hash = "3370206e59569f41ffe27bb763a6ae200932e21302b432ada6d679836e63a4c1"
 
 [[files]]
+file = "kubejs/data/thoughtworks/boss_scaling/dynamo.json"
+hash = "07aedd635e9683f9ea38bce5712482f4e31bbbe06c00d8789ff615feb8448d35"
+
+[[files]]
+file = "kubejs/data/thoughtworks/boss_scaling/iron_jaw.json"
+hash = "01644b3496973270a49e2f0f62c62487ce46468475a373bea51f473ec4ab6d08"
+
+[[files]]
 file = "kubejs/data/thoughtworks/curios/entities/regalia.json"
 hash = "59351659533da090366c3fa9a668f0f09c8413983605b52802275eb716d8d80f"
 

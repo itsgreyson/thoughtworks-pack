@@ -5,6 +5,10 @@ pack update; "reload" entries are live without one unless they say so. Times are
 
 On every deploy: add the entry here, update ROADMAP.md ("coming next") and FEATURES.md if a headline feature changed, then run `python3 tools/site/build_updates.py` and ship `deploy/site/updates.html` to the website (tw.greyson.cc/updates).
 
+## 2026-12-28 14:57 UTC · reload · Harder chapter 4 bosses
+
+- The Dynamo and Iron Jaw hit much harder. Bring your class gear.
+
 ## 2026-12-28 11:34 UTC · reload · Chapter 4 small fixes
 
 - The filled oil map now keeps the name "Seep Survey Map".
