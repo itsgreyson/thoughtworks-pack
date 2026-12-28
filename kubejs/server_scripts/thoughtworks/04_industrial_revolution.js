@@ -58,6 +58,8 @@ ServerEvents.recipes(event => {
     event.remove({ id: 'mekanism:control_circuit/basic' })
     event.remove({ id: 'oritech:atomicforge/compat/mekanism/basic_control_circuit' })
     event.remove({ id: 'nuclearcraft:alloy_smelter/mekanism/basic_control_circuit' })
+    // NuclearCraft's alloy smelter also made Infused Alloy from copper and enriched redstone, skipping the manasteel step.
+    event.remove({ id: 'nuclearcraft:alloy_smelter/mekanism/infused_alloy' })
     event.custom({
       type: 'mekanism:metallurgic_infusing',
       chemical_input: { amount: 20, tag: redstoneChemId },

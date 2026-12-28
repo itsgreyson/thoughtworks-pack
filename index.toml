@@ -1115,7 +1115,7 @@ hash = "c138c3f4f9ee7450632f7b43784e6480918b3e94c86d8b6dc9307ef871b1a2cc"
 
 [[files]]
 file = "kubejs/client_scripts/thoughtworks_jei.js"
-hash = "b1e2a44e3b4015e9437ba511c5d6e8db5e44e8e974f7d8ebcd4ad2287eec918c"
+hash = "7ee783a0935329c2529b63e16f99f7afeb8c62416171b95816be8c6b1a34c14d"
 
 [[files]]
 file = "kubejs/data/ad_astra/loot_table/chests/dungeon/moon/dungeon_chest.json"
@@ -5375,7 +5375,7 @@ hash = "56d07739261edc9b305bc2bb1cddabdbef73ad5d2283d346e1e971f2911558eb"
 
 [[files]]
 file = "kubejs/server_scripts/thoughtworks/04_industrial_revolution.js"
-hash = "99f16e3d43f180c7acd90fee2617464629ed5fe0dde87394d345059f87a45d25"
+hash = "43345dce9c38b8548f5e8d0d6ef68c8c77df90e5faa052615129235c8fc71b63"
 
 [[files]]
 file = "kubejs/server_scripts/thoughtworks/04b_recall_scroll.js"

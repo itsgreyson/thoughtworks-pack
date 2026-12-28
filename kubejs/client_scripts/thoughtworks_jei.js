@@ -77,3 +77,24 @@ RecipeViewerEvents.removeEntries('item', function (event) {
 RecipeViewerEvents.addInformation('item', function (event) {
   event.add('naturescompass:naturescompass', [Text.of("Not craftable. Place the Forge from the Engineer's Cache and feed it diamonds: when it has had enough it pushes out a Nature's Compass. Each member of your team gets one.")])
 })
+
+// Create's JEI page only shows the items for six steps of a sequenced assembly, so the longer ones list their build order here.
+RecipeViewerEvents.addInformation('item', function (event) {
+  event.add('thoughtworks:neural_circuit_advanced', [
+    Text.of('Build order, on a Basic Neural Circuit:'),
+    Text.of('1-2. Infused Alloy'),
+    Text.of('3. Thought Crystal'),
+    Text.of('4-5. Advanced Control Circuit'),
+    Text.of('6-7. Synaptic Alloy Plate'),
+    Text.of('8. Copper Circuit'),
+    Text.of('9. Silicon'),
+    Text.of('10. Press')
+  ])
+  event.add('ars_nouveau:relay', [
+    Text.of('Build order, on a Brass Casing:'),
+    Text.of('1. Source Gem Block'),
+    Text.of('2. Electron Tube'),
+    Text.of('3-7. Brass Sheet'),
+    Text.of('8. Press')
+  ])
+})
