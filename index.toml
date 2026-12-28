@@ -1115,7 +1115,7 @@ hash = "c138c3f4f9ee7450632f7b43784e6480918b3e94c86d8b6dc9307ef871b1a2cc"
 
 [[files]]
 file = "kubejs/client_scripts/thoughtworks_jei.js"
-hash = "7ee783a0935329c2529b63e16f99f7afeb8c62416171b95816be8c6b1a34c14d"
+hash = "c15549062b2340368ec7a1ea6f8531a6bc8845e2a0955bb9d833804a087be5ab"
 
 [[files]]
 file = "kubejs/data/ad_astra/loot_table/chests/dungeon/moon/dungeon_chest.json"
@@ -4704,6 +4704,10 @@ hash = "0c5769e9b493668c7153d85fbfe20d35df953031509af34966a1080480124e1d"
 [[files]]
 file = "kubejs/data/thoughtworks/loot_table/elder_scale.json"
 hash = "5de6bc6dd9149fe7136cb6be208cf9f2b1c6aa3bba3f1b13c5fc342d8a94ab98"
+
+[[files]]
+file = "kubejs/data/thoughtworks/loot_table/gameplay/seep_map.json"
+hash = "a287a1e3ad9dc28f62ddae272d9b891198e7acfdf1622b27dbc2a6cf6df1e537"
 
 [[files]]
 file = "kubejs/data/thoughtworks/loot_table/lost_pages/aether.json"

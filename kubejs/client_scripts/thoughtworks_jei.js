@@ -98,3 +98,12 @@ RecipeViewerEvents.addInformation('item', function (event) {
     Text.of('8. Press')
   ])
 })
+
+// Forge results, boss drops and oil leftovers have no recipe, so JEI says where each one comes from.
+RecipeViewerEvents.addInformation('item', function (event) {
+  event.add('thoughtworks:cortex_steel', [Text.of('Not craftable. The Forge makes it when Ring III finishes.')])
+  event.add('thoughtworks:cortex_industrial', [Text.of('Not craftable. The Forge makes it when Ring IV finishes.')])
+  event.add('thoughtworks:dynamo_coil', [Text.of('Dropped by the Dynamo, a chapter 4 boss. The Boss Compass IV finds it.')])
+  event.add('thoughtworks:iron_fang', [Text.of('Dropped by Iron Jaw, a chapter 4 boss. The Boss Compass IV finds it.')])
+  event.add('thoughtworks:tar_cake', [Text.of('Left over in the Settling Tower after it runs crude from an oil field.')])
+})
