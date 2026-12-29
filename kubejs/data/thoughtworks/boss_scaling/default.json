@@ -57,6 +57,16 @@
    "damage": 4.0
   }
  },
+ "entities": {
+  "thoughtworks:walking_crucible": {
+   "hp": 700,
+   "damage": 1.2
+  },
+  "thoughtworks:rod_boss": {
+   "hp": 525,
+   "damage": 1.1
+  }
+ },
  "per_entity_divisor": {
   "twilightforest:knight_phantom": 6
  }

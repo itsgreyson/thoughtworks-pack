@@ -160,7 +160,7 @@ hash = "4c79be07014b3b3d3384822724bcd1cc6b79cb8fb824a99271187845064101cb"
 
 [[files]]
 file = "config/ftbquests/quests/lang/en_us.snbt"
-hash = "71654482a5a1e94647957de67538fa1528213ab583d0ffd8b8c11937b8fe0a95"
+hash = "c1cd956d4a028c8875175d602d8bec5bb855c6a496ab9706c9f3435cf7741204"
 
 [[files]]
 file = "config/iceandfire/iaf-client.json"
@@ -4543,7 +4543,7 @@ hash = "1c7099447dde3897c351d59ff8ead806d715fe84a0db45250bf5e06f52e16dc7"
 
 [[files]]
 file = "kubejs/data/thoughtworks/boss_scaling/default.json"
-hash = "3370206e59569f41ffe27bb763a6ae200932e21302b432ada6d679836e63a4c1"
+hash = "d2ec81b05fe3a9e303cdd0bc43f10c1a62da55105a945ceeba367b6ca6750529"
 
 [[files]]
 file = "kubejs/data/thoughtworks/boss_scaling/dynamo.json"

@@ -5,6 +5,11 @@ pack update; "reload" entries are live without one unless they say so. Times are
 
 On every deploy: add the entry here, update ROADMAP.md ("coming next") and FEATURES.md if a headline feature changed, then run `python3 tools/site/build_updates.py` and ship `deploy/site/updates.html` to the website (tw.greyson.cc/updates).
 
+## 2026-12-29 04:23 UTC · reload · Chapter 3 boss numbers
+
+- The Walking Crucible now has 700 health and hits 1.2 times as hard. The Conductor has 525 health and hits 1.1 times as hard.
+- The Armory journal now calls the Attuner's weapon "Attuner Crystals".
+
 ## 2026-12-28 16:49 UTC · restart · core 0.1.134 · Attuner hand movements
 
 - Each Attuner spell has its own hand movement, and spells leave your hands almost at once. Waiting crystals sit at the top left of your view.
