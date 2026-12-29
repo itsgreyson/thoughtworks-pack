@@ -5,6 +5,11 @@ pack update; "reload" entries are live without one unless they say so. Times are
 
 On every deploy: add the entry here, update ROADMAP.md ("coming next") and FEATURES.md if a headline feature changed, then run `python3 tools/site/build_updates.py` and ship `deploy/site/updates.html` to the website (tw.greyson.cc/updates).
 
+## 2026-12-29 06:15 UTC · restart · core 0.1.136 · The dead Forge
+
+- The ruined lab now holds a finished Forge that has gone dead. You'll see it in new worlds; the lab in the current world doesn't change.
+- Restart your game before joining so you have the new version.
+
 ## 2026-12-29 04:50 UTC · restart · core 0.1.135 · Breaking the Conductor's rods
 
 - Class shots, throws and area spells can now break the Conductor's lightning rods. Deadeye still can't mark one.
