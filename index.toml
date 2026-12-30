@@ -6858,8 +6858,8 @@ hash = "cf08653612ce37b29ebabf07c5dfce80c493927d4cb7760d68a361738fb54d1d"
 metafile = true
 
 [[files]]
-file = "mods/thoughtworks-0.1.138.jar"
-hash = "0c3f5202e69746df197bc8bc20cc92162c672dad626ff2f101c51d0ba81ae229"
+file = "mods/thoughtworks-0.1.140.jar"
+hash = "1a3fe66e968051b29546c94cf85c0a7ccecc809bec72ed1174bfc6ee7939f0d1"
 
 [[files]]
 file = "mods/tips.pw.toml"
