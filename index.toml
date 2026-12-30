@@ -4547,7 +4547,7 @@ hash = "07aedd635e9683f9ea38bce5712482f4e31bbbe06c00d8789ff615feb8448d35"
 
 [[files]]
 file = "kubejs/data/thoughtworks/boss_scaling/iron_jaw.json"
-hash = "01644b3496973270a49e2f0f62c62487ce46468475a373bea51f473ec4ab6d08"
+hash = "30d0c0c989a021958dfd073426e8ed301b9280c99ff7a4a7f162cdf63a931fbb"
 
 [[files]]
 file = "kubejs/data/thoughtworks/curios/entities/regalia.json"
@@ -6858,8 +6858,8 @@ hash = "cf08653612ce37b29ebabf07c5dfce80c493927d4cb7760d68a361738fb54d1d"
 metafile = true
 
 [[files]]
-file = "mods/thoughtworks-0.1.137.jar"
-hash = "c6e2a0932cf143e7a4f7c0f7bed88b5fba595250437368687550e423efffdc96"
+file = "mods/thoughtworks-0.1.138.jar"
+hash = "0c3f5202e69746df197bc8bc20cc92162c672dad626ff2f101c51d0ba81ae229"
 
 [[files]]
 file = "mods/tips.pw.toml"
