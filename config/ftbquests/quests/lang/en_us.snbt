@@ -11,8 +11,6 @@
 	"chapter.6C04000000000000.title": "4 · Industrial Revolution"
 	"chapter.6CF1000000000000.chapter_subtitle": ["Meals that keep you alive and happy."]
 	"chapter.6CF1000000000000.title": "Kitchen"
-	"chapter.6CF3000000000000.chapter_subtitle": ["The near lands, charted."]
-	"chapter.6CF3000000000000.title": "Atlas"
 	"chapter.6CF4000000000000.chapter_subtitle": ["Cannons, magnets, souls and cells."]
 	"chapter.6CF4000000000000.title": "Workshop"
 	"chapter_group.6B00000000000010.title": "The Path"
@@ -497,42 +495,6 @@
 	"quest.6DF1000000000012.title": "Dough and Flour"
 	"quest.6DF1000000000013.quest_desc": ["Keep a stack of safe food in a chest by the Forge.", "&2Hazel:&r I sleep better when the pantry shelves creak."]
 	"quest.6DF1000000000013.title": "Stock the Pantry"
-	"quest.6DF3000000000001.quest_desc": ["Every good map starts with a compass that knows its biomes. The Forge gave you one for your first meal of diamonds.", "&6Elias:&r Mira has drawn a coastline right across my calculations. I think I'll keep it."]
-	"quest.6DF3000000000001.title": "Elias's Map Table"
-	"quest.6DF3000000000002.quest_desc": ["Hunters, fishers and innkeepers all built where the walking is easy.", "&6Elias:&r I had forgotten how good a lit window looks from a dark road."]
-	"quest.6DF3000000000002.title": "Roadside Rests"
-	"quest.6DF3000000000003.quest_desc": ["Somebody always sets up shop where the roads cross.", "&6Elias:&r The market clock runs slow. Nobody there seems particularly put out by it."]
-	"quest.6DF3000000000003.title": "Markets and Taverns"
-	"quest.6DF3000000000004.quest_desc": ["The old diggings are still warm with someone else's ambition.", "&6Elias:&r There are pick marks down there at the height of my shoulder. I found that oddly comforting."]
-	"quest.6DF3000000000004.title": "Under the Hill"
-	"quest.6DF3000000000005.quest_desc": ["Someone has to keep the roads honest, and it is not going to be the villagers.", "&6Elias:&r I drew that road from memory. We did not stop to take bearings."]
-	"quest.6DF3000000000005.title": "Raiders' Roads"
-	"quest.6DF3000000000006.quest_desc": ["Cold stone, old banners and nobody home. Mostly nobody."]
-	"quest.6DF3000000000006.title": "The Hollow Keeps"
-	"quest.6DF3000000000007.quest_desc": ["Witches, herbalists and one wizard who clearly never learned to knock.", "&6Elias:&r The cottage door opened before I knocked. I spent the afternoon looking for the linkage."]
-	"quest.6DF3000000000007.title": "Small Magic"
-	"quest.6DF3000000000008.quest_desc": ["Spires of every school, and every one of them left a door open."]
-	"quest.6DF3000000000008.title": "Tower Country"
-	"quest.6DF3000000000009.quest_desc": ["Gears in the walls, soot in the rafters. Elias would approve.", "&6Elias:&r Whoever laid out that workshop had the same trouble with low ceilings I do."]
-	"quest.6DF3000000000009.title": "Tinkers' Row"
-	"quest.6DF300000000000A.quest_desc": ["The sea keeps everything, and returns some of it."]
-	"quest.6DF300000000000A.title": "Wet Ruins"
-	"quest.6DF300000000000B.quest_desc": ["Optional, and loud. Some places have an owner who wants a word.", "&6Elias:&r I remember the sound of the gate shutting behind us rather better than the keep."]
-	"quest.6DF300000000000B.title": "Strongholds' Keepers"
-	"quest.6DF300000000000C.quest_desc": ["The map is full and your boots are not."]
-	"quest.6DF300000000000C.title": "The Long Road"
-	"quest.6DF300000000000D.quest_desc": ["Red sky, loose footing. Find the old fortress and breathe out.", "&6Elias:&r My compass was too hot to hold. I could still hear it ticking in my pocket."]
-	"quest.6DF300000000000D.title": "Hot Ground"
-	"quest.6DF300000000000E.quest_desc": ["Hamlets, harbours and outposts, all of it gold-minded."]
-	"quest.6DF300000000000E.title": "Piglin Country"
-	"quest.6DF300000000000F.quest_desc": ["Towers of skeletons and keeps of worse."]
-	"quest.6DF300000000000F.title": "Bone Roads"
-	"quest.6DF3000000000010.quest_desc": ["Six kinds of ruin, each with its own weather. Walk into every one.", "&6Elias:&r I marked the flats as quiet. Mira crossed it out and wrote 'listening'."]
-	"quest.6DF3000000000010.title": "The Six Wastes"
-	"quest.6DF3000000000011.quest_desc": ["A citadel of blaze-kin with a crown to lose."]
-	"quest.6DF3000000000011.title": "The Wildfire's Court"
-	"quest.6DF3000000000012.quest_desc": ["Both worlds charted. The Forge will want to hear about it."]
-	"quest.6DF3000000000012.title": "Embers on the Map"
 	"quest.6DF4000000000001.quest_desc": ["The Forge is not the only thing worth building. Take a bench for the odd jobs.", "&6Elias:&r I missed having a bench where I could start something without knowing what it was for."]
 	"quest.6DF4000000000001.title": "Open the Workshop"
 	"quest.6DF4000000000002.quest_desc": ["Pour it, set it, wait for it to stop glowing."]

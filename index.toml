@@ -147,10 +147,6 @@ file = "config/ftbquests/quests/chapters/s2_armory.snbt"
 hash = "b008cddecf1eb94aadd8655bb0935355874de0a6a5f1cb704447ac26f2c83333"
 
 [[files]]
-file = "config/ftbquests/quests/chapters/s3_atlas.snbt"
-hash = "03e0e0947d1a96be8719fc7abc4dbf9c93e2fb1c0044e7eb713eabffb5663638"
-
-[[files]]
 file = "config/ftbquests/quests/chapters/s4_workshop.snbt"
 hash = "406a4fd2140cd1d36f0890c23dae7f775b94a2b2c9995a3e3a31063fbbec411b"
 
@@ -160,7 +156,7 @@ hash = "4c79be07014b3b3d3384822724bcd1cc6b79cb8fb824a99271187845064101cb"
 
 [[files]]
 file = "config/ftbquests/quests/lang/en_us.snbt"
-hash = "c1cd956d4a028c8875175d602d8bec5bb855c6a496ab9706c9f3435cf7741204"
+hash = "cded6893bbd2f80447d3431a33a0c07cf8af9efd83977f2f4d71e49ef82eb316"
 
 [[files]]
 file = "config/iceandfire/iaf-client.json"
