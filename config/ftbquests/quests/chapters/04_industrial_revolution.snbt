@@ -265,7 +265,7 @@
 			hide_until_deps_visible: true
 			id: "6D04000000000015"
 			rewards: [{ id: "6F0413B9029659CC", type: "xp", xp: 40 }]
-			tasks: [{ count: 1L, id: "6E04C6234CA88DE6", item: { count: 1, id: "forbidden_arcanus:arcane_crystal" }, type: "item" }]
+			tasks: [{ count: 1L, id: "6E04C6234CA88DE6", item: { count: 1, id: "forbidden_arcanus:arcane_crystal_block" }, type: "item" }]
 			x: 4.5d
 			y: -2.5d
 		}
@@ -388,7 +388,7 @@
 			hide_until_deps_visible: true
 			id: "6D04000000000025"
 			rewards: [{ id: "6F04753C4B7B1511", type: "xp", xp: 50 }]
-			tasks: [{ count: 1L, id: "6E04937E39EEC984", item: { count: 1, id: "hexerei:infused_fabric" }, type: "item" }]
+			tasks: [{ count: 1L, id: "6E04937E39EEC984", item: { count: 1, id: "hexerei:cloth" }, type: "item" }]
 			x: 24.0d
 			y: -6.0d
 		}

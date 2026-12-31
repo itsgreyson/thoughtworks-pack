@@ -44,4 +44,7 @@ ServerEvents.recipes(function (event) {
   // Bronze needs tin: Create Big Cannons mixed it from cinder flour instead.
   event.remove({ id: 'createbigcannons:mixing/alloy_bronze_tinless' })
   event.remove({ id: 'createbigcannons:mixing/alloy_bronze_brass' })
+  // New players no longer get this manual, and the mod's own recipe sits in a folder the game does not read.
+  event.shapeless('patchouli:guide_book[patchouli:book="advancedperipherals:manual"]', ['minecraft:book', '#computercraft:wired_modem'])
+    .id('thoughtworks:audit/peripherals_manual')
 })

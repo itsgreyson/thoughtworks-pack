@@ -1,6 +1,10 @@
 hash-format = "sha256"
 
 [[files]]
+file = "config/Advancedperipherals/world.toml"
+hash = "b9dcc5e7c2cbb453d11a4324b99341e6b08ad57e042151bf3e4b6c4336edd010"
+
+[[files]]
 file = "config/accessories.json5"
 hash = "33eb699c26ca7961649a402dc4f634008f8f617c37e94e751c0d2f42e09bd3f8"
 
@@ -19,6 +23,10 @@ hash = "bcf1672d5791678557416500e1793d5885f37e47e82581f9ef2df021d5aa1d5f"
 [[files]]
 file = "config/ars_n_spells-server.toml"
 hash = "17922f7502bd460bc698a3b1f403576c599ae941d33be129a2c45f7b04b84249"
+
+[[files]]
+file = "config/astralsorcery.toml"
+hash = "0f84029f9eafb785d59939814ccd7115763537df062405a5c89537b0bc8f931c"
 
 [[files]]
 file = "config/bluemap/core.conf"
@@ -144,7 +152,7 @@ hash = "685a8e768e6901884127abcd7e7560883c6b929c9cea7020cbd2f22bfd4a81e3"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/04_industrial_revolution.snbt"
-hash = "afe3a058dee16ad838e8b171e74ab71db891575a62d8c45b58c0b92b7b3cc5e5"
+hash = "f15520dd47c8691ca53b5dc08961603fb782e777cc545ea4a11b0d74727a01d0"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/s1_kitchen.snbt"
@@ -176,6 +184,10 @@ file = "config/iceandfire/iaf-common.json"
 hash = "ab3a658b8ceafe4e22cc969da569f8d8fbd5fa2403ae3e90cfd339838d5eadeb"
 
 [[files]]
+file = "config/integrateddynamics-common.toml"
+hash = "d416445d5ce82b27037f039521accbdfda1acdb3189f15a4b46f71fa7d294990"
+
+[[files]]
 file = "config/iris.properties"
 hash = "2f03ddb02150bbdfc4b195f29effded77bbcb096bb9b3acde69dcac694883835"
 preserve = true
@@ -187,6 +199,10 @@ hash = "82bda8a2df5fc6b23b0fa1a6a39a1f24b48dab90e80944ce7ca32fb14fa221b8"
 [[files]]
 file = "config/lithium.properties"
 hash = "d6823c4656c1a997b8c4aa3c4437c5ddd46d08c45b82654803ea504e5a9cbd83"
+
+[[files]]
+file = "config/modern_industrialization-server.toml"
+hash = "d21373b0159ab943d54bc8c18ed28d7c16ffab6bb606d4720b40d0f397287e08"
 
 [[files]]
 file = "config/modern_industrialization-startup.toml"
@@ -228,6 +244,10 @@ preserve = true
 [[files]]
 file = "config/tipsmod.json"
 hash = "1c34f87086e0fe9f9c6b0222c96a26041b80afb0a7c62c2bfa360c877de01105"
+
+[[files]]
+file = "config/valkyrielib/guide/guide.json"
+hash = "1767c93816ceb0ad5af630237472ba23fcb238ec3d2b716e9784b657cab96550"
 
 [[files]]
 file = "config/waystones-common.toml"
@@ -5695,7 +5715,7 @@ hash = "888c531e99a59cd0e1a2da2066404a0c542d82f16a5f77c71ec22b2298654ebf"
 
 [[files]]
 file = "kubejs/server_scripts/thoughtworks/96_audit_1231.js"
-hash = "b1112d9a4bc1f9dd3156a2d1be0fbb0e04b0dedfa41eb1eb125bbfd26b34e960"
+hash = "2cfb909602d700b883d7d4d8ec5f28487824c3e4577830d5602afba96861b32b"
 
 [[files]]
 file = "kubejs/server_scripts/thoughtworks/97_steam_loop.js"
