@@ -5,6 +5,12 @@ pack update; "reload" entries are live without one unless they say so. Times are
 
 On every deploy: add the entry here, update ROADMAP.md ("coming next") and FEATURES.md if a headline feature changed, then run `python3 tools/site/build_updates.py` and ship `deploy/site/updates.html` to the website (tw.greyson.cc/updates).
 
+## 2026-12-31 21:07 UTC · restart · core 0.1.153 · Lab and claims hold up to cannons
+
+- Big Cannon shells no longer damage the lab, or claimed land that has explosions turned off.
+- Oritech's Placer can no longer set down machines your chapter hasn't unlocked.
+- The Field Guide's first page is shorter and fits.
+
 ## 2026-12-31 18:11 UTC · restart · core 0.1.151 · Machines cannot sneak past chapter locks
 
 - Dispensers, golems and drones can no longer set down machines your chapter hasn't unlocked, or blocks with a team limit.

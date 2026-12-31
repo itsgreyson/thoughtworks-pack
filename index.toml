@@ -7054,8 +7054,8 @@ hash = "cf08653612ce37b29ebabf07c5dfce80c493927d4cb7760d68a361738fb54d1d"
 metafile = true
 
 [[files]]
-file = "mods/thoughtworks-0.1.151.jar"
-hash = "0a5affb2611a9dbf9bb9a9dc04fefb51db985942cd8b81596839ad48b2e87c95"
+file = "mods/thoughtworks-0.1.153.jar"
+hash = "f71060ae336189869504006bee873eb497c9fe8cf6b1d36ed1ebbdea9dbf7884"
 
 [[files]]
 file = "mods/tips.pw.toml"
@@ -7209,7 +7209,7 @@ metafile = true
 
 [[files]]
 file = "patchouli_books/field_guide/book.json"
-hash = "e13468972648d13bd08d92e2a3c50e245b7a6b65ee206579bf9b1f0b5eaf7f11"
+hash = "9f3fcc5ab6dcbe3da5e65ee23f566730d7c462021c8c8d0a966755d42c1b083d"
 
 [[files]]
 file = "patchouli_books/field_guide/en_us/categories/bosses.json"
