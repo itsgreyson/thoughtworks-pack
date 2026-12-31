@@ -1342,6 +1342,14 @@ file = "kubejs/data/betterstrongholds/loot_table/chests/treasure.json"
 hash = "4298d2604373458a49085ed298c56d7c152e790f3a29570bb0301db2713c60b7"
 
 [[files]]
+file = "kubejs/data/bigreactors/neoforge/biome_modifier/yellorite.json"
+hash = "d47a9327525c734da68f9c5659e4ae15157e8d2cb691c9b910b00e572825cb6e"
+
+[[files]]
+file = "kubejs/data/bigreactors/neoforge/biome_modifier/yellorite_deepslate.json"
+hash = "d47a9327525c734da68f9c5659e4ae15157e8d2cb691c9b910b00e572825cb6e"
+
+[[files]]
 file = "kubejs/data/botania/loot_table/gaia_guardian/materials.json"
 hash = "c4c8aa5a9fd1b3542380af092c34c3517cb897a18f70dc806af304887386e6dd"
 
@@ -1888,6 +1896,14 @@ hash = "d9f10d71eb951a7cfaebc0bb5d6b9e93c8ea1ea902e90b45436063a14d013d4c"
 [[files]]
 file = "kubejs/data/eidolon_repraised/loot_table/chests/lab.json"
 hash = "54ac3aaaf36b9219f56e0d6f8bc6340251c46ebd88ae8d67fcfa0597054263ca"
+
+[[files]]
+file = "kubejs/data/eidolon_repraised/neoforge/biome_modifier/lead_ore.json"
+hash = "d47a9327525c734da68f9c5659e4ae15157e8d2cb691c9b910b00e572825cb6e"
+
+[[files]]
+file = "kubejs/data/eidolon_repraised/neoforge/biome_modifier/silver_ore.json"
+hash = "d47a9327525c734da68f9c5659e4ae15157e8d2cb691c9b910b00e572825cb6e"
 
 [[files]]
 file = "kubejs/data/enderio/loot_table/chests/alloy_loot.json"
@@ -2658,6 +2674,38 @@ file = "kubejs/data/minecraft/worldgen/placed_feature/ore_granite_upper.json"
 hash = "ef9c6a57016952b413c7561afaf1168f8c83442707d3351639b1deadd87d1dac"
 
 [[files]]
+file = "kubejs/data/modern_industrialization/neoforge/biome_modifier/deepslate_ore_generator_lead.json"
+hash = "d47a9327525c734da68f9c5659e4ae15157e8d2cb691c9b910b00e572825cb6e"
+
+[[files]]
+file = "kubejs/data/modern_industrialization/neoforge/biome_modifier/deepslate_ore_generator_nickel.json"
+hash = "d47a9327525c734da68f9c5659e4ae15157e8d2cb691c9b910b00e572825cb6e"
+
+[[files]]
+file = "kubejs/data/modern_industrialization/neoforge/biome_modifier/deepslate_ore_generator_tin.json"
+hash = "d47a9327525c734da68f9c5659e4ae15157e8d2cb691c9b910b00e572825cb6e"
+
+[[files]]
+file = "kubejs/data/modern_industrialization/neoforge/biome_modifier/deepslate_ore_generator_uranium.json"
+hash = "d47a9327525c734da68f9c5659e4ae15157e8d2cb691c9b910b00e572825cb6e"
+
+[[files]]
+file = "kubejs/data/modern_industrialization/neoforge/biome_modifier/ore_generator_lead.json"
+hash = "d47a9327525c734da68f9c5659e4ae15157e8d2cb691c9b910b00e572825cb6e"
+
+[[files]]
+file = "kubejs/data/modern_industrialization/neoforge/biome_modifier/ore_generator_nickel.json"
+hash = "d47a9327525c734da68f9c5659e4ae15157e8d2cb691c9b910b00e572825cb6e"
+
+[[files]]
+file = "kubejs/data/modern_industrialization/neoforge/biome_modifier/ore_generator_tin.json"
+hash = "d47a9327525c734da68f9c5659e4ae15157e8d2cb691c9b910b00e572825cb6e"
+
+[[files]]
+file = "kubejs/data/modern_industrialization/neoforge/biome_modifier/ore_generator_uranium.json"
+hash = "d47a9327525c734da68f9c5659e4ae15157e8d2cb691c9b910b00e572825cb6e"
+
+[[files]]
 file = "kubejs/data/neoforge/data_maps/item/furnace_fuels.json"
 hash = "11cf30e5c364bdb4f3b1fcb780344dbe4fd95668252f6c0756108303fe338295"
 
@@ -3142,6 +3190,30 @@ file = "kubejs/data/nuclearcraft/loot_table/chests/village/village_scientist.jso
 hash = "914924ed1329f767da32bc2a5e2a6a9e4b3020133f11ed25260d4c0f67925594"
 
 [[files]]
+file = "kubejs/data/nuclearcraft/neoforge/biome_modifier/lead_ore.json"
+hash = "d47a9327525c734da68f9c5659e4ae15157e8d2cb691c9b910b00e572825cb6e"
+
+[[files]]
+file = "kubejs/data/nuclearcraft/neoforge/biome_modifier/platinum_ore.json"
+hash = "d47a9327525c734da68f9c5659e4ae15157e8d2cb691c9b910b00e572825cb6e"
+
+[[files]]
+file = "kubejs/data/nuclearcraft/neoforge/biome_modifier/silver_ore.json"
+hash = "d47a9327525c734da68f9c5659e4ae15157e8d2cb691c9b910b00e572825cb6e"
+
+[[files]]
+file = "kubejs/data/nuclearcraft/neoforge/biome_modifier/tin_ore.json"
+hash = "d47a9327525c734da68f9c5659e4ae15157e8d2cb691c9b910b00e572825cb6e"
+
+[[files]]
+file = "kubejs/data/nuclearcraft/neoforge/biome_modifier/uranium_ore.json"
+hash = "d47a9327525c734da68f9c5659e4ae15157e8d2cb691c9b910b00e572825cb6e"
+
+[[files]]
+file = "kubejs/data/nuclearcraft/neoforge/biome_modifier/zinc_ore.json"
+hash = "d47a9327525c734da68f9c5659e4ae15157e8d2cb691c9b910b00e572825cb6e"
+
+[[files]]
 file = "kubejs/data/nutritional/advancement/diet/eat_dairy.json"
 hash = "7e42d1d2eb35e63a646b4c182d2fdeae10cce4f250045f80b45a548f9471b044"
 
@@ -3203,6 +3275,10 @@ hash = "d47a9327525c734da68f9c5659e4ae15157e8d2cb691c9b910b00e572825cb6e"
 
 [[files]]
 file = "kubejs/data/oritech/neoforge/biome_modifier/oil_spring_desert.json"
+hash = "d47a9327525c734da68f9c5659e4ae15157e8d2cb691c9b910b00e572825cb6e"
+
+[[files]]
+file = "kubejs/data/oritech/neoforge/biome_modifier/uranium_patch.json"
 hash = "d47a9327525c734da68f9c5659e4ae15157e8d2cb691c9b910b00e572825cb6e"
 
 [[files]]
@@ -5391,7 +5467,7 @@ hash = "a60715c8a7ebe65e07fa1bbb5b4130f347cf606bc36e127fde737f3659135300"
 
 [[files]]
 file = "kubejs/server_scripts/thoughtworks/03p_ma_ore.js"
-hash = "de5afaf4bcb05344000a2ff1be443577b7ca13e5453eb3d21a3ee2e4c3a6756b"
+hash = "35efc28f5cdf794f34e173268240182dfe4c67165412d0c9c3a9035dadcb1096"
 
 [[files]]
 file = "kubejs/server_scripts/thoughtworks/03q_cannon_moulds.js"

@@ -5,6 +5,10 @@ pack update; "reload" entries are live without one unless they say so. Times are
 
 On every deploy: add the entry here, update ROADMAP.md ("coming next") and FEATURES.md if a headline feature changed, then run `python3 tools/site/build_updates.py` and ship `deploy/site/updates.html` to the website (tw.greyson.cc/updates).
 
+## 2026-12-31 04:22 UTC · restart · One ore per metal
+
+- Each metal now comes from a single ore. Chunks you already explored keep their old ores.
+
 ## 2026-12-31 04:14 UTC · reload · No more free steam from water
 
 - Water can no longer be smelted into steam.

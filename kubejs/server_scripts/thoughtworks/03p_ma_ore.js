@@ -11,13 +11,13 @@ ServerEvents.recipes(event => {
     ['minecraft/copper_ingot', 'copper', ['minecraft:copper_ore']],
     ['minecraft/gold_ingot', 'gold', ['minecraft:gold_ore']],
     ['common/nickel_ingot', 'nickel', ['oritech:nickel_ore', 'modern_industrialization:nickel_ore']],
-    ['common/platinum_ingot', 'platinum', ['modern_industrialization:platinum_ore', 'oritech:deepslate_platinum_ore']],
+    ['common/platinum_ingot', 'platinum', ['oritech:deepslate_platinum_ore', 'modern_industrialization:platinum_ore']],
     ['common/lead_ingot', 'lead', ['mekanism:lead_ore', 'modern_industrialization:lead_ore']],
     ['common/tin_ingot', 'tin', ['mekanism:tin_ore', 'modern_industrialization:tin_ore']],
     ['mekanism/osmium_ingot', 'osmium', ['mekanism:osmium_ore']],
     ['common/zinc_ingot', 'zinc', ['create:zinc_ore']],
     ['common/uranium_ingot', 'uranium', ['mekanism:uranium_ore', 'modern_industrialization:uranium_ore']],
-    ['common/silver_ingot', 'silver', ['eidolon_repraised:silver_ore', 'iceandfire:silver_ore']]
+    ['common/silver_ingot', 'silver', ['iceandfire:silver_ore', 'eidolon_repraised:silver_ore']]
   ]
   METALS.forEach(m => {
     // always drop the direct-ingot bypass
