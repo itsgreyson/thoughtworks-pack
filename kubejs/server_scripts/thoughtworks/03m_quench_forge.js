@@ -8,7 +8,7 @@ ServerEvents.recipes(event => {
   var SIN = (id, n) => ({ type: 'modular_machinery_reborn:item', mode: 'input', sized_ingredient: { ingredient: { item: id }, count: n } })
   var STAG = (tag, n) => ({ type: 'modular_machinery_reborn:item', mode: 'input', sized_ingredient: { ingredient: { tag: tag }, count: n } })
   var SOUT = (id, n) => ({ type: 'modular_machinery_reborn:item', mode: 'output', sized_ingredient: { ingredient: { item: id }, count: n } })
-  // JEI layout: MMR draws every requirement at (0,0) unless it has a "position", so give items and fluids their own slots.
+  // JEI layout: MMR draws every requirement at (0,0) unless it has a "position", so give items, fluids, energy and source their own slots.
   var mmrCustom = function (ev, o) {
     var n = 0, f = 0, rows = 0, rs = o.requirements
     for (var i = 0; i < rs.length; i++) {
@@ -18,12 +18,12 @@ ServerEvents.recipes(event => {
     }
     rows = Math.ceil(n / 4)
     for (var j = 0; j < rs.length; j++) {
-      if (rs[j].type == 'modular_machinery_reborn:fluid') { rs[j].position = { x: f * 18, y: rows * 18 + 4 }; f++ }
+      if (/:(fluid|energy_per_tick|source)$/.test(rs[j].type)) { rs[j].position = { x: f * 18, y: rows * 18 + 4 }; f++ }
     }
     return ev.custom(o)
   }
   var FE = n => ({ type: 'modular_machinery_reborn:energy_per_tick', mode: 'input', amount: n })
-  var WATER = n => ({ type: 'modular_machinery_reborn:fluid', mode: 'input', fluid: { tag: 'minecraft:water', amount: n } })
+  var WATER = n => ({ type: 'modular_machinery_reborn:fluid', mode: 'input', fluid: { fluid: 'minecraft:water', amount: n } })
 
   // Controller: plain parts only, no sketch in the recipe (Greyson 2026-12-08: players throw sketches away).
   if (false) event.shaped(Item.of('modular_machinery_reborn:controller', '[modular_machinery_reborn:machine="thoughtworks:quench_forge"]'),

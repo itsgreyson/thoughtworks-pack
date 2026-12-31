@@ -152,7 +152,7 @@ ServerEvents.recipes(event => {
   var OUT = (id, n) => ({ type: 'modular_machinery_reborn:item', mode: 'output', sized_ingredient: { ingredient: { item: id }, count: n } })
   // Kinetic: only "stress" is checked, against hatch SU = speed x hatch size (tiny 1, small 2, normal 4).
   // 64 SU = a normal hatch at 16 RPM (one water wheel through a 2:1 cog step up).
-  // JEI layout: MMR draws every requirement at (0,0) unless it has a "position", so give items and fluids their own slots.
+  // JEI layout: MMR draws every requirement at (0,0) unless it has a "position", so give items, fluids, energy and source their own slots.
   var mmrCustom = function (ev, o) {
     var n = 0, f = 0, rows = 0, rs = o.requirements
     for (var i = 0; i < rs.length; i++) {
@@ -162,7 +162,7 @@ ServerEvents.recipes(event => {
     }
     rows = Math.ceil(n / 4)
     for (var j = 0; j < rs.length; j++) {
-      if (rs[j].type == 'modular_machinery_reborn:fluid') { rs[j].position = { x: f * 18, y: rows * 18 + 4 }; f++ }
+      if (/:(fluid|energy_per_tick|source)$/.test(rs[j].type)) { rs[j].position = { x: f * 18, y: rows * 18 + 4 }; f++ }
     }
     return ev.custom(o)
   }

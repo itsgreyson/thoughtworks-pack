@@ -5,6 +5,11 @@ pack update; "reload" entries are live without one unless they say so. Times are
 
 On every deploy: add the entry here, update ROADMAP.md ("coming next") and FEATURES.md if a headline feature changed, then run `python3 tools/site/build_updates.py` and ship `deploy/site/updates.html` to the website (tw.greyson.cc/updates).
 
+## 2026-12-31 15:43 UTC · restart · Recipe pages and quest text
+
+- The big machines' recipe pages now show the water and steam they need, and are tidier.
+- Gideon's lines in the quest book are easier to read.
+
 ## 2026-12-31 14:07 UTC · restart · core 0.1.147 · Boss arenas, class screen and text fixes
 
 - Calling a boss now clears trees and ground clutter from where it appears.

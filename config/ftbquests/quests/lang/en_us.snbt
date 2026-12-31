@@ -366,65 +366,65 @@
 	"quest.6D03000000000033.title": "Knock Louder"
 	"quest.6D03000000000034.quest_desc": ["&7Brann:&r Foundry won't stand up without a few of these in its belly. Know the feeling."]
 	"quest.6D03000000000034.title": "Machine Cores"
-	"quest.6D04000000000001.quest_desc": ["&8Gideon:&r Asked E how much work Ring IV could take on. Wish I'd asked him how much it had already done."]
+	"quest.6D04000000000001.quest_desc": ["&cGideon:&r Asked E how much work Ring IV could take on. Wish I'd asked him how much it had already done."]
 	"quest.6D04000000000001.title": "Forge Brief: Ring IV"
-	"quest.6D04000000000002.quest_desc": ["&8Gideon:&r Infuser's running. Brann's pulled up a stool to watch the colour change."]
+	"quest.6D04000000000002.quest_desc": ["&cGideon:&r Infuser's running. Brann's pulled up a stool to watch the colour change."]
 	"quest.6D04000000000002.title": "Metallurgic Infuser"
 	"quest.6D04000000000003.quest_desc": ["&7Brann:&r Osmium. Pretty blue under the grime. Kept a clean bit for Mira."]
 	"quest.6D04000000000003.title": "Osmium"
-	"quest.6D04000000000004.quest_desc": ["&8Gideon:&r Put the alloy down on a clear bench. Came back for it and the bench was clear again."]
+	"quest.6D04000000000004.quest_desc": ["&cGideon:&r Put the alloy down on a clear bench. Came back for it and the bench was clear again."]
 	"quest.6D04000000000004.title": "Infused Alloy"
-	"quest.6D04000000000005.quest_desc": ["&8Gideon:&r Small enough to lose in a shirt pocket. Big enough to hold up a whole shift."]
+	"quest.6D04000000000005.quest_desc": ["&cGideon:&r Small enough to lose in a shirt pocket. Big enough to hold up a whole shift."]
 	"quest.6D04000000000005.title": "Control Circuits"
 	"quest.6D04000000000006.quest_desc": ["&dRowan:&r Copper has a particularly graceful way of spelling things out."]
 	"quest.6D04000000000006.title": "Copper Circuits"
-	"quest.6D04000000000007.quest_desc": ["&8Gideon:&r Good motor. I can hear the bearing over the rest of the shop when it's due for a look."]
+	"quest.6D04000000000007.quest_desc": ["&cGideon:&r Good motor. I can hear the bearing over the rest of the shop when it's due for a look."]
 	"quest.6D04000000000007.title": "Oritech Motor"
 	"quest.6D04000000000008.quest_desc": ["&7Brann:&r E reckons this is what thinking looks like. Messy business."]
 	"quest.6D04000000000008.title": "Advanced Neural Circuit"
-	"quest.6D04000000000009.quest_desc": ["&8Gideon:&r Hall's hungry again. I know because Tobias has come down here with his ledger open."]
+	"quest.6D04000000000009.quest_desc": ["&cGideon:&r Hall's hungry again. I know because Tobias has come down here with his ledger open."]
 	"quest.6D04000000000009.title": "Feed the Line"
 	"quest.6D0400000000000A.quest_desc": ["&3Tobias:&r I can tell when the line starts up by the tremor in my handwriting."]
 	"quest.6D0400000000000A.title": "Fuel the Line"
-	"quest.6D0400000000000B.quest_desc": ["&8Gideon:&r I covered the south field in solar arrays. Too many give the land a fever. Still remember the taste of the air."]
+	"quest.6D0400000000000B.quest_desc": ["&cGideon:&r I covered the south field in solar arrays. Too many give the land a fever. Still remember the taste of the air."]
 	"quest.6D0400000000000B.title": "Solar Array"
 	"quest.6D0400000000000C.quest_desc": ["&3Tobias:&r The scrubber's cleared the smog. I'd forgotten the hills were visible from the depot."]
 	"quest.6D0400000000000C.title": "Scrubber"
 	"quest.6D0400000000000D.quest_desc": ["&bCass:&r Gideon asked how far the fuel would take me. I'd been thinking more about how high."]
 	"quest.6D0400000000000D.title": "Jetpack"
-	"quest.6D0400000000000E.quest_desc": ["&8Gideon:&r Lost the depot. Look for Note 04 in mineshaft chests, chest minecarts or train ruins. The Forge won't run Ring IV till you've read it."]
+	"quest.6D0400000000000E.quest_desc": ["&cGideon:&r Lost the depot. Look for Note 04 in mineshaft chests, chest minecarts or train ruins. The Forge won't run Ring IV till you've read it."]
 	"quest.6D0400000000000E.title": "Note 04"
 	"quest.6D0400000000000F.quest_desc": ["&9Mira:&r The old power hall's still humming. Take a Boss Compass, and don't stand still for it."]
 	"quest.6D0400000000000F.title": "The Dynamo"
-	"quest.6D04000000000040.quest_desc": ["&8Gideon:&r Something took over the old rail yard. Bring a Boss Compass. Last I checked, trains didn't have teeth."]
+	"quest.6D04000000000040.quest_desc": ["&cGideon:&r Something took over the old rail yard. Bring a Boss Compass. Last I checked, trains didn't have teeth."]
 	"quest.6D04000000000040.title": "Iron Jaw"
 	"quest.6D04000000000041.quest_desc": ["&7Brann:&r Stacked the casings by the door. Gideon's put a cushion on his."]
 	"quest.6D04000000000041.title": "Steel Casing"
-	"quest.6D04000000000042.quest_desc": ["&8Gideon:&r Tube's got its leads on. Cass tried to wear it as an earring."]
+	"quest.6D04000000000042.quest_desc": ["&cGideon:&r Tube's got its leads on. Cass tried to wear it as an earring."]
 	"quest.6D04000000000042.title": "Wired Tube"
 	"quest.6D04000000000043.quest_desc": ["&9Mira:&r Needle's stopped pointing at lunch. Mind what it points at now."]
 	"quest.6D04000000000043.title": "Boss Compass IV"
 	"quest.6D04000000000044.quest_desc": ["&bCass:&r Laid the track crooked. Tobias has entered it in the ledger. Straight as you please."]
 	"quest.6D04000000000044.title": "Rails to the Field"
-	"quest.6D04000000000010.quest_desc": ["&8Gideon:&r My Hall sketch might still be in the depot, out in the mineshafts or train ruins. I wore the folds through.", "{image:thoughtworks:textures/quests/multiblocks/assembly_hall.png width:150 height:100 align:center}"]
+	"quest.6D04000000000010.quest_desc": ["&cGideon:&r My Hall sketch might still be in the depot, out in the mineshafts or train ruins. I wore the folds through.", "{image:thoughtworks:textures/quests/multiblocks/assembly_hall.png width:150 height:100 align:center}"]
 	"quest.6D04000000000010.title": "Gideon's Assembly Hall (sketch)"
-	"quest.6D04000000000011.quest_desc": ["&8Gideon:&r Wore the paint off the controller where my thumb rests. Could find that spot in the dark."]
+	"quest.6D04000000000011.quest_desc": ["&cGideon:&r Wore the paint off the controller where my thumb rests. Could find that spot in the dark."]
 	"quest.6D04000000000011.title": "Hall Controller"
 	"quest.6D04000000000012.quest_desc": ["&3Tobias:&r The rails are level. The floor slopes. I have made a note of the distinction."]
 	"quest.6D04000000000012.title": "Frame and Ports"
-	"quest.6D04000000000013.quest_desc": ["&8Gideon:&r Kept the core that came off the line the day we opened. Makes a good doorstop."]
+	"quest.6D04000000000013.quest_desc": ["&cGideon:&r Kept the core that came off the line the day we opened. Makes a good doorstop."]
 	"quest.6D04000000000013.title": "Industrial Core"
-	"quest.6D04000000000014.quest_desc": ["&8Gideon:&r Stayed till the ring was finished. Coffee went cold. Drank it anyway."]
+	"quest.6D04000000000014.quest_desc": ["&cGideon:&r Stayed till the ring was finished. Coffee went cold. Drank it anyway."]
 	"quest.6D04000000000014.title": "Forge Ring IV"
 	"quest.6D04000000000015.quest_desc": ["&7Brann:&r Still find myself holding these up to the light. Even on a busy shift."]
 	"quest.6D04000000000015.title": "Arcane Crystals"
 	"quest.6D04000000000016.quest_desc": ["&5Silas:&r Gideon has given the Mundabitur dust a shelf of its own. A remarkably quick judge of character."]
 	"quest.6D04000000000016.title": "Mundabitur Dust"
-	"quest.6D04000000000017.quest_desc": ["&8Gideon:&r Shut the Hall down for the evening. Something was still humming. Deorum in my pocket."]
+	"quest.6D04000000000017.quest_desc": ["&cGideon:&r Shut the Hall down for the evening. Something was still humming. Deorum in my pocket."]
 	"quest.6D04000000000017.title": "Deorum"
 	"quest.6D04000000000018.quest_desc": ["&5Silas:&r Uncommon ink. Quite the usual stain on my cuff."]
 	"quest.6D04000000000018.title": "Uncommon Ink"
-	"quest.6D04000000000019.quest_desc": ["&8Gideon:&r Carried a Recall scroll so long the edges went soft. The road gets long."]
+	"quest.6D04000000000019.quest_desc": ["&cGideon:&r Carried a Recall scroll so long the edges went soft. The road gets long."]
 	"quest.6D04000000000019.title": "The Way Home"
 	"quest.6D0400000000001A.quest_desc": ["&dRowan:&r An assembly hall is a curious place to practise calligraphy."]
 	"quest.6D0400000000001A.title": "Arcane Work"
@@ -432,7 +432,7 @@
 	"quest.6D0400000000001B.title": "Prudentium"
 	"quest.6D0400000000001C.quest_desc": ["&dRowan:&r A blank circuit has much the same appeal as a fresh sheet of vellum."]
 	"quest.6D0400000000001C.title": "Blank Circuits"
-	"quest.6D0400000000001D.quest_desc": ["&8Gideon:&r Found silicon in the turn of my trouser cuff. That accounts for the difference in Tobias's ledger."]
+	"quest.6D0400000000001D.quest_desc": ["&cGideon:&r Found silicon in the turn of my trouser cuff. That accounts for the difference in Tobias's ledger."]
 	"quest.6D0400000000001D.title": "Silicon"
 	"quest.6D0400000000001E.quest_desc": ["&7Brann:&r Lovely even wire. Cass has wound it round her finger and asked me how it looks."]
 	"quest.6D0400000000001E.title": "Copper Wire"
@@ -442,7 +442,7 @@
 	"quest.6D04000000000025.title": "A Witch's Thread"
 	"quest.6D04000000000026.quest_desc": ["&2Hazel:&r Shepherd's pie's on the table. Somebody fetch Gideon before he decides the Hall needs him more than we do."]
 	"quest.6D04000000000026.title": "A Proper Meal"
-	"quest.6D04000000000030.quest_desc": ["&8Gideon:&r One motor turns. A good drive keeps turning after you stop watching."]
+	"quest.6D04000000000030.quest_desc": ["&cGideon:&r One motor turns. A good drive keeps turning after you stop watching."]
 	"quest.6D04000000000030.quest_subtitle": "Something that turns"
 	"quest.6D04000000000030.title": "Drive Units"
 	"quest.6D04000000000031.quest_desc": ["&bCass:&r Saw a black pond from up high once. Scribbled it on a napkin, then drew it properly."]
@@ -450,11 +450,11 @@
 	"quest.6D04000000000031.title": "Black Water"
 	"quest.6D04000000000032.quest_desc": ["&3Tobias:&r Note to self. Land nobody keeps hold of dozes off, and a dozing pond fills nothing."]
 	"quest.6D04000000000032.title": "Oil Derrick"
-	"quest.6D04000000000033.quest_desc": ["&8Gideon:&r Took us all morning to get the glass up. Still had the copper pipe to wind round it."]
+	"quest.6D04000000000033.quest_desc": ["&cGideon:&r Took us all morning to get the glass up. Still had the copper pipe to wind round it."]
 	"quest.6D04000000000033.title": "Settling Tower"
 	"quest.6D04000000000034.quest_desc": ["&7Brann:&r Smells like a boot fire. Grand. That means it worked."]
 	"quest.6D04000000000034.title": "Bottom of the Barrel"
-	"quest.6D040000000000FF.quest_desc": ["&8Gideon:&r Keep a spare Steel Cortex. The Forge uses yours up making the Industrial Cortex. I learnt that the expensive way."]
+	"quest.6D040000000000FF.quest_desc": ["&cGideon:&r Keep a spare Steel Cortex. The Forge uses yours up making the Industrial Cortex. I learnt that the expensive way."]
 	"quest.6D040000000000FF.quest_subtitle": "Industrial Cortex"
 	"quest.6D040000000000FF.title": "Ring Ready"
 	"quest.6DF1000000000001.quest_desc": ["Food is your first defense on Hard. This chapter walks you from a fire to a full pantry.", "Optional, but the Balanced Plate pays off for the whole pack."]

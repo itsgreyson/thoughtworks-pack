@@ -172,7 +172,7 @@ hash = "4c79be07014b3b3d3384822724bcd1cc6b79cb8fb824a99271187845064101cb"
 
 [[files]]
 file = "config/ftbquests/quests/lang/en_us.snbt"
-hash = "a923b140e6578bf656b392b96177a025c3146dd419d96580ce6c9ab176399a8f"
+hash = "05d85f60d69083c2848a77db1bf83a69485af09ae27ea6dbd215b34da0b2834b"
 
 [[files]]
 file = "config/iceandfire/iaf-client.json"
@@ -5471,7 +5471,7 @@ hash = "d6355525ead7953a46fa1991b52ecdb9ef70e1b28335efe7bf2adcdd1aaadebf"
 
 [[files]]
 file = "kubejs/server_scripts/thoughtworks/01_cogs_and_candles.js"
-hash = "495a34552ec71a69b1730b3d1997f55eed1143bb032d9c1a7ade70bf94bb4bed"
+hash = "519c173bce3828d32c75e272353e902f47430c1a881aaa7116576db6893c864d"
 
 [[files]]
 file = "kubejs/server_scripts/thoughtworks/01b_basics.js"
@@ -5519,7 +5519,7 @@ hash = "e5389f9bc7731e90e363576e008142c6ecaafe2cb36c1932b28a3f1e2a000cd2"
 
 [[files]]
 file = "kubejs/server_scripts/thoughtworks/02_arcane_awakening.js"
-hash = "e6d4451ac661bec562cc8bf3f7c31759ba4a17dcc067df81a6cc8015941b9753"
+hash = "fd1c6ef4e9a2f76525b24a414e5612aac8ac1d0d3bd2caa46789299ef6a89ea6"
 
 [[files]]
 file = "kubejs/server_scripts/thoughtworks/03_mystical_agriculture.js"
@@ -5539,7 +5539,7 @@ hash = "6589402854342f344cfd21b2f1b8ae67a119be310d92d5ada8de43dca6ea9a0b"
 
 [[files]]
 file = "kubejs/server_scripts/thoughtworks/03m_quench_forge.js"
-hash = "f835c0cc8a6c1703b000712d48430112c2079d093f17a7369333c74a9877776d"
+hash = "fe195fede6c7da56a3ee8d7716f184adb807d51cb356140e6a732dfbab964681"
 
 [[files]]
 file = "kubejs/server_scripts/thoughtworks/03n_study_lens.js"
@@ -5599,7 +5599,7 @@ hash = "5bb834daa3a4d3f58de4a4da923705860c9f9ae42de29159d56409cc8c4207b6"
 
 [[files]]
 file = "kubejs/server_scripts/thoughtworks/04m_assembly_hall.js"
-hash = "4d9810828bee3e347f4f2e93602c50c44f883efb9ed8f3bd3e539fe464b70bb5"
+hash = "2ca44c6ed3df598bcfc52d65c128a2103477a9adbb4d96cde86d87c1817cdc39"
 
 [[files]]
 file = "kubejs/server_scripts/thoughtworks/04n_mi_late.js"
