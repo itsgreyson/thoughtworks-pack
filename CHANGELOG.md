@@ -5,6 +5,10 @@ pack update; "reload" entries are live without one unless they say so. Times are
 
 On every deploy: add the entry here, update ROADMAP.md ("coming next") and FEATURES.md if a headline feature changed, then run `python3 tools/site/build_updates.py` and ship `deploy/site/updates.html` to the website (tw.greyson.cc/updates).
 
+## 2026-12-31 16:15 UTC · restart · Starting tome
+
+- New players start with one Akashic Tome holding their guide books. Sneak and drop to take a book out; craft the tome with a book to add one.
+
 ## 2026-12-31 15:43 UTC · restart · Recipe pages and quest text
 
 - The big machines' recipe pages now show the water and steam they need, and are tidier.

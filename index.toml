@@ -25,6 +25,10 @@ file = "config/ars_n_spells-server.toml"
 hash = "17922f7502bd460bc698a3b1f403576c599ae941d33be129a2c45f7b04b84249"
 
 [[files]]
+file = "config/ars_nouveau-common.toml"
+hash = "b1a7e267eac38e5dab7a225798f854333eb45a405e1caee6e895af1cc51b006f"
+
+[[files]]
 file = "config/astralsorcery.toml"
 hash = "0f84029f9eafb785d59939814ccd7115763537df062405a5c89537b0bc8f931c"
 
@@ -5679,7 +5683,7 @@ hash = "86ce444eb7d814718d956d8bb16e2fa9f06a207287afa3d97e4d49738fcb5aad"
 
 [[files]]
 file = "kubejs/server_scripts/thoughtworks/80_field_guide.js"
-hash = "8dc0e7a7583eb62b6c48f196908f3e8f34543bd0b9bf9766ce6b279c79e5bcfb"
+hash = "53a57d081f10812c58d6396a095fe10249f657c4c35e974a3be857ad706d111e"
 
 [[files]]
 file = "kubejs/server_scripts/thoughtworks/81_note_reading.js"
