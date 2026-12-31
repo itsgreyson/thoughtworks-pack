@@ -5,6 +5,13 @@ pack update; "reload" entries are live without one unless they say so. Times are
 
 On every deploy: add the entry here, update ROADMAP.md ("coming next") and FEATURES.md if a headline feature changed, then run `python3 tools/site/build_updates.py` and ship `deploy/site/updates.html` to the website (tw.greyson.cc/updates).
 
+## 2026-12-31 03:49 UTC · restart · core 0.1.142 · Machines keep their craft
+
+- Big machines now keep a running craft through server restarts and unloaded areas. Before, the parts were lost.
+- A Forge you pick up keeps the parts already paid.
+- A Forge that's short on supply stops eating parts after about a minute, tells you what's missing, and carries on once you fix it.
+- Restart your game before joining so you have the new version.
+
 ## 2026-12-31 00:04 UTC · restart · core 0.1.141 · New Astronomer look
 
 - The Astronomer has a new look.
