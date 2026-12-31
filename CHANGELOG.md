@@ -5,6 +5,19 @@ pack update; "reload" entries are live without one unless they say so. Times are
 
 On every deploy: add the entry here, update ROADMAP.md ("coming next") and FEATURES.md if a headline feature changed, then run `python3 tools/site/build_updates.py` and ship `deploy/site/updates.html` to the website (tw.greyson.cc/updates).
 
+## 2026-12-31 12:37 UTC · restart · core 0.1.146 · Text and food fixes, loot and recipe cleanup
+
+- New players now start at 65 in every food group, as intended.
+- A bad diet now applies Malnourished and Starving as the kitchen banner says, so it is harsher.
+- Fixed wrong text in the kitchen banner, Field Guide, quests and the Note 2 compass hint.
+- Tower chests no longer hold the ore-finding ritual, and bronze now always needs tin.
+- Removed a cake recipe that could never be made and an early uranium dust recipe.
+- Forge rings are shown as Roman numerals, and chapter messages show the chapter you're opening.
+- Blocks you can't place yet now say so when you hover them.
+- The lab cache warns before replacing a core an offline teammate is holding.
+- The compass gives its clue when it has nothing to point at.
+- New ruined labs no longer have seeds on the floor, and founding a party no longer gives a second note and compass.
+
 ## 2026-12-31 05:12 UTC · restart · core 0.1.144 · Battery, Forge and oil fixes
 
 - Oritech's large energy storage keeps its charge when you pick it up.

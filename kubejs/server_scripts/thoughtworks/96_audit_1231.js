@@ -39,4 +39,9 @@ ServerEvents.recipes(function (event) {
   event.remove({ id: 'mekanism:compat/ae2/sand_to_silicon' })
   // Heaters into a Mekanism boiler into Steam Powered engines gave back more power than it took.
   event.remove({ id: 'mekanism:rotary/steam' })
+  // Audit L5: the Oritech centrifuge turned redstone into uranium dust from chapter 3.
+  event.remove({ id: 'oritech:centrifuge/redstoneuran' })
+  // Bronze needs tin: Create Big Cannons mixed it from cinder flour instead.
+  event.remove({ id: 'createbigcannons:mixing/alloy_bronze_tinless' })
+  event.remove({ id: 'createbigcannons:mixing/alloy_bronze_brass' })
 })

@@ -148,7 +148,7 @@ hash = "afe3a058dee16ad838e8b171e74ab71db891575a62d8c45b58c0b92b7b3cc5e5"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/s1_kitchen.snbt"
-hash = "378f6871c870d9471550b01b5d10e29ec5e483ad92dbde65bcfd9e65a2843da1"
+hash = "8dc44a40521f90400412e3da73806f44d617b7ba267dd1397501525868c33f44"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/s2_armory.snbt"
@@ -164,7 +164,7 @@ hash = "4c79be07014b3b3d3384822724bcd1cc6b79cb8fb824a99271187845064101cb"
 
 [[files]]
 file = "config/ftbquests/quests/lang/en_us.snbt"
-hash = "cded6893bbd2f80447d3431a33a0c07cf8af9efd83977f2f4d71e49ef82eb316"
+hash = "7123b406230bd90bd3aaab674df6d1a01742b0d774c28aba793f0a816574b027"
 
 [[files]]
 file = "config/iceandfire/iaf-client.json"
@@ -295,7 +295,7 @@ hash = "bb13378bc84c65035f780dfdeb987339960e3b71fc6634c12e745003ea1b5bb9"
 
 [[files]]
 file = "kubejs/assets/thoughtworks/lang/en_us.json"
-hash = "ec2e9ef3e851fce725a622203a0b74d43e74f25b59e83cda87cff7bd666d20ca"
+hash = "36e2a47cc818d43f3c8088afee7f09d6b2d84e19aa154f3a14e8a32864aef59a"
 
 [[files]]
 file = "kubejs/assets/thoughtworks/models/item/engineer_compass.json"
@@ -2054,6 +2054,14 @@ file = "kubejs/data/idas/loot_table/chests/archmages_tower/archmages_tower.json"
 hash = "cdbf9c8d5e7dc0bbeb615f6f0b0074629309aa3495b41dad1b03769e8fa2061d"
 
 [[files]]
+file = "kubejs/data/idas/loot_table/chests/archmages_tower/archmages_tower_library.json"
+hash = "b35b22c75027232d74929d658a1cc9bda4296f80fead8155aba8738e5ed6b94b"
+
+[[files]]
+file = "kubejs/data/idas/loot_table/chests/archmages_tower/archmages_tower_treasure.json"
+hash = "3b49b95aa7c170e4f96fbb090d98722c5192b74150397d0c4e6de5287031ac8d"
+
+[[files]]
 file = "kubejs/data/idas/loot_table/chests/bazaar/bazaar.json"
 hash = "b6d23009ba04de6ddd54e18dc4d12a123d943f9ba85f37724dc0cd7e04678635"
 
@@ -3255,7 +3263,7 @@ hash = "9d023baf94a7da7edde8a34bd6b396a80f89eaee630d935d3eead4ef4ff4e86c"
 
 [[files]]
 file = "kubejs/data/nutritional/nutritional/diet_tier/malnourished.json"
-hash = "031700c993c44e207f09439d77a34073ede268c3695c675b817ab911f7bfeabe"
+hash = "d47da3f91a43addbddd398218cdf377b628a2983596c51a59a107ccfe681aa53"
 
 [[files]]
 file = "kubejs/data/nutritional/nutritional/diet_tier/nourished.json"
@@ -3263,7 +3271,7 @@ hash = "46be39020923077c52926003a6e644911829713cdda4b28af23eb6cec25afa2e"
 
 [[files]]
 file = "kubejs/data/nutritional/nutritional/diet_tier/starving.json"
-hash = "2ca43b73f8e65d6e06ea455dfe7a623e319fc24c8abfb0ea4c3e94b635866536"
+hash = "70b6329c518dd75169bbf7854073cf26c08b04d88cc511128080a8d24ee0dac0"
 
 [[files]]
 file = "kubejs/data/nutritional/nutritional/diet_tier/surviving.json"
@@ -3272,6 +3280,26 @@ hash = "d2a067cf4ec53c91c076fd720b1c0ddac14decdddfddfdfa202fe3f2833e95f6"
 [[files]]
 file = "kubejs/data/nutritional/nutritional/effect/strength.json"
 hash = "4e9ce96e9258bb0be3707a61e541163c2d0f28b37c2d0abc60a8a6e2ff83aefe"
+
+[[files]]
+file = "kubejs/data/nutritional/nutritional/nutrient/dairy.json"
+hash = "105b3c48a5e6daba76fb8cf141ef98d3271f62f85d283871ca1a751c4cea1065"
+
+[[files]]
+file = "kubejs/data/nutritional/nutritional/nutrient/fruit.json"
+hash = "ee54afc5c79c3b893ebeb73526c61bba57da32a166bcdacbec4f751873ab5d4a"
+
+[[files]]
+file = "kubejs/data/nutritional/nutritional/nutrient/grain.json"
+hash = "88e88860e8222c1421ba1ecc29decc9374fe6fbebd6bd9cc6b701774bfc484ef"
+
+[[files]]
+file = "kubejs/data/nutritional/nutritional/nutrient/protein.json"
+hash = "f52901e1f04d2c11186b59ec983432f6757927f16af2645500250bc401aecf97"
+
+[[files]]
+file = "kubejs/data/nutritional/nutritional/nutrient/vegetable.json"
+hash = "ae3f33b6e71b187f1695dca5851bc29783ce0a66c6a6a9e4b5263dee3cbd5547"
 
 [[files]]
 file = "kubejs/data/nutritional/tags/item/nutrient/dairy.json"
@@ -5655,7 +5683,7 @@ hash = "3d8b8af7b30138d7907deeb366f5f703bd98d08a6d48b8505b3937e2c1e0a90b"
 
 [[files]]
 file = "kubejs/server_scripts/thoughtworks/93_mixer_food.js"
-hash = "5ae598adafc5866597fddb7adeaf1e475627ff7243f56c780ae098a65cffe0ba"
+hash = "964ef15a829166f321f76bc95d45d65632cae4f6b31e995040d6c74158a4bd67"
 
 [[files]]
 file = "kubejs/server_scripts/thoughtworks/94_quest_audit.js"
@@ -5667,7 +5695,7 @@ hash = "888c531e99a59cd0e1a2da2066404a0c542d82f16a5f77c71ec22b2298654ebf"
 
 [[files]]
 file = "kubejs/server_scripts/thoughtworks/96_audit_1231.js"
-hash = "9575fb24984b054abf960ec8751cb8d7f4e37bb6e5ef31a5ff2a4ac8565e53f3"
+hash = "b1112d9a4bc1f9dd3156a2d1be0fbb0e04b0dedfa41eb1eb125bbfd26b34e960"
 
 [[files]]
 file = "kubejs/server_scripts/thoughtworks/97_steam_loop.js"
@@ -6982,8 +7010,8 @@ hash = "cf08653612ce37b29ebabf07c5dfce80c493927d4cb7760d68a361738fb54d1d"
 metafile = true
 
 [[files]]
-file = "mods/thoughtworks-0.1.144.jar"
-hash = "684bc8eae91e28ba5decd584f1ef14670b723ccc3f45a0030d330c524b52de50"
+file = "mods/thoughtworks-0.1.146.jar"
+hash = "a6730bf718d37744f67a50c2f8a6ffdb7a7fb6b016e81d7d3a9a3bc2ce284daa"
 
 [[files]]
 file = "mods/tips.pw.toml"
@@ -7381,7 +7409,7 @@ hash = "9bbc12955573c4f0abc20b1d9ea9dd8291009e04ec610b5caea9ea0ff0dad170"
 
 [[files]]
 file = "patchouli_books/field_guide/en_us/entries/events/delirium.json"
-hash = "68f390561be2528be9735de0e92d9745f17e542ad42d4d57c35b6d1b132a0ee5"
+hash = "d5725ce1b17ffd54b272b5868189ed39e72947c060f05f9dfefed690e1e413aa"
 
 [[files]]
 file = "patchouli_books/field_guide/en_us/entries/events/forge_ring_01.json"

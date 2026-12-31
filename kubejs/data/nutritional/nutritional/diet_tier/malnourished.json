@@ -29,5 +29,5 @@
     "enter": "tier.nutritional.malnourished.enter",
     "exit": "tier.nutritional.malnourished.exit"
   },
-  "priority": 25
+  "priority": 60
 }

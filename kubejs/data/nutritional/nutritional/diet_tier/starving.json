@@ -30,5 +30,5 @@
     "enter": "tier.nutritional.starving.enter",
     "exit": "tier.nutritional.starving.exit"
   },
-  "priority": 10
+  "priority": 65
 }

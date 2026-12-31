@@ -24,7 +24,7 @@
 	"quest.6D00000000000004.title": "Engineer's Compass"
 	"quest.6D00000000000005.quest_desc": ["Right-click Note 01 in the air to read it. Elias wrote one note for every step the Forge needs, and this is the first.", "Reading a note teaches your team what the Forge will ask for next. Keep it: it is fireproof and survives death."]
 	"quest.6D00000000000005.title": "Read Note 01"
-	"quest.6D00000000000006.quest_desc": ["Open the team screen from your inventory and create a party, or accept a friend's invite. Being alone in the world is not a party: you need to be in a party team.", "&6Elias's note:&r the Forge, quests and progress belong to the team. Seven of us shared one. It works.", "You can play alone, but decide before you place the Forge. Joining a party means playing on the party's progress; your solo progress waits for you if you ever leave."]
+	"quest.6D00000000000006.quest_desc": ["Open the team screen from your inventory and create a party, or accept a friend's invite. Being alone in the world is not a party: you need to be in a party team.", "&6Elias's note:&r the Forge, quests and progress belong to the team. Seven of us shared one. It works.", "You can play alone, but decide before you place the Forge. Joining a party means playing on the party's progress; if you ever leave, you keep the chapters and Forge stages the party finished."]
 	"quest.6D00000000000006.title": "Make or Join a Team"
 	"quest.6D00000000000007.quest_desc": ["Open the chunk map and claim the chunks around your base.", "Claiming keeps griefers out."]
 	"quest.6D00000000000007.title": "Claim Your Chunks"
@@ -311,7 +311,7 @@
 	"quest.6D0300000000000C.title": "Into the Nether"
 	"quest.6D0300000000000D.quest_desc": ["&7Brann:&r Left Note 03 in a Nether chest, a fortress or a skeleton camp. The Forge won't run Ring III till you've read it."]
 	"quest.6D0300000000000D.title": "Note 03"
-	"quest.6D0300000000000F.quest_desc": ["&7Brann:&r Our last pour in the Nether never cooled. The pot got up. It walks near the fortresses, and it drums."]
+	"quest.6D0300000000000F.quest_desc": ["&7Brann:&r Our last pour in the Nether never cooled. The pot got up. It walks somewhere out there, and it drums."]
 	"quest.6D0300000000000F.title": "The Walking Crucible"
 	"quest.6D03000000000010.quest_desc": ["&7Brann:&r Might find my sketch in a Nether fortress chest. Quite pleased with the hammer. Drew it from the good side.", "{image:thoughtworks:textures/quests/multiblocks/quench_forge.png width:150 height:100 align:center}"]
 	"quest.6D03000000000010.title": "Brann's Quench Forge (sketch)"
@@ -347,7 +347,7 @@
 	"quest.6D03000000000024.title": "Cultivation Soil"
 	"quest.6D03000000000025.quest_desc": ["&5Silas:&r Hazel has put a little sun hat on the controller. I dare say it suits it."]
 	"quest.6D03000000000025.title": "Cultivation Controller"
-	"quest.6D03000000000026.quest_desc": ["&7Brann:&r We quenched everything in one bath. The frame that held the rods climbed out of it. Keeps a pool by the fortresses."]
+	"quest.6D03000000000026.quest_desc": ["&7Brann:&r We quenched everything in one bath. The frame that held the rods climbed out of it. Keeps a pool somewhere down there."]
 	"quest.6D03000000000026.title": "Grounding"
 	"quest.6D03000000000030.quest_desc": ["&7Brann:&r Hot, cold, hot, cold. Same as my mood before breakfast."]
 	"quest.6D03000000000030.quest_subtitle": "Hot, cold, hot, cold"
