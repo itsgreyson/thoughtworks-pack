@@ -34,7 +34,7 @@
 	"quest.6D00000000000009.title": "Place the Forge"
 	"quest.6D0000000000000A.quest_desc": ["The world is on Hard. Hunger can kill you, so eat before you explore.", "Nutritional diet is on. Every food belongs to a group, and the game tracks what you eat from each. Eating from several groups gives you extra hearts. Eating the same thing over and over costs hearts. The bars above your inventory show where you stand.", "&2Hazel's note:&r your reserves drain faster than you would think, so plan meals, not snacks."]
 	"quest.6D0000000000000A.title": "Hard Mode Rules"
-	"quest.6D0000000000000B.quest_desc": ["Everything else about food is in the Kitchen side chapter: cutting board, stove and pot, balanced meals and a full kitchen. Open it from the chapter list.", "It is optional and never needed for the Forge, but good food keeps you alive on Hard."]
+	"quest.6D0000000000000B.quest_desc": ["Everything else about food is in the Kitchen side chapter: cutting board, stove and mixer, balanced meals and a full kitchen. Open it from the chapter list.", "It is optional and never needed for the Forge, but good food keeps you alive on Hard."]
 	"quest.6D0000000000000B.title": "Food Lives in the Kitchen"
 	"quest.6D00000000000012.quest_desc": ["Build a closed shelter with light inside and craft a bed (any colour). Sleep in it to set your spawn.", "Dying on Hard is costly, and your bed is your way back."]
 	"quest.6D00000000000012.title": "A Roof and a Bed"
@@ -570,7 +570,7 @@
 	"quest.6DF2000000000020.title": "Class Sigil"
 	"quest.6DF2000000000030.quest_desc": ["Both barrels plead innocent."]
 	"quest.6DF2000000000030.quest_subtitle": "Gunslinger"
-	"quest.6DF2000000000030.title": "Law & Order"
+	"quest.6DF2000000000030.title": "Law \\& Order"
 	"quest.6DF2000000000031.quest_subtitle": "Gunslinger trial relic"
 	"quest.6DF2000000000031.title": "Tarnished Star Badge"
 	"quest.6DF2000000000032.quest_subtitle": "Gunslinger regalia"

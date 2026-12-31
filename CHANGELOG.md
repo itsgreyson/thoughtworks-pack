@@ -5,6 +5,14 @@ pack update; "reload" entries are live without one unless they say so. Times are
 
 On every deploy: add the entry here, update ROADMAP.md ("coming next") and FEATURES.md if a headline feature changed, then run `python3 tools/site/build_updates.py` and ship `deploy/site/updates.html` to the website (tw.greyson.cc/updates).
 
+## 2026-12-31 14:07 UTC · restart · core 0.1.147 · Boss arenas, class screen and text fixes
+
+- Calling a boss now clears trees and ground clutter from where it appears.
+- The Boss Compass skips arenas that something else was built over.
+- A block you aren't allowed to place no longer looks one short in your hand.
+- You're told when a disconnect ended your trial, and the class change screen shows the price once.
+- Fixed small text errors, including two quests.
+
 ## 2026-12-31 13:52 UTC · restart · Fewer starting guide books
 
 - New players start with fewer guide books. The others can be crafted when you reach their mod.

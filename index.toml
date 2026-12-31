@@ -172,7 +172,7 @@ hash = "4c79be07014b3b3d3384822724bcd1cc6b79cb8fb824a99271187845064101cb"
 
 [[files]]
 file = "config/ftbquests/quests/lang/en_us.snbt"
-hash = "7123b406230bd90bd3aaab674df6d1a01742b0d774c28aba793f0a816574b027"
+hash = "a923b140e6578bf656b392b96177a025c3146dd419d96580ce6c9ab176399a8f"
 
 [[files]]
 file = "config/iceandfire/iaf-client.json"
@@ -7030,8 +7030,8 @@ hash = "cf08653612ce37b29ebabf07c5dfce80c493927d4cb7760d68a361738fb54d1d"
 metafile = true
 
 [[files]]
-file = "mods/thoughtworks-0.1.146.jar"
-hash = "a6730bf718d37744f67a50c2f8a6ffdb7a7fb6b016e81d7d3a9a3bc2ce284daa"
+file = "mods/thoughtworks-0.1.147.jar"
+hash = "dca2fe5398e08b366ba092ac4626e864e0142d453017a532943648fba095bae3"
 
 [[files]]
 file = "mods/tips.pw.toml"
