@@ -5,6 +5,19 @@ pack update; "reload" entries are live without one unless they say so. Times are
 
 On every deploy: add the entry here, update ROADMAP.md ("coming next") and FEATURES.md if a headline feature changed, then run `python3 tools/site/build_updates.py` and ship `deploy/site/updates.html` to the website (tw.greyson.cc/updates).
 
+## 2026-12-31 05:01 UTC · restart · core 0.1.143 · More audit fixes
+
+- Mining a big machine mid-craft gives back what it took. Kinetic hatches, cultivation controllers, settling towers and some Oritech blocks no longer lose what is in them.
+- Bosses can no longer be hurt from outside their arena, and mob swabs don't work on them.
+- Strength and Weakness potions now affect class melee attacks.
+- Your skill tree is remembered if you spend time in a less advanced party.
+- The windmill limit now follows you when you found, join or leave a party.
+- A lab note found too early is kept for you in the lab's cache.
+- The settling tower accepts every kind of copper and stops when its tar cake slot is full.
+- Boss arena ladders are fixed, and the chapter 4 study now costs less power.
+- Other steam engines no longer run on Oritech steam.
+- The Oritech Grinder can now grind silver ore.
+
 ## 2026-12-31 04:50 UTC · reload · Oritech steam engine works again
 
 - Oritech's steam engine takes its own steam again, and the Soul Engine now pollutes.

@@ -26,11 +26,15 @@ ServerEvents.recipes(event => {
   var sheol = { amount: 250, fluid: 'oritech:still_sheol_fire' }
   var lava = [{ amount: 100, fluid: 'minecraft:lava' }]
 
-  // silver had only Immersive Engineering compat recipes (dead): give it the pulverizer rung
+  // silver had only Immersive Engineering compat recipes (dead): give it the pulverizer and grinder rungs
   event.custom({
     type: 'oritech:pulverizer', ingredients: [{ tag: 'c:ores/silver' }],
     results: [{ count: 2, id: 'modern_industrialization:raw_silver' }], time: 100
   }).id('thoughtworks:oritech/pulverizer/silver_ore')
+  event.custom({
+    type: 'oritech:grinder', ingredients: [{ tag: 'c:ores/silver' }],
+    results: [{ count: 2, id: 'modern_industrialization:raw_silver' }], time: 40
+  }).id('thoughtworks:oritech/grinder/silver_ore')
 
   // water (x2 gems per clump) and acid (x3) centrifuge rungs wait for their chapters: removed in BOTH states (the early
   // return below used to skip this, leaving them live at ch3-5; found by the 2026-12-09 hunt).

@@ -5527,7 +5527,7 @@ hash = "5f9199c304b17f7e6a77bbf1d683fd28b5f90cc57bc44ecbe644df5384ce28d1"
 
 [[files]]
 file = "kubejs/server_scripts/thoughtworks/04d_oritech_ore_ladder.js"
-hash = "92c4180692c5a0888405e0217715c011c22368f3ded8d20903fd0b178ce66cc7"
+hash = "f902fee3d80478fa5fc46acc6fe1463229fa242871ebe8aedc2f7f9add7d9e31"
 
 [[files]]
 file = "kubejs/server_scripts/thoughtworks/04e_ore_caps.js"
@@ -6982,8 +6982,8 @@ hash = "cf08653612ce37b29ebabf07c5dfce80c493927d4cb7760d68a361738fb54d1d"
 metafile = true
 
 [[files]]
-file = "mods/thoughtworks-0.1.142.jar"
-hash = "5ec72697d5ee21bd933d55bed799ea2c4959310ab677c2ea3b6de4114a24d7ff"
+file = "mods/thoughtworks-0.1.143.jar"
+hash = "c5bbc75f9e03f792c5a708dc4f62f9d9a1d8b14bc6f8cd2a4e4ccf1ee9da4a80"
 
 [[files]]
 file = "mods/tips.pw.toml"
