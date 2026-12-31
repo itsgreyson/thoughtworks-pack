@@ -1,5 +1,5 @@
 {
- "name": "Exodus Log 3: Mars colony",
+ "name": "Exodus Log 3",
  "icon": "thoughtworks:lost_page",
  "category": "patchouli:exodus_logs",
  "advancement": "thoughtworks:lost_pages/ex_3",
@@ -8,7 +8,7 @@
  "pages": [
   {
    "type": "patchouli:text",
-   "text": "$(o)Rowan:$() Footnote to my earlier optimism: the air here also thins. Slower, but it thins. Silas was right. It isn't the world that's sick. It's the thing that held all of it. I should have stayed."
+   "text": "$(o)Mars colony$()$(br)$(o)Rowan:$() Footnote to my earlier optimism: the air here also thins. Slower, but it thins. Silas was right. It isn't the world that's sick. It's the thing that held all of it. I should have stayed."
   }
  ]
 }

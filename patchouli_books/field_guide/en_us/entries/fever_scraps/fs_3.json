@@ -1,5 +1,5 @@
 {
- "name": "Fever Scrap 3: The Aether",
+ "name": "Fever Scrap 3",
  "icon": "thoughtworks:lost_page",
  "category": "patchouli:fever_scraps",
  "advancement": "thoughtworks:lost_pages/fs_3",
@@ -8,7 +8,7 @@
  "pages": [
   {
    "type": "patchouli:text",
-   "text": "$(o)unsigned:$() up here nothing falls. not rain, not leaves, not us. the fever can't reach this high. it doesn't need to. we are forgetting the ground."
+   "text": "$(o)The Aether$()$(br)$(o)unsigned:$() up here nothing falls. not rain, not leaves, not us. the fever can't reach this high. it doesn't need to. we are forgetting the ground."
   }
  ]
 }

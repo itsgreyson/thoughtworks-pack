@@ -1,5 +1,5 @@
 {
- "name": "Exodus Log 9: Reactor ruin, Overworld",
+ "name": "Exodus Log 9",
  "icon": "thoughtworks:lost_page",
  "category": "patchouli:exodus_logs",
  "advancement": "thoughtworks:lost_pages/ex_9",
@@ -8,7 +8,7 @@
  "pages": [
   {
    "type": "patchouli:text",
-   "text": "$(o)Tobias:$() Bleed tower, final sketch. Filters are Hazel's. Power is whatever the Forge can spare, which it can't. We'll build it next week. Rod two is lit."
+   "text": "$(o)Reactor ruin, Overworld$()$(br)$(o)Tobias:$() Bleed tower, final sketch. Filters are Hazel's. Power is whatever the Forge can spare, which it can't. We'll build it next week. Rod two is lit."
   }
  ]
 }

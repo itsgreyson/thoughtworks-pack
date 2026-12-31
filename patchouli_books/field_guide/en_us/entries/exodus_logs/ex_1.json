@@ -1,5 +1,5 @@
 {
- "name": "Exodus Log 1: Launch pad, Overworld",
+ "name": "Exodus Log 1",
  "icon": "thoughtworks:lost_page",
  "category": "patchouli:exodus_logs",
  "advancement": "thoughtworks:lost_pages/ex_1",
@@ -8,7 +8,7 @@
  "pages": [
   {
    "type": "patchouli:text",
-   "text": "$(o)Gideon:$() Ship three is fuelled. The air's worse every month and the Forge isn't helping. I told E we should push it harder. He went quiet. We leave at dawn. Someone has to build what comes next."
+   "text": "$(o)Launch pad, Overworld$()$(br)$(o)Gideon:$() Ship three is fuelled. The air's worse every month and the Forge isn't helping. I told E we should push it harder. He went quiet. We leave at dawn. Someone has to build what comes next."
   }
  ]
 }

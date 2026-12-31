@@ -1,5 +1,5 @@
 {
- "name": "Fever Scrap 2: Twilight Forest, carved in bark",
+ "name": "Fever Scrap 2",
  "icon": "thoughtworks:lost_page",
  "category": "patchouli:fever_scraps",
  "advancement": "thoughtworks:lost_pages/fs_2",
@@ -8,7 +8,7 @@
  "pages": [
   {
    "type": "patchouli:text",
-   "text": "$(o)unsigned:$() the paths walk back. the paths walk back. i left the trail at the big oak and the big oak was waiting further on."
+   "text": "$(o)Twilight Forest, carved in bark$()$(br)$(o)unsigned:$() the paths walk back. the paths walk back. i left the trail at the big oak and the big oak was waiting further on."
   }
  ]
 }

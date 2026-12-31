@@ -1,5 +1,5 @@
 {
- "name": "Fever Scrap 6: The End, on an illager banner",
+ "name": "Fever Scrap 6",
  "icon": "thoughtworks:lost_page",
  "category": "patchouli:fever_scraps",
  "advancement": "thoughtworks:lost_pages/fs_6",
@@ -8,7 +8,7 @@
  "pages": [
   {
    "type": "patchouli:text",
-   "text": "$(o)unsigned:$() the banners said the fever is a god. it is not a god. it is a fever. something is sick, and we prayed to its temperature."
+   "text": "$(o)The End, on an illager banner$()$(br)$(o)unsigned:$() the banners said the fever is a god. it is not a god. it is a fever. something is sick, and we prayed to its temperature."
   }
  ]
 }

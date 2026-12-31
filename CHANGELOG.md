@@ -5,6 +5,13 @@ pack update; "reload" entries are live without one unless they say so. Times are
 
 On every deploy: add the entry here, update ROADMAP.md ("coming next") and FEATURES.md if a headline feature changed, then run `python3 tools/site/build_updates.py` and ship `deploy/site/updates.html` to the website (tw.greyson.cc/updates).
 
+## 2026-12-31 17:46 UTC · restart · core 0.1.149 · Tome disconnect fixed
+
+- Switching books in the Akashic Tome and then dropping one no longer disconnects you.
+- A Schematicannon no longer builds into another team's claim.
+- Effortless Building's replace mode follows claim and lab protection.
+- Lost Page titles in the Field Guide no longer run off the page.
+
 ## 2026-12-31 17:15 UTC · restart · Ruins that froze the server
 
 - The Collector's Museum ruin no longer generates: loading it could freeze the server.

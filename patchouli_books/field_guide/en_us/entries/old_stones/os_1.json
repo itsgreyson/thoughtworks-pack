@@ -1,5 +1,5 @@
 {
- "name": "Old Stones 1: Desert temple, rubbing",
+ "name": "Old Stones 1",
  "icon": "thoughtworks:lost_page",
  "category": "patchouli:old_stones",
  "advancement": "thoughtworks:lost_pages/os_1",
@@ -8,7 +8,7 @@
  "pages": [
   {
    "type": "patchouli:text",
-   "text": "$(o)Rowan's translation:$() \"...we raised the [mind? heart?] a cradle of stone... it held... until we asked it to [carry? lift?] us...\" Footnote: if this says what I think it says, we are not the first to try."
+   "text": "$(o)Desert temple, rubbing$()$(br)$(o)Rowan's translation:$() \"...we raised the [mind? heart?] a cradle of stone... it held... until we asked it to [carry? lift?] us...\" Footnote: if this says what I think it says, we are not the first to try."
   }
  ]
 }

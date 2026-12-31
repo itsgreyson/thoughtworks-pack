@@ -7054,8 +7054,8 @@ hash = "cf08653612ce37b29ebabf07c5dfce80c493927d4cb7760d68a361738fb54d1d"
 metafile = true
 
 [[files]]
-file = "mods/thoughtworks-0.1.148.jar"
-hash = "29c2391e6d28790d26e4d6ed6b87a3afc34f22e0a76f929e3eff2025dbce9c4f"
+file = "mods/thoughtworks-0.1.149.jar"
+hash = "2b1932337091fa26f07385ceb7a59ef1ba97a3c5e0b297c4ac01cff48312bb52"
 
 [[files]]
 file = "mods/tips.pw.toml"
@@ -7209,7 +7209,7 @@ metafile = true
 
 [[files]]
 file = "patchouli_books/field_guide/book.json"
-hash = "d098b83d3eb29bb2a106502c7484a4d09a3ff540bd520c32c5033f22873920d2"
+hash = "e13468972648d13bd08d92e2a3c50e245b7a6b65ee206579bf9b1f0b5eaf7f11"
 
 [[files]]
 file = "patchouli_books/field_guide/en_us/categories/bosses.json"
@@ -7569,79 +7569,79 @@ hash = "85a9fbd70364718dfa9e7821e950b672cdfb664240310701fa64f6c9110fdc3f"
 
 [[files]]
 file = "patchouli_books/field_guide/en_us/entries/exodus_logs/ex_1.json"
-hash = "63dddd9ca84296c1d0c7bd739c3e6ef38e4fab741cd3dd61e0bab4465698e777"
+hash = "65e9b1bf59fb52775da43c4a2261a15088dc3508840a1f22d71cdeb43d2af1ba"
 
 [[files]]
 file = "patchouli_books/field_guide/en_us/entries/exodus_logs/ex_2.json"
-hash = "f4cc89184f9fceb36a2033fe47fb73099b2fe96cdb2ceaafb0e3552c28d4897e"
+hash = "7425343cf27bfe13e22f03115cf748ac134adf81b21b51b66a0d17f7d364a8f0"
 
 [[files]]
 file = "patchouli_books/field_guide/en_us/entries/exodus_logs/ex_3.json"
-hash = "b76e1d67c4667e589a7f11d5c898d721463dacebc7bea4ee32d44700f3784a5b"
+hash = "92878c9a0a812dd482d7b5d2a23d9366564a491c51ac28b9c76ede276a4edafa"
 
 [[files]]
 file = "patchouli_books/field_guide/en_us/entries/exodus_logs/ex_4.json"
-hash = "561555ecb33bba4184509fc95ccd8ef04020b588bc8c1c719a65eb99b33e9bd1"
+hash = "463354186eb6849b04ec66883787cd0f1fe1ff05cb90ca85e701280267bd31e3"
 
 [[files]]
 file = "patchouli_books/field_guide/en_us/entries/exodus_logs/ex_5.json"
-hash = "ac32a9e7d25c67273fcce168a617ac2f7a3d57a2b0b8ee56376a8a5889c0da05"
+hash = "1ea25a5d605f8b9f3d29852804e00b20814cc998b4179cf6a6635e9d97477244"
 
 [[files]]
 file = "patchouli_books/field_guide/en_us/entries/exodus_logs/ex_6.json"
-hash = "3960fae7971058f3c14884246849143ee84c6b7c478fd42c85e7d9fbdebc60fe"
+hash = "1cc7b60f02c82017b8a0e07c559c22d1daa5fdbdbfdf79af3098bb5a496bca7b"
 
 [[files]]
 file = "patchouli_books/field_guide/en_us/entries/exodus_logs/ex_7.json"
-hash = "26b78a5ceaf9f24a9f907ae6914f0b450ba868bb2254130af996cd1500d922c7"
+hash = "a968b3ad6368185dd5db8509e6ffcb08613db09289870af1b344a684d75ca721"
 
 [[files]]
 file = "patchouli_books/field_guide/en_us/entries/exodus_logs/ex_8.json"
-hash = "05993c157c0d7e9e435eb3416ff82a41185637ad63e418358b93424ee0babc24"
+hash = "886a273ee6253a52736682e546e8f376ec851aa9c074842d1eb78459b1c17159"
 
 [[files]]
 file = "patchouli_books/field_guide/en_us/entries/exodus_logs/ex_9.json"
-hash = "1e3c6a7b86e721e9e23b9baa156583b075454d95b8e7947dc4ff66c232ac93b3"
+hash = "4718ee2d98c546c5fc2aa8dbe547b8a38dd855c46a04d76b1bba4c86368dc100"
 
 [[files]]
 file = "patchouli_books/field_guide/en_us/entries/fever_scraps/fs_1.json"
-hash = "99860246b55d3e7b02eefd33633cfbd9bebcb8310212fc11b7150bcaee2b3d38"
+hash = "a0e283c12e112ea6831cd5cebbe32b36a827e58638ae414db6592dbc3ed2a86a"
 
 [[files]]
 file = "patchouli_books/field_guide/en_us/entries/fever_scraps/fs_2.json"
-hash = "f81462c985177a2cf0e559cffed70593b832e903348c8ed542efb1189b79dd21"
+hash = "f45c079a09e20b2b5c01bb7c3c9b486336b4dfb515be717882b0d754d539ab7d"
 
 [[files]]
 file = "patchouli_books/field_guide/en_us/entries/fever_scraps/fs_3.json"
-hash = "3e62e0337ba1708f0e2c1145ebd2fa473b8142646339a910e33f4f000669dd46"
+hash = "cbb458c96b33003b3b2e82e4b502802de6bb41df60527a64bbb3a1b784decdcb"
 
 [[files]]
 file = "patchouli_books/field_guide/en_us/entries/fever_scraps/fs_4.json"
-hash = "d2e3ea6e7e9f1c04286e1e73e08c5ed073b232c1387a3f8d649a90795fb7709c"
+hash = "c08130b4ceda4c7145478c7a6f0723dbb84ac2fbda1c7735f95b4d1f90df2f1f"
 
 [[files]]
 file = "patchouli_books/field_guide/en_us/entries/fever_scraps/fs_5.json"
-hash = "2af59420673403a518898f360adc9a52f8dda79ae9f784ded68241d48fc56ba3"
+hash = "d2b968683181b4bcae932c2070134e8b055ab46caaf3494b5b1c057386374df7"
 
 [[files]]
 file = "patchouli_books/field_guide/en_us/entries/fever_scraps/fs_6.json"
-hash = "ed95ea49bd41527aa1f1e26018bc0ed853fd18e23266be834d6180d334eddda2"
+hash = "e11a44708dcac631a8634380d820ef2b69c4848593305069872b70eeb4192451"
 
 [[files]]
 file = "patchouli_books/field_guide/en_us/entries/old_stones/os_1.json"
-hash = "a3e7b8e27007208738be3cb23164db0a2dcd3940083b037fa94ed202beee0da6"
+hash = "810c1f547337fbd75cd339de48220318255df0af6a1dc5f8808cf5b50556d6e9"
 
 [[files]]
 file = "patchouli_books/field_guide/en_us/entries/old_stones/os_2.json"
-hash = "5698b3109a81fc8913d74cf2aef38539576e3f1eaf8781caafaa9df42760a822"
+hash = "c4130226dbc08b8a86b747229383c1b1e67d186c87d79796ac7b39ad1837a300"
 
 [[files]]
 file = "patchouli_books/field_guide/en_us/entries/old_stones/os_3.json"
-hash = "ac429481bf7524ab1f72bf97d6a1038b5196c009e0bfd797af8731e56d1e1840"
+hash = "cff861aae01c6307b5c7650beb317b652649aa74295ffdbe25e8ce76df0d52da"
 
 [[files]]
 file = "patchouli_books/field_guide/en_us/entries/old_stones/os_4.json"
-hash = "cf15514d25e02d1b82d7c886bc30a33a1b34686456fdc6879e94ee9b9219ce1d"
+hash = "1ebbc0a7b243f7cf59e3be8e282738498c412cbef32c5e00932c7c4a0dfcf2dd"
 
 [[files]]
 file = "patchouli_books/field_guide/en_us/entries/places/deep_caves.json"

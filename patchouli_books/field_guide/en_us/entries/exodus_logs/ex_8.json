@@ -1,5 +1,5 @@
 {
- "name": "Exodus Log 8: Glacio station, relayed to Mars",
+ "name": "Exodus Log 8",
  "icon": "thoughtworks:lost_page",
  "category": "patchouli:exodus_logs",
  "advancement": "thoughtworks:lost_pages/ex_8",
@@ -8,7 +8,7 @@
  "pages": [
   {
    "type": "patchouli:text",
-   "text": "$(o)Gideon:$() The last ship isn't coming. We joined the heaters into one big one in the hall, and everyone sleeps there now. A child asked if home was like this. I said no, home was warm. I didn't say why."
+   "text": "$(o)Glacio station, relayed to Mars$()$(br)$(o)Gideon:$() The last ship isn't coming. We joined the heaters into one big one in the hall, and everyone sleeps there now. A child asked if home was like this. I said no, home was warm. I didn't say why."
   }
  ]
 }

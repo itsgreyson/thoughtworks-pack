@@ -1,5 +1,5 @@
 {
- "name": "Fever Scrap 4: The Undergarden",
+ "name": "Fever Scrap 4",
  "icon": "thoughtworks:lost_page",
  "category": "patchouli:fever_scraps",
  "advancement": "thoughtworks:lost_pages/fs_4",
@@ -8,7 +8,7 @@
  "pages": [
   {
    "type": "patchouli:text",
-   "text": "$(o)unsigned:$() the lights eat if you watch them. the lights eat if you don't. light your own. always your own."
+   "text": "$(o)The Undergarden$()$(br)$(o)unsigned:$() the lights eat if you watch them. the lights eat if you don't. light your own. always your own."
   }
  ]
 }

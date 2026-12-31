@@ -1,5 +1,5 @@
 {
- "name": "Exodus Log 4: Glacio station, relayed to Mars",
+ "name": "Exodus Log 4",
  "icon": "thoughtworks:lost_page",
  "category": "patchouli:exodus_logs",
  "advancement": "thoughtworks:lost_pages/ex_4",
@@ -8,7 +8,7 @@
  "pages": [
   {
    "type": "patchouli:text",
-   "text": "$(o)unsigned:$() Heaters at full. Still cold. Rationing coal. If anyone finds this: it was never the place. It was what we took with us."
+   "text": "$(o)Glacio station, relayed to Mars$()$(br)$(o)unsigned:$() Heaters at full. Still cold. Rationing coal. If anyone finds this: it was never the place. It was what we took with us."
   }
  ]
 }

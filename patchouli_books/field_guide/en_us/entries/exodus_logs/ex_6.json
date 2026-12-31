@@ -1,5 +1,5 @@
 {
- "name": "Exodus Log 6: Venus station, relayed to the Moon",
+ "name": "Exodus Log 6",
  "icon": "thoughtworks:lost_page",
  "category": "patchouli:exodus_logs",
  "advancement": "thoughtworks:lost_pages/ex_6",
@@ -8,7 +8,7 @@
  "pages": [
   {
    "type": "patchouli:text",
-   "text": "$(o)Gideon:$() The calorite here could power a city for a century. I said something like that to E once, about the Forge: imagine what it could do if we asked. We all wanted it. I pushed hardest. I should write that down somewhere it'll last."
+   "text": "$(o)Venus station, relayed to the Moon$()$(br)$(o)Gideon:$() The calorite here could power a city for a century. I said something like that to E once, about the Forge: imagine what it could do if we asked. We all wanted it. I pushed hardest. I should write that down somewhere it'll last."
   }
  ]
 }

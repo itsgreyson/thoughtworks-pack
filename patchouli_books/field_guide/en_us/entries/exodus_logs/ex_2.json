@@ -1,5 +1,5 @@
 {
- "name": "Exodus Log 2: Moon colony",
+ "name": "Exodus Log 2",
  "icon": "thoughtworks:lost_page",
  "category": "patchouli:exodus_logs",
  "advancement": "thoughtworks:lost_pages/ex_2",
@@ -8,7 +8,7 @@
  "pages": [
   {
    "type": "patchouli:text",
-   "text": "$(o)unsigned:$() Air's fine here. We're fine. The dome holds. Children are asking about the blue dot. We tell them it's home. We don't tell them why we left it."
+   "text": "$(o)Moon colony$()$(br)$(o)unsigned:$() Air's fine here. We're fine. The dome holds. Children are asking about the blue dot. We tell them it's home. We don't tell them why we left it."
   }
  ]
 }

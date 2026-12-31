@@ -1,5 +1,5 @@
 {
- "name": "Exodus Log 7: Mars colony",
+ "name": "Exodus Log 7",
  "icon": "thoughtworks:lost_page",
  "category": "patchouli:exodus_logs",
  "advancement": "thoughtworks:lost_pages/ex_7",
@@ -8,7 +8,7 @@
  "pages": [
   {
    "type": "patchouli:text",
-   "text": "$(o)Rowan:$() The children have started hearing a hum at night, half a tone above nothing. I told them it's the generators. Footnote: it isn't the generators. Footnote two: I hear it too."
+   "text": "$(o)Mars colony$()$(br)$(o)Rowan:$() The children have started hearing a hum at night, half a tone above nothing. I told them it's the generators. Footnote: it isn't the generators. Footnote two: I hear it too."
   }
  ]
 }
