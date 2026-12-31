@@ -5,6 +5,11 @@ pack update; "reload" entries are live without one unless they say so. Times are
 
 On every deploy: add the entry here, update ROADMAP.md ("coming next") and FEATURES.md if a headline feature changed, then run `python3 tools/site/build_updates.py` and ship `deploy/site/updates.html` to the website (tw.greyson.cc/updates).
 
+## 2026-12-31 04:14 UTC · reload · No more free steam from water
+
+- Water can no longer be smelted into steam.
+- The Refinery now gives water instead of steam when it processes lava.
+
 ## 2026-12-31 03:49 UTC · restart · core 0.1.142 · Machines keep their craft
 
 - Big machines now keep a running craft through server restarts and unloaded areas. Before, the parts were lost.

@@ -5554,6 +5554,10 @@ file = "kubejs/server_scripts/thoughtworks/95_ch1_audit.js"
 hash = "888c531e99a59cd0e1a2da2066404a0c542d82f16a5f77c71ec22b2298654ebf"
 
 [[files]]
+file = "kubejs/server_scripts/thoughtworks/97_steam_loop.js"
+hash = "13e4ff000e69fc190d45db805444a2e361b62ee9fcd668dee7e6f9c2305aeedf"
+
+[[files]]
 file = "kubejs/server_scripts/thoughtworks/99_gate_selftest.js"
 hash = "bc50ffdd8e4322d8da93888f20244887932621c697d58f38ea59a78f93203135"
 
