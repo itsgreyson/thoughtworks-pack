@@ -5719,7 +5719,7 @@ hash = "888c531e99a59cd0e1a2da2066404a0c542d82f16a5f77c71ec22b2298654ebf"
 
 [[files]]
 file = "kubejs/server_scripts/thoughtworks/96_audit_1231.js"
-hash = "2cfb909602d700b883d7d4d8ec5f28487824c3e4577830d5602afba96861b32b"
+hash = "eaadb217c5ec4ae931479aff509269ae35d62f8d0850baa33fab87b0ea82e61e"
 
 [[files]]
 file = "kubejs/server_scripts/thoughtworks/97_steam_loop.js"
@@ -7034,8 +7034,8 @@ hash = "cf08653612ce37b29ebabf07c5dfce80c493927d4cb7760d68a361738fb54d1d"
 metafile = true
 
 [[files]]
-file = "mods/thoughtworks-0.1.147.jar"
-hash = "dca2fe5398e08b366ba092ac4626e864e0142d453017a532943648fba095bae3"
+file = "mods/thoughtworks-0.1.148.jar"
+hash = "29c2391e6d28790d26e4d6ed6b87a3afc34f22e0a76f929e3eff2025dbce9c4f"
 
 [[files]]
 file = "mods/tips.pw.toml"
