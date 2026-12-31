@@ -42,6 +42,10 @@ hash = "eec64681017779e529ab998ca131d3c0532bd00509520cdaa19e1e0f9caa3b3c"
 preserve = true
 
 [[files]]
+file = "config/create_new_age-server.toml"
+hash = "4f9c897b48b88b975e89a66fc87682ec6afdc9be9820ce2eda70047fd52137f0"
+
+[[files]]
 file = "config/cumulus_menus-client.toml"
 hash = "a06ff5cb0b1dda3969f82471555ffa9dd8788a87bb9b352599172cafbb52c645"
 preserve = true
@@ -107,6 +111,10 @@ file = "config/fancymenu/options.txt"
 hash = "11c8bebd06d4910cd9617e0585ad8b67132af26a4b936a3d75c5d637cf93322e"
 
 [[files]]
+file = "config/fluxnetworks-server.toml"
+hash = "26838f3232363d1a96743ec913e9c6a459dc485bd34a392fd06b3dd7907b96af"
+
+[[files]]
 file = "config/fml.toml"
 hash = "78551cce9b7cf94dfd68af49513d84d5bc959b2f2e6cafd808ea911d8a62bb1c"
 
@@ -120,23 +128,23 @@ hash = "acc2528bfb834e136640bbdad2937a7503bf7353c9580c0511eced450c4386e2"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/00_orientation.snbt"
-hash = "5c455a9b78fdc0d7bcf4b457bbe8ffd39549c25c16c177d054bf8ea6526a4209"
+hash = "e9117060f13420ecca98d4d0556cad4ad91469b19cf830292d2809ee1e1d28f9"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/01_cogs_and_candles.snbt"
-hash = "897ab09e074f0afe5cdf65339fea448ac142d760bc82b06723dcba539b1ff3c6"
+hash = "0169325cc71943744fb9ef55fd06fcb8c3065bbcb8c624c4493ce219679e669f"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/02_arcane_awakening.snbt"
-hash = "60e86077606b5444195a9c322454629fcc9c3c4b482678cea3eee2b3a09f9480"
+hash = "fc27c88d4d8d74e5ea28ad50cf2a739db1174ffbecc850c56c00115d9948b246"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/03_steel_and_sparks.snbt"
-hash = "03232f4db03890e523fcd6cb3ca1bbb1fdb67b0e875bd8a7f47b96145e3e2eb7"
+hash = "685a8e768e6901884127abcd7e7560883c6b929c9cea7020cbd2f22bfd4a81e3"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/04_industrial_revolution.snbt"
-hash = "fa5e0cc4f99a52e2d5793769cb16509afc525ead43bb4cf51b2fd079affba28a"
+hash = "afe3a058dee16ad838e8b171e74ab71db891575a62d8c45b58c0b92b7b3cc5e5"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/s1_kitchen.snbt"
@@ -203,6 +211,10 @@ hash = "8a6952199e10f16c2947cb030efaab43d86b8135edda07423dfe423e37d7240a"
 [[files]]
 file = "config/quark-common.toml"
 hash = "fa8c9272bee5c1cb80ecb698bb2d25a07107017f506966b08b635ce1563736db"
+
+[[files]]
+file = "config/securitycraft-server.toml"
+hash = "fb2477a50160ca79298029258d0f84134ac7e83334d78818f7e0d4153c323c83"
 
 [[files]]
 file = "config/steampowered-common.toml"
@@ -1087,7 +1099,7 @@ hash = "3bf127d2a467bb93001eb35b775a0e354ac2a373d4c7d837747641a7cc610c92"
 
 [[files]]
 file = "kubejs/assets/thoughtworks/tips/steam.json"
-hash = "a32543448b95ca8ec69955c70e692f73f5ac4451123c3676cadddea7a30c2f2d"
+hash = "b7775438b3ea066418f11aeb53e34e61c98e7969c5f890579cc5cf9906192ee2"
 
 [[files]]
 file = "kubejs/assets/thoughtworks/tips/storm_hunger.json"
@@ -1111,7 +1123,7 @@ hash = "65f6506fb283b0befc4f7126fc9f245d3225527b8236ba705a3c8a119f8aa94d"
 
 [[files]]
 file = "kubejs/assets/thoughtworks/tips/warp.json"
-hash = "d37e867211748b6dfb4278b8a3fb9546eebbb6fae5b8499f7605eaa4d0250c07"
+hash = "2f1948a78cdbb7e1d5c700256603fce253f23b1b6122aa69b65b84188b8a47aa"
 
 [[files]]
 file = "kubejs/assets/thoughtworks/tips/waypoints.json"
@@ -1127,7 +1139,7 @@ hash = "c138c3f4f9ee7450632f7b43784e6480918b3e94c86d8b6dc9307ef871b1a2cc"
 
 [[files]]
 file = "kubejs/client_scripts/thoughtworks_jei.js"
-hash = "c15549062b2340368ec7a1ea6f8531a6bc8845e2a0955bb9d833804a087be5ab"
+hash = "b0c3bcc428ef706b6587a6f7700793e75a7abc9882f65c90b3e3cf0448380b05"
 
 [[files]]
 file = "kubejs/data/ad_astra/loot_table/chests/dungeon/moon/dungeon_chest.json"
@@ -2650,6 +2662,10 @@ file = "kubejs/data/minecraft/loot_table/loot.json"
 hash = "e4b4b94ec7bd406f028d9980a8eb028f39f61a4c15bdfbd0c5a6a3418edcc08c"
 
 [[files]]
+file = "kubejs/data/minecraft/tags/item/coral_blocks.json"
+hash = "cea4dedfa4f36910fa292073f365a87248d9b3254f6d985303555ede21a0f1c2"
+
+[[files]]
 file = "kubejs/data/minecraft/worldgen/placed_feature/ore_andesite_lower.json"
 hash = "480e9f8f1a0a50a5d07e806fe15e5b797abbcd9b21c4764c4c7d50d7f6324e53"
 
@@ -2704,6 +2720,14 @@ hash = "d47a9327525c734da68f9c5659e4ae15157e8d2cb691c9b910b00e572825cb6e"
 [[files]]
 file = "kubejs/data/modern_industrialization/neoforge/biome_modifier/ore_generator_uranium.json"
 hash = "d47a9327525c734da68f9c5659e4ae15157e8d2cb691c9b910b00e572825cb6e"
+
+[[files]]
+file = "kubejs/data/mynethersdelight/loot_modifiers/add_loot_bastion_hoglin_stable.json"
+hash = "0475b70eb0c515cc69bf1fa53f2906b44053540b5e0175aa570e195ad4fd9429"
+
+[[files]]
+file = "kubejs/data/mynethersdelight/loot_modifiers/add_loot_bastion_treasure.json"
+hash = "80a309fb443a50613f7fb4b041d7b9969c81b9d22b61f6e4c15770f5a6c90284"
 
 [[files]]
 file = "kubejs/data/neoforge/data_maps/item/furnace_fuels.json"
@@ -4634,6 +4658,10 @@ file = "kubejs/data/thoughtworks/curios/slots/regalia.json"
 hash = "57735d49e097426259009e23bf8bf149f4d72868620cd6088ef8887378ddbc90"
 
 [[files]]
+file = "kubejs/data/thoughtworks/fever/audit_1231.json"
+hash = "98914463da492cac3b0bda9455bf4de7f8eed829f929ad1aab941fb646135ef3"
+
+[[files]]
 file = "kubejs/data/thoughtworks/fever/envirotech.json"
 hash = "4adc8d94e8c9e397387ece62c0489d990c12670002999c73db3b4a9ec3ebaeb2"
 
@@ -4674,8 +4702,16 @@ file = "kubejs/data/thoughtworks/function/events/ch5_meteor_warn.mcfunction"
 hash = "4e435413a212013698e8e1603c44b4dc8de8140bad92a07b5708ab177cdb4d15"
 
 [[files]]
+file = "kubejs/data/thoughtworks/knowledge/apatite.json"
+hash = "cbcb669e270168b368560f769545239cc83c84dc4c47d91979e911df95fc36f3"
+
+[[files]]
 file = "kubejs/data/thoughtworks/knowledge/aquamarine.json"
 hash = "828343b6d1448d3868a01437b2d2e59b81e3b278201e16257415c0da0aedcec3"
+
+[[files]]
+file = "kubejs/data/thoughtworks/knowledge/basalt.json"
+hash = "cbcb669e270168b368560f769545239cc83c84dc4c47d91979e911df95fc36f3"
 
 [[files]]
 file = "kubejs/data/thoughtworks/knowledge/peridot.json"
@@ -4991,7 +5027,7 @@ hash = "3f645b58336ed40e510a373e695a21d425eaae9b1b326f0fe24ab5df93bafb18"
 
 [[files]]
 file = "kubejs/data/thoughtworks/placement_gate/default.json"
-hash = "070931aca8ed183d714347b6cfd80cdd2e923ae508d8afcf6a6713bcdabbcaf0"
+hash = "55726cf39f16c9558ee5f568271bf36b4c85fff682cdc2f74f5fd68d8ecd3bb9"
 
 [[files]]
 file = "kubejs/data/thoughtworks/placement_gate/energy_audit.json"
@@ -5183,11 +5219,11 @@ hash = "69d25532c356f52b571432b7d12187ef024df38d5b53dabf6c428406f3fa13e3"
 
 [[files]]
 file = "kubejs/data/thoughtworks/tags/item/gate/ch04.json"
-hash = "1c83ded7c700d0d73a02fc6b853eaa978fb45203da46c0715b3649184d4764c3"
+hash = "af5341d4a9f05e397e7fa9dfaae8c41ef1e481fa058d610624f86d4e6d252540"
 
 [[files]]
 file = "kubejs/data/thoughtworks/tags/item/gate/ch05.json"
-hash = "bde1b0ee7e3e78abfc7922503e4161363b6f76a05eeaa4dc086b0eea0cd41a2d"
+hash = "f5fb4758712e0c061781555eda6c395f756f3bf2f3d030264d0dc533a788211e"
 
 [[files]]
 file = "kubejs/data/thoughtworks/tags/item/gate/ch06.json"
@@ -5383,7 +5419,7 @@ hash = "e90d23c010356526109e3da159c04494a1e9005ce4df227fa13cbd609002f581"
 
 [[files]]
 file = "kubejs/server_scripts/thoughtworks/00b_ch0_awakening.js"
-hash = "3579aec7ab07c49701c066e8240efb8c7da6c83d77cd5c3306a86c961fd65986"
+hash = "d6355525ead7953a46fa1991b52ecdb9ef70e1b28335efe7bf2adcdd1aaadebf"
 
 [[files]]
 file = "kubejs/server_scripts/thoughtworks/01_cogs_and_candles.js"
@@ -5395,7 +5431,7 @@ hash = "52c8d00efd0b3c0e0d6c8d953286280ac6daaa3045cda32c9ad7c28b2ba56c2c"
 
 [[files]]
 file = "kubejs/server_scripts/thoughtworks/01c_no_hand_tools.js"
-hash = "cad20504fc8899fccf868a84cd59644d16bd557e2266f2e6a41f295d47cc7989"
+hash = "0d52c77ab8caf861ba4c7c2c91928f2825854cc0441303e760b8432998ecb817"
 
 [[files]]
 file = "kubejs/server_scripts/thoughtworks/01d_no_duplication.js"
@@ -5427,7 +5463,7 @@ hash = "0344fe94e97e2e005df9a78d8562fd3e25deca73d5f904e5c51be94b171e96e5"
 
 [[files]]
 file = "kubejs/server_scripts/thoughtworks/01j_class_gear.js"
-hash = "d611532a8ae5cb9444fa67f9cccad8d1758f5cb18ad58bb9c57ba8d6d21d91b0"
+hash = "ae6970d1a3d99f7662310632af8e10531c3583c3bac063365d8cc33340363b63"
 
 [[files]]
 file = "kubejs/server_scripts/thoughtworks/01k_boss_compass.js"
@@ -5435,7 +5471,7 @@ hash = "e5389f9bc7731e90e363576e008142c6ecaafe2cb36c1932b28a3f1e2a000cd2"
 
 [[files]]
 file = "kubejs/server_scripts/thoughtworks/02_arcane_awakening.js"
-hash = "2bdf694a264aac44c0b18e38970a214c16166145d5b8a9e96a91df26d5177c5e"
+hash = "e6d4451ac661bec562cc8bf3f7c31759ba4a17dcc067df81a6cc8015941b9753"
 
 [[files]]
 file = "kubejs/server_scripts/thoughtworks/03_mystical_agriculture.js"
@@ -5619,7 +5655,7 @@ hash = "3d8b8af7b30138d7907deeb366f5f703bd98d08a6d48b8505b3937e2c1e0a90b"
 
 [[files]]
 file = "kubejs/server_scripts/thoughtworks/93_mixer_food.js"
-hash = "0e05e71de655d562d8e7eea308c19b25de0cf97fa2f6c43a95214e207576996b"
+hash = "5ae598adafc5866597fddb7adeaf1e475627ff7243f56c780ae098a65cffe0ba"
 
 [[files]]
 file = "kubejs/server_scripts/thoughtworks/94_quest_audit.js"
@@ -5628,6 +5664,10 @@ hash = "ace634893122672fe08b53c3564e46a3c863d4151a3cc4eb96e9ff95b96da5c7"
 [[files]]
 file = "kubejs/server_scripts/thoughtworks/95_ch1_audit.js"
 hash = "888c531e99a59cd0e1a2da2066404a0c542d82f16a5f77c71ec22b2298654ebf"
+
+[[files]]
+file = "kubejs/server_scripts/thoughtworks/96_audit_1231.js"
+hash = "f452e8010d4dd47c42455b8e62146090f32f3261abe374072db5b9df943da7c5"
 
 [[files]]
 file = "kubejs/server_scripts/thoughtworks/97_steam_loop.js"
@@ -5656,6 +5696,10 @@ hash = "0723d2fc78b9ce029df911a7923db6527c526fb6896310c0245046e3de541050"
 [[files]]
 file = "kubejs/startup_scripts/thoughtworks_items.js"
 hash = "482764710ab9f1bb05d04d8f2a13ad1f7af0afe970fb29ee1594b08353e0f112"
+
+[[files]]
+file = "kubejs/startup_scripts/weapon_tweaks.js"
+hash = "4889061780b5be81f33270c3ec6d93c9c034026a5074029f939d4d026e02fd13"
 
 [[files]]
 file = "mods/aces-spell-utils.pw.toml"

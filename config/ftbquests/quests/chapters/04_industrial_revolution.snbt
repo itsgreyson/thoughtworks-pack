@@ -139,7 +139,7 @@
 			dependencies: ["6D04000000000001"]
 			hide_until_deps_visible: true
 			id: "6D0400000000000A"
-			rewards: [{ id: "6F0464F5C61A6E9C", type: "xp", xp: 40 }, { count: 4, id: "6F044E7C4224711A", item: { count: 1, id: "powah:dielectric_paste" }, type: "item" }]
+			rewards: [{ id: "6F0464F5C61A6E9C", type: "xp", xp: 40 }, { count: 4, id: "6F044E7C4224711A", item: { count: 1, id: "minecraft:coal_block" }, type: "item" }]
 			tasks: [{ count: 1L, id: "6E0492DF0C9796E9", item: { count: 1, id: "oritech:fuel_generator_block" }, type: "item" }]
 			x: 3.0d
 			y: 8.5d

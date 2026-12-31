@@ -22,3 +22,8 @@ ServerEvents.recipes(event => {
 ServerEvents.tags('item', event => {
   event.remove('c:gears/iron', 'enderio:iron_gear')
 })
+
+// Audit 12-31: the line above also locked EnderIO's energized gear (so the Soul Binder) behind Modern Industrialization's gear.
+ServerEvents.recipes(event => {
+  event.replaceInput({ mod: 'enderio' }, '#c:gears/iron', 'enderio:iron_gear')
+})

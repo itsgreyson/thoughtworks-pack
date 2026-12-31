@@ -85,7 +85,8 @@ ServerEvents.recipes(event => {
       [{ tag: 'c:gems/source' }, { tag: 'c:gems/source' }, { tag: 'c:ingots/brass' }])
     // tier 2: brass casing
     shaped('ars_nouveau:volcanic_sourcelink', 'ars_nouveau:volcanic_sourcelink', [' S ', 'CLC', ' S '], { S: '#c:gems/source', C: CAS, L: 'minecraft:lava_bucket' })
-    shaped('ars_nouveau:mycelial_sourcelink', 'ars_nouveau:mycelial_sourcelink', [' S ', 'CMC', ' S '], { S: '#c:gems/source', C: CAS, M: 'minecraft:mushroom_stew' })
+    // Audit 12-31: mushroom stew needs the heated mixer (chapter 3) and this is a chapter 2 quest, so it takes the raw mushrooms.
+    shaped('ars_nouveau:mycelial_sourcelink', 'ars_nouveau:mycelial_sourcelink', ['RSB', 'CMC', 'BSR'], { S: '#c:gems/source', C: CAS, M: 'minecraft:bowl', R: 'minecraft:red_mushroom', B: 'minecraft:brown_mushroom' })
     shaped('ars_nouveau:spell_prism', 'ars_nouveau:spell_prism', ['CXC', 'XQX', 'CXC'], { C: CAS, X: 'ars_nouveau:archwood_planks', Q: '#c:storage_blocks/quartz' })
     shaped('ars_nouveau:blank_thread', 'ars_nouveau:blank_thread', ['MMM', 'NCN', 'MMM'], { M: 'ars_nouveau:magebloom_fiber', N: '#c:nuggets/brass', C: CAS })
     // tier 3: Source Winding

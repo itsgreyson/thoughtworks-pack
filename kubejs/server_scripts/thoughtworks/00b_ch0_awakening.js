@@ -54,10 +54,14 @@ function twFeedState(server) {
   return all
 }
 
-function twOwned(tag, team) {
-  // the core claims an unowned Forge for whoever uses it first; only touch Forges this team owns or nobody owns
-  if (!tag.contains('owner_team')) return false
-  return String(tag.getUUID('owner_team')) == team.key
+function twOwned(block, team) {
+  // the core claims an unowned Forge for whoever uses it first; only touch Forges this team owns or nobody owns.
+  // Ask the block entity, not its saved tag: after founding a party the tag still names the founder's personal team,
+  // and the core lends that Forge to the party.
+  var forge = block.entity
+  if (forge == null) return false
+  var owner = forge.ownerTeam()
+  return owner != null && String(owner) == team.key
 }
 
 BlockEvents.rightClicked('thoughtworks:cortex_forge', function (event) {
@@ -65,18 +69,16 @@ BlockEvents.rightClicked('thoughtworks:cortex_forge', function (event) {
   if (player == null || String(event.hand) != 'MAIN_HAND') return
   var held = player.mainHandItem
   var team = twTeam(player)
-  var tag = event.block.entityData
-  if (tag == null) return
   var state = twFeedState(event.server)
   var rec = state.getCompound(team.key)
 
   // empty-hand sneak: reads the Forge Brief (the core does it), counts for the quest
   if (held.isEmpty() && player.isShiftKeyDown()) {
-    if (twOwned(tag, team)) twAdv(player, 'forge_briefed')
+    if (twOwned(event.block, team)) twAdv(player, 'forge_briefed')
     return
   }
   // a team member who missed the handout, or lost their compass, takes a new one from the Forge (empty hand, none in the inventory)
-  if (rec.getBoolean('done') && held.isEmpty() && twOwned(tag, team) && player.inventory.find(TW_COMPASS) < 0) {
+  if (rec.getBoolean('done') && held.isEmpty() && twOwned(event.block, team) && player.inventory.find(TW_COMPASS) < 0) {
     player.persistentData.putBoolean('tw_compass_given', true)
     player.give(TW_COMPASS)
     player.tell(Text.gold('The Forge remembers you, and pushes out a compass.'))
@@ -84,7 +86,7 @@ BlockEvents.rightClicked('thoughtworks:cortex_forge', function (event) {
   }
   if (held.id != 'minecraft:diamond' || rec.getBoolean('done')) return
   // diamonds are taken even with a ring already in: a Forge built past them would leave chapter 0 unfinishable
-  if (!twOwned(tag, team)) return // the core tells the player whose Forge this is
+  if (!twOwned(event.block, team)) return // the core tells the player whose Forge this is
 
   // event.cancel() throws in KubeJS 7 (it ends the handler), so it is the last call of each branch
   var fed = rec.getInt('fed') + 1

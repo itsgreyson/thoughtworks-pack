@@ -5,7 +5,7 @@
     "color": "#5FD7D7"
   },
   "text": {
-    "text": "Burner, boiler and engine must run for the whole Forge run. An accumulator smooths out a boiler hiccup."
+    "text": "The Forge needs its power for the whole run. An accumulator smooths out a boiler hiccup."
   },
   "conditions": {
     "advancements": {

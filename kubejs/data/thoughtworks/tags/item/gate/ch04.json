@@ -48,6 +48,94 @@
   {
    "id": "mekanism:teleporter_frame",
    "required": false
+  },
+  {
+   "id": "mekanismtools:osmium_pickaxe",
+   "required": false
+  },
+  {
+   "id": "mekanismtools:osmium_axe",
+   "required": false
+  },
+  {
+   "id": "mekanismtools:osmium_shovel",
+   "required": false
+  },
+  {
+   "id": "mekanismtools:osmium_hoe",
+   "required": false
+  },
+  {
+   "id": "mekanismtools:osmium_sword",
+   "required": false
+  },
+  {
+   "id": "mekanismtools:osmium_paxel",
+   "required": false
+  },
+  {
+   "id": "mekanismtools:osmium_helmet",
+   "required": false
+  },
+  {
+   "id": "mekanismtools:osmium_chestplate",
+   "required": false
+  },
+  {
+   "id": "mekanismtools:osmium_leggings",
+   "required": false
+  },
+  {
+   "id": "mekanismtools:osmium_boots",
+   "required": false
+  },
+  {
+   "id": "mekanismtools:osmium_shield",
+   "required": false
+  },
+  {
+   "id": "mekanismtools:bronze_pickaxe",
+   "required": false
+  },
+  {
+   "id": "mekanismtools:bronze_axe",
+   "required": false
+  },
+  {
+   "id": "mekanismtools:bronze_shovel",
+   "required": false
+  },
+  {
+   "id": "mekanismtools:bronze_hoe",
+   "required": false
+  },
+  {
+   "id": "mekanismtools:bronze_sword",
+   "required": false
+  },
+  {
+   "id": "mekanismtools:bronze_paxel",
+   "required": false
+  },
+  {
+   "id": "mekanismtools:bronze_helmet",
+   "required": false
+  },
+  {
+   "id": "mekanismtools:bronze_chestplate",
+   "required": false
+  },
+  {
+   "id": "mekanismtools:bronze_leggings",
+   "required": false
+  },
+  {
+   "id": "mekanismtools:bronze_boots",
+   "required": false
+  },
+  {
+   "id": "mekanismtools:bronze_shield",
+   "required": false
   }
  ]
 }

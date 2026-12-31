@@ -1,0 +1,120 @@
+{
+ "_doc": "Full audit 2026-12-31: generators with no pollution entry. 1.0 a minute per 1,000 FE/t where there is power to read; the burners without FE output get a small flat rate. The Volcanic Sourcelink has no running state (it eats dropped items), so it is clean on purpose.",
+ "sources": [
+  {
+   "block": "enderio:soul_engine",
+   "fpm": 0,
+   "kind": "burn",
+   "active": "isActive",
+   "scale": "getGenerationRate",
+   "per_unit": 0.001
+  },
+  {
+   "block": "botania:endoflame",
+   "fpm": 0.1,
+   "kind": "burn",
+   "active": "getBurnTimeLeft"
+  },
+  {
+   "block": "simulated:black_portable_engine",
+   "fpm": 0.05,
+   "kind": "burn",
+   "active": "getCurrentBurnTime"
+  },
+  {
+   "block": "simulated:blue_portable_engine",
+   "fpm": 0.05,
+   "kind": "burn",
+   "active": "getCurrentBurnTime"
+  },
+  {
+   "block": "simulated:brown_portable_engine",
+   "fpm": 0.05,
+   "kind": "burn",
+   "active": "getCurrentBurnTime"
+  },
+  {
+   "block": "simulated:cyan_portable_engine",
+   "fpm": 0.05,
+   "kind": "burn",
+   "active": "getCurrentBurnTime"
+  },
+  {
+   "block": "simulated:gray_portable_engine",
+   "fpm": 0.05,
+   "kind": "burn",
+   "active": "getCurrentBurnTime"
+  },
+  {
+   "block": "simulated:green_portable_engine",
+   "fpm": 0.05,
+   "kind": "burn",
+   "active": "getCurrentBurnTime"
+  },
+  {
+   "block": "simulated:light_blue_portable_engine",
+   "fpm": 0.05,
+   "kind": "burn",
+   "active": "getCurrentBurnTime"
+  },
+  {
+   "block": "simulated:light_gray_portable_engine",
+   "fpm": 0.05,
+   "kind": "burn",
+   "active": "getCurrentBurnTime"
+  },
+  {
+   "block": "simulated:lime_portable_engine",
+   "fpm": 0.05,
+   "kind": "burn",
+   "active": "getCurrentBurnTime"
+  },
+  {
+   "block": "simulated:magenta_portable_engine",
+   "fpm": 0.05,
+   "kind": "burn",
+   "active": "getCurrentBurnTime"
+  },
+  {
+   "block": "simulated:orange_portable_engine",
+   "fpm": 0.05,
+   "kind": "burn",
+   "active": "getCurrentBurnTime"
+  },
+  {
+   "block": "simulated:pink_portable_engine",
+   "fpm": 0.05,
+   "kind": "burn",
+   "active": "getCurrentBurnTime"
+  },
+  {
+   "block": "simulated:purple_portable_engine",
+   "fpm": 0.05,
+   "kind": "burn",
+   "active": "getCurrentBurnTime"
+  },
+  {
+   "block": "simulated:red_portable_engine",
+   "fpm": 0.05,
+   "kind": "burn",
+   "active": "getCurrentBurnTime"
+  },
+  {
+   "block": "simulated:white_portable_engine",
+   "fpm": 0.05,
+   "kind": "burn",
+   "active": "getCurrentBurnTime"
+  },
+  {
+   "block": "simulated:yellow_portable_engine",
+   "fpm": 0.05,
+   "kind": "burn",
+   "active": "getCurrentBurnTime"
+  },
+  {
+   "block": "ars_nouveau:volcanic_sourcelink",
+   "fpm": 0,
+   "kind": "clean"
+  }
+ ]
+}

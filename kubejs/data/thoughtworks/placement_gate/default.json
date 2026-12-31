@@ -20,6 +20,9 @@
   "modern_industrialization": 3,
   "occultism": 3,
   "oritech": 3,
+  "thoughtworks:oil_derrick": 3,
+  "thoughtworks:settling_tower": 3,
+  "thoughtworks:tower_outlet": 3,
   "pipez": 3,
   "powah": 4,
   "securitycraft": 3,
@@ -72,6 +75,10 @@
   "ends_delight": 12,
   "iceandfire": 12,
   "replication": 12,
-  "eidolon_repraised": 4
+  "eidolon_repraised": 4,
+  "create_new_age:reactor_rod": 8,
+  "create_new_age:reactor_fuel_acceptor": 8,
+  "create_new_age:reactor_heat_vent": 8,
+  "modern_industrialization:forge_hammer": 9
  }
 }

@@ -5,6 +5,17 @@ pack update; "reload" entries are live without one unless they say so. Times are
 
 On every deploy: add the entry here, update ROADMAP.md ("coming next") and FEATURES.md if a headline feature changed, then run `python3 tools/site/build_updates.py` and ship `deploy/site/updates.html` to the website (tw.greyson.cc/updates).
 
+## 2026-12-31 04:40 UTC · restart · Audit fixes: locks, loops and food
+
+- The rose quartz sword now hits like an iron sword, with no extra reach.
+- Refined obsidian gear needs chapter 5. Osmium and bronze gear and pocket computers are chapter locked too.
+- Free power and material loops are closed: netherite, gold, silicon sand, and Mekanism and Oritech steam.
+- Create New Age boilers now need 3.5 times the heat, so sun and magma power is much weaker.
+- The oil derrick, settling tower, reactor parts and forge hammer are chapter locked.
+- A Forge placed before founding a party now finishes chapter 0.
+- Lost class weapons can be recut from a Class Sigil on a stonecutter.
+- Several meals moved to the mixer. Broken meals, a chapter 2 recipe and some quest counts are fixed.
+
 ## 2026-12-31 04:22 UTC · restart · One ore per metal
 
 - Each metal now comes from a single ore. Chunks you already explored keep their old ores.

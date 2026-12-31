@@ -16,6 +16,58 @@
   {
    "id": "thoughtworks:engineer_note_05",
    "required": false
+  },
+  {
+   "id": "mekanismtools:refined_obsidian_sword",
+   "required": false
+  },
+  {
+   "id": "mekanismtools:refined_obsidian_axe",
+   "required": false
+  },
+  {
+   "id": "mekanismtools:refined_obsidian_paxel",
+   "required": false
+  },
+  {
+   "id": "mekanismtools:refined_obsidian_pickaxe",
+   "required": false
+  },
+  {
+   "id": "mekanismtools:refined_obsidian_shovel",
+   "required": false
+  },
+  {
+   "id": "mekanismtools:refined_obsidian_hoe",
+   "required": false
+  },
+  {
+   "id": "mekanismtools:refined_obsidian_shield",
+   "required": false
+  },
+  {
+   "id": "mekanismtools:refined_obsidian_helmet",
+   "required": false
+  },
+  {
+   "id": "mekanismtools:refined_obsidian_chestplate",
+   "required": false
+  },
+  {
+   "id": "mekanismtools:refined_obsidian_leggings",
+   "required": false
+  },
+  {
+   "id": "mekanismtools:refined_obsidian_boots",
+   "required": false
+  },
+  {
+   "id": "computercraft:pocket_computer_normal",
+   "required": false
+  },
+  {
+   "id": "computercraft:pocket_computer_advanced",
+   "required": false
   }
  ]
 }

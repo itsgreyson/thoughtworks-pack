@@ -21,7 +21,9 @@ ServerEvents.recipes(function (event) {
     var sig = out + '|' + hot + '|' + ingredients.map(function (x) { return JSON.stringify(x) }).sort().join(',')
     if (done[sig]) return
     done[sig] = true
-    var j = { type: 'create:mixing', ingredients: ingredients, results: [{ id: out, count: count }], processing_time: hot ? 200 : 100 }
+    // Audit 12-31: Create reads a neoforge:compound as a FLUID (1000 mB), so write the choices as a plain item list.
+    var flat = ingredients.map(function (x) { return x.type === 'neoforge:compound' ? x.children : x })
+    var j = { type: 'create:mixing', ingredients: flat, results: [{ id: out, count: count }], processing_time: hot ? 200 : 100 }
     if (hot) j.heat_requirement = 'heated'
     event.custom(j).id('thoughtworks:mixer_food/' + id.replace(':', '/'))
     added++
@@ -38,11 +40,14 @@ ServerEvents.recipes(function (event) {
     mix(g[0], g[1], g[2], g[5], g[3] === 1)
   })
   // Cooking pot: every food recipe moves to a heated basin (the pot stays as a block for decoration and the Kitchen side chapter).
+  // Audit 12-31: meals that lost their bowl or bottle in the move, and a Grim Stew copy of the Illuminating Cocktail recipe.
+  var CONTAINER = { 'farmersdelight:beef_stew': 'minecraft:bowl', 'farmersdelight:apple_cider': 'minecraft:glass_bottle' }
   POT_FOODS.forEach(function (p) {
     if (!exists(p[0])) { MIXER_FOOD_MISSING.push(p[0]); return }
     event.remove({ id: p[0] })
     removed++
-    mix(p[0], p[1], p[2], p[3], true)
+    if (p[0] === 'garnished:integration/cooking/illuminating_cocktail') return
+    mix(p[0], p[1], p[2], CONTAINER[p[1]] ? p[3].concat([{ item: CONTAINER[p[1]] }]) : p[3], true)
   })
   // Cold mixed dishes the generated lists missed (Greyson 2026-12-23: cold food is made in the Mixer).
   ;[

@@ -101,6 +101,14 @@ RecipeViewerEvents.addInformation('item', function (event) {
 
 // Forge results, boss drops and oil leftovers have no recipe, so JEI says where each one comes from.
 RecipeViewerEvents.addInformation('item', function (event) {
+  event.add('thoughtworks:cortex_create', [Text.of('Not craftable. The Forge makes it when Ring I finishes.')])
+  event.add('thoughtworks:cortex_arcane', [Text.of('Not craftable. The Forge makes it when Ring II finishes.')])
+  event.add('thoughtworks:sentinel_escapement', [Text.of('Dropped by the Rusted Sentinel. Its pedestal is in a chamber under an old headframe.')])
+  event.add('thoughtworks:heartberry', [Text.of('Dropped by Thornback. Its pedestal stands in a forest or taiga.')])
+  event.add('thoughtworks:source_bladder', [Text.of('Dropped by the Source Glutton. Its pedestal stands in a swamp.')])
+  event.add('thoughtworks:fever_silk', [Text.of('Dropped by the Feverwomb. Her pedestal is underground, below a ladder shaft.')])
+  event.add('thoughtworks:living_slag', [Text.of('Dropped by the Walking Crucible. Its pedestal stands on a black floor in the Nether.')])
+  event.add('thoughtworks:rod_boss_core', [Text.of('Dropped by the Conductor. Its pedestal stands beside a pool in the Nether.')])
   event.add('thoughtworks:cortex_steel', [Text.of('Not craftable. The Forge makes it when Ring III finishes.')])
   event.add('thoughtworks:cortex_industrial', [Text.of('Not craftable. The Forge makes it when Ring IV finishes.')])
   event.add('thoughtworks:dynamo_coil', [Text.of('Dropped by the Dynamo, a chapter 4 boss. The Boss Compass IV finds it.')])
