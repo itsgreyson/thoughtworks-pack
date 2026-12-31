@@ -5,6 +5,11 @@ pack update; "reload" entries are live without one unless they say so. Times are
 
 On every deploy: add the entry here, update ROADMAP.md ("coming next") and FEATURES.md if a headline feature changed, then run `python3 tools/site/build_updates.py` and ship `deploy/site/updates.html` to the website (tw.greyson.cc/updates).
 
+## 2026-12-31 04:50 UTC · reload · Oritech steam engine works again
+
+- Oritech's steam engine takes its own steam again, and the Soul Engine now pollutes.
+- This undoes the earlier Oritech steam fix: boiler add-on steam can power other steam engines again until a better fix is in.
+
 ## 2026-12-31 04:40 UTC · restart · Audit fixes: locks, loops and food
 
 - The rose quartz sword now hits like an iron sword, with no extra reach.

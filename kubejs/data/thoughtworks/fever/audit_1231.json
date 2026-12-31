@@ -3,11 +3,9 @@
  "sources": [
   {
    "block": "enderio:soul_engine",
-   "fpm": 0,
+   "fpm": 0.08,
    "kind": "burn",
-   "active": "isActive",
-   "scale": "getGenerationRate",
-   "per_unit": 0.001
+   "active": "isActive"
   },
   {
    "block": "botania:endoflame",

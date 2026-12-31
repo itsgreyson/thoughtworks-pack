@@ -4659,7 +4659,7 @@ hash = "57735d49e097426259009e23bf8bf149f4d72868620cd6088ef8887378ddbc90"
 
 [[files]]
 file = "kubejs/data/thoughtworks/fever/audit_1231.json"
-hash = "98914463da492cac3b0bda9455bf4de7f8eed829f929ad1aab941fb646135ef3"
+hash = "b39b4d2709d851045fbcc68c11212b342847555a1451b0c0713cf2fbeb696ca4"
 
 [[files]]
 file = "kubejs/data/thoughtworks/fever/envirotech.json"
@@ -5667,7 +5667,7 @@ hash = "888c531e99a59cd0e1a2da2066404a0c542d82f16a5f77c71ec22b2298654ebf"
 
 [[files]]
 file = "kubejs/server_scripts/thoughtworks/96_audit_1231.js"
-hash = "f452e8010d4dd47c42455b8e62146090f32f3261abe374072db5b9df943da7c5"
+hash = "9575fb24984b054abf960ec8751cb8d7f4e37bb6e5ef31a5ff2a4ac8565e53f3"
 
 [[files]]
 file = "kubejs/server_scripts/thoughtworks/97_steam_loop.js"

@@ -12,12 +12,6 @@ ServerEvents.tags('block', function (event) {
   })
 })
 
-// Oritech's boiler add-on makes steam from a generator's waste heat. Steam Powered engines took it as their own, which
-// turned 128 FE/t of fuel into 360 with no smoke. Oritech's engine picks its steam by id, so it still runs.
-ServerEvents.tags('fluid', function (event) {
-  event.remove('c:steam', ['oritech:still_steam', 'oritech:flowing_steam'])
-})
-
 ServerEvents.recipes(function (event) {
   AUDIT_GRID_FOODS.forEach(function (g) {
     event.remove({ id: g[0] })
