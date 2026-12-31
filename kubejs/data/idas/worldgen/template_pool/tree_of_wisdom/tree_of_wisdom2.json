@@ -1,0 +1,17 @@
+{
+  "name": "idas:tree_of_wisdom/tree_of_wisdom2",
+  "fallback": "minecraft:empty",
+  "elements": [
+    {
+      "weight": 1,
+      "element": {
+        "location": "idas:tree_of_wisdom/tree_of_wisdom2",
+        "processors": "thoughtworks:tree_of_wisdom",
+        "projection": "rigid",
+        "is_priority": true,
+        "ignore_bounds": true,
+        "element_type": "integrated_api:integrated_api_single_pool_element"
+      }
+    }
+  ]
+}

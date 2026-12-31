@@ -2406,6 +2406,22 @@ file = "kubejs/data/idas/loot_table/chests/wizardtower/wizardtower_top.json"
 hash = "07dcd674111e51ca5b627bf21b0aa1f3e7209544cadce3d0a66f5bfd2ec5f1fb"
 
 [[files]]
+file = "kubejs/data/idas/worldgen/processor_list/archmages_tower_processor.json"
+hash = "b1e413c761a95211a77a7b8ad24d10b2b68aed626de8dd918c851328c2c378ac"
+
+[[files]]
+file = "kubejs/data/idas/worldgen/processor_list/tinkers_citadel_processor.json"
+hash = "a9f35bd59c45fa42fb68923739b882aef9e4209c5958d7f092cd1277479b34f6"
+
+[[files]]
+file = "kubejs/data/idas/worldgen/structure_set/idas_rare.json"
+hash = "458291353f49458532865fda4d26cbfd84ca120208083f0d19c430b3e0094d99"
+
+[[files]]
+file = "kubejs/data/idas/worldgen/template_pool/tree_of_wisdom/tree_of_wisdom2.json"
+hash = "ec556a8f326a53096d992f407befdcb4c25d209e2ac4932c99a37c3a86d7ba5b"
+
+[[files]]
 file = "kubejs/data/incendium/loot_table/castle/barrel/barracks.json"
 hash = "dab41cd7620eacad6af4ff67d52ac4803184e36c6f088d5eb882c45652c48367"
 
@@ -5376,6 +5392,10 @@ hash = "a587466d5f38954a1d17c93474baab63efe49a606d5ad02c9cd496aa6b272ad2"
 [[files]]
 file = "kubejs/data/thoughtworks/team_cache/engineer_cache.json"
 hash = "829f94de1880bbf495f33aabf1209a65018fdc2696a229a758ead202699f48f6"
+
+[[files]]
+file = "kubejs/data/thoughtworks/worldgen/processor_list/tree_of_wisdom.json"
+hash = "cd27fa9915d185e1c099e7996da81c467d7a9e9e3c95d7c54e6e7839b9121c12"
 
 [[files]]
 file = "kubejs/data/twigs/loot_table/chests/bloodstone_obelisk.json"
