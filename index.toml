@@ -33,6 +33,10 @@ file = "config/astralsorcery.toml"
 hash = "0f84029f9eafb785d59939814ccd7115763537df062405a5c89537b0bc8f931c"
 
 [[files]]
+file = "config/biomesoplenty/biome_toggles.json"
+hash = "630bec149e1af57c573ac1e31bee03283ee5aef92160ce849a14d16ac28e1043"
+
+[[files]]
 file = "config/bluemap/core.conf"
 hash = "a52c5e314d45b9cd84af0cf23bd661ea8ef56794ab2f75b6de1fd3f694a45707"
 
@@ -2712,6 +2716,22 @@ hash = "e4b4b94ec7bd406f028d9980a8eb028f39f61a4c15bdfbd0c5a6a3418edcc08c"
 [[files]]
 file = "kubejs/data/minecraft/tags/item/coral_blocks.json"
 hash = "cea4dedfa4f36910fa292073f365a87248d9b3254f6d985303555ede21a0f1c2"
+
+[[files]]
+file = "kubejs/data/minecraft/worldgen/noise/continentalness.json"
+hash = "e79ec2251b1b425b28faf76735185bcaa044791bd928814a02de721cda83da10"
+
+[[files]]
+file = "kubejs/data/minecraft/worldgen/noise/erosion.json"
+hash = "1dcd55ca4231d85361195cb02e0919df3de3385646d1276b100508860ec6d9d0"
+
+[[files]]
+file = "kubejs/data/minecraft/worldgen/noise/temperature.json"
+hash = "117b76285b53c7a146d4dfa74ba727e422b0319fd15329c3cd1f3e334bea6ae5"
+
+[[files]]
+file = "kubejs/data/minecraft/worldgen/noise/vegetation.json"
+hash = "b18f3acee7121ecbd67713da2889f8f776fa24b0fc2b78bc1a11f42ea6b45963"
 
 [[files]]
 file = "kubejs/data/minecraft/worldgen/placed_feature/ore_andesite_lower.json"
